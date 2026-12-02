@@ -1,7 +1,7 @@
 ---
 title: Friends Don't Let Friends Make Bad Graphs
-author: Chenxin Li (GitHub user cxli233; full name from memory, unverified)
-year: 2022 onwards (unverified)
+author: Chenxin Li (GitHub user cxli233)
+year: undated README (Zenodo DOI 10.5281/zenodo.7542491; year not checked)
 url: https://github.com/cxli233/FriendsDontLetFriends
 type: article
 accessed: 2026-12-02
