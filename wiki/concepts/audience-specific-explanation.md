@@ -2,7 +2,7 @@
 title: Audience-specific explanation (no generally good explainer; content is king)
 type: concept
 tags: [visual-math-craft, audience, topic-choice, novelty, sanderson]
-sources: [raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2021-some1-results.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md]
+sources: [raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2021-some1-results.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md]
 updated: 2026-12-02
 ---
 # Audience-specific explanation
@@ -67,6 +67,19 @@ set the prerequisite cut-off, pick the hook type
 The "content is king" claim also sets a limit: if the source text has no angle - nothing that
 makes the topic land - rendering quality will not rescue it. Finding the angle (the question, the
 picture, the surprising instance) is the step to spend effort on (assumption: our conclusion).
+
+## A scale for start and target level
+
+Tim Urban (Wait But Why) uses a 1-10 scale of understanding - 1 never heard of the idea, 4 can
+explain what was learned in own words, 6 can answer any layman's question and holds intelligent
+opinions, 10 leading expert - and places both himself and the intended reader on it before writing.
+He aims to take readers to 6 and declines to stop at 4, arguing that readers who want a 6 are
+underserved ([Tim Urban](../entities/tim-urban-wait-but-why.md);
+[note](../../raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md)). Julia
+Evans's related advice: pick one specific person and write for them, and test the result on people
+who do not already know the topic ([Julia Evans](../entities/julia-evans.md)). For generation, the
+two numbers (start level, target level) are a compact way to state the audience in a prompt
+(assumption).
 
 ## Tension
 The [Kurzgesagt](../entities/kurzgesagt.md) model addresses a mass general audience with heavy

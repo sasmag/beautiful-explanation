@@ -1,0 +1,38 @@
+---
+title: "And, But, Therefore (ABT) - Randy Olson, 'Houston, We Have a Narrative' (2015), and the Parker/Stone 'but / therefore' rule"
+author: Randy Olson
+year: 2015
+url: https://www.sesync.org/resources/communications-toolkit-and-therefore-statement
+type: book
+accessed: 2026-12-02
+fetched: search-snippets-only
+---
+## Summary
+Book (University of Chicago Press, 2015) not read. Note from search excerpts of the SESYNC
+communications toolkit page (URL above), a Washington University write-up
+(https://crtc.wustl.edu/and-but-therefore-the-powerful-narrative-framework-transforming-scientific-communication/),
+an ABT reference card (entomologychallenges.org), and articles on Trey Parker and Matt Stone's
+writing rule.
+
+## Key points
+- ABT is a one-sentence narrative template: [context] AND [more context], BUT [problem or
+  contradiction], THEREFORE [consequence, action or answer].
+- AND = agreement / setup; BUT = contradiction / tension; THEREFORE = consequence / resolution.
+- Olson's diagnoses of failed communication: **AAA** ("and, and, and" - facts in a row, no
+  tension) and, at the other extreme, **DHY** ("despite, however, yet" - too many twists to
+  follow). DHY label comes from a low-authority reference card.
+- The reference card dates the template to 2012; Olson's earlier book "Connection" (2013) is usually
+  given as its first book appearance (unverified).
+- Related origin: Parker and Stone told an NYU class in 2011 that the beats of an outline should be
+  linked by "therefore" or "but", never "and then". Olson is usually said to credit this rule
+  (unverified in this search).
+- Olson, a marine biologist turned filmmaker, presents ABT as the compressed form of
+  problem-solution structures going back to Aristotle.
+
+## Short quotes (optional, each < 40 words)
+None recorded.
+
+## Why it matters for this wiki
+The cheapest structural test there is: can the explanation be stated as one ABT sentence, and are
+its sections linked by "but" and "therefore" rather than "and"? Usable as a generation step and as
+a lint.

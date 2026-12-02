@@ -39,8 +39,8 @@ The secondary source says action-to-action and subject-to-subject create efficie
 moment-to-moment and aspect-to-aspect slow time, and that non-sequitur cuts risk breaking the
 reader's ability to make meaning.
 
-**Sizing the gap** is the craft. A gap the reader closes easily feels fluent and even pleasurable; a
-gap that is too wide is a skipped step. For teaching, the rule that follows (assumption) is: spend
+**Sizing the gap** is the craft. A gap the reader closes easily goes unnoticed; a gap that is too wide
+is a skipped step (assumption). For teaching, the rule that follows (assumption) is: spend
 moment-to-moment transitions where the learner's inference is likely to fail, and use scene-to-scene
 jumps over what they already know. This is the comics form of
 [segmenting](segmenting-and-pre-training.md), and the reason

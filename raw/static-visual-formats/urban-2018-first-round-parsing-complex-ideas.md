@@ -36,8 +36,8 @@ page contains no process description.
   him without orientation.
 - Visuals:
   - "Ground the fireworks": test a graphic by pulling its numbers into a plain table; if little is
-    there, the polish is hiding emptiness. His 100-blocks-a-day and life-in-weeks grids are plain
-    blocks whose layout makes the point.
+    there, the polish is hiding emptiness. His 100-blocks-a-day post is plain blocks whose layout
+    makes the point; the article also shows his block grid "The Life of a Typical American".
   - He draws the way a tutor would on a napkin or whiteboard: simple lines, a few colours, a
     hand-drawn arrow.
   - Stick-figure people and animals when a concept involves characters; delight (a smile, a laugh)

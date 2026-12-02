@@ -2,7 +2,7 @@
 title: Finding before form (the editorial gate)
 type: concept
 tags: [data-storytelling, editorial, story, process, pitch]
-sources: [raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/rosling-presentation-technique-secondary.md]
+sources: [raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/static-visual-formats/isotype-wikipedia.md]
 updated: 2026-12-02
 ---
 # Finding before form (the editorial gate)
@@ -67,6 +67,20 @@ The input text plays the role of the dataset. Before choosing any pattern:
 - If no claim can be extracted (the text is a list of facts), say so and produce a reference layout
   (table, glossary, annotated overview) instead of forcing a narrative (assumption).
 - Refuse decoration: a step or graphic that supports no sub-claim is cut.
+
+## The same gate in illustrated formats
+
+Makers of static illustrated explainers state the same rule independently. Julia Evans: working out
+what information to convey is "80%" of the time spent on a comic, and "The information is the main
+thing, not the art!"
+([note](../../raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md)).
+Tim Urban: understanding the topic and conceiving the presentation is "80% of the work", done before
+any word or drawing
+([note](../../raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md)). The
+Isotype team of the 1920s gave the step a job title, the *transformer*, who turned source material
+into a sketch for a self-explanatory chart before the artist drew it
+([Isotype](../entities/isotype.md)). See also
+[one-page explainer formats](one-page-explainer-formats.md).
 
 ## Related
 
