@@ -1,0 +1,89 @@
+---
+title: Distill (distill.pub)
+type: entity
+tags: [publication, interactive-articles, machine-learning, review, editing]
+sources: [raw/interactive-articles/olah-carter-2017-research-debt.md, raw/interactive-articles/distill-2021-hiatus.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/distill-reviewer-worksheet.md]
+updated: 2026-12-02
+---
+# Distill (distill.pub)
+
+Distill was a peer-reviewed web journal for machine-learning research that published articles as
+interactive web pages instead of PDFs. It ran for about five years and went on hiatus in 2021
+([hiatus note](../../raw/interactive-articles/distill-2021-hiatus.md)). For this wiki it matters in three
+ways: as a body of exemplars, as the source of the [research debt](../concepts/research-debt-and-distillation.md)
+argument, and as a documented experiment in what it costs to produce explanations at that level.
+
+## What it was
+
+- Founded as "an adapter between traditional and online scientific publishing": if a journal published
+  explanations, interactive articles and visualisations, authors could get academic credit for them
+  (hiatus note).
+- Announced together with a USD 10,000 Distill Prize and open-source infrastructure for "beautiful
+  interactive essays" ([Research Debt](../../raw/interactive-articles/olah-carter-2017-research-debt.md)).
+- Reviews were public and linked from the article; "Why Momentum Really Works" lists its two reviewers
+  and credits one with finding two non-trivial errors
+  ([momentum note](../../raw/interactive-articles/goh-2017-why-momentum-really-works.md)).
+- Reviewers used a worksheet with separate scores for article structure, writing style and
+  diagram/interface style, plus scientific correctness and integrity (unverified; known only from a
+  search summary, see [worksheet note](../../raw/interactive-articles/distill-reviewer-worksheet.md)).
+- Each article lives in its own public GitHub repository (`distillpub/post--<name>`), which is how this
+  wiki could read them while distill.pub itself was unreachable.
+
+## How the articles got good
+
+The hiatus note is unusually candid about where quality came from:
+
+- Editors gave "more than 50 hours" of help per article on some early pieces, covering diagram design,
+  writing style and scientific communication.
+- In "Why Momentum Really Works" the acknowledgements say Shan Carter provided complete redesigns of many
+  of the author's original widgets and visual coherence across figures, and Chris Olah edited everything
+  from structure down to equation alignment.
+- The editors' own conclusion: the value came from mentorship, the template, a few people writing
+  excellent articles, and community, not from being a journal.
+
+So a Distill article is typically the product of a domain expert plus a designer plus an editor iterating
+for a long time. See [cost of interactivity](../concepts/cost-of-interactivity.md).
+
+## Why it stopped
+
+1. The theory of impact failed: publishing in a journal did not change how institutions valued this kind
+   of work.
+2. The real bottleneck is "the amount of effort it takes to produce these articles and the unusual
+   combination of scientific and design expertise required", not the lack of a venue.
+3. Mentoring through an editorial role does not work: advice arrives "too late because the article's
+   foundation is already set"; the editor is both coach and judge; deep editing becomes co-authorship.
+4. Volunteer burnout from conflicting goals and unachievable standards.
+
+The editors expect self-publication with the open template to be the normal route in future.
+
+## Recurring traits of Distill articles
+
+Observed in the sources read (two articles and the survey by Hohman et al.); a wider sample would be
+needed to call these universal (assumption):
+
+- A "hero" interactive figure at the very top, before the body text, with a caption that poses the
+  article's question (momentum article).
+- Figures are numbered, captioned and referred to from the prose like in a paper, but are live.
+- Asides are kept out of the main line of prose: the sources of Research Debt and the interactive-articles
+  survey contain many short inline notes, which the Distill template presumably renders as margin notes
+  or hover footnotes (assumption; the rendered pages were not seen).
+- Equations treated as designed objects: annotated, colour-coded, aligned
+  ([details on demand](../concepts/details-on-demand.md)).
+- Sections alternate between analysis and worked "Example:" sections (momentum article).
+
+## Lessons for generating explanations
+
+- The scarce resource was expert editorial iteration on structure and diagrams. A generation pipeline
+  needs an explicit, repeated critique step that plays the role the Distill editors played, and it has to
+  act on the outline and choice of representations before anything is rendered.
+- A three-part rubric (structure, prose, diagram and interface) plus labelled conjecture is a reasonable
+  starting review checklist.
+- Keeping every article in a self-contained folder with no server dependency is what kept them readable.
+
+## Related
+
+- [Research debt and distillation](../concepts/research-debt-and-distillation.md)
+- [Affordances of interactive articles](../concepts/affordances-of-interactive-articles.md)
+- [Cost of interactivity](../concepts/cost-of-interactivity.md)
+- [Anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)
+- [Strand overview](../syntheses/strand-interactive-articles.md)
