@@ -9,7 +9,7 @@ fetched: partial
 ---
 Access note: the prose cells of `altair_marks_encoding.ipynb` were read in full; the first third of
 `altair_view_composition.ipynb` was read (layer and dual-axis sections). Charts were not rendered. Author
-list taken from the repository README as remembered; not re-checked line by line (unverified).
+list is from the repository README ("Developed at the University of Washington by ...").
 
 ## Summary
 Teaching notebooks that build statistical graphics in Altair/Vega-Lite from three ingredients: data types,
@@ -19,14 +19,16 @@ channels can carry them, then tours marks, and in a second notebook the operator
 ## Key points
 - Vocabulary: a visualization is a collection of **marks** (bars, lines, points); mark attributes such as
   position, shape, size, colour are **channels** that encode data values.
-- **Data types and the comparison each supports**: nominal supports equality (A = B); ordinal adds order;
-  quantitative adds differences and (for ratio data) proportions; temporal is a point or interval in time.
-  (Only the nominal definition and the start of the ordinal one were visible in the extract; the rest is
-  the standard continuation and is unverified against the notebook.)
-- **Channel suitability stated in the text**: for nominal data position, colour hue and shape work; size
-  on nominal data may suggest a rank or magnitude that does not exist. Shape "should only be used with
-  nominal data". Colour defaults to a multi-hue qualitative scheme for nominal and to perceptually ordered
-  gradients for ordinal and quantitative fields.
+- **Data types and the comparison each supports**: nominal supports equality (A = B); ordinal supports
+  rank order (A < B); quantitative interval supports differences (A - B); quantitative ratio (meaningful
+  zero) supports proportions (A / B); temporal is a special case of quantitative with calendar semantics.
+- **Channel suitability stated in the text**: nominal -> position, colour hue, shape; size on nominal data
+  may suggest a rank or magnitude that does not exist. Ordinal -> position, size, colour value
+  (brightness); hue is "not perceptually ordered" and less appropriate. Quantitative -> position, size,
+  colour value. Shape "should only be used with nominal data". Colour defaults to a multi-hue qualitative
+  scheme for nominal and to perceptually ordered gradients for ordinal and quantitative fields.
+- A zero baseline "is essential for proportional comparisons of ratio values, but can be safely omitted
+  for interval comparisons".
 - Linear quantitative axes include zero by default "to ensure a proper baseline for comparing ratio-valued
   data"; zero can be dropped when it is meaningless or when interval comparisons are the point.
 - Size on point marks maps to **area**, so the diameter follows the square root of the value.

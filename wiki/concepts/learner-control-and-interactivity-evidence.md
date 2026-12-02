@@ -27,13 +27,14 @@ This page separates them. It complements the practitioner arguments in
 **Pacing.** The founding manipulation was minimal - a narrated animation paused until the learner
 clicked ([segmenting](segmenting-and-pre-training.md)). A critical review notes that this was a
 very rudimentary form of learner control and that research has not produced uniform evidence
-for benefits of richer control in animations. In one animation meta-analysis, system-paced
-animation performed at least as well as the average (g = 0.309 versus 0.226 overall).
+for benefits of richer control in animations. In one animation meta-analysis the effect for
+system-paced animation was g = 0.309 against 0.226 overall; the learner-paced figure was not
+seen, so this is weak evidence either way.
 
 **Why design quality matters less when the reader controls pace.** The overview of 29 reviews
 finds multimedia design principles matter more in system-paced than in self-paced environments
 (raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md). Self-pacing is itself a
-compensation mechanism: readers slow down where the design is poor. This is an argument *for*
+compensation mechanism: readers slow down where the design is poor (assumption). This is an argument *for*
 self-paced formats and a reason not to expect large measured gains from further polish.
 
 **Exploration needs a goal.** Free manipulation asks novices to design their own experiments -
@@ -75,4 +76,5 @@ A decision rule for each candidate interactive element:
    as the main path.
 5. **Fallback requirement**: the explanation must be complete with every widget left untouched
    ([static-first visual storytelling](static-first-visual-storytelling.md)). Readers who do
-   not interact - reportedly most - then still get rule-1 and passive value.
+   not interact (most of them, according to newsroom reports in the data-storytelling strand;
+   not checked here) then still get rule-1 and passive value.

@@ -45,8 +45,8 @@ that animated graphics teach better than static ones and found the claim unsuppo
 So the 2002 scepticism was partly overturned: there is a small average advantage, concentrated
 where **motion itself is the content** (how a mechanism moves, a trajectory, a procedure of
 hand movements). Whether these comparisons meet Tversky's equivalence standard could not be
-checked (unverified). Tversky's "interactivity fixes it" is not clearly borne out either:
-system-paced animation did at least as well in Berney & Betrancourt.
+checked (unverified). Tversky's "interactivity fixes it" remains a hypothesis: see
+[interactivity evidence](learner-control-and-interactivity-evidence.md).
 
 Strength: several meta-analyses agree on "small positive, heavily moderated".
 

@@ -2,7 +2,7 @@
 title: Prediction before reveal
 type: concept
 tags: [explorable-explanations, interaction-pattern, learning-science, self-explanation]
-sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md]
+sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/tversky-2002-animation-can-it-facilitate.md]
 updated: 2026-12-02
 ---
 # Prediction before reveal
@@ -36,6 +36,18 @@ as prediction prompts found they encourage self-explanation and improve recall; 
 predictions of *other* readers was not shown to improve recall; quizzes improve later recall (testing
 effect), more so with feedback and when repeated over time. The individual studies were not
 identified in our notes (citations were stripped in the source we read) - verify before quoting.
+
+**Added from the learning-science strand.** Brod (2021, a theory review restricted to simple
+declarative material) treats predicting as a retrieval-based learning strategy in its own right:
+committing to a prediction increases surprise at an unexpected answer, which draws attention to
+the correct answer; a follow-up found memory boosted most for highly unexpected outcomes
+(raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md). Related pooled
+estimates: self-explanation g = 0.55, practice testing g = 0.5-0.7
+([self-explanation](self-explanation.md),
+[retrieval practice](retrieval-practice-and-desirable-difficulties.md)). In
+[ICAP](icap-framework.md) terms, a prediction turns an "active" widget into a "constructive" one.
+Tversky et al. (2002) note that prediction alone is known to help and was a confound in early
+pro-animation studies ([animation versus static graphics](animation-versus-static-graphics.md)).
 
 ## When to use / when not
 Use when there is a definite answer and the reader plausibly holds a wrong or vague prior. Case's

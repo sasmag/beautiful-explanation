@@ -2,7 +2,7 @@
 title: Concrete before abstract (one layer down first)
 type: concept
 tags: [visual-math-craft, sequencing, abstraction, examples, sanderson, adept]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/azad-adept-method.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md]
+sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/azad-adept-method.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/learning-science/fyfe-2014-concreteness-fading.md]
 updated: 2026-12-02
 ---
 # Concrete before abstract
@@ -63,6 +63,14 @@ Practitioner testimony in the sources above. Sanderson's own caveat: an immediat
 difference; he expects it in long-term retention but cites no study for this specific claim. The
 study he does cite ([Problem before instruction](problem-before-instruction.md)) concerns order of
 problem solving and teaching, which is related but not the same manipulation.
+
+**Added from the learning-science strand.** The research form of this rule is
+[concreteness fading](concreteness-fading.md) (Fyfe, McNeil, Son & Goldstone 2014): begin
+concrete, then *explicitly and gradually* fade to the abstract form; a systematic review, no
+pooled effect size. It adds two things the practitioner rule lacks: an intermediate iconic stage,
+and the warning that an unfaded concrete example can bind the idea to its surface features. The
+rule reverses for readers who already command the abstraction
+([expertise reversal effect](expertise-reversal-effect.md)).
 
 ## Generating it from text
 Input text usually states the general claim first. For each general statement: (a) identify what

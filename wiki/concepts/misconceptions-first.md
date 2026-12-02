@@ -2,7 +2,7 @@
 title: Misconceptions first (state and refute the wrong idea)
 type: concept
 tags: [visual-math-craft, learning-science, misconceptions, evaluation, veritasium]
-sources: [raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md]
+sources: [raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md]
 updated: 2026-12-02
 ---
 # Misconceptions first
@@ -65,6 +65,15 @@ speech blocks next to one evolving diagram.
   ([Motivation, macro and micro](motivation-macro-and-micro.md)).
 - Strogatz: students' misunderstandings must surface before they can move on, and students hide
   them (raw/visual-math-craft/strogatz-2015-physics-today-qa.md; excerpt only).
+
+## Agreement in the learning-science strand
+Two meta-analyses of *refutation texts* (state the misconception, say it is wrong, explain the
+correct idea) support the rule independently of Muller: g = 0.41 over 44 comparisons (Schroeder &
+Kucera 2022), and a pre-registered analysis of 76 studies with a consistent advantage and no
+significant moderators (Danielson et al. 2024). Chi (2008) adds that misconceptions differ in
+kind - false beliefs, flawed mental models, category mistakes - and only the first yields to
+simple refutation. See
+[refutation text and conceptual change](refutation-text-and-conceptual-change.md).
 
 ## Tensions
 - **Versus low-friction clarity.** Much design advice in this wiki aims to reduce effort
