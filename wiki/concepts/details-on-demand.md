@@ -64,3 +64,6 @@ margin notes and a boxed "in detail" panel; in slides it becomes speaker notes o
 - [Linked representations](linked-representations.md)
 - [Interaction vocabulary](interaction-vocabulary.md)
 - [Interaction as a cost](interaction-as-a-cost.md)
+- [Visual information-seeking mantra](visual-information-seeking-mantra.md): the 1996 source of the phrase, its
+  seven tasks, and what transfers from exploration to explanation
+- [Text-figure integration](text-figure-integration.md): sidenotes and margin figures as the non-interactive form

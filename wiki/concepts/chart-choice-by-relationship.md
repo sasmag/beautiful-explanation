@@ -86,3 +86,7 @@ A form appearing under two categories in the FT list is a hint that it bridges t
 
 - [FT Visual Vocabulary](../entities/ft-visual-vocabulary.md), [Annotation layer](annotation-layer.md)
 - [One diagram per concept](one-diagram-per-concept.md)
+- [Visual form decision rules](visual-form-decision-rules.md): this method combined with Few's matrix, From Data
+  to Viz's data-shape trees and constraint checks; adds a structure question for non-quantitative content
+- [Graphical perception ranking](graphical-perception-ranking.md),
+  [Visual encoding channels](visual-encoding-channels.md)
