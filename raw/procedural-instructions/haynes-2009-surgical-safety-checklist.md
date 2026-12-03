@@ -8,8 +8,9 @@ accessed: 2026-12-03
 fetched: partial
 ---
 ## Summary
-New England Journal of Medicine 360(5), 491-499 (PMID 19144931). Only the PubMed abstract was read
-(https://pubmed.ncbi.nlm.nih.gov/19144931/); the NEJM PDF listed as open by Unpaywall returned an HTML page
+New England Journal of Medicine 360(5), 491-499 (PMID 19144931). Only the abstract was read
+(https://pubmed.ncbi.nlm.nih.gov/19144931/; re-read 2026-12-03 through the Europe PMC REST API because PubMed
+served a proof-of-work page; every figure below matches it, including P < 0.001 for complications); the NEJM PDF listed as open by Unpaywall returned an HTML page
 to the script. Before-and-after study of the WHO Safe Surgery Saves Lives programme: a **19-item surgical
 safety checklist** "designed to improve team communication and consistency of care" was introduced in eight
 hospitals in eight cities (Toronto, New Delhi, Amman, Auckland, Manila, Ifakara, London, Seattle), October

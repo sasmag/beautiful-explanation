@@ -8,8 +8,9 @@ accessed: 2026-12-03
 fetched: partial
 ---
 ## Summary
-New England Journal of Medicine 370(11), 1029-1038 (PMID 24620866). Only the PubMed abstract was read
-(https://pubmed.ncbi.nlm.nih.gov/24620866/). A provincial policy encouraging universal adoption of surgical
+New England Journal of Medicine 370(11), 1029-1038 (PMID 24620866). Only the abstract was read
+(https://pubmed.ncbi.nlm.nih.gov/24620866/; re-read 2026-12-03 through the Europe PMC REST API; every figure
+below matches it). A provincial policy encouraging universal adoption of surgical
 safety checklists in Ontario served as a natural experiment: all acute care hospitals were surveyed for
 their adoption date, and administrative health data compared outcomes in 3-month periods before and after
 adoption.

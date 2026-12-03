@@ -23,7 +23,9 @@ adds the procedural-knowledge results.
 - **Knowledge type (Table 2):** factual g = 0.336 (k = 32), conceptual g = 0.162 (k = 93), **procedural
   g = 0.387 (SE 0.273, k = 15), not significant**; between-level test QB = 2.535, p = .28. Crossed cells:
   understand procedural g = 0.351 (k = 9), apply procedural g = 0.444 (k = 6), both not significant. (Minus
-  signs in the CI columns were lost in text extraction, so CIs are not reproduced.)
+  signs in the CI columns were lost in text extraction; for procedural, the table gives [0.148; 0.921], which
+  is g +/- 1.96 SE only with a negative lower bound, so the CI is about -0.15 to 0.92, crossing zero; the
+  other CIs are not reproduced.)
 - The authors conclude there is no evidence that the effect of animation varies by knowledge type, cognitive
   process or their combination, and say this differs from Hoffler and Leutner (2007). Explanations offered:
   41 additional studies, 7 video studies excluded, a different coding of outcomes, Anderson and Krathwohl's

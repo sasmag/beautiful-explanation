@@ -22,12 +22,23 @@ immediate performance and later memory for the steps.
   object.
 - **Hierarchy helped where the order was obligatory and the hierarchy came from people's own segmentation
   (saxophone), and hurt memory where several orders were possible and the hierarchy came from the
-  manufacturer's instructions (Zoob).**
+  manufacturer's instructions (Zoob).** Significance (checked 2026-12-03 against the PDF): for the saxophone
+  (35 participants) the structured interface lowered order errors in recall, but the effect "approached but
+  did not reach" significance and performance was unaffected; for the Zoob bug (32 participants) the
+  structured interface significantly worsened order of performance (F(1,28) = 7.91, p < .01) and number of
+  parts recalled (F(1,28) = 4.32, p < .05). So the "help" is directional, the "hurt" is significant.
 - Pictures plus text beat text alone for the saxophone; adding depictions improved recall of the text by up
-  to 21% (mean 12%), with the caveat that part of this may be longer study time.
+  to 21% (mean 12%), with the caveat that part of this may be longer study time. Detail (Table 2, 21 parts
+  to recall; checked 2026-12-03): the only significant pairwise difference was text plus **video** over text
+  alone (t(21) = 3.3, p < .01); text plus still pictures did not differ significantly from either. The 21%
+  is the video-vs-text gain in the structured layout (19.67 vs 16.20 parts); in the unstructured layout
+  still pictures were no better than text (17.83 vs 18.00). Study time correlated with recall (r = .35); a
+  regression separating medium from study time was inconclusive (neither unique contribution significant).
+- The "animation" in both tasks was video clips of the assembly steps, not computer-generated animation.
 - Animated vs static graphics: no statistically significant advantage for animation in either task; in one
-  task animation led to worse memory, and that was the task where manner of assembly mattered. Animations were
-  studied longer without benefit. Explanation offered: animations are complex and fleeting and cannot be
+  task (Zoob) animation led to worse memory (parts recalled, F(1,28) = 4.80, p < .05), and that was the task
+  where manner of assembly mattered. In the saxophone task animations were studied significantly longer than
+  still pictures without benefit. Explanation offered: animations are complex and fleeting and cannot be
   re-inspected.
 - Conclusion: general principles bound the design space but are not sufficient; they must be combined with
   bottom-up, iterative testing on the particular task (the hierarchical interface would have needed a

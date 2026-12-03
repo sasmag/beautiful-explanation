@@ -13,7 +13,8 @@ Gawande's later book *The Checklist Manifesto* (2009, not read). It tells how in
 complex to be done reliably from memory, the story of the Boeing Model 299 crash in 1935 and the pilots'
 checklist that followed, and Peter Pronovost's central-line checklist at Johns Hopkins and in Michigan's
 Keystone Initiative. Figures below are journalism relaying studies; they were not checked against the
-studies.
+studies. Re-read 2026-12-03 from the New Yorker page: every figure and the quote below match the essay text
+(web date 3 December 2007, print issue 10 December 2007).
 
 ## Key points
 - Complexity argument: an Israeli observation study found ICU patients needed on average 178 individual

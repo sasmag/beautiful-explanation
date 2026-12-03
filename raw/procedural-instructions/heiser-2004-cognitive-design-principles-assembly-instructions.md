@@ -25,7 +25,9 @@ product photo.
   features, in order: action diagrams; step-by-step diagrams; clear order of steps; views of relevant parts
   and attachments; diagrammatic elements (arrows, guidelines) for actions. Low-rated: no diagrams or parts
   only; omitted steps; unspecified or impossible order; occluded views; lengthy text.
-- Stage 3: **no differences in assembly time between the four instruction sets**; feedback still informative:
+- Stage 3: **no differences in assembly time between the four instruction sets** (participants could still use
+  the photo of the finished stand, which the authors say they relied on heavily; the photo was withheld in
+  stage 5 for this reason); feedback still informative:
   people found action diagrams easier than text, several never read the text (hands were busy holding the
   stand), and the single exploded view frustrated users because order was not shown and attachment points
   were hidden. Low SA/E looked at the product photo much more (9.13 vs 3.4 times), mainly at step 1 (orienting)
@@ -38,7 +40,13 @@ product photo.
 - Stage 5: computer-generated instructions beat both others in time (M = 10.2 min vs 16.04 factory vs 18.9
   hand-drawn) and errors (M = 0.5 vs 0.6 vs 1.6); participants also rated them less confusing. The headline
   "35% time, 50% errors" is the authors' average; how the averages were computed is not shown (the error gap
-  to the factory set is 0.5 vs 0.6). Sample is small (n = 30; F(2,24)).
+  to the factory set is 0.5 vs 0.6). Sample is small: 30 participants, 10 per condition, no product photo
+  given in any condition; the test was one multivariate ANOVA on log-transformed time and error counts,
+  F(2,24) = 3.95, p < .05, then an LSD post hoc test; errors alone F(2,24) = 3.795, p < .05. Checked
+  2026-12-03 against the PDF: the time gap to the factory set is 36% and to the hand-drawn set 46%; the
+  error gap to the factory set (0.5 vs 0.6) is negligible, so the "50% fewer errors" comes almost entirely
+  from the hand-drawn set (1.6). The "hand-drawn" set is described in the text as the top-rated set from
+  Experiment 2 and in the Figure 10 caption as from Experiment 1 (inconsistency in the source).
 - Related work cited: origami instructions showing each step beat showing only start and end state; Black,
   Carroll and McGuigan (1987) argued that manuals letting users infer steps can deepen understanding, which
   the authors set aside because one-time assembly is a performance goal, not a learning goal.

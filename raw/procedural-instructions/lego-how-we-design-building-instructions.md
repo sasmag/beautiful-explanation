@@ -8,7 +8,8 @@ accessed: 2026-12-03
 fetched: partial
 ---
 ## Summary
-LEGO customer-service help article. lego.com blocked the script (Cloudflare); the page was read through a
+LEGO customer-service help article. lego.com blocked the script (Cloudflare; blocked again on 2026-12-03, and a Wayback Machine copy could not
+be fetched through the proxy, so the claims below remain unchecked against the page itself); the page was read through a
 summarising fetch tool, which reported that the article appeared cut off after its introduction. Year is
 the access year (page undated). A second LEGO page, "LEGO building instructions through time"
 (https://lego.com/en-us/history/articles/d-lego-building-instructions-through-time), and the UXmatters

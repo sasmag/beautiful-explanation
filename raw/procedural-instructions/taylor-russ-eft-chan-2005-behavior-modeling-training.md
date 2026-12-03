@@ -9,7 +9,7 @@ fetched: partial
 ---
 ## Summary
 Journal of Applied Psychology 90(4), 692-709 (PMID 16060787). Full text not obtained. Read: the PubMed
-abstract (https://pubmed.ncbi.nlm.nih.gov/16060787/) and a research summary by Megan Paul for the Quality
+abstract (https://pubmed.ncbi.nlm.nih.gov/16060787/; re-read 2026-12-03 through Europe PMC, matches) and a research summary by Megan Paul for the Quality
 Improvement Center for Workforce Development (2021,
 https://www.qic-wd.org/sites/default/files/Umbrella%20Summary%20-%20Behavior%20Modeling%20Training%20112421b.pdf),
 which quotes the paper's definition and lists its conclusions. 117 studies; six training outcomes;
@@ -28,8 +28,10 @@ moderators of training design.
 - Declarative knowledge effects decayed over time; skill and job-behaviour effects stayed stable or grew.
 - **Skill development** was greatest when **learning points** were used and **presented as rule codes**,
   and when training time was longest. The summary adds that learning points should come before or after the
-  model, not concurrently, and that rules beat scripts of exactly what to say (citing Hogan et al. 1986 and
-  Decker 1980).
+  model, not concurrently, and that rules beat scripts of exactly what to say (corrected 2026-12-03: the summary cites Decker 1980
+  for this, "e.g."; Hogan et al. 1986, trainee-generated vs trainer-provided rule codes, is cited only for its
+  example coaching rules). So rules-over-scripts rests on a single 1980 study as relayed, not on the
+  meta-analysis's own moderator results; the full text was not read.
 - **Transfer** was greatest with **mixed (negative and positive) models**, practice with
   **trainee-generated scenarios**, goal setting, supervisors also trained, and rewards and sanctions in the
   work environment. The summary notes mixed models make rule learning harder but improve transfer, and that

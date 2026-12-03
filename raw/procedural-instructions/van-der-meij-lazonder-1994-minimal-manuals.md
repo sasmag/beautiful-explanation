@@ -30,10 +30,14 @@ principles below are as relayed by this article (translated here).
      information immediately.
   4. *Support reading to study, to do and to locate*: be brief, do not explain everything; make each chapter
      self-contained.
-- Reported effects (as relayed): Carroll et al. 1987 found novices needed 40% less learning time and
+- Reported effects (as relayed; all numbers below checked against the DBNL text 2026-12-03): Carroll et al.
+  1987 found, "in one study" (in een onderzoek), that novices needed 40% less learning time and
   completed 58% more tasks correctly after a minimal manual than after a state-of-the-art manual. The
-  authors' own studies: error information at a rate of 1 per 5 actions was not (quite) significant, 1 per 3
-  was; manuals with error information gave 33% faster error recognition during training and 28% better
+  authors' own studies: error information at a rate of 1 per 5 actions had "just not" significant effects,
+  1 per 3 did (Lazonder and Van der Meij 1994, then "submitted"; the reference list gives Interacting with
+  Computers 6(1), 23-40; not read). Only these two rates are mentioned, so "one per three" is the lowest
+  rate reported to work, not a tested optimum or a general rule; the article itself says only that a
+  "fairly high frequency" of error information is needed. Manuals with error information gave 33% faster error recognition during training and 28% better
   diagnosis and 73% more successful correction afterwards. Users also deliberately made errors to practise
   correction.
 - Carroll's rationale for error information: users spend on average 30-50% of their time detecting and

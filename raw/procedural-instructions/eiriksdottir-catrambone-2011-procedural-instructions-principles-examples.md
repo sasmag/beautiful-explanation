@@ -9,7 +9,8 @@ fetched: partial
 ---
 ## Summary
 Review in Human Factors 53(6), 749-770 (PMID 22235535). Only the structured abstract was read (PubMed
-record https://pubmed.ncbi.nlm.nih.gov/22235535/); no open full text was found (Unpaywall lists none). The
+record https://pubmed.ncbi.nlm.nih.gov/22235535/; re-read 2026-12-03 through Europe PMC, all points below
+match it); no open full text was found (Unpaywall lists none). The
 review sorts instructions for procedural tasks into three types and asks which helps which pedagogical goal:
 **procedural instructions** (how to complete the task stepwise), **principles** (the rules governing the
 task) and **examples** (demonstrations of how instances of the task are carried out). The goals are

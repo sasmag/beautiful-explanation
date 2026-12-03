@@ -8,8 +8,8 @@ accessed: 2026-12-03
 fetched: full
 ---
 ## Summary
-SIGGRAPH 2003 paper (ACM Transactions on Graphics 22(3), pp. 828-837, per the reference list in Heiser et
-al. 2004). Project page: https://graphics.stanford.edu/papers/assembly_instructions/ . The authors derive
+SIGGRAPH 2003 paper (ACM Transactions on Graphics 22(3), pp. 828-837; volume and issue confirmed in the
+Crossref record 2026-12-03, the Heiser et al. 2004 reference list gives only the pages). Project page: https://graphics.stanford.edu/papers/assembly_instructions/ . The authors derive
 design principles for assembly instructions from their own three-stage experiments with a TV stand
 (people assemble it and draw instructions; others rate the instructions; a third group assembles with the
 highly rated ones) and from prior cognitive research, then build a system with a **planner** (chooses which
@@ -41,8 +41,11 @@ are intertwined problems and must be solved together.
   symmetric group one visible member can be enough; some portion of earlier parts must stay visible as
   context.
 - System input: part geometry, default camera and orientation; optional groupings (fasteners, significant
-  parts, symmetry, similar-action) and ordering constraints ("attach p_i before p_j"). Visibility weights in
-  the scoring are hand-tuned. Fastener insets in one example were added manually.
+  parts, symmetry, similar-action) and ordering constraints ("attach p_i before p_j"). The total visibility
+  score is the plain sum of three scores (current, previous and future parts); minimum thresholds of 50%
+  (current), 10% (previous) and 25% (future parts) are reported as found empirically to "produce good
+  results" (corrected 2026-12-03: an earlier version of this note said "hand-tuned weights"). Fastener
+  insets in the 80/20 table example were added manually for the first 3 steps.
 - Limits stated by the authors: two-level hierarchy only, single-step translations along principal axes.
   The paper itself reports no user study of the generated output (that is Heiser et al. 2004).
 
