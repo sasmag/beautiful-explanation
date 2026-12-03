@@ -1,0 +1,494 @@
+/* page-system.css - shared page system for experiments/2026-12-first-four (v1, 2026-12-03).
+ *
+ * Derived from the default token set on wiki/patterns/page-system-from-tokens.md with its "serif body"
+ * variation axis, and from the owner's decision to embed one freely licensed text font (Literata, see
+ * fonts.css and README.md). Marks: (m) measured on an admired page (wiki/syntheses/exemplar-teardowns.md),
+ * (c) computed here (WCAG contrast, or Literata's own metrics), (s) our choice. Nothing here was tested
+ * on readers.
+ *
+ * Inline fonts.css first, then this file. Pages add their own rules after it, using these tokens only.
+ */
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 1. Tokens                                                                                        */
+/* ------------------------------------------------------------------------------------------------ */
+:root {
+  /* Type. One family for prose, headings, figure labels and controls, so prose and figure read as
+     one object and SVG label widths are the same on every machine. Literata has no sans companion
+     embedded; the fallbacks only matter if the data URI fails or a glyph is missing. */
+  --font-body:  "Literata", Georgia, "Times New Roman", serif;   /* (s) owner decision G3 */
+  --font-head:  var(--font-body);                                /* (s) */
+  --font-label: var(--font-body);                                /* (s) captions, SVG labels, buttons */
+  --font-mono:  ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;  /* (s) not embedded */
+
+  /* Size: 17 px on a 390 px phone, 19 px from about 845 px viewport up. Literata's x-height is
+     0.507 em (c), so 19 px gives a 9.6 px x-height; Newsreader (Reuters) at 20.93 px gives about
+     8.9 px (c, from the Google Fonts Newsreader file at its default optical size). */
+  --size:    clamp(1.0625rem, 0.95rem + 0.45vw, 1.1875rem);
+  --leading: 1.6;            /* (m) Ciechanowski 1.6; measured range 1.5-1.7 on 12 of 16 pages */
+  --measure: 33rem;          /* (c) Literata's mean advance over the four inputs is 0.473 em,
+                                so 33 x the body size is about 70 characters per line; 627 px at
+                                19 px. (m) Red Blob Games 660 px at 20 px = 33em, about 70 cpl.
+                                rem, because the root carries the body size (section 2): the
+                                measure is the same inside smaller captions and tables. */
+  --gutter:  1.25rem;        /* (s) about 21 px each side on a phone: 348 px column, about 43 cpl at 17 px */
+
+  --h1: 2.1em;  --h2: 1.4em;  --h3: 1.12em;   /* (s) inside the measured spread (H2 1.25-2.1em) */
+  --h-weight: 700;           /* (s) the embedded bold; no 600 is embedded */
+  --h-leading: 1.2;          /* (m) Ciechanowski */
+
+  /* Space: vertical rhythm from the text size. */
+  --space-para: 1.1em;       /* (s) between paragraphs; measured 1.0-1.5em (Ciechanowski 1.4em) */
+  --space-fig-above: 1.9em;  /* (m) Ciechanowski 36.8 px at 19.2 px */
+  --space-fig-below: 1.7em;  /* (m) Ciechanowski 32 px */
+  --space-h2-above: 2.6em;   /* (s) Reuters measured 3em at 21 px; a little tighter at 19 px */
+  --space-h2-below: 0.5em;   /* (m) Reuters */
+
+  /* Colour roles on the ground. Ratios (c) against --ground #F8F8F8. */
+  --ground:    #F8F8F8;      /* (m) Ciechanowski */
+  --ground-raised: #FFFFFF;  /* (s) details boxes, prediction panel, ledger; 1.07:1, edge needs a rule */
+  --ink:       #444444;      /* (m) 9.2:1 */
+  --ink-head:  #333333;      /* (s) 11.9:1 headings, focus ring */
+  --ink-soft:  #666666;      /* (m) Reuters captions; 5.4:1. Captions, flags, axis titles, notes */
+  --ink-mute:  #717171;      /* (s) 4.6:1 de-emphasised terms, dates */
+  --context:   #8C8C8C;      /* (s) 3.2:1 grey context marks in figures (meets 3:1 for graphics) */
+  --scaffold:  #D0D0D0;      /* (s) 1.45:1 gridlines, frames, slider tracks: decoration only */
+  --rule:      #DCDCDC;      /* (s) hairlines around boxes and tables: decoration only */
+  --link-line: var(--ink-soft);  /* (m) Reuters, Pudding: links in text colour, 1 px underline */
+  --focus:     var(--ink-head);  /* (s) focus ring spends no hue */
+
+  /* Bound hues: Okabe-Ito, one ladder per hue. mark >= 3:1 (lines, fills, knobs), text >= 4.5:1
+     (coloured words), tint = 18 % of the mark on the ground (fills behind ink text only: coloured
+     text on its own tint is only 3.6-4.0:1). At most five bound hues visible per view.
+     Colour-vision check (c, colorspacious 1.1.2, Machado et al. 2009 model at full severity,
+     CAM02-UCS distance): c2/c5 nearly merge for deuteranopes (4.2) and are close for protanopes
+     (8.9); c3 and c4 sit close to --context grey for deuteranopes (6.8, 7.3); c4/c5 are close for
+     tritanopes (6.0). Every coloured mark therefore also carries a label, a shape or a position. */
+  --c1-mark: #0072B2; --c1-text: #0072B2; --c1-tint: #CBE0EB;   /* blue            4.9 / 4.9:1 */
+  --c2-mark: #D55E00; --c2-text: #C24D00; --c2-tint: #F2DCCB;   /* vermillion      3.6 / 4.5:1 */
+  --c3-mark: #009E73; --c3-text: #00835A; --c3-tint: #CBE8E0;   /* bluish green    3.2 / 4.5:1 */
+  --c4-mark: #C875A3; --c4-text: #A75885; --c4-tint: #EFE0E9;   /* reddish purple  3.0 / 4.5:1 */
+  --c5-mark: #C78100; --c5-text: #A66200; --c5-tint: #EFE3CB;   /* orange          3.0 / 4.5:1 */
+  --accent:      var(--c2-mark);   /* (s) the one highlight when no bound hue applies */
+  --accent-text: var(--c2-text);
+
+  /* Figures: width classes as multiples of the column (--measure). */
+  --w-narrow: 0.64;          /* (m) Ciechanowski 450/704 */
+  --w-column: 1;             /* (m) samwho, A*, GP: the default */
+  --w-wide:   1.4;           /* (m) Reuters 930/660 */
+  /* full = the whole viewport; hero or main experiment only, at most two per page */
+  --label-size: 0.8rem;      /* (s) captions, notes, tables, HTML labels: 15.2 px at 19 px, 13.6 px at 17 px */
+  --label-px:   15px;        /* (s) SVG label size in user units when 1 unit = 1 CSS px */
+  --label-min:  12px;        /* (s) smallest rendered figure text; below it use the narrow layout */
+  --stroke:     2px;         /* (s) default mark stroke; hues near 3:1 need at least 2 px */
+  --stroke-thin: 1px;        /* (s) leaders, scaffold */
+
+  /* Controls: quiet, coloured by what they move. */
+  --knob: 28px;              /* (s) Ciechanowski uses 40 px; 28 px keeps a 24 px minimum target */
+  --track: 4px;              /* (m) Ciechanowski */
+  --knob-rest: #777777;      /* (m) Ciechanowski; 4.2:1. Set --knob-color to a --cN-mark per slider */
+  --radius: 3px;             /* (s) small; no rounded cards */
+
+  /* Motion: about one second per stage; a short fade for reveals; both gone under reduced motion. */
+  --motion-stage: 1s;        /* (s) from wiki/concepts/explanation-design-tokens.md */
+  --motion-reveal: 150ms;    /* (s) legislation plan, section 6 */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  color-scheme: light;
+}
+
+/* Dark mode is opt-in: <html data-theme="auto"> follows the system, data-theme="dark" forces it.
+   The experiment pages stay light (no data-theme) so every reader sees the same page. (s)
+   Ratios (c) against #1B1B1D. */
+:root[data-theme="dark"] {
+  --ground: #1B1B1D; --ground-raised: #242427;
+  --ink: #D4D4D4;      /* 11.6:1 */
+  --ink-head: #EDEDED; /* 14.7:1 */
+  --ink-soft: #ADADAD; /* 7.7:1 */
+  --ink-mute: #9A9A9A; /* 6.1:1 */
+  --context: #7A7A7A;  /* 4.0:1 */
+  --scaffold: #444446; --rule: #38383B;
+  --knob-rest: #9A9A9A;
+  --c1-mark: #2E8BC0; --c1-text: #3A92C4; --c1-tint: #133347;
+  --c2-mark: #D55E00; --c2-text: #DA6A14; --c2-tint: #4F2E15;
+  --c3-mark: #009E73; --c3-text: #009E73; --c3-tint: #134035;
+  --c4-mark: #C875A3; --c4-text: #C875A3; --c4-tint: #4B3443;
+  --c5-mark: #C78100; --c5-text: #C78100; --c5-tint: #4B3815;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    --ground: #1B1B1D; --ground-raised: #242427;
+    --ink: #D4D4D4; --ink-head: #EDEDED; --ink-soft: #ADADAD; --ink-mute: #9A9A9A;
+    --context: #7A7A7A; --scaffold: #444446; --rule: #38383B; --knob-rest: #9A9A9A;
+    --c1-mark: #2E8BC0; --c1-text: #3A92C4; --c1-tint: #133347;
+    --c2-mark: #D55E00; --c2-text: #DA6A14; --c2-tint: #4F2E15;
+    --c3-mark: #009E73; --c3-text: #009E73; --c3-tint: #134035;
+    --c4-mark: #C875A3; --c4-text: #C875A3; --c4-tint: #4B3443;
+    --c5-mark: #C78100; --c5-text: #C78100; --c5-tint: #4B3815;
+    color-scheme: dark;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 2. Base                                                                                          */
+/* ------------------------------------------------------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+/* The root carries the body size, so rem = body size everywhere (rem inside the root's own
+   font-size still refers to the browser default, which keeps the reader's zoom setting). */
+html { font-size: var(--size); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: var(--leading);
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  text-rendering: optimizeLegibility;
+  overflow-wrap: break-word;
+}
+@media (max-width: 30em) { body { hyphens: auto; -webkit-hyphens: auto; } }  /* (s) needs lang set */
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  font-weight: var(--h-weight);
+  line-height: var(--h-leading);
+  color: var(--ink-head);
+  text-wrap: balance;
+  margin: 0;
+}
+h1 { font-size: var(--h1); margin-top: 1.2em; margin-bottom: 0.35em; letter-spacing: -0.01em; }
+h2 { font-size: var(--h2); margin-top: var(--space-h2-above); margin-bottom: var(--space-h2-below); }
+h3 { font-size: var(--h3); margin-top: 1.8em; margin-bottom: 0.3em; }
+h2 + p, h3 + p { margin-top: 0; }
+
+p, ul, ol, dl, blockquote { margin: 0 0 var(--space-para); }
+ul, ol { padding-left: 1.3em; }
+li + li { margin-top: 0.3em; }
+strong, b { font-weight: 700; }
+em, i, cite { font-style: italic; }
+small { font-size: var(--label-size); }
+sup, sub { line-height: 0; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+
+/* Numbers: proportional lining in prose (the font's default); tabular in figures, tables, controls. */
+figure, table, output, .num, input, button { font-variant-numeric: lining-nums tabular-nums; }
+
+/* Links spend no hue: text colour with a thin underline. */
+a { color: inherit; text-decoration-line: underline; text-decoration-color: var(--link-line);
+    text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+/* Action link: sets a figure state. Ink text, dashed underline, a real <button>. (s) */
+button.action {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline dashed var(--ink-soft) 1px; text-underline-offset: 0.18em;
+}
+button.action:hover { text-decoration-color: currentColor; }
+button.action[aria-pressed="true"] { text-decoration-style: solid; }
+
+/* Formulas set in HTML. */
+.formula { display: block; text-align: center; margin: 1em 0 1.2em; font-size: 1.1em; }
+var { font-style: italic; }
+
+/* Focus: visible for keyboard users, on every interactive element. */
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 1px; }
+:focus:not(:focus-visible) { outline: none; }
+
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* No-JS split: <html class="no-js"> plus an inline script that swaps it to "js". */
+.js .no-js-only { display: none !important; }
+.no-js .js-only { display: none !important; }
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 3. Layout: one column plus a width ladder (breakout grid)                                        */
+/* ------------------------------------------------------------------------------------------------ */
+.page {
+  --side: calc(var(--measure) * (var(--w-wide) - 1) / 2);
+  display: grid;
+  grid-template-columns:
+    [full-start] minmax(var(--gutter), 1fr)
+    [wide-start] minmax(0, var(--side))
+    [col-start] min(var(--measure), 100% - 2 * var(--gutter)) [col-end]
+    minmax(0, var(--side)) [wide-end]
+    minmax(var(--gutter), 1fr) [full-end];
+  padding-bottom: 4em;
+}
+.page > *, .page section > * { grid-column: col; min-width: 0; }
+.page > section, .page > header, .page > footer {
+  grid-column: full; display: grid; grid-template-columns: subgrid;
+}
+.page .w-column { grid-column: col; }
+.page .w-wide   { grid-column: wide; }
+.page .w-full   { grid-column: full; }
+.page .w-narrow {
+  grid-column: col; justify-self: center; width: 100%;
+  max-width: calc(var(--measure) * var(--w-narrow));
+}
+/* Under 30em the wide tracks are already 0 px; a narrow figure takes the column if it needs it. */
+@media (max-width: 30em) { .page .w-narrow.grow-on-phone { max-width: none; } }
+
+/* Figure layouts: a figure may carry two SVGs, one for wide screens and one for phones. */
+.layout-narrow { display: none; }
+@media (max-width: 36em) {
+  .layout-wide   { display: none; }
+  .layout-narrow { display: block; }
+}
+
+/* Header block: title, standfirst, scope line, byline. */
+.standfirst { font-size: 1.15em; line-height: 1.45; color: var(--ink-head); margin-bottom: 0.8em; }
+.scope {
+  font-size: var(--label-size); line-height: 1.5; color: var(--ink-soft);
+  border-left: 2px solid var(--scaffold); padding-left: 0.8em; margin-bottom: 2em;
+}
+.byline { font-size: var(--label-size); color: var(--ink-soft); margin-bottom: 2em; }
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 4. Colour-coded vocabulary                                                                       */
+/* ------------------------------------------------------------------------------------------------ */
+/* Coloured words: the text shade of the bound hue. */
+.c1 { color: var(--c1-text); } .c2 { color: var(--c2-text); } .c3 { color: var(--c3-text); }
+.c4 { color: var(--c4-text); } .c5 { color: var(--c5-text); }
+.accent { color: var(--accent-text); }
+.ctx { color: var(--ink-mute); }
+
+/* Chip: ink text on the tint, with a mark-coloured underline; for terms that need more than colour. */
+.chip {
+  color: var(--ink); background: var(--chip-tint, var(--scaffold));
+  box-shadow: inset 0 -2px 0 var(--chip-mark, var(--context));
+  padding: 0 0.25em; border-radius: var(--radius); white-space: nowrap;
+}
+.chip.c1 { --chip-tint: var(--c1-tint); --chip-mark: var(--c1-mark); }
+.chip.c2 { --chip-tint: var(--c2-tint); --chip-mark: var(--c2-mark); }
+.chip.c3 { --chip-tint: var(--c3-tint); --chip-mark: var(--c3-mark); }
+.chip.c4 { --chip-tint: var(--c4-tint); --chip-mark: var(--c4-mark); }
+.chip.c5 { --chip-tint: var(--c5-tint); --chip-mark: var(--c5-mark); }
+.swatch {   /* small legend square inside text or captions */
+  display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.25em; vertical-align: 0.02em;
+  background: var(--swatch, var(--context)); border-radius: 1px;
+}
+.swatch.c1 { --swatch: var(--c1-mark); } .swatch.c2 { --swatch: var(--c2-mark); }
+.swatch.c3 { --swatch: var(--c3-mark); } .swatch.c4 { --swatch: var(--c4-mark); }
+.swatch.c5 { --swatch: var(--c5-mark); }
+
+/* SVG paint classes. Marks use -mark, words in figures use -text, areas use -tint. */
+svg .fill-c1 { fill: var(--c1-mark); } svg .stroke-c1 { stroke: var(--c1-mark); }
+svg .fill-c2 { fill: var(--c2-mark); } svg .stroke-c2 { stroke: var(--c2-mark); }
+svg .fill-c3 { fill: var(--c3-mark); } svg .stroke-c3 { stroke: var(--c3-mark); }
+svg .fill-c4 { fill: var(--c4-mark); } svg .stroke-c4 { stroke: var(--c4-mark); }
+svg .fill-c5 { fill: var(--c5-mark); } svg .stroke-c5 { stroke: var(--c5-mark); }
+svg .tint-c1 { fill: var(--c1-tint); } svg .tint-c2 { fill: var(--c2-tint); }
+svg .tint-c3 { fill: var(--c3-tint); } svg .tint-c4 { fill: var(--c4-tint); }
+svg .tint-c5 { fill: var(--c5-tint); }
+svg text.c1 { fill: var(--c1-text); } svg text.c2 { fill: var(--c2-text); }
+svg text.c3 { fill: var(--c3-text); } svg text.c4 { fill: var(--c4-text); }
+svg text.c5 { fill: var(--c5-text); }
+svg .fill-accent { fill: var(--accent); } svg .stroke-accent { stroke: var(--accent); }
+svg .fill-ink { fill: var(--ink); }       svg .stroke-ink { stroke: var(--ink); }
+svg .fill-context { fill: var(--context); }   svg .stroke-context { stroke: var(--context); }
+svg .fill-scaffold { fill: var(--scaffold); } svg .stroke-scaffold { stroke: var(--scaffold); }
+svg .fill-ground { fill: var(--ground); }
+svg .fill-none { fill: none; }
+svg .dashed { stroke-dasharray: 5 4; }   /* "not real": expectations, ghosts, models */
+svg [class*="stroke-"] { stroke-width: var(--stroke); }
+svg .stroke-scaffold, svg .thin { stroke-width: var(--stroke-thin); }
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 5. Figures, captions, annotations, descriptions                                                  */
+/* ------------------------------------------------------------------------------------------------ */
+figure { margin: var(--space-fig-above) 0 var(--space-fig-below); }
+figure svg, figure img { display: block; width: 100%; height: auto; max-width: 100%; }
+figure svg { overflow: visible; }
+/* SVG text is in user units and scales with the figure. Author the viewBox at the desktop width of
+   the figure's class (narrow 400, column 630, wide 880; phone layouts 360), so 1 unit = 1 px there.
+   On a phone a column figure shrinks to about 0.55x, so its labels are scaled up by
+   --fig-text-scale (1.45: 15 units -> about 12 px) and the drawing must leave room for that.
+   Wide and full figures with text need a .layout-narrow twin instead. */
+figure svg text {
+  font-family: var(--font-label); font-size: calc(var(--label-px) * var(--fig-text-scale, 1));
+  fill: var(--ink); font-variant-numeric: lining-nums tabular-nums;
+}
+svg text.label-soft, svg text.axis { fill: var(--ink-soft); }
+svg text.small { font-size: calc(13px * var(--fig-text-scale, 1)); }
+svg text.big   { font-size: calc(19px * var(--fig-text-scale, 1)); }
+@media (max-width: 36em) {
+  figure.w-column { --fig-text-scale: 1.45; }
+  figure .layout-narrow { --fig-text-scale: 1; }
+}
+
+/* Annotation: the finding written on the figure, and leader lines to what it names. */
+svg text.anno         { fill: var(--ink-head); }
+svg text.anno-finding { fill: var(--ink-head); font-weight: 700; }
+svg .leader { stroke: var(--ink-soft); stroke-width: var(--stroke-thin); fill: none; }
+svg .threshold { stroke: var(--accent); stroke-width: var(--stroke); }
+.anno-html {   /* HTML annotation over or beside a figure */
+  font-size: var(--label-size); line-height: 1.4; color: var(--ink-head);
+}
+
+/* Caption: the claim of the figure, in soft ink below it. Instructions go in the sentence above. */
+figcaption {
+  font-size: var(--label-size); line-height: 1.45; color: var(--ink-soft);
+  margin-top: 0.7em; max-width: var(--measure);
+}
+figcaption .fig-num { font-variant-caps: all-small-caps; letter-spacing: 0.04em; color: var(--ink); }
+.w-wide figcaption, .w-wide details.figure-description { margin-inline: auto; }
+.w-full figcaption, .w-full details.figure-description {
+  margin-inline: auto; width: min(var(--measure), 100% - 2 * var(--gutter));
+}
+
+/* Long description (layered figure description): a <details> right after the caption. */
+details.figure-description {
+  font-size: var(--label-size); line-height: 1.5; color: var(--ink);
+  margin-top: 0.5em; max-width: var(--measure);
+}
+details.figure-description > summary {
+  color: var(--ink-soft); cursor: pointer; width: fit-content;
+  text-decoration: underline dotted var(--ink-soft) 1px; text-underline-offset: 0.2em;
+}
+details.figure-description[open] > summary { margin-bottom: 0.4em; }
+details.figure-description ol, details.figure-description ul { padding-left: 1.2em; }
+details.figure-description p, details.figure-description ol,
+details.figure-description ul, details.figure-description table { margin-bottom: 0.6em; }
+.desc-level {   /* run-in label for each layer: Type, Frame, Facts, Pattern, Data */
+  font-variant-caps: all-small-caps; letter-spacing: 0.04em; color: var(--ink-soft); margin-right: 0.3em;
+}
+.authors-claim { border-top: 1px solid var(--rule); padding-top: 0.4em; }
+
+/* Data tables: in descriptions, in the ledger, as control surfaces. */
+table { border-collapse: collapse; width: 100%; font-size: var(--label-size); line-height: 1.4; }
+caption { caption-side: top; text-align: left; color: var(--ink-soft); padding-bottom: 0.4em; }
+th, td { text-align: left; vertical-align: top; padding: 0.35em 0.6em 0.35em 0; border-bottom: 1px solid var(--rule); }
+th { font-weight: 700; color: var(--ink-head); border-bottom-color: var(--scaffold); }
+td.num, th.num { text-align: right; }
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 6. Sidenotes and details boxes (main line plus details)                                          */
+/* ------------------------------------------------------------------------------------------------ */
+/* Sidenote: <span class="sidenote" role="note"> inside the paragraph it belongs to. In the right
+   margin on wide screens, at the height of its referent; a block below the line on narrow ones.
+   Keep it short (under about 40 words) and never in the paragraph right before a wide figure. */
+.sidenote {
+  display: block; font-size: var(--label-size); line-height: 1.45; color: var(--ink-soft);
+  border-left: 2px solid var(--scaffold); padding-left: 0.7em; margin: 0.4em 0 0.6em;
+}
+@media (min-width: 72em) {
+  .sidenote {
+    float: right; clear: right; width: 11rem;
+    margin: 0.25em -13.5rem 0.6em 0; padding-left: 0; border-left: 0;
+  }
+}
+
+/* Details box: off the main line; the main line must read without it. */
+details.more {
+  background: var(--ground-raised); border: 1px solid var(--rule); border-left: 3px solid var(--scaffold);
+  border-radius: var(--radius); padding: 0.55em 0.9em; margin: 0 0 var(--space-para);
+  font-size: 0.92em; line-height: 1.55;
+}
+details.more > summary {
+  cursor: pointer; color: var(--ink-head); list-style: none; display: flex; gap: 0.5em; align-items: baseline;
+}
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before {
+  content: "+"; font-weight: 700; color: var(--ink-soft); width: 0.8em; flex: none; text-align: center;
+}
+details.more[open] > summary::before { content: "\2212"; }
+details.more[open] > summary { margin-bottom: 0.5em; }
+details.more > :last-child { margin-bottom: 0.2em; }
+.more-kind {   /* "Details", "Technical names", ... */
+  font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft);
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 7. Flags and the claims ledger (fact binding, owner decision 3)                                  */
+/* ------------------------------------------------------------------------------------------------ */
+/* A flag is a word, not a colour: added | assumption | invented | simplified. Spends no hue.
+   Link it to its ledger row: <a class="flag flag-added" href="#claim-C23">added</a> */
+.flag {
+  display: inline-block; font-family: var(--font-label); font-size: 0.78rem; line-height: 1.25;
+  font-variant-caps: all-small-caps; letter-spacing: 0.06em; font-style: normal; font-weight: 400;
+  color: var(--ink-soft); border: 1px solid var(--ink-soft); border-radius: var(--radius);
+  padding: 0 0.35em 0.05em; margin-left: 0.2em; vertical-align: 0.08em;
+  text-decoration: none; white-space: nowrap;
+}
+a.flag:hover { color: var(--ink-head); border-color: var(--ink-head); }
+.flag-added      { border-style: solid; }
+.flag-assumption { border-style: dashed; }
+.flag-invented   { border-style: dotted; }
+.flag-simplified { border-style: solid; border-color: transparent; text-decoration: underline dotted 1px; }
+svg text.flag-svg {   /* a flag inside a figure: same word, small caps */
+  font-size: calc(13px * var(--fig-text-scale, 1)); fill: var(--ink-soft);
+  font-variant-caps: all-small-caps; letter-spacing: 0.06em;
+}
+
+.ledger { margin-top: 3em; }
+.ledger h2 { margin-top: 0; }
+.ledger-intro { font-size: var(--label-size); color: var(--ink-soft); }
+.ledger table td:first-child { white-space: nowrap; color: var(--ink-soft); }
+.ledger tr:target { background: var(--ground-raised); outline: 2px solid var(--focus); outline-offset: -2px; }
+.ledger .status { font-variant-caps: all-small-caps; letter-spacing: 0.05em; white-space: nowrap; }
+.ledger q { quotes: "\201C" "\201D" "\2018" "\2019"; }
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 8. Controls: prediction gate, choices, sliders, live readouts                                    */
+/* ------------------------------------------------------------------------------------------------ */
+.predict {
+  background: var(--ground-raised); border: 1px solid var(--rule); border-radius: var(--radius);
+  padding: 0.9em 1em; margin: var(--space-fig-above) 0 var(--space-fig-below);
+}
+.predict > p:first-child { margin-top: 0; }
+.choices { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0.6em 0; padding: 0; list-style: none; }
+button.choice, button.plain {
+  font: inherit; font-size: 0.92em; color: var(--ink-head); background: var(--ground);
+  border: 1px solid var(--context); border-radius: var(--radius);
+  padding: 0.35em 0.8em; min-height: 2.25rem; cursor: pointer;
+}
+button.choice:hover, button.plain:hover { border-color: var(--ink); }
+button.choice[aria-pressed="true"] { border: 2px solid var(--ink-head); padding: calc(0.35em - 1px) calc(0.8em - 1px); font-weight: 700; }
+button:disabled { cursor: default; color: var(--ink-mute); border-color: var(--scaffold); }
+.reveal { transition: opacity var(--motion-reveal) var(--ease); }
+.reveal[hidden] { display: none; }
+
+input[type="range"] {
+  --knob-color: var(--knob-rest);
+  -webkit-appearance: none; appearance: none; width: 100%; height: var(--knob);
+  background: transparent; margin: 0.3em 0; cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track { height: var(--track); background: var(--scaffold); border-radius: 2px; }
+input[type="range"]::-moz-range-track { height: var(--track); background: var(--scaffold); border-radius: 2px; }
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: var(--knob); height: var(--knob); border-radius: 50%;
+  background: var(--knob-color); border: 3px solid var(--ground);
+  margin-top: calc((var(--track) - var(--knob)) / 2);
+}
+input[type="range"]::-moz-range-thumb {
+  width: var(--knob); height: var(--knob); border-radius: 50%;
+  background: var(--knob-color); border: 3px solid var(--ground);
+}
+input[type="range"]:focus-visible { outline-offset: 2px; }
+.control-row { display: grid; grid-template-columns: auto 1fr auto; gap: 0.8em; align-items: center; font-size: var(--label-size); }
+output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; text-align: right; }
+
+/* ------------------------------------------------------------------------------------------------ */
+/* 9. Motion and print                                                                              */
+/* ------------------------------------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important; scroll-behavior: auto !important;
+  }
+  :root { --motion-stage: 0s; --motion-reveal: 0s; }
+}
+
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .page { display: block; padding: 0; }
+  .js-only, .predict button, input[type="range"] { display: none !important; }
+  details.more, details.figure-description { break-inside: avoid; }
+  a { text-decoration: none; }
+}
