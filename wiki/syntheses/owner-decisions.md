@@ -33,3 +33,12 @@ Each records the option chosen and what it rests on. Revisit when the evidence n
 
 Not yet decided: defaults for the contested pattern pairs (open questions 1.6), aesthetic policy (1.7), output
 languages (1.8), real-reader testing budget (1.5).
+
+## First experiment, plan review (2026-12-03)
+
+Answers to the review sheet (`experiments/2026-12-first-four/review-sheet.md`); unanswered items as pre-filled there.
+Output language English; one freely licensed text font embedded; pilot with 5 readers from the owner's circle plus
+simulated readers, crowd round decided afterwards; research blocks RB1-RB3 as planned; patterns deliberately varied
+(predict-then-reveal on opportunity cost and Kanban only; heat pump and legislation in the exemplars' style, which
+the [teardowns](exemplar-teardowns.md) show without prediction prompts); legislation drawn per Art. 77 Basic Law with
+the deviation from the input flagged; added factual claims sourced before rendering.

@@ -260,3 +260,19 @@ Pilot zu leicht ist.
 Notizen:
 
 &nbsp;
+
+---
+
+## Entscheidungen des Owners (2026-12-03)
+
+Durchgegangen wurden nur die richtungsweisenden Fragen; alle übrigen gelten wie vorbelegt (Plan bzw. Empfehlung).
+
+- **G2 Sprache:** Englisch.
+- **G3 Schrift:** eine frei lizenzierte Text-Schrift einbetten.
+- **G4/G7 Testumfang:** erst Pilot mit 5 Lesern, dazu simulierte Leser; Crowd-Runde wird nach dem Pilot entschieden.
+- **G8 Rechercheblock:** RB1–RB3 wie geplant.
+- **G9 Pilotleser:** aus dem Umfeld des Owners.
+- **G11 Gleichförmigkeit:** bewusst variieren – zwei Seiten mit Vorhersage-Prompt (Opportunitätskosten, Kanban),
+  zwei ohne, dafür im Stil der Vorbilder (scheiterndes Modell, Regler, Farbbindung: Wärmepumpe, Gesetzgebung).
+- **Gesetzgebung F1:** Route nach Art. 77 GG, Abweichung vom Eingabetext als „added“ markiert.
+- **Zusatzbehauptungen:** vor dem Rendern belegen; was sich nicht belegen lässt, bleibt sichtbar markiert oder fällt weg.
