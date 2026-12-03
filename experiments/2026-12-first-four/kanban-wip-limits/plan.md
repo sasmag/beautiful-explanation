@@ -1,6 +1,11 @@
 Status: approved by owner with changes (2026-12-03) - ready to render
 
 **Change log**
+- 2026-12-03, polish pass for skimming readers ([critique.md](critique.md), "Polish pass"): on the page, key sentences
+  moved to the front of their paragraphs, and the headings of scenes 3 and 6-10 and the figure headlines of scenes 5,
+  6, 7 and 9 now state the scene's full point; qualifiers moved into the captions of Figures 4 and 8. The storyboard
+  below keeps the original scene titles and headlines; critique.md lists the page wording. No fact, number or ledger
+  row changed. Scene 2's storyboard text now matches the page (waiting epics in development).
 - 2026-12-03, page revision after the rubric critique ([critique.md](critique.md)): scene 5 now uses the team's own
   rate (5 in deployment, 4 a week through it, about 1.25 weeks), because deployment is the last step and cannot pass
   more than the 4 a week the team finishes; scene 10's final board has limits 4, 2 and 5 (deployment keeps the input's
@@ -344,13 +349,14 @@ real work, Kanban's other practices."
 ### Scene 2. Everything between start and finish counts, including waiting
 - **New thing:** the definition of WIP (started, not finished; waiting included).
 - **Prose gist:** A board has a point where work counts as started and a point where it counts as finished, and every
-  item between them is work in progress (K3). That includes items nobody is touching: an epic in the "ready"
-  sub-column of feature acceptance is done there and waiting for deployment, and its clock is running (M3 voiced:
+  item between them is work in progress (K3). That includes items nobody is touching: an epic that development has
+  finished, and that waits for feature acceptance to take it, is not being worked on, and its clock is running (M3 voiced:
   "surely waiting items don't count?"). The input's own example counts the same way: nine jobs waiting plus one being
   served make ten in the system (L4).
 - **Figure:** board A in detail (column width class "wide"). Start line and finish line labelled "started" and
-  "finished" (K3). 8 blue cards: 4 filled ("being worked on"), 4 outlined ("waiting"), two of the outlined ones in
-  the "ready" sub-column. A blue brace over everything between the lines: "work in progress: 8 (waiting ones too)".
+  "finished" (K3). 8 blue cards: 4 filled ("being worked on"), 4 outlined ("waiting"), all four outlined ones in
+  development, done there and not yet taken by feature acceptance (revised after the critique; the earlier plan put
+  two of them in feature acceptance's "ready" sub-column). A blue brace over everything between the lines: "work in progress: 8 (waiting ones too)".
   Cards left of the start line ("Ready to start") and right of the finish line ("Delivered") in grey, labelled "not
   WIP". Small inset on the right: the L4 queue, 9 outlined + 1 filled job, brace "10 in the system". Headline:
   "Waiting work is still work in progress."

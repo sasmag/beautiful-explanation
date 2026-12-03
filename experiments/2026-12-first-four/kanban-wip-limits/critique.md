@@ -193,3 +193,98 @@ Headless Chromium (Playwright), deviceScaleFactor 1, on the inlined `page.html`:
 
 Not re-checked here: colour contrast. No colours changed; the new grey badges use the existing `--context` and
 `--ink-soft` tokens.
+
+## 4. Polish pass (2026-12-03)
+
+Purpose: make each scene's key idea survive a skim (headings, figure headlines and captions, bold annotations, the
+first sentence of each paragraph). Inputs: section 4 of [results/machine-round.md](results/machine-round.md) ("What
+the hurried reader missed" and the observations) and this critique. The comprehension items, the blind sheet and the
+blind key were not read, and no wording was aimed at a test question. The generator scripts are not in the
+repository, so `page.html` was edited directly with a scripted, asserted list of string replacements (each old string
+had to occur exactly once). No fact, number, flag or claims-ledger row changed; all 22 flags and their back links
+resolve. Main-line prose: 1,591 words against 1,536 before, counted the same way (paragraphs directly in the scene
+sections, flags excluded; this count differs from section 3.1's method).
+
+### 4.1 Key sentence moved to the front of its paragraph
+
+| Scene | Before (first sentence) | After (first sentence) |
+|---|---|---|
+| 2, para 1 | "A board has a point where work counts as started ..." | "Every item between the point where a board counts work as started and the point where it counts it as finished is work in progress, ... including items nobody is touching." |
+| 2, para 2 | "Surely waiting items don't count?" (the misconception led) | "The source counts waiting items too." The misconception is still voiced, in the next sentence. |
+| 3, para 1 | "Starting more feels productive, ... busy people produce." (M1 led; machine round) | "Finishing is capped by the slowest step, so starting more does not finish more: ..." M1 is still voiced fairly in the second sentence; C15 stays on the bottleneck clause. |
+| 4, para 1 | "Picture the 24 epics in a line ..." | "A new epic started today has the whole pile ahead of it." |
+| 4, para 2 | "The same reasoning measures a server." | Little's statement first (long-run averages, any order, any timing; number = rate x time), then the server; C17 unchanged. |
+| 4, after Fig. 4 | "Notice what the division leaves out." | "Once the slowest step sets the rate, only the pile changes the wait: working harder at the other steps does not." |
+| 5, para 2 | "Every epic the team finishes passes through deployment ..." | "Capping the count in a column caps the average time spent in it, at a given rate." The 5 ÷ 4 example follows. |
+| 6, para 1 | "There are two ways to decide when work starts." | "A WIP limit is a stop signal, and the board gives it at once: a column at its limit takes no more work." Push vs pull follows; C30 stays on the pull sentence, K2 follows it. |
+| 6, para 2 | "In the source's example, deployment has a limit of five ..." | "When a column is full, the step before it stops." Then the source's example (K6) unchanged. |
+| 6, after Fig. 6 | "Notice that nothing on the board is broken." | "The full column is a signal, not a failure: ..." plus one new sentence that separates where the stop is felt from where it is: "The stop is felt in feature acceptance, where finished epics wait, but it sits in deployment, the full column." (machine round: scene 6's second paragraph was the only place for this distinction, and a skim lost it). |
+| 7, para 1 | "Once the five are delivered, ..." | New lead: "The stop signal moves with the work: when deployment runs dry, it points at the step before it." The K7/K8 narrative follows unchanged. |
+| 8, para 1 | "The objection is fair, ..." (the decisive sentence was third; machine round) | "People stopped at the other steps do not lower output; what sets output is whether the slowest step always has work." |
+| 8, after Fig. 8 | "Notice the bend at 6." | "In the toy team, output falls only below the bend at 6; above it, every extra epic only lengthens the wait." |
+| 10, para 1 | "Kanban is Japanese for signboard." | "A board without limits shows the pile; a board with limits stops it from forming and points at the step that needs help." The signboard aside and C24 follow. |
+| 10, para 2 | "Back to Mara's stakeholder." | "With limits, Mara's honest answer to her stakeholder drops from "about six weeks" to "about two"." One redundant clause cut. |
+
+### 4.2 Headings and figure headlines that now state the full point
+
+| Where | Before | After |
+|---|---|---|
+| Scene 3 heading | Starting faster than you finish only grows the pile | Starting faster than you finish grows the pile, not the output |
+| Scene 6 heading | The limit says stop: deployment is full | The limit says stop: a full column halts the step before it |
+| Scene 7 heading | Then the signal moves: deployment runs dry | Then the signal moves: an empty deployment points one step back |
+| Scene 8 heading | Too high waits, too low starves | A limit too high only adds waiting; one too low starves the slowest step |
+| Scene 9 heading | What Little's law does not promise | Little's law gives averages on a stable board, not a promise for one epic (the scene-4 caution link text follows) |
+| Scene 10 heading | A board that can say stop | A board that can say stop keeps the pile small and shows where to help |
+| Fig. 5 headline | Same rule, any box with a door in and a door out. | The same law holds for each column: any box with a door in and a door out. |
+| Fig. 6 headline | A full column is a signal, not a failure. (read by the hurried reader as "the full column is where the problem is", together with Fig. 10's "full: help here") | A full column stops the step before it; that step's people can help at the full column. "Signal, not a failure" moved to the first sentence after the figure. |
+| Fig. 7 headline | The stop moves to wherever the work is stuck. | The stop moves with the work: an empty column points at the step before it. (The scene-7 prompt still asks why.) |
+| Fig. 9 headline | Little tells you the average; the SLE is your promise for one item. ("promise" overstated a probabilistic forecast) | Little gives the average; the SLE forecasts one item, with a probability. |
+
+Scene 1 keeps its question heading (the prediction must not be spoiled, fix 1), and Fig. 8 keeps its neutral headline
+until the reader reaches 6 (fix 6); for a skimmer who does not drag, the scene-8 heading and the first sentence after
+the figure now carry the trade-off. The descriptions' "Claim" lines of Figs 5, 6, 7 and 9 follow the new headlines.
+Phone layouts of Figs 6 and 7 gained a third headline line; the rest of each SVG moved down 20 units and the viewBox
+grew by 20, nothing else moved.
+
+### 4.3 Qualifiers moved into captions
+
+- **Fig. 4** (headline "Average time = items in progress ÷ items finished per week" is true only under the law's
+  conditions): caption adds "The law is exact for long-run averages on a stable board (see its limits); on board B,
+  still growing, 24 ÷ 4 is the pile ahead of a new epic." (consistent with C18's "simplified" flag and the
+  simplifications list).
+- **Fig. 8** (finding headline "Below the knee output falls; above it only the wait grows" holds for the toy team):
+  the finding caption now starts "For this toy team without variability: ...".
+- **Fig. 6** caption: says that feature acceptance's two finished epics are "where the stop is felt, not where it
+  is", and that the people who finished them can help "in deployment" (was "where the work is").
+- **Fig. 7** caption: the empty "ready" points at feature acceptance "one step earlier, and the deployment people help
+  there".
+- **Fig. 10** caption: "so help goes there" (could be read as development) is now "so help goes to feature
+  acceptance".
+
+### 4.4 Items left from sections 2-3
+
+- **Plan scene 2 not rewritten (3.2): fixed.** The storyboard's scene-2 gist and figure now put the waiting epics in
+  development, as the page does; a change-log entry in `plan.md` records this pass. The storyboard keeps its
+  original scene titles and headlines; this section lists the page wording.
+- **Colour contrast not re-checked (3.3): checked, one fix.** Bound hues on the ground pass (4.5-4.9:1), labels 5.4:1,
+  headlines 11.9:1. The purple limit badge's numerals were `--c4-text` on `--c4-tint`, 3.8:1, below 4.5:1 and against
+  the page system's own note that a bound hue on its own tint falls short. They are now ink on the tint (9.9:1), as
+  chips do; the purple tint, stroke and stop bar still carry the colour.
+- Still skipped, for the reasons in 3.2: the bank-branch inset, the knee's curve staying visible, D4's rate, and B5's
+  scene structure.
+
+### 4.5 Checks after the polish pass
+
+Headless Chromium (Playwright), deviceScaleFactor 1:
+
+- Console and page errors: none at 1280 x 900, 390 x 844 and 320 x 700 with JS, none at 1280 and 390 without JS, none
+  with reduced motion. No network requests.
+- Horizontal overflow: none at 1280, 390 or 320 px. Smallest SVG text unchanged: 12.9 / 12.4 / 12.1 px. Every new
+  headline fits its SVG with at least 74 px to spare at 320 px; the set of text boxes touching an SVG edge (by up to
+  about 1 px, glyph ascent of first lines) is the same as before the pass.
+- Prediction: all four picks reveal the result and the "You picked ..." line. Slider: stepping to 6 sets the goal
+  state, shows the finding headline and the new qualified caption; before 6 the finding stays hidden. Flags: a flag
+  opens the claims table at its row, and the row's back link returns to the flag. No broken in-page anchors, no
+  duplicate ids.
+- Screenshots (every figure at desktop and phone, viewport slices at every scene, slider at 6, a prediction state) are
+  in the scratchpad, not in the repository.

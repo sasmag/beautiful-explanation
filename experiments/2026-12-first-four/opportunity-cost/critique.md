@@ -121,3 +121,65 @@ Headless Chromium (Playwright), deviceScaleFactor 1. Full-page screenshots and v
 - Without JavaScript: the sliders and own-numbers box are hidden, and `#answers` is a working details element.
 - Smallest SVG text: 12.9 px (1280), 12.5 px (390), 12.1 px (320).
 - Not re-run: contrast tokens are unchanged, except the new value labels on Fig 7 (vermillion and ink text on the ground, 4.5:1 or more by the token table).
+
+## 4. Polish pass (2026-12-03)
+
+Goal: the page's own key ideas should survive a skim (headings, figure headlines and captions, bold annotations,
+the first sentence of each paragraph). Inputs: the hurried-reader findings and observations in
+`results/machine-round.md` (sections 2 and 4) and this critique. `items.md` and the blind sheet and key were not read,
+and no change was made to answer a particular item. Facts, numbers, flags and the claims ledger are unchanged; no
+new example, number or source was added. The plan's freeze constraints still hold: Mira's figures have no savings,
+there are no resale numbers, and savings are named in words only (scene 5, as the plan allows). Visible text grew by
+about 3 % (5,895 to 6,058 words), mostly in headings and captions.
+
+| Scene | Where | Before | After (why) |
+|---|---|---|---|
+| Title | standfirst, first sentence | "Economists call it opportunity cost." | "... opportunity cost: what the best other road would have left you." The first sentence now carries the net-value qualifier that the title leaves out. The title itself is unchanged (A1). |
+| 1 | first paragraph | "Start with a puzzle." first | Who asked whom now comes first: "Start with a textbook puzzle that Paul Ferraro and Laura Taylor put to economists at a 2005 conference." |
+| 1 | `#answers`, first paragraph | count of respondents first, finding second | Finding first: "The answer the authors intended, $10, was the least chosen by the 199 ... who answered this question." Flag C20 kept. |
+| 1 | paragraph after Figure 1 | "Notice how flat the four bars are." | "The four bars are almost flat, about as even as random guessing would make them." (This was already the Figure 1 description's Pattern line; C35.) |
+| 2 | heading | "A choice is a fork" | "A choice is a fork; each road is worth what it gives minus what it costs" (the net-value rule, not just the picture). |
+| 3 | heading | "The cost of a road is the best road you don't take" | "A road's cost is what the best other road would have left you". The slogan was true only with the qualifier "net value of" and invited the $50 reading. |
+| 3 | Figure 3 headline | "A free ticket still costs the best evening you give up." | "A free ticket still costs $10: what Dylan would have left you." (number and net reading on the figure). |
+| 4 | heading | "Three ways to miscount" | "Three ways to miscount: each looks at only one piece" (the Figure 4 annotation's point). |
+| 4 | $0 paragraph | what it leaves out was in the third sentence | "$0 looks only at Clapton's price and leaves out the evening you give up (section 3)." Quote follows. |
+| 4 | $40 paragraph | the correction was in the third sentence | "$40 treats Dylan's ticket as the thing you lose, but by not going to Dylan you keep that $40." Quote follows. |
+| 4 | Figure 4 caption | encoding first, point second | Point first: "Only $10 takes both parts of Dylan's road ... and counts each once. The same fork, read four ways." |
+| 5 | heading | "On the receipt, and on no receipt" | "Cash leaves a receipt; your own time and savings do not" (names what implicit costs are). |
+| 5 | first paragraph | opened with "Meet Mira" | Opens with the distinction: "A choice can cost cash, which leaves a receipt, and value given up, which leaves none." Mira's details are kept; the trailing "value given up" gloss was folded into the new first sentence. |
+| 5 | Figure 5 caption | "The supply run on one dollar axis, sorted by whether a cost leaves a receipt." | "Only the cash leaves a receipt. Using what you already own, your time, your equipment, your savings, costs what it could earn in its best other use, and leaves none." The hurried reader lost savings as an implicit cost because it sat in a second sentence and in no figure text (machine round, section 4). Words only, no number. |
+| 5 | implicit-cost paragraph | "Notice the right-hand column." first | The definition now comes first: "Implicit costs, the right-hand column, are what you give up by using something you already own, your time, your equipment, your savings, ..." |
+| 6 | heading | "The books say profit; the comparison may not" | "A profit on the books can be a loss against the best other road". |
+| 6 | second paragraph | "But Mira pays herself no salary ..." first | "Economic profit also subtracts the best road not taken, and for Mira that turns the $48,000 into a loss." Then the salary and the $55,000 job. The equation is kept on one line (no break after "= −"). |
+| 6 | third paragraph | "Value is not only money." as a separate first sentence | Joined with its point: "Value is not only money: if being her own boss is worth more than $7,000 a year to her, the studio is still her best road." |
+| 6 | Figure 6 caption | "The same books support either decision." | "The same $48,000 on the books supports either decision, depending on what the best other job pays and what independence is worth to Mira." The caption also says economic profit subtracts "the implicit cost, here the salary she gives up", which links back to scene 5's definition without adding a savings line to Mira's figures (freeze constraint). |
+| 7 | heading | "Money already spent sits before the fork" | "Money spent and gone cannot change which road is best". The old title described the picture. "Already spent" was true only for money that cannot be recovered. |
+| 7 | first paragraph | the date and the running costs first | "Mira's $6,000 is a sunk cost: she spent it on her website and branding when she started, and it cannot be recovered." The C34 flag now sits on "a standard example of a sunk cost". |
+| 7 | Figure 7 headline | "Already spent is on every road, so it cannot tip the choice." | "Money spent and gone is on every road, so it cannot tip the choice." (desktop and phone, two lines on the phone; the description's Claim is changed to match). |
+| 7 | Figure 7 caption | encoding only | The point and its qualifier come first: "The gap stays $7,000 with or without the $6,000. This holds only for money that cannot be recovered: what could still be sold is not sunk (see below)." The encoding notes follow, shortened. |
+| 7 | "Notice that the gap does not move." | two sentences | "The gap does not move: something that is the same on every road cannot make one road better than another." Flag C12 kept. |
+| 7 | resale paragraph | "Not everything Mira has paid for is sunk." alone, with the rule in sentence 2 | One first sentence carries the rule: "Not everything Mira has paid for is sunk: if her equipment would still fetch money, it follows that keeping it costs her that amount, because selling it is a road she does not take." The "it follows that" wording for C13 is kept. The callback to the puzzle stays one sentence, without numbers. |
+| 8 | heading | "Price a choice by the road you don't take" | "What counts: the cash you pay and the best road you don't take, once". The old slogan dropped "best" and left out the explicit cost, which Figure 8 itself counts. |
+| 8 | Figure 8 headline | "Price a choice by the best road you don't take." | "Count the cash you pay and the best road you don't take, once. Leave out money already spent." Two lines on desktop and three on the phone; the phone drawing moves down 19 units, with the viewBox at 360 x 319. The description's Claim is changed to match. |
+| 8 | "One limit." paragraph | "One limit." as its own sentence | "One limit: the values on roads not taken are your own estimates, not market prices, and you never get to see them." |
+
+Kept as is: Figure 2's caption. A version that led with "Dylan's road leaves you $10, not $50" was tried and reverted, because the paragraph right after the figure already opens with that sentence (D6). Also kept: the Figure 1, 2 and 5 headlines, which already state their scenes' points, and the collapsed details boxes. The machine round found that no key idea depends on the details boxes.
+
+Skipped items from sections 2 and 3, reconsidered:
+- Fix 18, the part not done (cutting the SVG headlines): still not done. It contradicts the plan, and the skim relies on those headlines.
+- Fix 11 deviation (Dylan's net segment kept blue): kept, for the colour binding.
+- D4 (the $25/h rate looks odd): not changed. It is the Wikipedia article's own number.
+- A4: plan-level, not changed.
+None of these is both cheap and right.
+
+Checks after the polish: headless Chromium (Playwright), deviceScaleFactor 1, at 1280x900, 390x844 and 320x700.
+I looked at the viewport slices and at element shots of Figures 1, 3, 6, 7 and 8 and the scene 1 and 5-8 openings.
+- Console errors and warnings: none at any width.
+- Horizontal overflow: 0 px.
+- Text: no SVG text outside its drawing and no new label collisions. The automatic check found only the same benign
+  line-pair box overlaps as before the polish. Smallest figure text is still 12.9 / 12.5 / 12.1 px.
+- Interactions: tested at 1280 and 390 px. A prediction pick ($40, $10) opens the answers and rings the pick.
+  Keyboard on the salary slider (Home, then arrows to $48,000) gives the tie and the goal message, with matching
+  aria-valuetext. Dragging the independence slider works, and the verdict height stays constant. Own numbers
+  ($150,000 / $20,000) shift the salary range to $105k-$155k and switch the label to "you"; reset restores Mira.
+- Without JavaScript, the sliders, own-numbers box and prediction buttons are hidden.
