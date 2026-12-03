@@ -1,4 +1,5 @@
-Status: awaiting owner review - not rendered
+Status: awaiting owner review - not rendered. Section 3 (comprehension check) revised on 2026-12-03 to the
+measurement protocol in [../README.md](../README.md); the revision note is at the top of section 3.
 
 # Plan: Heat pump (mechanism)
 
@@ -186,52 +187,132 @@ before the analogy-heavy framing, with one bounded analogy (water pump) only for
 
 ---
 
-## 3. Comprehension check (written before the storyboard)
+## 3. Comprehension check (written before the storyboard; revised 2026-12-03)
 
-Kept out of the page and out of the renderer's context. Answered without the page, ideally after a delay. Each
-question separates the target model from a named wrong model. The page's own recall prompts (scenes 10, 12) are
-different questions.
+Kept out of the page and out of the renderer's context: the renderer receives this plan with section 3 removed.
+The format follows the measurement protocol in the [experiment README](../README.md#5-measuring-comprehension),
+which applies the [measuring-explanations strand](../../../wiki/syntheses/strand-measuring-explanations.md):
+4 transfer items (three-option multiple choice; one predict, one troubleshoot or why, one apply to a new case, one
+two-tier misconception item), 2 retention items, 1 open diagnostic answer. Answered right after reading, with the
+page removed. Order: transfer items first, one per screen, no going back, the two-tier item last; then retention; then the open answer.
+Option order is shuffled per reader (assumption: shuffling is enough to avoid position cues). Each item is about
+one point, distractors are the misconceptions of section 1.5, and the wording paraphrases the page rather than
+quoting it ([comprehension test design](../../../wiki/concepts/comprehension-test-design.md)).
 
-**Q1 (M1, transfer to new numbers).** A heat pump delivers 4 kWh of heat into a house while its meter shows
-1 kWh of electricity. Where do the other 3 kWh come from, and where does the 1 kWh of electricity end up?
-- Key: the 3 kWh are taken from the outdoor air (or ground) and moved inside; the 1 kWh of electricity also ends up
-  as heat inside the house (P4: "the one joule of work ultimately ends up as thermal energy in the interior").
-- Wrong-model answers: "the compressor makes extra heat", "the electricity is used up / lost".
-- Not answerable by recall: the page never uses 4 and 1 kWh.
+**Revision note (2026-12-03).** The first version (Q1-Q6, open answers) was revised where the measurement strand
+calls an item weak:
+- All items were open answers. They are now three-option multiple choice, with one two-tier item (T4). Reason:
+  closed items correlate highly with constructed answers when the stem is shared and avoid LLM-written free text
+  from crowd readers (Rodriguez, snippet level; Veselovsky et al.).
+- **Q2 overlapped the page's own prompt.** Scene 10 asks "why does the refrigerant have to be colder than -3 °C at
+  the outdoor coil?", and Q2 asked the same. Q2 is replaced by the troubleshooting item T2, which needs the same
+  model in a situation the page does not show. The original Q2 is kept as a reserve for the case that the scene-10
+  prompt is cut.
+- Q1 (4 kWh in, 1 kWh electricity) is moved to the reserve. Its content (energy books) is tested by T3, and the
+  item set needed a troubleshooting item.
+- Two retention items (R1, R2) were added. Transfer and retention are reported separately (Mayer).
+- One open "why" answer (W) was added as a diagnostic. It is read for misconceptions and not scored.
+- "Ideally after a delay" is replaced by immediate testing, with an optional delayed retest after 3-5 days (README).
+- Liking is no longer "clarity 1-5 and beauty 1-5 after the questions". It is now the protocol's instruments,
+  collected before the items while the page is visible (3.6).
+- Ledger C20 (-10 °C is about 263 K) is no longer used by any item. T4 uses only page content (absolute zero,
+  about -273 °C, scene 3).
 
-**Q2 (M3, mechanism).** On a -3 °C day, heat flows from the outdoor air into the refrigerant in the outdoor coil.
-What must be true of the refrigerant's temperature at that moment, and which part of the machine made it so?
-- Key: it is colder than -3 °C; the expansion valve did it (sudden pressure drop, part of the liquid boils off and
-  chills the rest, P8).
-- Wrong-model answers: "the compressor pulls the heat in", "the refrigerant is warmer but the fan forces heat in".
+### 3.1 Transfer items (scored; the primary comprehension score, 0-4)
 
-**Q3 (transfer to a new situation, M4).** Same house, same outdoor temperature. The heat can be delivered as water
-at 35 °C to underfloor pipes, or as water at 55 °C to old radiators. In which case does each kilowatt-hour of
-electricity bring more heat into the house, and why?
-- Key: at 35 °C; the step from outside to the delivery temperature is smaller, so less work is needed per unit of
-  heat (P3: as the hot side gets hotter, COP falls).
-- Wrong-model answers: "the same, the machine has a fixed efficiency", "55 °C, because hotter water carries more heat".
-- Note: the page uses "the house" as the hot side; mapping it to the water temperature is the transfer step.
+**T1 (predict; M4; from Q3).** Same house, same outdoor temperature. The heat pump can heat water either to 35 °C for
+underfloor pipes or to 55 °C for old radiators. With which setting does each kilowatt-hour of electricity bring more
+heat into the house?
+- A) The 55 °C setting, because hotter water carries more heat into the house.
+- B) The 35 °C setting, because the step up from the outdoor temperature is smaller.
+- C) Both the same, because a heat pump's efficiency is a fixed property of the machine.
+- *Key:* B. *Distractors:* A = hotter output means more heat per kWh (assumption, a plausible lay error); C = M4.
+- *Transfer step:* the page uses "the house" as the hot side; the reader must map it to the water temperature.
+- *No-text risk:* high (assumption). "Lower flow temperature is better" is common heat-pump advice.
 
-**Q4 (M2, misconception).** A neighbour says: "At -10 °C there is simply no heat left in the outside air, so a heat
-pump has nothing to take." Is he right? Explain in one or two sentences.
-- Key: no; -10 °C is about 263 K, far above absolute zero, so the air still holds plenty of thermal energy. What
-  changes is that the step to the house is bigger, so each unit of heat costs more work (COP lower, not zero).
-- Wrong-model answers: "yes, below zero it stops working", "no, because the compressor makes the heat".
+**T2 (troubleshoot; M3, M2; new).** On a -3 °C day a technician finds the refrigerant entering the outdoor coil at
++2 °C. The house now gets little more heat than the electricity alone supplies. What is the most likely explanation?
+- A) The expansion valve: the refrigerant is no longer colder than the outdoor air, so no heat flows into it.
+- B) The compressor: it is too weak to pull the heat out of the cold outdoor air.
+- C) No fault: at -3 °C the outdoor air holds too little heat to take any.
+- *Key:* A (P8: after the valve the mixture is colder than the space it draws heat from; heat flows only downhill,
+  P1). *Distractors:* B = M3 (heat is pushed or pulled by force); C = M2.
+- *Simplification:* a real fault search has more causes (for example refrigerant charge). The item asks for the
+  part whose job the page explains. Flagged for the pilot: drop the item if readers read it as a repair question.
+- *No-text risk:* medium (assumption).
 
-**Q5 (transfer to a different machine, M1/M3).** A fridge is a heat pump that moves heat from its inside to the
-coil at its back. You switch it on with the door open in a small closed kitchen and wait an hour. Does the kitchen
-get warmer, colder, or stay the same? Why?
-- Key: warmer; the heat taken from the open inside is released again in the same room at the back, and the
-  electricity the fridge uses ends up in the room as heat too (energy books: out = moved + work).
-- Wrong-model answers: "colder, the fridge makes cold", "the same, it just moves heat around".
+**T3 (apply to a new case; M1, M3; from Q5).** A fridge works like a heat pump: it moves heat from its inside to the
+coil at its back. It runs for an hour with its door open in a small, closed kitchen. What happens to the kitchen's
+temperature?
+- A) It falls, because the open fridge cools the room air.
+- B) It stays the same, because the fridge only moves heat from one place to another.
+- C) It rises, because the moved heat stays in the room and the electricity adds heat too.
+- *Key:* C (energy books: delivered = moved + work, P4). *Distractors:* A = a fridge makes cold (mirror of M1);
+  B = heat is moved but the work is forgotten (partial model).
+- *No-text risk:* high (assumption). This is a well-known physics puzzle. Kept because it is the cleanest test of
+  "the work ends up as heat too"; the human no-text group decides.
 
-Reserve (if one fails piloting): **Q6 (M5).** A leaflet says "theoretical COP of 28 at -3 °C outside". Why is that
-not what the machine will achieve? Key: it is the ideal (reversed Carnot) limit (P4); real machines reach far less
-(3 to 5 where the ideal is about 29, P10 plus computed ideal); and the number also depends on the indoor-side
-temperature, which the leaflet does not give.
+**T4 (two-tier misconception item; M2; from Q4).** A neighbour says: "At -10 °C there is no heat left in the outside
+air for a heat pump to take."
+- *Part 1. Is he right?*
+  - A) He is right.
+  - B) He is wrong.
+  - C) He is half right: the air holds heat, but a heat pump cannot take any of it below 0 °C.
+- *Part 2. Which reason best supports your answer?*
+  - a) -10 °C is far above the point where air holds no heat at all (about -273 °C); only the work per unit of heat
+    rises.
+  - b) Below 0 °C the air holds cold instead of heat, so the compressor has to make the heat.
+  - c) The refrigerant has to be warmer than the air to collect heat, and below 0 °C it cannot be.
+- *Key:* B + a, scored 1 only as a pair. Record part 1 alone as well (right answer, wrong reason is the diagnostic
+  signal; Treagust). *Distractors:* A and b = M2; C = the public claim "heat pumps don't work in the cold" (Carbon
+  Brief factcheck, section 1.5); c = M3 with the direction of heat flow reversed.
+- *No-text risk:* high for part 1 (assumption), because the myth is widely fact-checked; lower for part 2.
 
-Liking is measured separately (owner decision 1): perceived clarity 1-5 and beauty 1-5, asked after the questions.
+### 3.2 Retention items (scored separately, 0-2)
+
+**R1.** Where does the electricity go into the refrigerant loop?
+- A) At the indoor coil, where it heats the refrigerant directly.
+- B) At the compressor, which squeezes the vapour.
+- C) At the expansion valve, which pushes the liquid round the loop.
+- *Key:* B (scene 7; P7).
+
+**R2.** What happens to the refrigerant in the indoor coil?
+- A) It gives heat to the room and turns back into a liquid.
+- B) It takes heat from the room and boils into a vapour.
+- C) Its pressure drops suddenly and it turns cold.
+- *Key:* A (scene 8; P7). B describes the outdoor coil and C the valve, so the item also checks that the stations
+  were kept apart.
+
+### 3.3 Open diagnostic answer (not scored)
+
+**W.** In one or two sentences: how can a heat pump put more heat into a house than the electricity it uses, without
+creating energy? (Paste disabled. Coded for M1-M5 and for misconceptions not on the list.)
+
+### 3.4 Reserve items (swap in if an item fails the pilot)
+
+- **Q1 (M1).** A heat pump delivers 4 kWh of heat while its meter shows 1 kWh. Where do the other 3 kWh come from?
+  Three options: from the outdoor air (key); made by the compressor from the electricity (M1); stored in the
+  refrigerant (invented distractor).
+- **Q2 (M3; original wording).** Usable only if the scene-10 prompt is dropped from the page.
+- **Q6 (M5).** A leaflet says "theoretical COP of 28 at -3 °C outside". Why will the machine not reach it? Three
+  options: 28 is the ideal limit and real machines reach far less (key); the leaflet is wrong, the theory does not
+  apply to real machines (mirror of M5); 28 is reached only on mild days (M4-type).
+
+### 3.5 Screening status
+
+| Check | Status |
+|---|---|
+| Haladyna lint (LLM critic) | not run |
+| Option lengths balanced, no word echoes between stem and key | checked by hand at writing |
+| Leave-one-out (no item gives away another) | by hand: R1/R2 name stations that T2 needs, so retention comes after transfer, with no going back |
+| No-text screen, model (novice role-play with a weaker model) | not run |
+| Human no-text group | round 2 (README) |
+
+### 3.6 Liking (separate score, never added to comprehension)
+
+Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
+"site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
+feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
 
 ---
 
@@ -459,7 +540,7 @@ from scene 5 highlights the same station. Each panel has a one-line "what change
 | C17 | Ideal COP at 10 °C / 20 °C is about 29 (293 / 10 = 29.3) | computed from C16 | added, computed |
 | C18 | Measured values for real systems are always significantly below the theoretical maxima | same Wikipedia COP article ("Measured values for actual systems will always be significantly less than these theoretical maxima") | added, sourced |
 | C19 | Kelvin starts at absolute zero; °C + 273.15 = K; absolute zero is -273.15 °C (page shows -273 °C) | https://en.wikipedia.org/wiki/Kelvin | added, sourced |
-| C20 | -10 °C is about 263 K (used in Q4 key only) | computed from C19 | added, computed |
+| C20 | -10 °C is about 263 K (was used in the first version's Q4 key; no item uses it since the 2026-12-03 revision) | computed from C19 | added, computed |
 | C21 | A standard air-source heat pump still operates with a COP of around 2 at temperatures as low as -20 °C | Carbon Brief, "Factcheck: 18 misleading myths about heat pumps", Jan Rosenow, 21 March 2023, updated 28 August 2025, https://interactive.carbonbrief.org/factcheck/heatpumps/index.html (the article attributes the field data to Gibb et al.) | added, sourced (secondary); shown set apart because conditions differ from P10 |
 | C22 | "Heat pumps don't work when it's cold" is a common public claim | same Carbon Brief URL | added, sourced; used to voice M2 |
 | C23 | Boiling point of a liquid falls when its pressure falls | none fetched | added (assumption: standard physics), details box only, flagged |
@@ -547,7 +628,7 @@ from scene 5 highlights the same station. Each panel has a one-line "what change
 | F2 | Simplifications flagged | pass | scope line, "ideal", "illustrative", "added" tags |
 | F3 | Limits stated | pass | heating mode only; ideal vs real; refrigerant temperatures illustrative |
 | G1-G5 | Craft and accessibility | not yet checkable | specified in section 6; checked after render |
-| H1-H3 | Outcome | not yet checkable | Q1-Q5 ready; liking measured separately |
+| H1-H3 | Outcome | not yet checkable | items T1-T4, R1-R2, W ready (section 3, revised 2026-12-03); liking measured separately |
 
 ### Questions for the owner's review
 

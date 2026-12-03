@@ -1,4 +1,5 @@
-Status: awaiting owner review - not rendered
+Status: awaiting owner review - not rendered. Section 3 (comprehension check) revised on 2026-12-03 to the
+measurement protocol in [../README.md](../README.md); the revision note is at the top of section 3.
 
 # Plan: Opportunity cost (abstract concept)
 
@@ -89,7 +90,7 @@ invented persona; chosen because the input's later half speaks to a small busine
 | "utility" | P5 | glossed once: "anything you value, money or not" |
 | mutually exclusive alternatives | P1 | shown, not named: one evening, one ticket, one branch can be taken |
 | why sunk costs drop out | P10 states the rule, not the reason | scene 7: a sunk cost is on every branch, so it cannot change which branch is best |
-| "assuming the best choice is made" | P2: if you choose badly, the forgone alternative is worth more than what you took | scene 3 decision rule: choose a branch only if it beats the best other branch; check question Q5 |
+| "assuming the best choice is made" | P2: if you choose badly, the forgone alternative is worth more than what you took | scene 3 decision rule: choose a branch only if it beats the best other branch; reserve check item Q5 (section 3) |
 | economic profit as a formula | P11-P12 give the purpose but no numbers | scene 6 with illustrative numbers (flagged) |
 | implicit cost of the $200 trip | P7 and P9 give the two parts but never add them | scene 5: $200 + $25 = $225 full cost |
 
@@ -108,7 +109,7 @@ their conversations with respondents. Transfer from PhD economists and undergrad
 | M5 | "I've already paid for it, so I should use it / keep going, or the money is wasted." | documented as the sunk cost effect (Arkes and Blumer 1985, questionnaire and field studies; details seen only as search snippets, (unverified), C28) | the money is gone on every branch; it cannot make one branch better than another (P10) | 7 |
 
 Reserve candidate, not built into the scenes: "the opportunity cost is the sum of all the alternatives I gave up"
-(assumption, undocumented); covered by the "only the best other branch" rule in scene 3 and by check question Q5.
+(assumption, undocumented); covered by the "only the best other branch" rule in scene 3 and by reserve check item Q5 and retention item R1 (section 3).
 
 Related evidence on difficulty (not misconceptions as such): opportunity cost is treated as a "threshold concept"
 in economics education (Shanahan, Foster and Meyer, C29); O'Donnell (2009) argues it is "not a simple concept but a
@@ -208,64 +209,137 @@ attempt-first element.
 
 ---
 
-## 3. Comprehension check (written before the storyboard)
+## 3. Comprehension check (written before the storyboard; revised 2026-12-03)
 
-Kept out of the page and out of the renderer's context. Answered without the page, ideally after a delay. Each
-question separates the target model from a named wrong model; none uses the page's numbers or examples. The page's
-own prompts (scenes 3, 5, 8) are different questions. The Ferraro-Taylor question itself is on the page and cannot be
-used as a check.
+Kept out of the page and out of the renderer's context: the renderer receives this plan with section 3 removed.
+The format follows the measurement protocol in the [experiment README](../README.md#5-measuring-comprehension),
+which applies the [measuring-explanations strand](../../../wiki/syntheses/strand-measuring-explanations.md):
+4 transfer items (three-option multiple choice; one predict, one why, one apply to a new case, one two-tier
+misconception item), 2 retention items, 1 open diagnostic answer. Answered right after reading, with the page
+removed. Order: transfer items first, one per screen, no going back, the two-tier item last; then retention; then the
+open answer. Option order is shuffled per reader (assumption: enough against position cues). None of the items uses
+the page's numbers or examples, except the retention items, which ask what the page said. The Ferraro-Taylor
+question is on the page and is not used as an item.
 
-**Q1 (M1, transfer: the cost changes when an alternative changes).** You won a free ticket to a concert tonight. It
-can be resold for $30. A second concert the same night is your favourite alternative: its ticket costs $40 and you
-would pay up to $50 to see it. No other costs. What is the opportunity cost of going to the free concert, and how
-much would it have to be worth to you to be the better choice?
-- Key: $40. The best alternative is to sell the free ticket and go to the second concert: $30 from the sale plus
-  $10 net from the second concert (50 - 40). Go to the free concert only if it is worth more than $40 to you.
-- Wrong-model answers: "$0, it was free" (M1); "$10" (ignores that the ticket now has a resale value); "$30" (ignores
-  the second concert); "$50" or "$70" (M3, gross enjoyment).
-- Not answerable by recall: the page's puzzle has no resale value (it is the reason the page gives for why the price
-  of a free ticket is irrelevant there), so the reader must rebuild the best alternative.
+**Revision note (2026-12-03).** The first version (Q1-Q6, open answers with numbers) was revised where the
+measurement strand calls an item weak:
+- All items were open answers. They are now three-option multiple choice, with one two-tier item (T4). Reason:
+  closed items correlate highly with constructed answers and avoid LLM-written free text (Rodriguez, snippet level;
+  Veselovsky et al.).
+- **Q1 (free ticket with resale value) had five named wrong answers.** It is now the two-tier item T4. Part 1 keeps
+  the three answers that map to documented misconceptions ($0 = M1, $40, $50 = M3). Part 2 adds the reason tier,
+  which catches readers who pick the right number ($40) for M2's reason (the other concert's ticket price). That is
+  the case Treagust's two-tier format was built for.
+- **Q2 had an ambiguous key** ("accept 'it depends'"). It is moved to the reserve.
+- **The set had no predict item.** T1 is new. It predicts how the cost changes when an alternative changes, a point
+  of the extracted model (section 1.4: "the same option has a different cost when the alternatives change").
+- Q5 ("only the best, not the sum") is moved to the reserve, and the "only the best alternative" point is now in
+  retention item R1. The undocumented sum misconception stays a reserve candidate, as in section 1.5.
+- Two retention items were added (Mayer), and one open "why" answer (W) as a diagnostic that is not scored.
+- "Ideally after a delay" became immediate testing, with an optional delayed retest after 3-5 days (README).
+- Liking is no longer "clarity 1-5 and beauty 1-5 after the questions". It is now the protocol's instruments,
+  collected before the items (3.6).
+- Owner question R1 (d) asked whether a reworded Ferraro-Taylor question could serve as a pre/post measure. The
+  protocol answers no: a pretest on the same items raises later scores on those items (prequestion effect, g = 0.54,
+  [St. Hilaire et al. 2024](../../../raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md)).
+  A separate no-text group gives the baseline instead.
 
-**Q2 (M4, transfer to a new domain).** Doing your tax return yourself takes 5 hours. An accountant would do it for
-$200. You have paid client work available for those 5 hours at $60 an hour. Which option is cheaper for you, and by
-how much?
-- Key: the accountant, by $100. Doing it yourself costs $300 of client work given up (implicit, no cash moves); the
-  accountant costs $200 cash, and you earn $300 in those hours.
-- Wrong-model answers: "doing it myself, it's free" (M4); "the accountant costs $200 more".
-- Note: accept "it depends on whether the client work is really there" as a correct qualification.
+### 3.1 Transfer items (scored; the primary comprehension score, 0-4)
 
-**Q3 (M5, misconception).** You paid $400, non-refundable, for a two-day course. After day one you find it useless.
-Day two clashes with a client job worth $350 to you. A colleague says: "You've paid $400, if you skip day two you
-waste the money." What does skipping day two cost you, and what does attending day two cost you?
-- Key: the $400 is gone whichever you choose, so it decides nothing. Attending day two costs you the client job
-  ($350); attend only if day two is worth more than $350 to you, which, as you found it useless, it is not.
-- Wrong-model answers: "go, or the $400 is wasted" (M5); "day two costs $200, half the fee".
+**T1 (predict; M2, M1; new).** You have a free museum pass for tonight that cannot be resold. Your best alternative
+is the cinema: the ticket costs $12 and the film is worth $30 to you. Then the cinema raises its price to $20. What
+happens to the opportunity cost of using the museum pass?
+- A) It goes up, because the alternative you give up now costs more.
+- B) It goes down, because the cinema evening would now leave you a smaller net gain.
+- C) It stays at zero, because the museum pass is free either way.
+- *Key:* B (from $18 to $10). *Distractors:* A = M2 (the price of the other option is what you give up); C = M1.
+- *No-text risk:* medium (assumption).
 
-**Q4 (transfer: economic vs accounting profit with a resource the page did not use).** A baker's books show a profit
-of $30,000 a year. She works full time in the shop without a salary, and $100,000 of her own savings are tied up in
-it, which could earn 3 % ($3,000 a year) elsewhere. A supermarket would hire her as a manager for $40,000. Is the
-bakery earning its keep? What else would you need to know to tell her whether to keep it?
-- Key: in money, no: economic profit = 30,000 - 40,000 - 3,000 = -13,000. She should keep it only if running her own
-  bakery is worth more than $13,000 a year to her beyond the money (and if the job offer is real).
-- Wrong-model answers: "yes, it makes $30,000 profit" (M4); "-10,000" (forgets the savings); "she should close it"
-  (ignores non-money value, P5).
+**T2 (why; M5; from Q3).** You paid $400, non-refundable, for a two-day course. After day one you find it useless.
+Day two clashes with a client job worth $350 to you. What should decide whether you go to day two?
+- A) The $400: skipping day two would waste the money already paid.
+- B) What day two is worth to you, compared with the $350 job.
+- C) The $200 of the fee that pays for day two, compared with the $350 job.
+- *Key:* B. *Distractors:* A = M5 (sunk cost); C = the half-fee wrong model from Q3.
+- *No-text risk:* high (assumption): the sunk-cost fallacy is widely taught. The human no-text group decides.
 
-**Q5 (M2/M3 and "only the best", decision rule).** On Saturday you can work a paid shift (worth $80 to you after
-travel), help a friend move (worth $30 to you), or go to the lake (worth $50 to you). You go to the lake. One friend
-says the opportunity cost of the lake was $110, another says $80. Who is right, and what does that say about your
-choice?
-- Key: $80; you could only do one thing, so only the best alternative counts, not the sum. As the lake was worth $50
-  to you, less than $80, by your own values the shift would have been the better choice.
-- Wrong-model answers: "$110, everything you gave up"; "$80, so the lake cost $80 and that's fine" (misses the
-  decision rule).
+**T3 (apply to a new case; M4; from Q4).** A baker's books show a profit of $30,000 for the year. She works full time
+in the shop without a salary, and $100,000 of her own savings are tied up in it; elsewhere they would earn 3 %
+($3,000 a year). A supermarket would hire her as a manager for $40,000 a year. In money alone, how much better or
+worse off is she by keeping the bakery rather than taking the job and investing her savings?
+- A) $30,000 better off.
+- B) $10,000 worse off.
+- C) $13,000 worse off.
+- *Key:* C (30,000 - 40,000 - 3,000). *Distractors:* A = M4 (only receipts count); B = the savings forgotten
+  (partial M4).
+- *Note:* "in money alone" excludes the non-money value of independence (P5), which the page treats in scene 6.
+- *No-text risk:* medium (assumption).
 
-Reserve (if one fails piloting): **Q6 (convention).** A colleague says the free concert in Q1 costs you $50 (the
-enjoyment of the second concert) and lists the $40 you do not spend on its ticket as a gain of going to the free one.
-Does her decision differ from yours? Key: no, as long as she also counts the $30 resale she gives up; counting each
-piece once, the free concert must still be worth more than $40 to win (30 + 50 - 40); only the label "opportunity
-cost" is attached to a different number.
+**T4 (two-tier misconception item; M1, M2, M3; from Q1).** You won a free ticket to a concert tonight. You could
+resell it for $30. Your favourite alternative is a second concert the same night: its ticket costs $40 and you would
+pay up to $50 to see it. There are no other costs.
+- *Part 1. What is the opportunity cost of going to the free concert?*
+  - A) $0
+  - B) $40
+  - C) $50
+- *Part 2. Why?*
+  - a) Because the second concert's ticket costs $40.
+  - b) Because you give up the $30 resale plus the $10 the second concert leaves you after its ticket.
+  - c) Because a free ticket costs you nothing you have to pay.
+- *Key:* B + b, scored 1 only as a pair; part 1 alone is recorded too. *Distractors:* A and c = M1; C = M3 (gross
+  enjoyment); B with a = M2 (right number, wrong reason).
+- *Not answerable by recall:* the page's puzzle has no resale value, so the reader must rebuild the best
+  alternative.
+- *No-text risk:* low for the pair (assumption). Ferraro and Taylor's economists mostly missed the simpler version
+  (section 1.5).
 
-Liking is measured separately (owner decision 1): perceived clarity 1-5 and beauty 1-5, asked after the questions.
+### 3.2 Retention items (scored separately, 0-2)
+
+**R1.** How does the page define the opportunity cost of a choice?
+- A) The price you pay for the option you choose.
+- B) The value of the best option you give up.
+- C) The total value of all the options you give up.
+- *Key:* B (scene 3; P1). *Distractors:* A = a cost is money paid (M4-type); C = the sum misconception (reserve
+  candidate in 1.5).
+
+**R2.** Which of these is an implicit cost of Mira's shopping trip on the page?
+- A) The $200 she paid for the office supplies.
+- B) The pay she could have earned in the hour the trip took.
+- C) The $6,000 she spent last year on her website.
+- *Key:* B (scene 5; P9). *Distractors:* A = explicit cost; C = sunk cost.
+
+### 3.3 Open diagnostic answer (not scored)
+
+**W.** A friend's small business shows a profit of $40,000 in its books, and she says this proves that running it
+beats taking a job. In one or two sentences: what would you need to know before agreeing, and why? (Paste disabled.
+Coded for M1-M5 and for misconceptions not on the list.)
+
+### 3.4 Reserve items (swap in if an item fails the pilot)
+
+- **Q2 (M4; tax return).** 5 hours of your own work against an accountant's $200, with paid client work at $60 an
+  hour available. Three options: doing it yourself, because it is free (M4); the accountant, cheaper by $100 (key);
+  the accountant costs $200 more. The stem must say that the client work is certain, which removes the ambiguity of
+  the first version.
+- **Q5 (sum vs best; decision rule).** Shift $80, helping a friend $30, lake $50; you chose the lake. Three options:
+  $110 (sum); $80 (key); $30 (the cheapest alternative).
+- **Q6 (convention).** Original wording; use it only if the owner keeps the convention dispute in the main line
+  (owner question R3).
+
+### 3.5 Screening status
+
+| Check | Status |
+|---|---|
+| Haladyna lint (LLM critic) | not run |
+| Option lengths balanced, no word echoes between stem and key | checked by hand at writing |
+| Leave-one-out | by hand: T4 part 2 (b) shows the "resale plus net" reasoning that helps T1, so T4 comes last among the transfer items; R1 states the definition, so retention comes after transfer |
+| No-text screen, model (novice role-play with a weaker model) | not run |
+| Human no-text group | round 2 (README) |
+
+### 3.6 Liking (separate score, never added to comprehension)
+
+Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
+"site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
+feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
 
 ---
 
@@ -559,7 +633,7 @@ illustrative."
 | F2 | Simplifications flagged | pass | scope line, "illustrative", convention named, simplifications in scene 6 details |
 | F3 | Limits stated | pass | convention dispute (scene 4), estimates and personal values (scene 8), taxes and risk left out (scene 6) |
 | G1-G5 | Craft and accessibility | not yet checkable | specified in section 6 |
-| H1-H3 | Outcome | not yet checkable | Q1-Q5 ready; liking measured separately |
+| H1-H3 | Outcome | not yet checkable | items T1-T4, R1-R2, W ready (section 3, revised 2026-12-03); liking measured separately |
 
 ### Questions for the owner's review
 

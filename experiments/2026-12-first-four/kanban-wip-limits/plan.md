@@ -1,4 +1,5 @@
-Status: awaiting owner review - not rendered
+Status: awaiting owner review - not rendered. Section 3 (comprehension check) revised on 2026-12-03 to the
+measurement protocol in [../README.md](../README.md); the revision note is at the top of section 3.
 
 # Plan: Kanban and work-in-progress limits, with Little's law (professional method)
 
@@ -213,58 +214,129 @@ real instances.
 
 ---
 
-## 3. Comprehension check (written before the storyboard)
+## 3. Comprehension check (written before the storyboard; revised 2026-12-03)
 
-Kept out of the page and out of the renderer's context. Answered without the page, ideally after a delay. Each
-question separates the target model from a named wrong model; none can be answered by recalling a sentence, because
-the numbers, teams and domains differ from the page's. The page's own prompts (scenes 4, 7, 10) are different
-questions.
+Kept out of the page and out of the renderer's context: the renderer receives this plan with section 3 removed.
+The format follows the measurement protocol in the [experiment README](../README.md#5-measuring-comprehension),
+which applies the [measuring-explanations strand](../../../wiki/syntheses/strand-measuring-explanations.md):
+4 transfer items (three-option multiple choice; one predict, one troubleshoot, one apply to a new case, one two-tier
+misconception item), 2 retention items, 1 open diagnostic answer. Answered right after reading, with the page
+removed. Order: transfer items first, one per screen, no going back, the two-tier item last; then retention; then the
+open answer. Option order is shuffled per reader (assumption: enough against position cues). The numbers, teams and
+domains of the transfer items differ from the page's.
 
-**Q1 (M3, transfer with new numbers).** A support team's board shows 12 tickets being worked on and 24 tickets in a
-"waiting for review" column, all started and none finished. The team closes about 9 tickets a week, and the board has
-looked like this for months. On average, about how long does a ticket take from started to finished?
-- Key: about 4 weeks: 36 tickets in progress / 9 per week (Little's law; waiting tickets are WIP, K3).
-- Wrong-model answers: "about 1.3 weeks" (12 / 9, counting only active tickets, M3); "can't say without timing each
-  ticket" (does not know the law).
+**Revision note (2026-12-03).** The first version (Q1-Q6, open answers) was revised where the measurement strand
+calls an item weak:
+- All items were open answers. They are now three-option multiple choice, with one two-tier item (T4) (Rodriguez,
+  snippet level; Veselovsky et al.).
+- **Q2 nearly repeated the page's own recall prompt.** Scene 10 asks "Your team starts 2 more items a week than it
+  finishes. What happens to output and to waiting time?", and Q2 asked the same about a team starting 10 and
+  finishing 6. A reader who answered the page prompt would be tested on recall, not transfer. Q2 is replaced by T2,
+  which runs the stock-flow logic backwards (a shrinking pile). Q2 is kept as a reserve in case the scene-10 prompt
+  is changed. Q2 also had three parts (a, b, c), against the one-point-per-item rule.
+- **Q3 had a partly right distractor** ("(C) is a policy change worth discussing ... (D) is acceptable only if she
+  cannot help"). A key with partial credit is ambiguous (Haladyna: one best answer). It is now the two-tier item T4
+  with three options and an explicit reason tier.
+- Q4 (M4, limits of Little's law) is moved to the reserve, because the four-item mix needs a predict item and Q4 is
+  an open "name two things" answer. M4 is the misconception the scored set no longer covers; swap Q4 in if T2 hits
+  the ceiling in the pilot.
+- Q5 lost its second part ("who should help whom"). It asks only where the bottleneck is (T3).
+- Two retention items were added (Mayer), and one open "why" answer (W) as a diagnostic that is not scored.
+- "Ideally after a delay" became immediate testing, with an optional delayed retest after 3-5 days (README).
+- Liking is no longer "clarity 1-5 and beauty 1-5 after the questions". It is now the protocol's instruments,
+  collected before the items (3.6).
 
-**Q2 (M1, stock and flow).** A team reliably finishes about 6 items a week. To "keep everyone busy", the manager has
-them start 10 new items every week for the next 4 weeks. At the end of the 4 weeks, what has happened to (a) items
-finished per week, (b) items in progress, (c) how long a newly started item will take? Give a reason for each.
-- Key: (a) still about 6, the slowest step sets it; (b) about 16 more (4 a week for 4 weeks); (c) longer, because
-  it waits behind more items in progress at the same finishing rate.
-- Wrong-model answers: (a) "rises towards 10"; (c) "the same, people are working harder".
+### 3.1 Transfer items (scored; the primary comprehension score, 0-4)
 
-**Q3 (M2, transfer to a different domain).** A design team has a limit of 2 on its "review" column, and the column
-is full. A designer finishes a draft and cannot move it into review. What should she do, and what does the full
-column tell the team? Choose and justify: (A) start the next draft, (B) help get a review finished, (C) ask to raise
-the review limit to 4 today, (D) wait.
-- Key: (B): the full column says review is the bottleneck right now; helping there lets work flow, while starting a
-  new draft only adds WIP and waiting (K6). (C) is a policy change worth discussing if it keeps happening, not a
-  reflex; it hides the signal. (D) is acceptable only if she cannot help.
-- Wrong-model answers: (A) "stay productive" (M1); (C) "the limit is the problem" (M2).
+**T1 (apply to a new case; M3; from Q1).** A support team's board shows 12 tickets being worked on and 24 more in a
+"waiting for review" column. All of them have been started and none finished. The team closes about 9 tickets a week,
+and the board has looked like this for months. On average, about how long does a ticket take from start to finish?
+- A) About 1.3 weeks.
+- B) About 4 weeks.
+- C) It cannot be estimated without timing each ticket.
+- *Key:* B (36 / 9; waiting tickets are WIP, K3; Little's law, L1, L4). *Distractors:* A = M3 (12 / 9, only active
+  tickets); C = does not know the law.
+- *No-text risk:* medium (assumption): anyone who knows Little's law answers it.
 
-**Q4 (M4, limits of the law).** A colleague says: "Little's law proves that if we halve our WIP limit, every item
-will be finished in half the time." Name two things wrong with this claim.
-- Key (any two): Little's law is about long-run averages, not each item (single items vary; that is what an SLE
-  forecasts); it halves average time only if items keep being finished at the same rate, and a limit set too low
-  starves the slowest step and lowers that rate; it holds for a stable system (not one where the pile is growing).
-- Wrong-model answers: "nothing, that is what the law says"; "Little's law only applies to computers/queues at a
-  bank" (misses L3).
+**T2 (predict; M1; new).** A team has 30 items in progress and finishes about 5 a week. From now on it starts a new
+item only when one is finished, and it lets the pile shrink to 10 while still finishing about 5 a week. Once things
+have settled, how long does a newly started item take on average, compared with before?
+- A) About the same, because the team's pace has not changed.
+- B) About a third as long: roughly 2 weeks instead of 6.
+- C) Somewhat longer, because the team now has less work in hand.
+- *Key:* B (Little's law: 30 / 5 = 6 weeks, 10 / 5 = 2 weeks). *Distractors:* A = M1 (time depends on effort, not on
+  the pile); C = M2 (less work started means less gets done).
+- *No-text risk:* medium (assumption).
 
-**Q5 (reading the signal, transfer to a new board).** A board has three steps with limits: Build (limit 4) holds 4
-items, all marked "done, waiting"; Test (limit 3) holds 3 items, all being tested; Release (limit 3) holds 0 items.
-Where is the bottleneck right now, and who should help whom?
-- Key: Test. Build people are stopped by the full Test column and Release people are starved by it; both should help
-  Test if they can (K6-K7 logic: the full column with idle neighbours on both sides).
-- Wrong-model answers: "Build, because it is full" (reads a full column of waiting items as busy, M3); "Release,
-  because nothing is happening there".
+**T3 (troubleshoot; M3; from Q5).** A board has three steps with WIP limits. Build (limit 4) holds 4 items, all
+finished and waiting to move on. Test (limit 3) holds 3 items, all being tested. Release (limit 3) is empty. Where is
+the bottleneck right now?
+- A) Build: its column is full.
+- B) Test: work stops both before and after it.
+- C) Release: nothing is happening there.
+- *Key:* B (K6-K7 logic: a full column with blocked work before it and starved work after it). *Distractors:* A = M3
+  (a column full of waiting items read as busy); C = an empty column read as the problem.
+- *No-text risk:* low to medium (assumption).
 
-Reserve (if one fails piloting): **Q6 (systems within systems).** On average 5 items sit in a team's "deployment"
-column and 5 items a week leave it. How long does an item spend in deployment on average, and why can you apply the
-same rule to one column as to the whole board? Key: about 1 week; the law holds for any part with a clear entry and
-exit (L3).
+**T4 (two-tier misconception item; M2, M1; from Q3).** A design team has a limit of 2 on its review column, and the
+column is full. A designer finishes a draft but cannot move it into review.
+- *Part 1. What should she do first?*
+  - A) Start her next draft, so that she stays productive.
+  - B) Help get one of the reviews finished.
+  - C) Ask for the review limit to be raised, so that the draft can move.
+- *Part 2. Why?*
+  - a) A full column shows where work is stuck; finishing work there lets items flow again.
+  - b) Every new draft adds to what the team will deliver in the end.
+  - c) A limit that stops someone is set too low and costs the team output.
+- *Key:* B + a, scored 1 only as a pair; part 1 alone is recorded too. *Distractors:* A and b = M1; C and c = M2.
+- *Note:* the first version accepted "wait" if she cannot help; the stem now leaves no reason why she could not.
+- *No-text risk:* medium (assumption): "stop starting, start finishing" is a common slogan.
 
-Liking is measured separately (owner decision 1): perceived clarity 1-5 and beauty 1-5, asked after the questions.
+### 3.2 Retention items (scored separately, 0-2)
+
+**R1.** In the page's example, what happened while the deployment column held five epics, its limit?
+- A) An urgent sixth epic was let in anyway.
+- B) No epic could move into deployment until one was delivered.
+- C) Finished epics skipped deployment and went straight to delivered.
+- *Key:* B (scene 6; K6).
+
+**R2.** On the page's toy team, what happened when the WIP limit was set below the knee of the curve?
+- A) Items were finished faster and output rose.
+- B) Output stayed the same and waiting time grew.
+- C) Fewer items were finished, because the slowest step ran out of work.
+- *Key:* C (scene 8). *Distractors:* A = "lower is always better" (M4-type); B = what happens above the knee.
+
+### 3.3 Open diagnostic answer (not scored)
+
+**W.** A colleague says: "A WIP limit just makes people sit idle, so we'd deliver less." In one or two sentences,
+what would you answer? (Paste disabled. Coded for M1-M5 and for misconceptions not on the list.)
+
+### 3.4 Reserve items (swap in if an item fails the pilot)
+
+- **Q4 (M4).** "Little's law proves that if we halve our WIP limit, every item will be finished in half the time."
+  Three options: right, that is what the law says (M4); wrong only because the law is about customer queues, not
+  work items (misses L3); wrong, because the law is about averages, and the average halves only if the team keeps
+  finishing items at the same rate (key).
+- **Q2 (M1; original scenario, single part).** Start 10 a week while finishing 6: what happens to the time a new
+  item takes? Use it only if the scene-10 recall prompt is changed.
+- **Q6 (systems within systems).** 5 items on average in "deployment", 5 leave per week: time spent there. Three
+  options: about 1 week (key); about 5 weeks; it cannot be said for one column (misses L3).
+
+### 3.5 Screening status
+
+| Check | Status |
+|---|---|
+| Haladyna lint (LLM critic) | not run |
+| Option lengths balanced, no word echoes between stem and key | checked by hand at writing |
+| Leave-one-out | by hand: T1 and T2 both use Little's law with different numbers and test different misconceptions (M3, M1); T2's key states two averages that could hint at T1, so the order is T1, T3, T2, T4 (A) |
+| No-text screen, model (novice role-play with a weaker model) | not run |
+| Human no-text group | round 2 (README) |
+
+### 3.6 Liking (separate score, never added to comprehension)
+
+Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
+"site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
+feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
 
 ---
 
@@ -612,7 +684,7 @@ sample sizes; it stays out of the page unless R1 checks it.
 | F2 | Simplifications flagged | pass | scope line, "illustrative", "toy", "our reading" tags |
 | F3 | Limits stated | pass | scene 9 is about the law's limits; variability excluded and said |
 | G1-G5 | Craft and accessibility | not yet checkable | specified in section 6; checked after render |
-| H1-H3 | Outcome | not yet checkable | Q1-Q5 ready; liking measured separately |
+| H1-H3 | Outcome | not yet checkable | items T1-T4, R1-R2, W ready (section 3, revised 2026-12-03); liking measured separately |
 
 ### Questions for the owner's review
 
@@ -621,7 +693,7 @@ sample sizes; it stays out of the page unless R1 checks it.
   (a) ingest the stock-flow literature as `raw/learning-science/` notes (Booth Sweeney and Sterman 2000; Cronin,
   Gonzalez and Sterman 2009; the 2017 follow-up on graphical features by Gonzalez and colleagues found in the same
   search) and add a wiki concept page "stock-flow failure", which the wiki does not have yet. These studies are also a
-  ready source of tested question formats for Q2-type items (their tasks are an inventory).
+  ready source of tested question formats for stock-flow items such as T2 and reserve Q2 (their tasks are an inventory).
   (b) look for evidence that M2 and M4 are real among practitioners (surveys of Kanban adopters, practitioner
   research such as Vacanti's on the assumptions of Little's law, of which only snippets were seen).
   (c) check the field study on Kanban vs Scrum lead times (Sjøberg et al. 2012) against the published paper before any

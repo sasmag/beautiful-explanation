@@ -1,4 +1,5 @@
-Status: awaiting owner review - not rendered
+Status: awaiting owner review - not rendered. Section 3 (comprehension check) revised on 2026-12-03 to the
+measurement protocol in [../README.md](../README.md); the revision note is at the top of section 3.
 
 # Plan: Who can stop a German federal law? (Bundestag, Bundesrat, mediation committee)
 
@@ -211,58 +212,127 @@ rule "a known misconception trumps most other openings".
 
 ---
 
-## 3. Comprehension check (written before the storyboard)
+## 3. Comprehension check (written before the storyboard; revised 2026-12-03)
 
-To be answered without the page, ideally after a delay. Not to be passed to the renderer: the page must not contain
-these scenarios or numbers. All five are transfer or misconception questions; the numbers are deliberately different
-from those on the page.
+To be answered right after reading, with the page removed. Not to be passed to the renderer: the renderer receives
+this plan with section 3 removed, and the page must not contain these scenarios or numbers. The format follows the
+measurement protocol in the [experiment README](../README.md#5-measuring-comprehension), which applies the
+[measuring-explanations strand](../../../wiki/syntheses/strand-measuring-explanations.md): 4 transfer items
+(three-option multiple choice; one predict, one why, one apply to a new case, one two-tier misconception item),
+2 retention items, 1 open diagnostic answer. Order: transfer items first, one per screen, no going back, the two-tier item
+last; then retention; then the open answer. Option order is shuffled per reader (assumption: enough against position cues).
 
-**Q1 (transfer; M2).** In a Bundesrat vote, the delegations of states holding 33 votes support a bill, states
-holding 6 votes oppose it, and the states holding the other 30 votes are governed by coalitions that disagree about
-it. (a) If it is an approval bill, does the Bundesrat consent? (b) If it is an objection bill, does the Bundesrat
-object?
-*Key:* (a) No. Consent needs 35 of all 69 votes; the 30 split votes are abstentions and count like no; 33 < 35. The
-bill fails unless a mediation-committee version later wins 35. (b) No. An objection also needs 35 votes, and only 6
-want to object; so the bill becomes law. *Discriminates:* M2 predicts (a) passes 33 to 6.
+**Revision note (2026-12-03).** The first version (Q1-Q5) was revised where the measurement strand calls an item
+weak:
+- **Four of five items had two parts (a/b).** Each part tested a different point, against the one-point-per-item
+  rule (Haladyna). Each item now asks one question. The dropped parts are kept as reserves (3.4).
+- **The scoring rule (right outcome and a reason naming the rule) was a two-tier item in disguise.** It is now an
+  explicit two-tier item (T4) with written reasons, so it can be scored by machine, plus three single-answer items.
+- Q2 had four options. It now has three: one of the two amendment-by-the-Bundesrat distractors was dropped, as
+  three options do about as well as four (Rodriguez 2005, snippet level).
+- Q3 (M4, override thresholds) became retention item R1, because the page states the rule (scene 8). Two retention
+  items were added in total. Transfer and retention are reported separately (Mayer).
+- One open "why" answer (W) was added as a diagnostic, read for misconceptions and not scored.
+- "Ideally after a delay" became immediate testing, with an optional delayed retest after 3-5 days (README).
+- Liking is no longer "clarity and beauty 1-5". It is now the protocol's instruments, collected before the items
+  (3.6).
 
-**Q2 (misconception M1).** The Bundesrat majority likes an approval bill that the Bundestag has passed, except for
-one clause. Which of these can happen?
-A) The Bundesrat passes the bill without that clause, and the Bundestag then votes on the Bundesrat's version.
-B) The Bundesrat consents to the bill except for that clause.
-C) The mediation committee is called and proposes a version without the clause; that version must then pass the
-Bundestag and the Bundesrat again.
-D) The Bundesrat consents now and deletes the clause later by its own vote.
-*Key:* C. The Bundesrat can never amend (A, B, D are all amendments by the Bundesrat). *Discriminates:* M1 picks A.
+### 3.1 Transfer items (scored; the primary comprehension score, 0-4)
 
-**Q3 (misconception M4; thresholds).** The Bundesrat objects to an objection bill with 40 of its 69 votes. The
-governing coalition holds 52% of the Bundestag's seats. On the day of the override vote, coalition members holding 5%
-of all seats are ill, and the opposition stays away. Everyone present votes to override. (a) Does the override
-succeed? (b) Suppose instead the objection had 50 votes, everyone attends, and everyone votes with their party. Can
-the coalition override?
-*Key:* (a) No. The override needs a majority of *all* members; 47% of all members is not enough, although every vote
-cast was yes. (b) No. An objection with two thirds or more of the Bundesrat (46+) needs a two-thirds majority in the
-Bundestag; 52% is not two thirds. *Discriminates:* M4 answers (a) yes; a reader who missed the two-tier rule answers
-(b) yes.
+**T1 (predict; M2; from Q1a).** The Bundesrat votes on an approval bill. States holding 33 votes support it, states
+holding 6 votes oppose it, and the other 30 votes belong to states whose governing coalitions disagree about it. What
+is the result?
+- A) Consent: 33 for and 6 against is a clear majority.
+- B) No consent: 33 votes are fewer than the 35 needed out of all 69.
+- C) No result yet: the Bundestag must first confirm it with a majority of all its members.
+- *Key:* B. *Distractors:* A = M2 (abstentions do not count); C = override rule applied to the wrong bill type
+  (M3-type confusion).
+- *No-text risk:* medium (assumption): a reader who knows the 35-of-69 rule from elsewhere answers it.
 
-**Q4 (transfer; M3).** A party that is in opposition at the federal level sits in the coalition governments of states
-that together hold 37 Bundesrat votes. It never governs alone. (a) Can it, on its own, stop an approval bill? (b) Can
-it, on its own, stop an objection bill? Explain.
-*Key:* (a) Yes: by refusing to agree inside each coalition it forces those states to abstain, so at most 69 - 37 = 32
-votes can be for consent, fewer than 35. (b) No: forcing abstentions produces no objection votes; an objection needs
-35 votes actively against, which needs its coalition partners, and even a successful objection (here under 46 votes)
-can be overridden by a majority of all Bundestag members. At most it can delay. *Discriminates:* M3 in either form
-gives the same answer to (a) and (b).
+**T2 (why; M1; from Q2).** Most states in the Bundesrat like an approval bill that the Bundestag has passed, except
+for one clause. Which route can remove that clause?
+- A) The Bundesrat passes the bill without the clause, and the Bundestag then votes on that version.
+- B) The mediation committee proposes a version without the clause, and both chambers vote again.
+- C) The Bundesrat consents to the bill but excludes that one clause from its consent.
+- *Key:* B. *Distractors:* A and C = M1 (the Bundesrat amends like a senate).
+- *No-text risk:* medium (assumption).
 
-**Q5 (misconception M5; transfer).** A state with 4 votes is governed by a coalition of two parties. One party's
-ministers favour a bill, the other's oppose it. How does the state vote, and what is the effect, (a) when the
-Bundesrat votes on consenting to an approval bill, (b) when it votes on objecting to an objection bill?
-*Key:* The state cannot split its votes 2-2 (votes are cast as one block); by coalition practice it abstains. (a) The
-abstention counts against consent, so it hurts the bill. (b) The abstention counts against the objection, so it helps
-the bill. Same split, opposite effect. *Discriminates:* M5 predicts a 2-2 split; M2 predicts no effect in both.
+**T3 (apply to a new case; M3; from Q4).** A party in opposition in the Bundestag sits in the coalition governments
+of states that together hold 37 of the 69 Bundesrat votes. It governs no state alone. By refusing to agree inside
+those coalitions, which bills can it stop on its own?
+- A) Approval bills only.
+- B) Objection bills only.
+- C) Both approval and objection bills.
+- *Key:* A. Forced abstentions leave at most 69 - 37 = 32 votes for consent, fewer than 35; but abstentions produce
+  no objection votes, and an objection needs 35 votes actively against. *Distractors:* B = the rule reversed; C = M3
+  ("it can veto any law").
+- *No-text risk:* low to medium (assumption).
 
-Scoring: 1 point per question part answered with the right outcome *and* a reason naming the rule (35 of all 69,
-block vote, majority of all members, no amendment). Liking (clarity, beauty) is asked separately on a 1-5 scale and
-not added to this score.
+**T4 (two-tier misconception item; M5, M2; from Q5).** A state with 4 votes is governed by a coalition of two
+parties. One party supports a bill, the other opposes it.
+- *Part 1. What does this state's vote do to the bill's chances?*
+  - A) It hurts the bill if it is an approval bill and helps it if it is an objection bill.
+  - B) It helps the bill if it is an approval bill and hurts it if it is an objection bill.
+  - C) Nothing either way: the state's votes cancel out or are not counted.
+- *Part 2. Why?*
+  - a) The state casts 2 votes for and 2 against, so the outcome rests on the other states.
+  - b) Every Bundesrat decision needs 35 votes for it out of all 69, so a state that abstains works against whatever
+    is being decided.
+  - c) An abstaining state's votes are left out, so the threshold falls to a majority of the remaining votes.
+- *Key:* A + b, scored 1 only as a pair; part 1 alone is recorded too. *Distractors:* C and a = M5 (votes split by
+  party); C and c = M2; B = the rule reversed.
+- *No-text risk:* low (assumption).
+
+### 3.2 Retention items (scored separately, 0-2)
+
+**R1 (M4; from Q3a).** The Bundesrat objects to an objection bill with 38 of its 69 votes. What does the Bundestag
+need to overrule the objection?
+- A) More than half of the members present at the vote.
+- B) More than half of all its members.
+- C) Two thirds of the members present at the vote.
+- *Key:* B (scene 8; GG Art. 77(4), added). *Distractors:* A = M4; C = the threshold for objections with 46 or more
+  votes.
+
+**R2.** By the page's rule of thumb, what makes a bill one that needs the Bundesrat's consent?
+- A) The states have to carry it out.
+- B) The Bundesrat proposed it in the first place.
+- C) It passed the Bundestag with less than two thirds.
+- *Key:* A (scene 4; the input's rule of thumb, flagged as simplified on the page).
+
+### 3.3 Open diagnostic answer (not scored)
+
+**W.** In one or two sentences: why can the very same Bundesrat vote stop one bill and let another become law?
+(Paste disabled. Coded for M1-M5 and for misconceptions not on the list.)
+
+### 3.4 Reserve items (swap in if an item fails the pilot)
+
+- **Q1b (overgeneralised "abstention = no").** The same 33/6/30 vote on an objection bill: does the Bundesrat
+  object? Options: yes, the 30 abstentions count against the bill, so 36 oppose it (the page's rule applied to the
+  wrong motion, a plausible error the page itself could cause; assumption); no, an objection needs 35 votes for
+  objecting and only 6 want it (key); only if the mediation committee agrees (confusion of routes). Note: an M2
+  reader also answers "no", so this item does not separate M2; it tests whether the reader knows which motion is
+  voted on (the predicted hotspot of scene 6).
+- **Q3a as a transfer item (M4).** The original scenario with ill coalition members and an absent opposition. Use
+  it if R1 hits the ceiling in the pilot.
+- **Q3b (two-thirds tier).** An objection with 50 votes; the coalition holds 52 % of seats. Can it override?
+  Options: yes, it holds a majority of all members; no, an objection with 46 or more votes needs two thirds (key);
+  only if the Bundesrat agrees.
+
+### 3.5 Screening status
+
+| Check | Status |
+|---|---|
+| Haladyna lint (LLM critic) | not run |
+| Option lengths balanced, no word echoes between stem and key | checked by hand at writing |
+| Leave-one-out | by hand: R1 and T4 part 2 state rules that T1 and T3 need, so retention comes after transfer, with no going back; T4 part 2 (b) states the 35-of-69 rule, so T4 is shown last among the transfer items |
+| No-text screen, model (novice role-play with a weaker model) | not run |
+| Human no-text group | round 2 (README) |
+
+### 3.6 Liking (separate score, never added to comprehension)
+
+Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
+"site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
+feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
 
 ---
 
@@ -584,7 +654,7 @@ Status codes: **IN** = in the input (quoted passage); **ADD** = added from outsi
 | F2 | Simplifications flagged | pass | bill-type rule, schematic seats, invented example, GG additions |
 | F3 | Limits stated | pass | scope line |
 | G1-G5 | Craft, accessibility, description, reading system, not default look | not yet checkable | specified in section 6; G5 doubt (system fonts) |
-| H1 | Readers can answer | not yet | Q1-Q5 written; to run with model quiz and, if budget allows, real readers |
+| H1 | Readers can answer | not yet | items T1-T4, R1-R2, W written (section 3, revised 2026-12-03); to run per the experiment README (machine screen, 5-reader pilot, crowd round) |
 | H2, H3 | Confusion hotspots, memorability | not yet | predicted hotspot: scene 6 (which motion is voted on) |
 
 ### 7.2 Questions for the owner
@@ -597,7 +667,7 @@ Status codes: **IN** = in the input (quoted passage); **ADD** = added from outsi
    politics. Recommended: real names, with "invented vote" flags on every figure that uses them.
 3. **Prediction gate:** required before the right-hand verdict shows (as planned), or optional? This page could also
    serve as the own test in [exemplar teardowns, section 7](../../../wiki/syntheses/exemplar-teardowns.md#7-research-to-plan-learning-success)
-   item 5: render it twice, with and without the gate, and score both with Q1-Q5. Should that A/B be part of this
+   item 5: render it twice, with and without the gate, and score both with the section 3 items. Should that A/B be part of this
    experiment, and should the literature reading listed there (items 1-2, e.g. Kim, Reinecke and Hullman 2017 in full)
    be scheduled before the render, so that the prediction design rests on more than snippets?
 4. **Colours:** Okabe-Ito blue, orange, green and vermillion overlap with German party colours. Acceptable (no party

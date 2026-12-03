@@ -92,3 +92,12 @@ Mechanical check over 611 markdown files: relative links, `sources:` paths, fron
 
 ## [2026-12-03] query | Owner decisions on success measure, format, fact binding, plan review, next step
 Recorded in [owner decisions](syntheses/owner-decisions.md). Next: exemplar teardowns and a first four-text experiment, in parallel.
+
+## [2026-12-03] ingest | Exemplar teardowns, measuring explanations, first experiment plans
+- Browser teardowns of Ciechanowski, Red Blob Games, Distill, data-journalism pages and explainer blogs in
+  `raw/exemplar-teardowns/`; comparison and proposed default token set in
+  [exemplar teardowns](syntheses/exemplar-teardowns.md) and [page system from tokens](patterns/page-system-from-tokens.md).
+- New strand [measuring explanations](syntheses/strand-measuring-explanations.md): comprehension items, perceived vs
+  actual learning, aesthetics and load scales, simulated readers, minimal protocol.
+- First experiment planned in `experiments/2026-12-first-four/` (heat pump, German federal legislation, opportunity
+  cost, Kanban WIP limits): inputs, plans awaiting owner review, protocol README, German review sheet.
