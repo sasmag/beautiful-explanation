@@ -1,0 +1,14 @@
+---
+title: NotebookLM visual overviews (slide decks, infographics, video)
+type: entity
+tags: [notebooklm, nano-banana, slides, infographic, image-model]
+sources: [raw/llm-generated-explanations/notebooklm-nano-banana-overviews.md]
+updated: 2026-12-02
+---
+# NotebookLM visual overviews
+
+From user-supplied sources, NotebookLM produces Video Overviews (six styles added Oct 2025: Watercolor, Papercraft, Anime, Whiteboard, Retro Print, Heritage), Slide Decks and Infographics (Nano Banana Pro), and from March 2026 Cinematic Video Overviews (Gemini 3 + Nano Banana Pro + Veo 3, Ultra tier). Evidence is search summaries only.
+
+**Architectural contrast.** Slides and infographics are *image-model output*, so layout and text are rasterised: strong look and in-image text, weaker editability and numeric exactness (assumption; PPTX export exists per coverage). Code-rendered HTML/SVG ([Google generative UI](google-generative-ui.md), [Anthropic skills](anthropic-skills-for-visual-output.md)) gives exact, inspectable, interactive output. A hybrid - plan with an LLM, render text in code - is the [DiagrammerGPT](diagrammergpt.md) lesson.
+
+**Grounding.** Output is limited to the user's sources, which reduces hallucinated content but not hallucinated visual structure ([failure modes](../concepts/generated-explanation-failure-modes.md)).

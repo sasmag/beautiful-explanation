@@ -55,3 +55,10 @@ wordings are as given there.
 
 - [Stephen Few](stephen-few.md) (closest follower), [Claus Wilke](claus-wilke.md) (moderate critic),
   [Alberto Cairo](alberto-cairo.md)
+
+## On PowerPoint (added by the slides strand)
+
+Tufte's pamphlet on PowerPoint argues bullets are "faux analytical" and leave relationships between
+items unstated; the Columbia accident board's report cited his analysis. Details and the contrast with
+assertion-evidence: [Bullets and the cost of the list](../concepts/bullets-and-the-cost-of-the-list.md).
+Sourced from search snippets only ([note](../../raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md)).
