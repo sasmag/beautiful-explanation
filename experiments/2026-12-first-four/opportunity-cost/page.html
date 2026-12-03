@@ -629,12 +629,12 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   .goal { font-size: var(--label-size); color: var(--ink-soft); margin: 0 0 0.3em; }
   .verdict {
     max-width: var(--measure); margin: 0.5em auto 0.2em; color: var(--ink-head); font-weight: 700;
-    line-height: 1.45; min-height: 4.4em;
+    line-height: 1.45; min-height: 2.9em;
   }
   .verdict .reaction { display: block; font-weight: 400; color: var(--ink); }
   /* The verdict keeps the height of its longest message, so the waterfall below never jumps while dragging. */
-  @media (max-width: 36em) { .verdict { min-height: 5.8em; } }
-  @media (max-width: 22em) { .verdict { min-height: 7.25em; } }
+  @media (max-width: 36em) { .verdict { min-height: 4.35em; } }
+  @media (max-width: 22em) { .verdict { min-height: 5.8em; } }
   /* Reflow at 320 px: figures use almost the full viewport width and small labels take the normal label size,
      so no figure text falls below the 12 px floor. */
   @media (max-width: 22em) {
@@ -685,7 +685,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   <header>
     <h1>What does a choice really cost?</h1>
     <p class="standfirst">A free concert ticket, an hour spent shopping, a small business whose books show a profit:
-      what does each choice cost you? Start with a puzzle on which trained economists split four ways.</p>
+      what does each choice cost you? The first of these questions split trained economists four ways.</p>
     <p class="scope">Opportunity cost from one definition, counted the way the puzzle’s authors count it; other
       bookkeeping reaches the same decisions. Personal values and the studio’s figures are illustrative. The small
       tags in the text are explained under <a href="#claims">Sources and claims</a>.</p>
@@ -726,8 +726,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
       <summary>Show how economists answered</summary>
       <p>The answer the authors intended, $10, was the least chosen by the 199 PhD economists and PhD students at
         the 2005 ASSA meetings in Philadelphia who answered this
-        <span class="nw">question<a class="flag flag-added" href="#claim-C20">added</a>.</span> In the chart, each answer is a bar, the intended one in
-        <span class="c2">vermillion</span>, and the dashed line marks what each answer would get if everyone had
+        <span class="nw">question<a class="flag flag-added" href="#claim-C20">added</a>.</span> The intended answer is
+        <span class="c2">vermillion</span>; the dashed line marks what each answer would get if everyone had
         <span class="nw">guessed<a class="flag flag-added" href="#claim-C35">added</a>:</span></p>
 
       <figure class="w-column" id="fig-1">
@@ -829,9 +829,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
         </details>
       </figure>
 
-      <p>The four bars are almost flat, about as even as random guessing would make them. The authors write that the
-        answers “appear to be randomly distributed across possible answers”, although none of the two dozen colleagues in their pre-test said they had
-        guessed.</p>
+      <p>The bars are almost flat. The authors write that the answers “appear to be randomly distributed across
+        possible answers”, though none of the two dozen colleagues in their pre-test said they had guessed.</p>
 
       <details class="more">
         <summary><span class="more-kind">Details</span> Hard for students too</summary>
@@ -848,13 +847,13 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   <section aria-labelledby="s2">
     <h2 id="s2"><span class="sec-num">2</span>A choice is a fork; each road is worth what it gives minus what it costs</h2>
 
-    <p>You have one evening, and you can spend it only one way: one evening, one road. Each road has two things on it:
-      what it <span class="c1">gives you</span>, and the <span class="c4">cash it costs</span> you to take it.</p>
+    <p>You have one evening and can spend it only one way. Each road has two things on it: what it
+      <span class="c1">gives you</span>, and the <span class="c4">cash it costs</span> to take it.</p>
 
-    <p>Draw the evening as a fork. Each branch ends in a bar on one money axis. The
-      <span class="c1">blue bracket</span> spans the bar’s full length, what the road gives you; the
-      <span class="c4">purple bite</span> at its end is the cash it costs; and the blue that is left, up to the ink
-      tick, is the road’s <em>net value</em>:</p>
+    <p>Draw the evening as a fork, each branch ending in a bar on one money axis. The
+      <span class="c1">blue bracket</span> spans what the road gives you; the <span class="c4">purple bite</span>
+      at its end is the cash it costs; the blue that is left, up to the ink tick, is the road’s
+      <em>net value</em>:</p>
 
     <figure class="w-narrow" id="fig-2">
 <svg viewBox="0 0 400 350" role="img" aria-labelledby="fig-2-title" aria-describedby="fig-2-cap">
@@ -1046,164 +1045,149 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   <section aria-labelledby="s4">
     <h2 id="s4"><span class="sec-num">4</span>Three ways to miscount: each looks at only one piece</h2>
 
-    <p>Each wrong answer is a real number from the puzzle. From conversations with respondents, the authors offer a
-      reading of each answer, so it can be quoted rather than <span class="nw">guessed<a class="flag flag-added" href="#claim-C22">added</a>.</span></p>
-
-    <p><strong>$0</strong> looks only at Clapton’s price and leaves out the evening you give up (section 3). The
-      authors are least certain here, but their conversations suggest that “many decided there must be no
-      opportunity cost if the Clapton concert was free”.</p>
-
-    <p><strong>$40</strong> treats Dylan’s ticket as the thing you lose, but by not going to Dylan you keep that
-      $40. Respondents “seemed to conflate the cost of the ticket to see Dylan with the opportunity cost”. A price
-      you do not pay is not something you lose.</p>
-
-    <p><strong>$50</strong> counts Dylan’s enjoyment and forgets that you would have paid $40 for it. Respondents
-      “erroneously believed that only the willingness to pay to see Dylan was relevant”. This one deserves a fair
-      hearing: $50 is the full value of the road you give up, and some economists call it the “gross” opportunity
-      <span class="nw">cost<a class="flag flag-added" href="#claim-C33">added</a>.</span> What matters is that every piece is counted
-      once. Count the $50 you give up, and you must also count the $40 you keep.</p>
-
-    <p>Here are the four answers side by side, each drawn on the same fork. Grey is what an answer ignores. The piece
-      it looks at keeps its colour: <span class="c4">purple</span> for cash, <span class="c1">blue</span> for what a
-      road gives you, and <span class="c2">vermillion</span> for the intended answer’s cost:</p>
+    <p>Each wrong answer is a real number from the puzzle. Here are all four on the same fork: grey is what an
+      answer ignores, the piece it looks at keeps its colour (<span class="c4">purple</span> for cash,
+      <span class="c1">blue</span> for what a road gives you), and Clapton’s row shows the cost it claims, in ink,
+      or in <span class="c2">vermillion</span> for the intended answer:</p>
 
     <figure class="w-column" id="fig-4">
       <div role="img" aria-labelledby="fig-4-title" aria-describedby="fig-4-cap">
         <span class="sr-only" id="fig-4-title">Four forks, each answer’s reading of the problem.</span>
         <div class="panels">
-          <div><p class="panel-head"><span class="ans">$0</span>only Clapton’s price</p><svg viewBox="0 0 300 152" aria-hidden="true" focusable="false">
-<g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
-<path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
-<circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
-<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
-<rect class="fill-context" opacity="0.4" x="90" y="36" width="35" height="12"/>
-<rect class="fill-context" x="125" y="36" width="140" height="12"/>
-<line class="stroke-context dashed thin" x1="90" y1="94" x2="200" y2="94"/>
-<line class="stroke-context dashed thin" x1="90" y1="106" x2="200" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="94" x2="250" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="106" x2="250" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="94" x2="292" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="106" x2="292" y2="106"/>
-<line class="stroke-context" x1="90" y1="94" x2="90" y2="106"/>
-<rect class="fill-c4" x="88" y="89" width="5" height="22"/>
-<text class="c4" x="100" y="124">price: $0</text>
-<line class="stroke-scaffold" x1="90" y1="134" x2="282" y2="134"/>
-<text class="axis" x="90" y="150" text-anchor="middle">$0</text>
-<text class="axis" x="265" y="150" text-anchor="middle">$50</text>
+          <div><p class="panel-head"><span class="ans">$0</span>only Clapton’s price</p><svg viewBox="0 0 300 158" aria-hidden="true" focusable="false">
+<g class="fill-none"><path class="stroke-context" d="M8 70 L16 70 C36 70 36 42 56 42 L104 42"/>
+<path class="stroke-context" d="M8 70 L16 70 C36 70 36 100 56 100 L104 100"/></g>
+<circle class="fill-ink" cx="8" cy="70" r="4"/>
+<text class="label-soft" x="102" y="33" text-anchor="end">Dylan</text>
+<text class="label-soft" x="102" y="91" text-anchor="end">Clapton</text>
+<rect class="fill-context" x="110" y="36" width="150" height="12"/>
+<line class="stroke-ink" stroke-width="3" x1="110" y1="91" x2="110" y2="109"/>
+<line class="stroke-c2" stroke-width="2" opacity="0.55" x1="140" y1="90" x2="140" y2="109"/>
+<text x="118" y="124">claims: $0, his price</text>
+<line class="stroke-scaffold" x1="110" y1="134" x2="278" y2="134"/>
+<text class="axis" x="110" y="150" text-anchor="middle">$0</text>
+<text class="axis" x="140" y="150" text-anchor="middle">$10</text>
+<text class="axis" x="260" y="150" text-anchor="middle">$50</text>
 </svg></div>
-          <div><p class="panel-head"><span class="ans">$40</span>Dylan’s ticket, which you keep</p><svg viewBox="0 0 300 152" aria-hidden="true" focusable="false">
-<g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
-<path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
-<circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
-<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
-<rect class="fill-context" opacity="0.4" x="90" y="36" width="35" height="12"/>
-<rect class="fill-c4" x="125" y="36" width="140" height="12"/>
-<text class="c4" x="195" y="66" text-anchor="middle">$40 ticket</text>
-<line class="stroke-context dashed thin" x1="90" y1="94" x2="200" y2="94"/>
-<line class="stroke-context dashed thin" x1="90" y1="106" x2="200" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="94" x2="250" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="106" x2="250" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="94" x2="292" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="106" x2="292" y2="106"/>
-<line class="stroke-context" x1="90" y1="94" x2="90" y2="106"/>
-<line class="stroke-scaffold" x1="90" y1="134" x2="282" y2="134"/>
-<text class="axis" x="90" y="150" text-anchor="middle">$0</text>
-<text class="axis" x="265" y="150" text-anchor="middle">$50</text>
+          <div><p class="panel-head"><span class="ans">$40</span>Dylan’s ticket, which you keep</p><svg viewBox="0 0 300 158" aria-hidden="true" focusable="false">
+<g class="fill-none"><path class="stroke-context" d="M8 70 L16 70 C36 70 36 42 56 42 L104 42"/>
+<path class="stroke-context" d="M8 70 L16 70 C36 70 36 100 56 100 L104 100"/></g>
+<circle class="fill-ink" cx="8" cy="70" r="4"/>
+<text class="label-soft" x="102" y="33" text-anchor="end">Dylan</text>
+<text class="label-soft" x="102" y="91" text-anchor="end">Clapton</text>
+<rect class="fill-context" x="110" y="36" width="30" height="12"/>
+<rect class="fill-c4" x="140" y="36" width="120" height="12"/>
+<text class="c4" x="200.0" y="66" text-anchor="middle">$40 ticket</text>
+<rect class="fill-ink" x="110" y="94" width="120" height="12"/>
+<line class="stroke-c2" stroke-width="2" opacity="0.55" x1="140" y1="90" x2="140" y2="109"/>
+<text x="110" y="124">claims: $40</text>
+<line class="stroke-scaffold" x1="110" y1="134" x2="278" y2="134"/>
+<text class="axis" x="110" y="150" text-anchor="middle">$0</text>
+<text class="axis" x="140" y="150" text-anchor="middle">$10</text>
+<text class="axis" x="260" y="150" text-anchor="middle">$50</text>
 </svg></div>
-          <div><p class="panel-head"><span class="ans">$50</span>Dylan’s enjoyment, without his ticket</p><svg viewBox="0 0 300 152" aria-hidden="true" focusable="false">
-<g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
-<path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
-<circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
-<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
-<rect class="fill-c1" x="90" y="36" width="175" height="12"/>
-<text class="c1" x="177.5" y="66" text-anchor="middle">$50 enjoyment</text>
-<line class="stroke-context dashed thin" x1="90" y1="94" x2="200" y2="94"/>
-<line class="stroke-context dashed thin" x1="90" y1="106" x2="200" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="94" x2="250" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="106" x2="250" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="94" x2="292" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="106" x2="292" y2="106"/>
-<line class="stroke-context" x1="90" y1="94" x2="90" y2="106"/>
-<line class="stroke-scaffold" x1="90" y1="134" x2="282" y2="134"/>
-<text class="axis" x="90" y="150" text-anchor="middle">$0</text>
-<text class="axis" x="265" y="150" text-anchor="middle">$50</text>
+          <div><p class="panel-head"><span class="ans">$50</span>Dylan’s enjoyment, without his ticket</p><svg viewBox="0 0 300 158" aria-hidden="true" focusable="false">
+<g class="fill-none"><path class="stroke-context" d="M8 70 L16 70 C36 70 36 42 56 42 L104 42"/>
+<path class="stroke-context" d="M8 70 L16 70 C36 70 36 100 56 100 L104 100"/></g>
+<circle class="fill-ink" cx="8" cy="70" r="4"/>
+<text class="label-soft" x="102" y="33" text-anchor="end">Dylan</text>
+<text class="label-soft" x="102" y="91" text-anchor="end">Clapton</text>
+<rect class="fill-c1" x="110" y="36" width="150" height="12"/>
+<text class="c1" x="185.0" y="66" text-anchor="middle">$50 enjoyment</text>
+<rect class="fill-ink" x="110" y="94" width="150" height="12"/>
+<line class="stroke-c2" stroke-width="2" opacity="0.55" x1="140" y1="90" x2="140" y2="109"/>
+<text x="110" y="124">claims: $50</text>
+<line class="stroke-scaffold" x1="110" y1="134" x2="278" y2="134"/>
+<text class="axis" x="110" y="150" text-anchor="middle">$0</text>
+<text class="axis" x="140" y="150" text-anchor="middle">$10</text>
+<text class="axis" x="260" y="150" text-anchor="middle">$50</text>
 </svg></div>
-          <div><p class="panel-head"><span class="ans c2">$10</span>Dylan’s road, both parts</p><svg viewBox="0 0 300 152" aria-hidden="true" focusable="false">
-<g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
-<path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
-<circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
-<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
-<rect class="fill-c1" x="90" y="36" width="35" height="12"/>
-<rect class="fill-c4" x="125" y="36" width="140" height="12"/>
-<line class="stroke-ink" x1="125" y1="30" x2="125" y2="54"/>
-<text x="195" y="66" text-anchor="middle"><tspan class="c1">$50</tspan> − <tspan class="c4">$40</tspan></text>
-<line class="stroke-context dashed thin" x1="90" y1="94" x2="200" y2="94"/>
-<line class="stroke-context dashed thin" x1="90" y1="106" x2="200" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="94" x2="250" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.55" x1="200" y1="106" x2="250" y2="106"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="94" x2="292" y2="94"/>
-<line class="stroke-context dashed thin" opacity="0.25" x1="250" y1="106" x2="292" y2="106"/>
-<line class="stroke-context" x1="90" y1="94" x2="90" y2="106"/>
-<line class="stroke-c2 dashed" x1="125" y1="56" x2="125" y2="94"/>
-<rect class="fill-c2" x="90" y="94" width="35" height="12"/>
-<text class="c2 bold" x="90" y="124">cost: $10</text>
-<line class="stroke-scaffold" x1="90" y1="134" x2="282" y2="134"/>
-<text class="axis" x="90" y="150" text-anchor="middle">$0</text>
-<text class="axis" x="265" y="150" text-anchor="middle">$50</text>
+          <div><p class="panel-head"><span class="ans c2">$10</span>Dylan’s road, both parts</p><svg viewBox="0 0 300 158" aria-hidden="true" focusable="false">
+<g class="fill-none"><path class="stroke-context" d="M8 70 L16 70 C36 70 36 42 56 42 L104 42"/>
+<path class="stroke-context" d="M8 70 L16 70 C36 70 36 100 56 100 L104 100"/></g>
+<circle class="fill-ink" cx="8" cy="70" r="4"/>
+<text class="label-soft" x="102" y="33" text-anchor="end">Dylan</text>
+<text class="label-soft" x="102" y="91" text-anchor="end">Clapton</text>
+<rect class="fill-c1" x="110" y="36" width="30" height="12"/>
+<rect class="fill-c4" x="140" y="36" width="120" height="12"/>
+<line class="stroke-ink" x1="140" y1="30" x2="140" y2="54"/>
+<text x="200.0" y="66" text-anchor="middle"><tspan class="c1">$50</tspan> − <tspan class="c4">$40</tspan></text>
+<line class="stroke-c2 dashed" x1="140" y1="56" x2="140" y2="94"/>
+<rect class="fill-c2" x="110" y="94" width="30" height="12"/>
+<text class="c2 bold" x="110" y="124">cost: $10</text>
+<line class="stroke-scaffold" x1="110" y1="134" x2="278" y2="134"/>
+<text class="axis" x="110" y="150" text-anchor="middle">$0</text>
+<text class="axis" x="140" y="150" text-anchor="middle">$10</text>
+<text class="axis" x="260" y="150" text-anchor="middle">$50</text>
 </svg></div>
         </div>
         <p class="anno-html panel-anno"><strong>Each wrong answer looks at only one piece.</strong></p>
       </div>
       <figcaption id="fig-4-cap"><span class="fig-num">Figure 4.</span> Only $10 takes both parts of Dylan’s road,
-        what it gives and what it costs, and counts each once. The same fork, read four ways.</figcaption>
+        what it gives and what it costs, and counts each once. The faint vermillion mark on each wrong answer’s row
+        is the intended $10.</figcaption>
       <details class="figure-description">
         <summary>Figure 4 in words</summary>
         <p><span class="desc-level">Type</span> Four small forks, two by two (one below the other on a phone), one
-          per answer, all with the same branches and axis as Figure 3.</p>
+          per answer, all with the same branches as Figure 3 and one dollar axis from $0 to $50.</p>
         <p><span class="desc-level">Frame</span> Each fork has a Dylan branch (a bar to $50 with a $40 ticket
-          segment) and a Clapton branch (an open bar). Everything is grey except the piece the answer looks
-          at, which keeps its colour: purple for cash, blue for what a road gives you, vermillion for the cost of
-          choosing Clapton.</p>
-        <p><span class="desc-level">Facts</span> $0: only the free ticket on Clapton’s branch is marked, in purple.
-          $40: only the ticket segment of Dylan’s bar, in purple. $50: the whole of Dylan’s bar, in blue, as if the
-          ticket were free. $10: Dylan’s bar with both parts in colour, blue and purple, and its net value, $50
-          minus $40, carried across in vermillion as the cost of choosing Clapton.</p>
-        <p><span class="desc-level">Pattern</span> The three wrong answers each look at a single piece; the intended
-          answer looks at the whole road.</p>
+          segment) and a Clapton branch, on which the answer’s claimed cost of choosing Clapton is drawn as a bar.
+          On Dylan’s bar everything is grey except the piece the answer looks at, which keeps its colour: purple for
+          cash, blue for what a road gives you. Claimed costs are ink; the intended cost is vermillion, and a faint
+          vermillion mark at $10 sits on each wrong answer’s Clapton row.</p>
+        <p><span class="desc-level">Facts</span> $0: Dylan’s bar all grey; the claimed cost is a zero-length mark,
+          Clapton’s price. $40: only the ticket segment of Dylan’s bar, in purple; claimed cost $40. $50: the whole
+          of Dylan’s bar, in blue, as if the ticket were free; claimed cost $50. $10: Dylan’s bar with both parts in
+          colour, blue and purple, and its net value, $50 minus $40, carried across in vermillion as the cost of
+          choosing Clapton, $10.</p>
+        <p><span class="desc-level">Pattern</span> The three wrong answers each look at a single piece and claim a
+          cost of $0, $40 or $50; the intended answer looks at the whole road and claims $10.</p>
         <p class="authors-claim"><span class="desc-level">Claim</span> Each wrong answer looks at only one piece
           of the road you give up.</p>
       </details>
     </figure>
 
+    <p>From conversations with respondents, the authors offer a reading of each wrong answer, so it can be quoted
+      rather than <span class="nw">guessed<a class="flag flag-added" href="#claim-C22">added</a>.</span>
+      <strong>$0</strong> looks only at Clapton’s price and leaves out the evening you give up. The authors are less
+      sure about this one, but “many decided there must be no opportunity cost if the Clapton concert was
+      free”.</p>
+
+    <p><strong>$40</strong> counts Dylan’s ticket as the thing you lose, yet by skipping Dylan you keep that $40.
+      Respondents “seemed to conflate the cost of the ticket to see Dylan with the opportunity cost”.</p>
+
+    <p><strong>$50</strong> counts Dylan’s enjoyment and forgets the $40 you would have paid: respondents
+      “erroneously believed that only the willingness to pay to see Dylan was relevant”. It deserves a fair hearing:
+      $50 is the full value of the road you give up, and some of the authors’ colleagues proposed calling it the
+      “gross” opportunity <span class="nw">cost<a class="flag flag-added" href="#claim-C33">added</a>.</span> But
+      count the $50 you give up, and you must also count the $40 you keep.</p>
+
     <details class="more">
       <summary><span class="more-kind">Details</span> Is $10 the only right answer?</summary>
-      <p>Some economists argue that the question is ambiguous. Potter and Sanders (2012) show that “every answer to
-        the multiple-choice question is defensible” under some way of keeping the <span class="nw">books<a class="flag flag-added" href="#claim-C24">added</a>.</span>
+      <p>Some economists call the question ambiguous: Potter and Sanders (2012) argue that “every answer to the
+        multiple-choice question is defensible” under some way of keeping the <span class="nw">books<a class="flag flag-added" href="#claim-C24">added</a>.</span>
         Whatever the labels, any bookkeeping that counts each piece once reaches the same decision: Clapton must be
         worth more than $10 to you. If you count the $50 you give up as a cost and the $40 you keep as a gain,
         Clapton wins when his value plus $40 is more than $50, that is, when he is worth more than $10. O’Donnell
-        (2009) makes the general point: the same best choice follows whichever standard way the costs are
-        <span class="nw">combined<a class="flag flag-added" href="#claim-C25">added</a>.</span> This page uses the net convention of the
+        (2009) makes the general point: the same best choice follows from explicit costs alone or from explicit and
+        implicit costs <span class="nw">combined<a class="flag flag-added" href="#claim-C25">added</a>.</span> This page uses the net convention of the
         question’s authors.</p>
     </details>
 
-    <p>But the mix-up gets easier when only one of the two parts leaves a receipt.</p>
+    <p>But in daily life the mix-up is easier still, because only some of what a choice costs leaves a
+      receipt.</p>
   </section>
 
   <!-- ===================================================================== Scene 5 -->
   <section aria-labelledby="s5">
     <h2 id="s5"><span class="sec-num">5</span>Cash leaves a receipt; your own time and savings do not</h2>
 
-    <p>A choice can cost cash, which leaves a receipt, and value given up, which leaves none. Meet
-      <span class="nw">Mira<a class="flag flag-invented" href="#claim-C30">invented</a>,</span> a freelance UX designer who has run
+    <p>Meet <span class="nw">Mira<a class="flag flag-invented" href="#claim-C30">invented</a>,</span> a freelance UX designer who has run
       her own studio for three years. One afternoon she leaves work for an hour and spends $200 on office supplies. The $200 is on the
       receipt: an <span class="c4">explicit cost</span>, cash out of her pocket, like a company’s payments to its
-      staff. The hour is on no receipt: she could have billed it at $25, so the trip also costs her the $25 she
-      could have earned instead, an <span class="c2">implicit cost</span>.</p>
+      staff. The hour is on no receipt. Her best other road for it was to bill it at $25, so, as with Dylan, the
+      trip also costs her what that road would have left her: the $25 she could have earned instead, an
+      <span class="c2">implicit cost</span>.</p>
 
     <p>Add the two, the <span class="c4">cash paid</span> and the <span class="c2">value given up</span>, and the
       trip costs her <span class="nw">$225<a class="flag flag-added" href="#claim-C10">added</a>:</span></p>
@@ -1215,7 +1199,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <text class="c4" x="20" y="58">on the receipt: $200 for supplies (explicit)</text>
 <rect class="fill-c4" x="20" y="68" width="460" height="24"/>
 <rect class="fill-c2" x="480" y="68" width="57.5" height="24"/>
-<text class="c2" x="537.5" y="114" text-anchor="end">on no receipt: $25, an hour of pay (implicit)</text>
+<text class="c2" x="537.5" y="114" text-anchor="end">on no receipt: $25, the road not taken, billing that hour (implicit)</text>
 <path class="leader" d="M20 124 V130 H537.5 V124"/>
 <text class="anno-finding" x="278.75" y="152" text-anchor="middle">full cost: $225</text>
 <line class="stroke-scaffold" x1="20" y1="166" x2="595" y2="166"/>
@@ -1226,7 +1210,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <text class="small axis" x="480" y="184" text-anchor="middle">$200</text>
 <text class="small axis" x="595" y="184" text-anchor="middle">$250</text>
 </svg>
-<svg class="layout-narrow" viewBox="0 0 360 232" role="img" aria-labelledby="fig-5-title-n" aria-describedby="fig-5-cap">
+<svg class="layout-narrow" viewBox="0 0 360 232" overflow="visible" role="img" aria-labelledby="fig-5-title-n" aria-describedby="fig-5-cap">
 <title id="fig-5-title-n">Stacked bar: $200 paid plus $25 not earned, $225 in total.</title>
 <text class="anno-finding" x="0" y="18">Every choice has a cost; only</text>
 <text class="anno-finding" x="0" y="37">some of it leaves a receipt.</text>
@@ -1234,8 +1218,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <text class="c4" x="14" y="86">$200 for supplies (explicit)</text>
 <rect class="fill-c4" x="14" y="94" width="264" height="22"/>
 <rect class="fill-c2" x="278" y="94" width="33" height="22"/>
-<text class="c2" x="311" y="136" text-anchor="end">on no receipt:</text>
-<text class="c2" x="311" y="154" text-anchor="end">$25, an hour of pay (implicit)</text>
+<text class="c2" x="311" y="136" text-anchor="end">on no receipt: $25, the road not</text>
+<text class="c2" x="311" y="154" text-anchor="end">taken, billing that hour (implicit)</text>
 <path class="leader" d="M14 162 V168 H311 V162"/>
 <text class="anno-finding" x="162.5" y="190" text-anchor="middle">full cost: $225</text>
 <line class="stroke-scaffold" x1="14" y1="204" x2="344" y2="204"/>
@@ -1263,8 +1247,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
           table.</p>
         <p><span class="desc-level">Frame</span> The bar sits on a $0 to $250 axis. Its first segment is the cash
           paid, its second the value given up; a bracket spans both.</p>
-        <p><span class="desc-level">Facts</span> Cash paid for supplies: $200 (explicit). An hour of pay given up:
-          $25 (implicit). Full cost: $225. The table sorts two pairs: supplies and the hour; Mira’s salary (none) and
+        <p><span class="desc-level">Facts</span> Cash paid for supplies: $200 (explicit). The road not taken, billing
+          that hour: $25 (implicit). Full cost: $225. The table sorts two pairs: supplies and the hour; Mira’s salary (none) and
           the salary she could earn elsewhere.</p>
         <p><span class="desc-level">Pattern</span> The receipt shows most of the cost but not all of it.</p>
         <table>
@@ -1281,11 +1265,10 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
       </details>
     </figure>
 
-    <p><span class="c2">Implicit costs</span>, the right-hand column, are what you give up by using something you
-      already own, your time, your equipment, your savings, instead of putting it to its best other use. No
-      account records them, but they can often be estimated: the $25 is exactly such an estimate. A broken printer
-      has both kinds, the technician’s bill and the printing that could not be done. And the $10 Dylan evening from
-      the puzzle was an implicit cost too.</p>
+    <p><span class="c2">Implicit costs</span>, the right-hand column, come from using what you already own, your
+      time, your equipment, your savings, instead of putting it to its best other use. No account records them, but
+      they can often be estimated, like the $25. A broken printer has both kinds: the technician’s bill and the
+      printing that could not be done. And the $10 Dylan evening was an implicit cost too.</p>
 
     <div class="prompt">
       <p><span class="prompt-kind">Your turn</span>Another shop sells the same supplies for $150, but the trip there
@@ -1305,14 +1288,13 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 
     <p>In a normal year Mira’s studio takes in $70,000 and costs $22,000 to
       <span class="nw">run<a class="flag flag-invented" href="#claim-C16">illustrative</a>,</span> so her books show a profit of $48,000 a
-      year. That is what accounts are for. They report how a business did, from tangible, measurable items such as
-      wages and rent, and, in the Wikipedia article’s words, they do not “infer anything about relative economic
-      profitability”.</p>
+      year: accounts report how a year went, from measurable items such as wages and rent, and, in the Wikipedia
+      article’s words, do not “infer anything about relative economic profitability”.</p>
 
     <p><em>Economic profit</em> also subtracts the best road not taken, and for Mira that turns the $48,000 into a
       loss. She pays herself no salary, and her books have no line for what her working year could earn elsewhere.
-      Her best other road is a salaried job at $55,000: <span class="nw">$48,000 − $55,000</span> <span class="nw">= −$7,000.</span> The books are not wrong; they answer a different question. They say how a
-      year went. The decision asks whether the studio is the best use of her time.</p>
+      Her best other road is a salaried job at $55,000: <span class="nw">$48,000 − $55,000</span> <span class="nw">= −$7,000.</span> The books are not wrong; they answer a different question, how the year went,
+      not whether the studio is the best use of her time.</p>
 
     <p>Value is not only money: if being her own boss is worth more than $7,000 a year to her, the studio is still
       her best road. Set what the job would pay and what <span class="c1">independence</span> is worth to Mira,
@@ -1335,7 +1317,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
       </div>
       <p class="verdict" id="verdict"><span id="verdict-main">−$7,000: the job would leave Mira $7,000 better off.</span><span class="reaction" id="verdict-reaction"></span></p>
       <p class="sr-only" role="status" aria-atomic="true" id="verdict-live"></p>
-<svg class="layout-wide" viewBox="0 0 880 318" role="img" aria-labelledby="fig-6-title-w" aria-describedby="fig-6-cap">
+<svg class="layout-wide" viewBox="0 14 880 304" role="img" aria-labelledby="fig-6-title-w" aria-describedby="fig-6-cap">
 <title id="fig-6-title-w">Waterfall: revenue to accounting profit $48,000 to economic profit. Default: economic profit −$7,000.</title>
 <g id="wf-grid-w" class="stroke-scaffold" aria-hidden="true">
 <line x1="250" y1="26" x2="250" y2="282"/>
@@ -1371,7 +1353,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <rect id="wf-sal-w" class="fill-c2" x="409.5" y="210" width="265.83" height="20"/>
 <text class="c2" x="226" y="225" text-anchor="end">− salary in best other job</text>
 <text id="wft-sal-w" x="683.33" y="225">−$55,000</text>
-<rect id="wf-eco-w" class="fill-ink" x="409.5" y="260" width="33.83" height="8"/>
+<rect id="wf-eco-w" class="fill-c2" x="409.5" y="260" width="33.83" height="8"/>
 <text class="anno-finding" x="226" y="269" text-anchor="end">= economic profit</text>
 <text id="wft-eco-w" class="anno-finding" x="401.5" y="269" text-anchor="end">−$7,000</text>
 <line id="wfc-1-w" class="leader" stroke-dasharray="2 3" x1="781.67" y1="54" x2="781.67" y2="78"/>
@@ -1380,7 +1362,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <line id="wfc-4-w" class="leader" stroke-dasharray="2 3" x1="675.33" y1="186" x2="675.33" y2="210"/>
 <line id="wfc-5-w" class="leader" stroke-dasharray="2 3" x1="409.5" y1="230" x2="409.5" y2="260"/>
 </svg>
-<svg class="layout-narrow" viewBox="0 0 360 334" role="img" aria-labelledby="fig-6-title-n" aria-describedby="fig-6-cap">
+<svg class="layout-narrow" viewBox="0 8 360 326" role="img" aria-labelledby="fig-6-title-n" aria-describedby="fig-6-cap">
 <title id="fig-6-title-n">Waterfall: revenue to accounting profit $48,000 to economic profit. Default: economic profit −$7,000.</title>
 <g id="wf-grid-n" class="stroke-scaffold" aria-hidden="true">
 <line x1="26" y1="290" x2="26" y2="296"/>
@@ -1419,20 +1401,22 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <text class="c1 halo" x="14" y="180">+ independence: <tspan id="wfv-ind-n">$0</tspan></text>
 <rect id="wf-sal-n" class="fill-c2" x="111.8" y="237" width="143" height="12"/>
 <text class="c2 halo" x="14" y="230">− salary in best other job: <tspan id="wfv-sal-n">−$55,000</tspan></text>
-<rect id="wf-eco-n" class="fill-ink" x="111.8" y="290" width="18.2" height="6"/>
+<rect id="wf-eco-n" class="fill-c2" x="111.8" y="290" width="18.2" height="6"/>
 <text class="anno-finding halo" x="14" y="280">= economic profit: <tspan id="wfv-eco-n">−$7,000</tspan></text>
 </svg>
-      <figcaption id="fig-6-cap"><span class="fig-num">Figure 6.</span> The same $48,000 on the books supports either
-        decision, depending on what the best other job pays and what independence is worth to Mira. Accounting
-        profit stops at the books; economic profit also subtracts the implicit cost, here the salary she gives up,
-        and adds what the studio is worth to her beyond money. Figures illustrative.</figcaption>
+      <figcaption id="fig-6-cap"><span class="fig-num">Figure 6.</span> <span id="fig-6-cap-lead">The same $48,000 on the
+        books supports either decision, depending on what the best other job pays and what independence is worth to
+        Mira.</span> Accounting
+        profit stops at the books; economic profit also subtracts the implicit cost, here the salary given up, and
+        adds what the studio is worth beyond money. Figures illustrative.</figcaption>
       <details class="figure-description">
         <summary>Figure 6 in words</summary>
         <p><span class="desc-level">Type</span> Horizontal waterfall chart from revenue to economic profit, with
           two sliders.</p>
         <p><span class="desc-level">Frame</span> Six rows on one dollar axis with a bold zero line: revenue, minus
           expenses, equals accounting profit, plus what independence is worth, minus the salary in the best other
-          job, equals economic profit. Each step starts where the previous one ended. The sliders set the salary
+          job, equals economic profit. Each step starts where the previous one ended; the economic-profit marker is
+          vermillion when negative and ink otherwise. The sliders set the salary
           ($30,000 to $80,000) and the value of independence ($0 to $20,000), in steps of $1,000.</p>
         <p><span class="desc-level">Facts</span> At the start: revenue $70,000, expenses $22,000, accounting profit
           $48,000, independence $0, salary $55,000, economic profit −$7,000. With independence at $0, the two roads
@@ -1479,13 +1463,12 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 
     <p>Mira’s $6,000 is a <span class="ctx">sunk cost</span>: she spent it on her website and branding when she
       started, and it cannot be recovered. Spending on a brand is a standard example of a sunk
-      <span class="nw">cost<a class="flag flag-added" href="#claim-C34">added</a>.</span> It is not part of the yearly running
-      costs, yet walking away still feels like wasting it.</p>
+      <span class="nw">cost<a class="flag flag-added" href="#claim-C34">added</a>.</span> Yet walking away still feels like
+      wasting it.</p>
 
-    <p>But the $6,000 is gone on every road. If she keeps the studio, it is spent; if she takes the job, it is
-      spent. Put it on the fork: it sits before the decision point, as a <span class="ctx">grey hatched
-      block</span>, and takes the same amount off both roads. Compare the gap between the roads on the left and on
-      the right:</p>
+    <p>But the $6,000 is gone on every road: studio or job, it is spent. On the fork it sits before the decision
+      point, as a <span class="ctx">grey hatched block</span>, and takes the same amount off both roads. Compare
+      the gaps on the left and on the right:</p>
 
     <figure class="w-wide" id="fig-7">
 <svg class="layout-wide" viewBox="0 0 880 274" role="img" aria-labelledby="fig-7-title" aria-describedby="fig-7-cap">
@@ -1592,7 +1575,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <text class="c2" x="156" y="424">take the job: $49,000</text>
 <rect class="fill-c2" x="150" y="430" width="166.6" height="24"/>
 <rect class="fill-none stroke-context dashed thin" x="316.6" y="430" width="20.4" height="24"/>
-<line class="leader" stroke-dasharray="2 3" x1="292.8" y1="384" x2="292.8" y2="472"/>
+<line class="leader" stroke-dasharray="2 3" x1="292.8" y1="384" x2="292.8" y2="407"/>
+<line class="leader" stroke-dasharray="2 3" x1="292.8" y1="432" x2="292.8" y2="472"/>
 <line class="leader" stroke-dasharray="2 3" x1="316.6" y1="454" x2="316.6" y2="472"/>
 <line class="stroke-ink" x1="292.8" y1="472" x2="316.6" y2="472"/>
 <line class="stroke-ink" x1="292.8" y1="467" x2="292.8" y2="477"/>
@@ -1608,9 +1592,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <line class="stroke-ink" x1="150" y1="358" x2="150" y2="506"/>
 </svg>
       <figcaption id="fig-7-cap"><span class="fig-num">Figure 7.</span> The gap stays $7,000 with or without the
-        $6,000. This holds only for money that cannot be recovered: what could still be sold is not sunk (see
-        below). Roads for the year ahead at Figure 6’s default values; the hatched block is to scale. Figures
-        illustrative.</figcaption>
+        $6,000. This holds only for money that cannot be recovered: what could still be sold is not sunk. Roads
+        for the year ahead at Figure 6’s default values; hatched block to scale; figures illustrative.</figcaption>
       <details class="figure-description">
         <summary>Figure 7 in words</summary>
         <p><span class="desc-level">Type</span> Two forks side by side (stacked on a phone), each on the same dollar
@@ -1672,12 +1655,15 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <line class="stroke-ink" x1="494.8" y1="78" x2="494.8" y2="106"/>
 <text x="250" y="120">left over</text>
 <text class="c4" x="610" y="120" text-anchor="end">cash you pay: count</text>
-<text x="250" y="150">the best road you don’t take</text>
-<rect class="fill-c2" x="250" y="159" width="180" height="18"/>
+<rect class="fill-c2" x="250" y="159" width="108" height="18"/>
 <text class="c2" x="250" y="196">best road not taken: count once</text>
-<rect class="fill-context" x="250" y="225" width="108" height="10"/>
-<rect class="fill-context" x="250" y="249" width="64.8" height="10"/>
-<text class="label-soft" x="370" y="235">the rest: ignore</text>
+<line class="stroke-c2 dashed" x1="358" y1="103" x2="358" y2="159"/>
+<line class="threshold" x1="358" y1="78" x2="358" y2="106"/>
+<text class="anno" x="370" y="150">take your road only if what</text>
+<text class="anno" x="370" y="168">is left over is longer than this</text>
+<rect class="fill-context" x="250" y="225" width="72" height="10"/>
+<rect class="fill-context" x="250" y="249" width="43.2" height="10"/>
+<text class="label-soft" x="334" y="235">the rest: ignore</text>
 </svg>
 <svg class="layout-narrow" viewBox="0 0 360 319" role="img" aria-labelledby="fig-8-title-n" aria-describedby="fig-8-cap">
 <title id="fig-8-title-n">Fork map of what counts: cash on the road you take, the best road you don’t take once, nothing already spent.</title>
@@ -1704,28 +1690,35 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <line class="stroke-ink" x1="279.6" y1="94" x2="279.6" y2="122"/>
 <text x="130" y="136">left over</text>
 <text class="c4" x="350" y="136" text-anchor="end">cash you pay: count</text>
-<text x="130" y="172">the best road you don’t take</text>
-<rect class="fill-c2" x="130" y="181" width="110" height="18"/>
-<text class="c2" x="130" y="218">best road not taken: count once</text>
-<rect class="fill-context" x="130" y="249" width="66" height="10"/>
-<rect class="fill-context" x="130" y="271" width="39.6" height="10"/>
-<text class="label-soft" x="208" y="259">the rest: ignore</text>
+<rect class="fill-c2" x="130" y="181" width="66" height="18"/>
+<text class="c2" x="130" y="226">best road not taken: count once</text>
+<line class="stroke-c2 dashed" x1="196" y1="119" x2="196" y2="181"/>
+<line class="threshold" x1="196" y1="94" x2="196" y2="122"/>
+<text class="anno" x="206" y="168">take your road only</text>
+<text class="anno" x="206" y="186">if what is left over</text>
+<text class="anno" x="206" y="204">is longer than this</text>
+<rect class="fill-context" x="130" y="249" width="44" height="10"/>
+<rect class="fill-context" x="130" y="271" width="26.4" height="10"/>
+<text class="label-soft" x="186" y="259">the rest: ignore</text>
 </g>
 </svg>
       <figcaption id="fig-8-cap"><span class="fig-num">Figure 8.</span> The fork from section 2 with only the three
-        checks on it, and no numbers.</figcaption>
+        checks on it, and no numbers. The dashed line carries the best road not taken up to the road you take, as
+        in Figure 3.</figcaption>
       <details class="figure-description">
         <summary>Figure 8 in words</summary>
         <p><span class="desc-level">Type</span> The fork as a labelled map, without numbers.</p>
         <p><span class="desc-level">Frame</span> A hatched block before the decision point; a bold branch to the
           road you take, whose bar is read as in Figure 2 (a bracket over its full length for what it gives you, a
           cash segment cut from its end); a branch to the best road you don’t take; two thin branches to the other
-          roads.</p>
+          roads. A dashed line runs from the end of the best other road’s bar up to a threshold mark on the chosen
+          road’s bar.</p>
         <p><span class="desc-level">Facts</span> The block is labelled “sunk: leave out”. The chosen road’s bracket is labelled “what it
           gives you”, its cash segment “cash you pay: count”, the part that is left “left over”. The best other road’s bar is labelled “best road not taken:
-          count once”. The other roads are labelled “the rest: ignore”.</p>
-        <p><span class="desc-level">Pattern</span> Two things count, one on each of two roads; everything else drops
-          out.</p>
+          count once”; the threshold, “take your road only if what is left over is longer than this”. The other
+          roads are labelled “the rest: ignore”.</p>
+        <p><span class="desc-level">Pattern</span> Two things count, one on each of two roads, and the decision
+          compares what is left over on your road with the best road not taken; everything else drops out.</p>
         <p class="authors-claim"><span class="desc-level">Claim</span> Count the cash you pay and the best road you
           don’t take, once; leave out money already spent.</p>
       </details>
@@ -1788,7 +1781,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     <table class="w-wide">
       <thead><tr><th scope="col">#</th><th scope="col">Claim as it appears</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead>
       <tbody>
-        <tr id="claim-C1"><td>C1</td><td>A choice’s opportunity cost is the value of the best alternative forgone, when limited resources force a choice between mutually exclusive alternatives (sections 2, 3).</td><td class="status">input</td><td>P1, lead: “the value of the best alternative forgone where, given limited resources, a choice needs to be made between several mutually exclusive alternatives”</td></tr>
+        <tr id="claim-C1"><td>C1</td><td>A choice’s opportunity cost is the value of the best alternative forgone; one evening can be spent only one way (sections 2, 3).</td><td class="status">input</td><td>P1, lead: “the value of the best alternative forgone where, given limited resources, a choice needs to be made between several mutually exclusive alternatives”</td></tr>
         <tr id="claim-C2"><td>C2</td><td>The definition assumes the best choice is made (section 3, details).</td><td class="status">input</td><td>P2, lead</td></tr>
         <tr id="claim-C4"><td>C4</td><td>The point of the idea: efficient use of scarce resources (section 8).</td><td class="status">input</td><td>P4, lead</td></tr>
         <tr id="claim-C5"><td>C5</td><td>Value is not only money: lost time, pleasure and any other benefit count (sections 6, 8).</td><td class="status">input</td><td>P5, lead: “output forgone, lost time, pleasure, or any other benefit that provides utility”</td></tr>
@@ -1800,20 +1793,20 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
         <tr id="claim-C11"><td>C11</td><td>Sunk costs are already incurred, cannot be recovered and “should not influence present or future actions or decisions” (section 7).</td><td class="status">input</td><td>P10, “Sunk costs”</td></tr>
         <tr id="claim-C12"><td>C12</td><td>Something that is the same on every road cannot change which road is best (section 7).</td><td class="status">added</td><td><a href="#ref-sunk">Wikipedia, “Sunk cost”</a>, “Bygones principle”: costs incurred before a decision “have already been incurred no matter what decision is made”</td></tr>
         <tr id="claim-C13"><td>C13</td><td>Anything that can still be sold is not sunk; keeping it costs its sale value (section 7).</td><td class="status">added</td><td>An inference, worded “it follows that” on the page. Premises: P10 (sunk means unrecoverable), P8 (implicit cost of using what you own), and keeping or selling a good as alternative actions (<a href="#ref-core">CORE, <cite>The Economy</cite></a>, “reservation price”). No source states the conclusion in these words.</td></tr>
-        <tr id="claim-C14"><td>C14</td><td>Accounts report performance from tangible, measurable items such as wages and rent and do not “infer anything about relative economic profitability” (section 6).</td><td class="status">input</td><td>P11, “Economic profit versus accounting profit”</td></tr>
+        <tr id="claim-C14"><td>C14</td><td>Accounts report how a year went, from measurable items such as wages and rent, and do not “infer anything about relative economic profitability” (section 6).</td><td class="status">input</td><td>P11, “Economic profit versus accounting profit”</td></tr>
         <tr id="claim-C15"><td>C15</td><td>Economic profit includes opportunity costs to help decide whether resources should be reallocated (section 6).</td><td class="status">input</td><td>P12, same section</td></tr>
         <tr id="claim-C16"><td>C16</td><td>Mira’s studio: $70,000 revenue, $22,000 expenses, the $55,000 job, the $6,000 website, the value of independence (sections 6, 7).</td><td class="status">invented</td><td>Illustrative numbers; the arithmetic is computed</td></tr>
         <tr id="claim-C17"><td>C17</td><td>Staying home is worth $0 net (section 2).</td><td class="status">invented</td><td>Explanatory device</td></tr>
         <tr id="claim-C18"><td>C18</td><td>Each road is counted by its net value, what it gives minus what it costs (sections 2–4).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 3 (“the net benefit forgone”); <a href="#ref-core">CORE, <cite>The Economy</cite></a>: opportunity cost is “the net benefit of the foregone alternative”. A convention, contested (C24)</td></tr>
-        <tr id="claim-C19"><td>C19</td><td>The free-ticket question, quoted word for word (section 1).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 3; adapted by the authors from Frank and Bernanke’s textbook</td></tr>
+        <tr id="claim-C19"><td>C19</td><td>The free-ticket question, quoted word for word (section 1).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 3, wording checked against the paper’s text on 3 December 2026; adapted by the authors from Frank and Bernanke’s textbook</td></tr>
         <tr id="claim-C20"><td>C20</td><td>199 PhD economists and PhD students at the 2005 ASSA meetings in Philadelphia answered: $0 25.1 %, $10 21.6 %, $40 25.6 %, $50 27.6 %; $10 was the least chosen; answers “appear to be randomly distributed” (section 1, Figure 1).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, survey design and Table 2</td></tr>
         <tr id="claim-C21"><td>C21</td><td>$10 is what choosing Clapton gives up: Dylan’s $50 benefit minus his $40 cost (sections 3, 4).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 3: “the net benefit forgone”</td></tr>
         <tr id="claim-C22"><td>C22</td><td>Why respondents chose $0, $40 and $50, quoted (section 4).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 4; the authors’ reading of their conversations with respondents</td></tr>
         <tr id="claim-C23"><td>C23</td><td>Students who had taken an economics course answered correctly less often (7.4 %) than those who had not (17.2 %) (section 1, details).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 9: 358 students in the first week of an introductory course</td></tr>
         <tr id="claim-C24"><td>C24</td><td>Some economists call the question ambiguous; “every answer to the multiple-choice question is defensible” (section 4, details).</td><td class="status">added</td><td><a href="#ref-ps">Potter and Sanders (2012)</a>, read at abstract level only</td></tr>
-        <tr id="claim-C25"><td>C25</td><td>The same best choice follows whichever standard way the costs are combined (section 4, details).</td><td class="status">added</td><td><a href="#ref-od">O’Donnell (2009)</a></td></tr>
+        <tr id="claim-C25"><td>C25</td><td>The same best choice follows from explicit costs alone or from explicit and implicit costs combined (section 4, details).</td><td class="status">added</td><td><a href="#ref-od">O’Donnell (2009)</a>, section 6: “exactly the same optimal decision, either on the basis of explicit costs alone, or on the more standard procedure of combining explicit costs and implicit (or opportunity) costs”</td></tr>
         <tr id="claim-C30"><td>C30</td><td>Mira, the fork, the “receipt / no receipt” framing, the cheaper shop four hours away (sections 2–7).</td><td class="status">invented</td><td>Explanatory devices</td></tr>
-        <tr id="claim-C33"><td>C33</td><td>Some economists call $50 the “gross” opportunity cost (section 4).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 7: a proposal by colleagues; the authors reply that it cannot explain the $40 and $0 answers</td></tr>
+        <tr id="claim-C33"><td>C33</td><td>Some of the authors’ colleagues proposed calling $50 the “gross” opportunity cost (section 4).</td><td class="status">added</td><td><a href="#ref-ft">Ferraro and Taylor (2005)</a>, p. 7: a proposal by colleagues; the authors reply that it cannot explain the $40 and $0 answers</td></tr>
         <tr id="claim-C34"><td>C34</td><td>Spending on a brand is a standard example of a sunk cost (section 7).</td><td class="status">added</td><td><a href="#ref-sunk">Wikipedia, “Sunk cost”</a>: “A common example of a sunk cost for a business is the promotion of a brand name”; such costs “cannot normally be recovered”</td></tr>
         <tr id="claim-C35"><td>C35</td><td>The 25 % line: each answer’s share if everyone had guessed at random (Figure 1).</td><td class="status">added</td><td>Computed (one in four). The authors write that the answers “appear to be randomly distributed” (p. 3); the colleagues in their pre-test said they had not guessed (p. 6)</td></tr>
       </tbody>
@@ -1906,6 +1899,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   var sal = document.getElementById("sal"), ind = document.getElementById("ind");
   if (!sal || !ind) return;
   var SAL_RANGE = { min: Number(sal.min), max: Number(sal.max) }, IND_MAX = Number(ind.max);
+  var SAL_DEFAULT = Number(sal.defaultValue), IND_DEFAULT = Number(ind.defaultValue);
   var indLabel = document.getElementById("ind-label");
   var MIRA = { rev: 70000, exp: 22000 };
   var books = { rev: MIRA.rev, exp: MIRA.exp };
@@ -1970,6 +1964,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
       KEYS.forEach(function (k, i) {
         var a = spans[k][0], b = spans[k][1];
         var r = set("wf-" + k + "-" + L, { x: f2(X(a)), width: f2(Math.max(0, X(b) - X(a))) });
+        if (k === "eco") r.setAttribute("class", eco < 0 ? "fill-c2" : "fill-ink");
         if (k === "ind") r.setAttribute("display", b - a === 0 ? "none" : "inline");
         if (L === "w") {
           var y = g.rows[i] + 5, te = document.getElementById("wft-" + k + "-w");
@@ -1996,7 +1991,11 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     ind.setAttribute("aria-valuetext", nf.format(iv) + " dollars");
     KEYS.forEach(function (k) { text("tb-" + k, vals[k]); });
     var own = rev !== MIRA.rev || exp !== MIRA.exp;
-    var who = own ? "you" : "Mira", she = own ? "you’d" : "she’d", her = own ? "you" : "her";
+    var who = own ? "you" : "Mira";
+    var lead = document.getElementById("fig-6-cap-lead");
+    if (lead) lead.textContent = own
+      ? "Your books support either decision, depending on what your best other job pays and what independence is worth to you."
+      : "The same $48,000 on the books supports either decision, depending on what the best other job pays and what independence is worth to Mira.";
     if (indLabel) indLabel.textContent = own ? "being your own boss is worth to you" : "being her own boss is worth to Mira";
     var main, react = "";
     if (eco < 0) main = money(eco) + ": the job would leave " + who + " " + money(-eco) + " better off.";
@@ -2004,8 +2003,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     else {
       main = "$0: it’s a tie, either road.";
       react = iv === 0
-        ? "That’s the accounting profit: the books show what " + she + " need to earn elsewhere to break even."
-        : "With independence worth " + money(iv) + " to " + her + ", the break-even salary is the accounting profit plus " + money(iv) + ".";
+        ? "The break-even salary is the accounting profit."
+        : "Break-even salary: accounting profit + " + money(iv) + ".";
     }
     text("verdict-main", main); text("verdict-reaction", react);
     return { eco: eco, main: main + (react ? " " + react : "") };
@@ -2042,10 +2041,14 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     fitSalaryRange();
     update();
   }
-  if (orev && oexp) { orev.addEventListener("input", readOwn); oexp.addEventListener("input", readOwn); }
+  /* Read the fields on change (Enter, blur, spinner), not on every keystroke, so a half-typed number
+     never re-fits the salary range. */
+  if (orev && oexp) { orev.addEventListener("change", readOwn); oexp.addEventListener("change", readOwn); }
   if (reset) reset.addEventListener("click", function () {
     orev.value = MIRA.rev; oexp.value = MIRA.exp; books.rev = MIRA.rev; books.exp = MIRA.exp;
-    fitSalaryRange(); update();
+    sal.min = String(SAL_RANGE.min); sal.max = String(SAL_RANGE.max);
+    sal.value = String(SAL_DEFAULT); ind.value = String(IND_DEFAULT);
+    update();
   });
   render();
 })();

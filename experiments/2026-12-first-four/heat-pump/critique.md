@@ -222,3 +222,143 @@ requests, no horizontal overflow (scrollWidth 1280 / 390), no duplicate IDs, eve
 Fig 3 slider was moved to −30 °C and the Fig 11 slider to 27 °C (the reacting sentence appears) and 35 °C, both from
 the keyboard. Without JavaScript the static −20 °C mark and the 27 °C pictogram are shown. Fig 4 (both layouts),
 Figs 1, 5, 10 and 12 and the changed headings were inspected for collisions; none found.
+
+## 4. Second review (2026-12-03)
+
+A second, independent reviewer scored the polished page against the rubric. The reviewer did not see `items.md` or
+`results/`, and neither did the reviser. Reviewer's automatic checks: no console errors, no network requests, no
+horizontal overflow at 1280, 390 or 320 px.
+
+### 4.1 Rubric
+
+| Criterion | Verdict | Reviewer's note |
+|---|---|---|
+| A1 (G) Finding worth showing | pass | Title and lede carry the finding: heat is moved, not made, and the advantage shrinks as the step grows. Scene 10's headline states the hidden link the plan wanted made explicit. |
+| A2 Named reader | pass | Pitched at a lay adult who uses °C: kelvin is built from scratch, jargon sits in details boxes, and the instances suit that reader. Gap: joules arrive in scene 4 without a gloss after the lede spoke of "units". |
+| A3 Form matches need | pass | Understanding content only; no buying advice and no flow temperature, as the freeze requires. |
+| A4 Novelty | doubt | The failure-first temperature ladder is a good lay version of a textbook diagram. Well executed rather than new. |
+| B1 Motivating opening | pass | The 1 vs 3-5 puzzle is stated with a figure, but the figure makes it weakly: both marks sit in the left sixth of a 0-30 axis. |
+| B2 Micro-motivation | pass | Scenes 6, 7 and 9 open with the failing version; scene 8 with a "therefore". |
+| B3 Causal spine | pass | But/Therefore connectives at every transition. |
+| B4 Concrete before abstract | pass | Pictogram before the name COP, instances before stations, formula only in a details box. |
+| B5 One new thing per step | doubt | Scene 9 carries three things (pressure lowers the boiling point, the mountain town, the flash), because pressure is never used earlier although condensing at 40 °C and boiling at −10 °C both depend on it. |
+| B6 Misconception confronted | pass | M1, M2/M2b, M3, M4 and M5b are each refuted on the page. |
+| B7 Focused structure | pass | Twelve scenes; ladder scenes tight. About 6,400 words including descriptions and ledger; the visible main line is about half. |
+| B8 Rediscoverable steps | doubt | "Be colder than it" is a move the reader can make, but nothing explains why the refrigerant can boil at −10 °C and condense at 40 °C, so the stations feel stipulated. |
+| C1 Core ideas have figures | pass | 12 figures, one per scene; the analogy is a table. |
+| C2 One idea per figure | pass | Each figure passes the removal test. |
+| C3 Form fits the relation | pass | Ruler, unit squares, key frames, curve, dot strip: each suits its relation. |
+| C4 Emphasis on the point | doubt | Fig 10 greys out the purple work arrow and the green valve, so the synthesis loses the work term. In Fig 1 the visual weight falls on an empty axis. |
+| C5 Words at the parts | pass | Labels sit on the marks. Fig 1's annotation sits top right, far from the marks; Fig 3's 10 K bracket is about 10 px tall. |
+| C6 (G) Graphical integrity | pass | Measured in the DOM: ruler linear from 0 K, ladder linear, Fig 11 values match the formula, Fig 12's −20 °C marker at COP 2. |
+| C7 Diagram stands alone | pass | Titles, labelled arrows, "illustrative" tags, locator loop, captions. The ladder's "What changed" lines name phases the figures do not draw. |
+| C8 Consistent colour vocabulary | pass | Four hues used the same way in prose, marks and knobs; coloured text 4.50-4.88:1. The ink heat-pump mark in Figs 1 and 12 is defensible. |
+| D1 No seductive details | pass | Each instance carries the mechanism; no ornament. |
+| D2 Jargon handled | doubt | "Units" switch to joules with no gloss; "thermal energy" appears in scene 3 after scene 2 defined heat as "the energy that flows". |
+| D3 Bounded analogy | doubt | "The pump lifts the water itself" vs "the compressor lifts the refrigerant, which carries the heat" reads like a bucket elevator, the same move; the break is not sharp. |
+| D4 Realistic examples | pass | The 7 → 27 °C house is odd but lightly framed; the 10/20 °C case anchors scenes 1 and 12. |
+| D5 Personal voice | pass | Direct and calm. |
+| D6 Concise | doubt | The display formula W = Q / COP is never used again; the scope blockquote and the scene 6 meta paragraph could lose a third. |
+| E1 Interaction buys thinking | doubt | Both sliders work by mouse and keyboard. But in the JS state Fig 11 hides the 27 °C reference that the no-JS state shows, so a reader who does not drag never sees the 28 → 10 comparison. Fig 3's slider is horizontal while its mark moves vertically, and the growing step is a few pixels. |
+| E2 Explanation, not just output | doubt | Fig 11 shows that COP falls with the step but not why; nothing links back to the ladder. |
+| E3 Motion only for change | pass | No animation; reduced-motion query present. |
+| E4 Generative activity | fail | By design: owner decision G11 makes this the no-prompt variant. Not a fix item. |
+| F1 (G) Claims traceable | pass | All 33 ledger claims rendered with anchored flags; every number recomputed and matching. |
+| F2 Simplifications flagged | doubt | "The meter counts only the purple square" and "the only place work goes in" ignore the fan that the input mentions (P9). |
+| F3 Limits stated | pass | Heating mode only, ideal vs real, illustrative refrigerant temperatures; scene 12 says the formula does not model real machines. |
+| G1 (G) It works | pass | No console errors, no network requests, no overflow at 1280, 390 or 320 px; sliders, 15 details and 48 claim links work. |
+| G2 (G) Accessibility floor | pass | Contrast ≥ 4.5:1, native labelled sliders with 40 px hit areas, 3 px focus outlines, role=img with titles. At 320 px SVG text drops to about 10 px, below the plan's 12 px floor. |
+| G3 Figure description | pass | Layered "in words" descriptions in fixed order; no-JS twins present. |
+| G4 Reading system | pass | Literata at 21.85 px, 627 px column, wide figures at 1.4x; phone body 19.55 px. |
+| G5 Not the default look | pass | One calm technical register; no gradients, cards or shadows. |
+| H1 Readers can answer | doubt | Not testable here. Likely weak spots: why the refrigerant condenses indoors and boils outdoors, and why a bigger step costs more work. |
+| H2 Confusion hotspots | doubt | Predicted: scene 6 (a liquid boiling at −10 °C?), scene 8 (why does hot vapour turn to liquid?), the opening of scene 11 ("lift" vs "step"). |
+| H3 Memorability | pass | The two downward heat arrows and "making a fluid colder than the frost" are strong. |
+
+Beauty note, in short: one calm technical register close to the Ciechanowski end of the teardowns; the ladder
+sequence (Figs 6-10) and Fig 4's unit squares are the strongest craft. Weak spots: Fig 1 (comparison lost in an
+empty 0-30 axis), Fig 3 (the growing step invisible at full scale), Fig 11 (slider not aligned with the axis it
+drives) and Fig 10 (the work colour drained from the synthesis).
+
+### 4.2 Fixes proposed (reviewer's order)
+
+1. Introduce pressure where it first does work: the C23 fact at scene 6 (low pressure, so the refrigerant boils
+   below the −3 °C air); in scene 7, the compressor's higher pressure also raises the condensing temperature; scene 9
+   then only reverses this.
+2. Explain why a bigger step costs more work by tying it to the ladder; separate the refrigerant's lift from the gap
+   between the two airs. Optionally a ghosted taller rise on a mini ladder.
+3. Keep Fig 11's hollow 27 °C reference in the JS state.
+4. Scene 12's "lifted further than the gap, as the ladder showed" clashes with scene 6's "only above or below each
+   band counts": reprise a small ladder or word it qualitatively.
+5. Fig 1 on a 0-6 axis or as unit squares; let Fig 12 zoom out to 0-30 with the 0-6 window shaded.
+6. Fig 11: lay the slider track under the 5-35 °C axis so knob and dot share x; drop the duplicate label.
+7. Fig 3: a magnified inset (230-290 K) or a growing "step to the house" bar; consider a vertical slider.
+8. Fig 10: work arrow purple and valve green, as the plan says ("all four stations in their hues"); rewrite its
+   "What changed" line about the physics.
+9. Gloss the joule in scene 4; use "heat" and "thermal energy" consistently or gloss the second.
+10. Ladder Figs 6-9: label the refrigerant segments liquid, vapour, liquid + vapour.
+11. Flag that the fans also use electricity.
+12. Phone: the stacked "without" panels crop the 40 °C tick; keep one y-range. At 320 px SVG labels fall to about
+    10 px; switch to the narrow artboard sooner or enlarge the labels.
+13. Cut or move the display formula W = Q / COP; rephrase the scene 1 and scene 12 "Notice" sentences that point at
+    nothing on screen.
+14. Sharpen the analogy's breaking point: heat cannot be grabbed and pushed, so the machine makes its carrier
+    colder than the outdoors and then hotter than the house.
+
+### 4.3 What was done
+
+Order: the fail, then the doubts, then the fixes list. All edits are in `page.html`, made by a script and checked
+in the browser; no claim was removed, and the only ledger change is C23 (below).
+
+| Fix | Rubric | What was done |
+|---|---|---|
+| 1 | B5, B8, H1, H2 | Scene 6, after Fig 6: "It can boil while colder than freezing air because it is at low pressure here, and the lower the pressure on a liquid, the lower the temperature at which it boils" (C23), with the mountain town (C32) moved here from scene 9. Scene 7 gains a paragraph: the higher pressure "raises the temperature at which the refrigerant boils, or condenses back into liquid, to above the room's (C23). So indoors the vapour can condense." Scene 8: "Giving up its heat at high pressure ...". Scene 9 now only reverses the squeeze: "in the valve the pressure drops abruptly, and with it the boiling point", then "At the low pressure the liquid is suddenly above its own boiling point, so part of it boils off at once ...". Ledger C23 now states both directions and the condensing temperature, sourced to the OpenStax 10.3 definition (boiling point = temperature at which the vapour pressure equals the surrounding pressure; condensing is the reverse) and to the input for low and high pressure on the two sides (C12, C13). No new number. |
+| 2 | E2, H1, H2 | Scene 11 now opens: "But the lift is not free, and its size depends on the step between the outdoor air and the house air. A warmer house means the refrigerant must be squeezed hotter still before heat will flow out of it, downhill, into the house (C24), so the compressor lifts it further and does more work for each joule of heat (C6)." "Lift" now names the refrigerant's climb and "step" the gap between the airs. The optional mini ladder was not added (see 4.4). |
+| 3 | E1 | Fig 11's hollow "27 °C: 10.0" reference is now drawn in both states (wide and phone). In the JS state the dot hides it only at 27 °C, and its label yields to the dot's label from 21 °C up, so the two never collide (checked at 5, 20, 21, 27, 34 and 35 °C). Description updated. |
+| 4 | — | Worded qualitatively: "the compressor has to lift it by more than the gap between the two airs (C24): on the ladder it had to swing from below −3 °C to above 7 °C, more than the 10 K between them." Scene 6's "only above or below each band counts" is gone with the intro cut (D6). |
+| 5 | B1, C4, C5 | Partly. The axis change was not made (see 4.4). Fig 1's finding annotation now sits at the left, directly above the two marks, and the note "The scale runs on to 30 for a number at the end." sits above the empty right part it explains. |
+| 6 | E1 | The house slider now sits directly under Fig 11's x-axis: its track spans 5-35 °C plus one knob width, so knob and dot share x (measured: equal to 0.1 px at 1280, 390 and 320 px). The visible "house temperature" label is dropped (it stays for screen readers); the vermillion axis title above the slider names it. On phones the separate value readout is hidden; the readout line below gives the value. |
+| 7 | C5, E1 | Fig 3 gains "the same step, enlarged:": an ink bar on a 0-40 K scale (5.5 px per K) that grows with the slider, from 10 K to 37 K, with a dashed blue outline at 27 K for the very cold day (shown when the slider is away from −20 °C, like the ruler's dashed mark). Dragging left now visibly widens something. Caption and description updated. The "outdoor air is still ... above" label is held clear of the bar. The vertical slider was not built (see 4.4). |
+| 8 | C4 | Fig 10 (wide and phone): the refrigerant line is ink again, the work arrow and "work in" purple, the valve green, and the compressor and valve station labels and locator dots in their hues, as the plan's scene 10 specifies. The heat arrows keep their heavier stroke and bold labels. "What changed" now reads "heat flows down twice; the only climb is the refrigerant's, paid for by the compressor"; caption, title and description match. |
+| 9 | A2, D2 | Scene 4: "(A joule is a small amount of energy; the ratios are the same in kilowatt-hours, the unit on an electricity bill.)" Scene 3 glosses the term at its first use: "less *thermal energy*, the energy a body holds by being warm (heat is this energy on the move)". |
+| 10 | C7 | Phase labels on the refrigerant line, wide and phone: Fig 6 "refrigerant: liquid → vapour"; Fig 7 "vapour" on the rise; Fig 8 "vapour" and "liquid" at the two ends of the indoor segment; Fig 9 "liquid" before the drop and "liquid + vapour" after it. Descriptions updated. |
+| 11 | F2 | Scope line: "the electricity the fans use is left out". Scene 4: "in this ideal picture, which leaves out the fans, the meter counts only the purple square". "The only place work goes into the refrigerant" (scene 7) stays: the fans work on air, not on the refrigerant. |
+| 12 | G2 | The phone "without" panels of Figs 6 and 7 now use the same y-range as their fix panels, with the 40 °C tick (Fig 6 phone 700 → 795 px, Fig 7 689 → 787 px; Fig 9 already matched). Fig 7's grey ghost arrows were shortened so they no longer cross the "7 °C room" label. Below about 376 px, figures now run nearly edge to edge (4 px margin, captions keep the gutter) and figure text is scaled up slightly (narrow artboards and narrow figures 1.08x, column figures 1.65x). Smallest rendered SVG text at 320 px: 12.2 px (was 9.9); at 390 px unchanged (12.4). The narrow ladders' "heat out, downhill" arrows and label moved 3-8 units left to stay clear of the valve. At that width the Fig 3 control row puts its label above the slider. |
+| 13 | D6 | The display formula W = Q / COP moved into the scene 11 formula details box, with its ledger mark (C3). Scene 1: "Energy cannot come from nothing, so ..." (no "Notice"). Scene 12: "In both square charts, Figures 4 and 11, most of the heat came from the blue squares: the outdoors." |
+| 14 | D3 | Scene 10: "A water pump grabs the water and pushes it uphill. Heat cannot be grabbed and pushed; it only ever flows downhill. So a heat pump changes the temperature of its carrier instead: it makes the refrigerant colder than the outdoors to take heat in, and hotter than the house to give it off." The filled analogy row matches. |
+| — | D6 | Scope line cut from about 60 to about 40 words; the scene 6 frame paragraph from about 95 to about 65 words. |
+
+### 4.4 Not done, and why
+
+- **E4** (fail): owner decision G11, as in 2.1.
+- **A4 Novelty** (doubt): no fix names a change; a new figure form would be a plan-level change.
+- **Fix 5, the 0-6 axis growing to 30 in Fig 12, or unit squares in Fig 1**: contradicts the plan, which fixes
+  one 0-30 axis "so that scene 12 can reuse it unchanged" (scene 1) and "the scene-1 axis (COP 0-30) unchanged"
+  (scene 12). The annotation was moved to the marks instead. If the owner wants the zoom, the plan should change
+  first.
+- **Fix 2, the optional mini ladder with a ghosted taller rise**: not added. The new sentence makes the link in
+  words; an extra mini ladder in scene 11 would put a second figure next to the interactive one (C2, B7).
+- **Fix 7, a vertical slider beside the ruler**: not built. Vertical range inputs need writing-mode support that
+  differs across browsers, and the new horizontal step bar already moves in the slider's direction.
+- **H1-H3**: only checkable at the pilot. The hotspots the reviewer named (boiling at −10 °C, condensing indoors,
+  lift vs step) were addressed by fixes 1 and 2.
+
+### 4.5 Re-check
+
+Headless Chromium at 1280x900, 390x844 and 320x800 (deviceScaleFactor 1), per-figure captures and viewport slices
+(kept in the session scratchpad, not in the repository):
+
+- **Console and network:** no console errors, no network requests.
+- **Overflow:** none (scrollWidth 1280, 390, 320), also with all 15 details boxes open.
+- **IDs and links:** no duplicate IDs; every in-page link has its target; each of the 27 ledger marks' aria-label
+  matches its ledger status.
+- **Sliders:** Fig 3 by keyboard (Home, ArrowRight ×10, End): −30 °C gives 243 K and a 37 K bar, −20 °C hides the
+  dashed reference, 5 °C gives a 2 K bar. Fig 11 at 5, 20, 21, 27 and 35 °C: knob and dot share x at all three
+  widths; at 27 °C the reacting sentence appears. Eight Tab presses reach the first slider, as before.
+- **Without JavaScript:** Fig 3 shows the −20 °C mark and the dashed 27 K outline; Fig 11 shows the 27 °C reference
+  and the static pictogram.
+- **Smallest SVG text:** 13.0 px desktop, 12.4 px at 390, 12.2 px at 320.
+- **Collisions:** checked by bounding boxes and by eye for every figure at all three widths; none beyond adjacent
+  lines of the same label.
+- **Page height:** desktop 17,810 → 18,416 px; phone 21,679 → 22,436 px (equal-height phone panels, the Fig 3 bar,
+  the scene 6 and 7 pressure sentences).

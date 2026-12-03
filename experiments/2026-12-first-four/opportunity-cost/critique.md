@@ -183,3 +183,130 @@ I looked at the viewport slices and at element shots of Figures 1, 3, 6, 7 and 8
   aria-valuetext. Dragging the independence slider works, and the verdict height stays constant. Own numbers
   ($150,000 / $20,000) shift the salary range to $105k-$155k and switch the label to "you"; reset restores Mira.
 - Without JavaScript, the sliders, own-numbers box and prediction buttons are hidden.
+
+## 5. Second review (2026-12-03)
+
+A second, independent reviewer applied the rubric to the polished page (v3). It did not see `items.md` or
+`results/`, and neither did the revision below. Console errors: none at 1280, 390 or 320 px.
+
+| Criterion | Verdict | Note |
+|---|---|---|
+| A1 (G) Finding worth showing | pass | One finding with verbs: the cost of a road is the best other road, so free is not zero, books can hide a loss, and sunk money drops out. The fork adds something the Wikipedia input does not have. |
+| A2 Named reader | pass | Sections 1-4 speak to "you"; Mira carries sections 5-7 as planned. |
+| A3 Form matches need | pass | Understanding content throughout; the own-numbers tool is small, inside a details box. |
+| A4 Novelty | doubt | The "road not taken" framing is common. New: the documented wrong answers as structure and the sunk block before the fork (Figure 7). |
+| B1 Motivating opening | doubt | The title ("Every choice costs the best road you don't take") and the standfirst gave the rule before the prediction, so a careful reader could work out $10 from the header. |
+| B2 Micro-motivation | pass | Every section ends in a but/therefore line; Mira's "$6,000" objection bridges into section 7. |
+| B3 Causal spine | pass | Connectives at every transition; the s4→s5 one ("the mix-up gets easier ...") was unclear. |
+| B4 Concrete before abstract | doubt | Right order inside sections, but the header stated the definition first. |
+| B5 One new thing per step | doubt | Section 5 brings in Mira, explicit, implicit and full cost, a sorting table and the printer; section 6 economic profit, non-money value and two sliders. |
+| B6 Misconception confronted | pass | M1-M3 stated fairly with the authors' readings; $50 gets a fair hearing; M4 fails on Mira's books; M5 in Mira's words fails in Figure 7. |
+| B7 Focused structure | doubt | Three example worlds; Figures 5 and 6 are not forks, and section 5 never shows the $25 as the best road not taken. |
+| B8 Rediscoverable steps | pass | "You could only take one road, so you lose the best other one" is a move a reader can make; the s3 prompt targets it. |
+| C1 Core ideas have figures | pass | Eight figures, one per section, covering every core idea. |
+| C2 One idea per figure | doubt | Figure 4: only the $10 panel carried a cost across to Clapton; the wrong panels never showed their claimed cost. The second row of the Figure 5 table does no work until section 6. |
+| C3 Form fits the relation | pass | Bars for shares, a fork on one money axis, stacked bar and waterfall for part-whole, aligned pair for invariance. |
+| C4 Emphasis on the point | pass | Vermillion reserved for value given up; small deviation: the negative economic-profit bar in Figure 6 was ink, not vermillion as planned. |
+| C5 Words at the parts | pass | Direct labels, finding headlines, claims in captions. |
+| C6 (G) Graphical integrity | doubt | Figure 1 headline "Four in five respondents missed it" overstated 78.4 %. Clapton's unknown value faded out between about $26 and $57, which still suggested a length. |
+| C7 Diagram stands alone | pass | Typed titles, labelled segments, an "in words" box on every figure. |
+| C8 Consistent colour vocabulary | doubt | Blue is "what a road gives you", but the visible blue in Figures 2, 3 and 8 is the net remainder, while the $50 panel of Figure 4 uses blue for the gross $50. |
+| D1 No seductive details | doubt | No ornament, but a grey meta-box with the tag legend sat before the hook, 18 boxed flags break the prose, and the s3 flag sat after "opportunity cost of choosing Clapton". |
+| D2 Jargon handled | pass | Each term defined at first use; "limited resources and mutually exclusive alternatives" (s2) was never used again. |
+| D3 Bounded analogy | pass | No outside analogy; the fork's limit is stated in s8. |
+| D4 Realistic examples | pass | Puzzle from the study, supply run from the input, Mira's books plausible and flagged. |
+| D5 Personal voice | pass | Second person, conversational. |
+| D6 Concise | doubt | About 2,670 words in the main line plus 8 figures and 4 prompts, more than the planned 10 minutes. |
+| E1 Interaction buys thinking | pass | Genuine prediction; goal reachable by keyboard. Flaws: no way to see the data without picking; pick locked once made. |
+| E2 Explanation, not just output | pass | The waterfall shows where the gap comes from. |
+| E3 Motion only for change | pass | Only an opacity transition, cancelled under reduced motion. |
+| E4 Generative activity | pass | Prediction, self-explanation, faded twin, two recall prompts. |
+| F1 (G) Claims traceable | doubt | Numbers match the ledger. Open: "word for word" not checkable from the raw note; "Four in five" vs 78.4 %; O'Donnell paraphrased more broadly than his contrast; "some economists call it the gross opportunity cost" turned a colleagues' proposal into established usage. |
+| F2 Simplifications flagged | pass | Scope box, tags, convention named, C13 worded "it follows that". |
+| F3 Limits stated | pass | Convention dispute, estimates and personal values, taxes and risk, input inconsistencies. |
+| G1 (G) It works | pass | No errors, no overflow. Bugs: reset did not reset the sliders; each keystroke re-clamped the salary slider; the Figure 6 caption still spoke of Mira with own numbers; on a 390 px phone the Figure 7 guide crossed "take the job: $49,000". |
+| G2 (G) Accessibility floor | pass | Contrast passes (c2 4.54, c4 4.52 barely); native controls, live region, valuetext, reduced motion, reflow at 320. |
+| G3 Figure description | pass | role=img titles, "in words" boxes, data tables. |
+| G4 Reading system | pass | Literata 19/30.4 px, about 54 characters per line (narrower than the exemplars' 66-80), consistent width ladder. |
+| G5 Not the default look | pass | Precise vector register; the fork is the one variation axis. |
+| H1-H3 Outcome | doubt | Not checkable here; the header's give-away of the rule would bias the logged prediction. |
+
+Beauty note (reviewer, condensed): calm and well set, close to the Ciechanowski end of the exemplar table; Figures 3
+and 7 are the best moments. Dragging it down: the grey meta-box before the hook, 18 boxed flags, two-line headings,
+a dead band under the Figure 6 verdict, and a Figure 4 grid of near-identical panels that read as repetition rather
+than contrast.
+
+### Fixes requested by the second reviewer
+
+1. Header spoils the puzzle: use a neutral or question title and a standfirst without the rule; move the rule to the
+   s3 or s8 headline; move the tag legend out of the header.
+2. Section 5 bridge: show the $25 as the best road not taken (a tiny fork, or at least a label); rewrite the s4→s5
+   connective.
+3. Figure 4: draw each answer's claimed cost on Clapton's row with the true $10 faint; put the figure before or
+   between the three answer paragraphs; branch labels left of the bars; drop or explain the two grey tones.
+4. Figure 8: add the decision comparison from Figure 3 (dashed line from the best road not taken to the chosen road,
+   "take it only if what is left over is longer").
+5. Blue binding: draw the net remainder in a neutral tone, or say in s2 that the blue that remains is the net value.
+6. Figure 1 headline: "Almost four in five"; wrong-pick reveals could name the share ("you are with the 25.6 %").
+7. Let readers who will not commit see the data (skip link that logs "skipped"); optionally allow changing the pick.
+8. Own-numbers tool: reset should restore the sliders; re-fit the salary range on change, not per keystroke; swap the
+   Figure 6 caption when own numbers are in use.
+9. Cut about 10-15 %: the s2 jargon sentence, the s4 prose once Figure 4 carries the contrast, the first s6
+   paragraph.
+10. Move the s3 "added" flag to the $10; consider merging adjacent flags.
+11. Integrity: confirm the question against the PDF or drop "word for word"; narrow the O'Donnell paraphrase; phrase
+    C33 as a colleagues' proposal.
+12. Render: Figure 7 guide through the phone label; negative economic-profit bar vermillion; reduce the empty band
+    under the Figure 6 verdict.
+
+### What was changed
+
+| Fix | Change |
+|---|---|
+| 1 | Title is now "What does a choice really cost?" (also the `<title>` and meta description). Standfirst: "A free concert ticket, an hour spent shopping, a small business whose books show a profit: what does each choice cost you? The first of these questions split trained economists four ways." The scope line no longer names net values ("counted the way the puzzle's authors count it") and ends with one line pointing to Sources and claims for the tags; the tag legend itself was already in the ledger intro. The rule now heads section 3: "Every choice costs the best road you don't take" (one line instead of two). |
+| 2 | Section 5 now says the hour's best other road was billing it at $25, "so, as with Dylan, the trip also costs her what that road would have left her". The Figure 5 vermillion label reads "on no receipt: $25, the road not taken, billing that hour (implicit)" (both layouts and the description). s4→s5 connective: "But in daily life the mix-up is easier still, because only some of what a choice costs leaves a receipt." No mini fork was drawn (see skipped). |
+| 3 | Figure 4 rebuilt: each panel has the branch labels left of the bars as in Figures 2-3, a $0/$10/$50 axis, and on Clapton's row the claimed cost as an ink bar ("claims: $0, his price", "claims: $40", "claims: $50"), with a faint vermillion mark at the true $10; the $10 panel keeps the vermillion transfer. Dylan's bar in the $0 panel is one grey tone; in the $40 panel the ignored part is plain grey. The figure now follows a one-paragraph key and comes before the $0/$40/$50 paragraphs, which were shortened. Caption and description updated. |
+| 4 | Figure 8 (both layouts): a dashed vermillion line runs from the end of the best-road bar up to a threshold mark on the chosen road's bar, annotated "take your road only if what is left over is longer than this". To make room, the row title "the best road you don't take" was dropped (the bar keeps its label "best road not taken: count once"), the best-road bar was shortened to 30 % of the chosen road's value and the grey "rest" bars below it. Caption and description updated. |
+| 5 | Prose fix in s2: "the blue that is left, up to the ink tick, is the road's net value". Blue stays bound to what a road gives; what remains of it is the net value. The figures were not recoloured (the earlier polish kept Dylan's net segment blue for the binding). |
+| 6 | Figure 1 headline "Almost four in five respondents missed it." (both layouts). Wrong-pick reveals now say "You picked $40: you are with the 25.6 % below." |
+| 7 | A quiet "Skip and show the answers" button under the four choices opens the answers and emits `prediction` with `{ pick: null, skipped: true }`; the choices are then disabled. Changing a pick after the reveal is still not allowed (see skipped). |
+| 8 | Reset restores Mira's books and the sliders ($55,000 / $0, original range), so −$7,000 returns. The own-number fields are read on `change` (Enter, blur, spinner), not on each keystroke. The first sentence of the Figure 6 caption switches to "Your books support either decision, depending on what your best other job pays and what independence is worth to you." while own numbers are active; the rest of the caption was made reader-neutral. |
+| 9 | Cut: the s2 jargon sentence; the s2 figure-key sentence; the s4 key and the three answer paragraphs; the s4 details opener; the first sentence of s5 (it repeated the heading); the s5 implicit-cost paragraph; the first s6 paragraph folded into one sentence and the "books are not wrong" sentence shortened; s7 paragraphs 1-2 and the Figure 7 caption; the "four bars" paragraph in s1. Ledger rows C1 and C14 reworded to match. Net: main-line text (prose, captions, details boxes; no ledger, SVG or descriptions) went from about 2,670 words (the reviewer's count) to about 2,560 (same exclusions), about 4 %, because fixes 2, 3 and 7 added text. |
+| 10 | The s3 "added" flag (C21) now sits on "$10". The "illustrative" flag on "staying home" (C17) was removed: owner decision 3 requires flags for added facts, not for explanatory devices, and C17 stays in the ledger. 17 flags remain (one of the two `simplified` flags shows, depending on JavaScript). |
+| 11 | The question was checked against the paper's text (bepress manuscript PDF, the mirror named in the raw note, p. 3) on 2026-12-03 and matches word for word, including "On any given day"; "word for word" stays, and ledger C19 records the check. The raw note's key-point fragments are unchanged (raw notes are immutable). O'Donnell now: "the same best choice follows from explicit costs alone or from explicit and implicit costs combined"; C25 quotes his section-6 sentence. C33 now reads "some of the authors' colleagues proposed calling it the 'gross' opportunity cost" (checked against p. 7), in the page and the ledger. Also: "The authors are least certain" became "less sure", as in the source ("less certain"). |
+| 12 | Figure 7 phone layout: the dotted guide is broken around "take the job: $49,000". Figure 6: the economic-profit bar is vermillion when negative and ink otherwise (static default and script; noted in the description). The verdict's reserved height went from 4.4 to 2.9 em on desktop (4.35 / 5.8 em on phones) after shortening the tie reactions to one line ("The break-even salary is the accounting profit." / "Break-even salary: accounting profit + $X."), and the waterfall's top padding was trimmed; measured heights stay constant across all slider states. |
+| doubts | C6: Clapton's unknown value in Figures 2 and 3 is now two faint dashed lines of even weight running along the whole axis and off its edge, so there is no fade that ends near a value; caption and description updated. In Figure 4 the unknown value is no longer drawn (Clapton's row holds the claimed costs). Figure 5 phone layout: `overflow="visible"` so the "$250" tick label is not clipped at 320 px. |
+
+### What was skipped, and why
+
+- Fix 2, the mini fork inside Figure 5: not drawn. The $25 segment sits at the end of a stacked bar ($200 to $225), so
+  a fork on the same axis would need a floating bar or a second axis, and Figure 5 would carry two relations (C2).
+  The label and the prose now name the $25 as the road not taken, the reviewer's minimum.
+- Fix 5, recolouring the net remainder: not done. The polish pass kept Dylan's net segment blue for the colour
+  binding; the s2 sentence now states what the remaining blue means.
+- Fix 7, changing the pick after the reveal: not done. The logged prediction must be the first commitment; a skip
+  also disables the choices, because the reader has seen the data.
+- Fix 9, the full 10-15 %: about 4 % net. The cuts listed above came to roughly 170 words, but fixes 2, 3 and 7
+  added text. Further cuts would hit the planned quotes (B6) or the plan's scene content (printer, sorting table).
+- C2 / B5, the Figure 5 table's second row (Mira's salary): kept. The plan specifies it as the forward hook to scene 6,
+  and the caption says so.
+- Beauty note, two-line headings: only the section 3 heading got shorter (fix 1). The others carry each section's
+  claim, which the polish pass chose for the skim.
+- A4 and H1-H3: plan level or not checkable here.
+
+### Checks after the revision
+
+Headless Chromium (Playwright), deviceScaleFactor 1, at 1280x900, 390x844 and 320x700; element shots of every figure
+and viewport slices of the header, prediction box and sections 4-6, all looked at.
+- Console errors and page errors: none at any width, with and without interaction. Horizontal overflow: 0 px.
+- Figure text: smallest 12.9 / 12.5 / 12.1 px. No label outside its drawing (after the Figure 5 fix) and no new
+  label collisions; the automatic check reports only line-pair box overlaps and the tick marks that touch their
+  labels' boxes, as before.
+- Prediction: a pick rings the answer, opens the data and names the share; "Skip and show the answers" opens the
+  data, disables the choices and emits `{ pick: null, skipped: true }`. Without JavaScript the skip button is hidden
+  and the answers stay behind their summary.
+- Waterfall: eight slider states (including ties with and without independence) keep the verdict height constant
+  (55 / 74 / 99 px); Home plus 18 right-arrow presses reaches $48,000 with matching aria-valuetext and fires the goal
+  event. Typing 150000 into revenue leaves the salary slider untouched until the field is left; then the range moves
+  to $103,000-$153,000, the caption and slider label switch to "you", and reset restores $55,000 / $0 and −$7,000 with
+  a vermillion economic-profit bar.
