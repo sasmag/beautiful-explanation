@@ -288,3 +288,151 @@ Headless Chromium (Playwright), deviceScaleFactor 1:
   duplicate ids.
 - Screenshots (every figure at desktop and phone, viewport slices at every scene, slider at 6, a prediction state) are
   in the scratchpad, not in the repository.
+
+## 5. Second review (2026-12-03)
+
+A second independent reviewer applied the [quality rubric](../../../wiki/processes/quality-rubric.md) to the page
+after the polish pass (section 4). Like the first reviewer, it did not see `items.md` or `results/`. Its text is
+reproduced below as given, without corrections. Sections 5.3 and 5.4 record what was changed and what was skipped.
+
+Console errors found by the reviewer: none.
+
+### 5.1 Rubric
+
+| Criterion | Verdict | Reviewer's note |
+|---|---|---|
+| A1 (G) Finding worth showing | pass | The point is stated and then earned: same output, three times the wait, and a full column tells people where to help. The bridge from WIP limits to L = λW, which the input never draws, carries scenes 4-5. |
+| A2 Named reader | pass | Mara and the stakeholder question open the page. Software terms (epic, feature acceptance, deployment) match her prior knowledge. The own-board prompt in scene 4 speaks to her situation. |
+| A3 Form matches need | pass | Reference lists (the six Definition of Workflow elements, the 2+4 and 3 practices) are confined to one closing details box. How-to is excluded in the scope line. |
+| A4 Novelty | doubt | Little's law on a board is common in practitioner talks. What is fresh here is the queue picture, the starving side of the input's own deployment example, and the toy knee. |
+| B1 Motivating opening | pass | A stakeholder question, two boards and a committed guess. No promise of importance. The title, standfirst, scope line and first H2 restate the same idea four times before the question arrives (see fixes). |
+| B2 Micro-motivation | pass | Every scene ends with a question that motivates the next one. |
+| B3 Causal spine | pass | But/therefore connectives hold throughout. One local break: scene 4 says 'only the pile changes the wait' and the next paragraph says 'the only two levers ... are the pile and the finishing rate'. |
+| B4 Concrete before abstract | pass | A card line and the server queue come before L = λW. Key-frame panels come before the trade-off chart. The toy is introduced before its curves. |
+| B5 One new thing per step | doubt | Scene 6 adds push/pull, the pull signal and the limit together. Scene 9 adds stability conditions, 'after the fact' and the SLE together. 'Knee' is used in the toy note before the figure labels it. |
+| B6 Misconception confronted | pass | M1 (scenes 1, 3), M2 (8), M3 (2), M4 (9) and M5 (10) are each voiced and made to fail. Scene 3 states the rule before voicing the belief ('Starting more still feels productive...'), which weakens the refutation order the polish pass introduced. |
+| B7 Focused structure | pass | Ten scenes on one running board, about 3,000 words of main line. Scene 5 is the thinnest and could fold into 4. |
+| B8 Rediscoverable steps | pass | 'A new epic waits behind 24 at 4 a week' is a move the reader can make before the law is named. |
+| C1 Core ideas have figures | pass | Ten figures, one per scene. |
+| C2 One idea per figure | pass | Each figure passes the removal test. The bank-branch schematic in Figure 5 is grey and carries no numbers; it is the weakest and nearly decorative. |
+| C3 Form fits relation | doubt | The forms fit (aligned boards, small multiples, queue row, key frames, two curves, dot strip). But on desktop the time brackets in Figures 1 and 10 are drawn along the board's column axis. B's 6-week bracket runs exactly from the start line to the finish line, and A's 2-week bracket ends in the middle of Development, so duration reads as position in the workflow. On phone the boards are vertical and the bracket is a separate axis, which works. |
+| C4 Emphasis on the point | pass | Accent on grey works. Purple sits on the stopping column in Figures 6 and 10, and the reveal bracket and guess bracket carry Figure 1. |
+| C5 Words at the parts | pass | Direct labels throughout, no legends. Figure headlines state the finding, and Figure 8's headline changes once the reader reaches the goal. |
+| C6 (G) Graphical integrity | doubt | Card counts match the numbers exactly (8, 24, 16, 2+1+5, 3+2+3). The Figure 9 data average 2.0 with 17 of 20 at or under 3 weeks (checked). But in scene 10 the per-column limits 4, 2 and 5 allow 11 epics, not 8, so 'with limits ... the honest answer drops to about two' depends on today's count, not on the limits. It also compares a per-column setup with the whole-board toy knee. |
+| C7 Diagram stands alone | pass | Typed titles, labelled start and finish lines, captions, and a 'Figure n in words' block on every figure. Figure 6 is cluttered: the 'help here' arrow crosses the outlined ready cards and the 'can't move' leader line. |
+| C8 Consistent colour vocabulary | doubt | Blue, vermillion, green and purple are bound across prose, figures, formula and slider. Exception: in Figure 7, panels 2 and 3 draw deployment's '2 / 5' and '0 / 5' badges in the purple 'at limit / stop' style. That contradicts purple's meaning and Figure 10's own rule that grey badges mark columns below their limits. |
+| D1 No seductive details | pass | No ornament. The people icons appear only where help moves. |
+| D2 Jargon handled | doubt | WIP, throughput, cycle time, pull and SLE are glossed at first use. The same thing is called 'knee' (toy note, Figure 8 goal headline and caption, scene 10) and 'bend' (scene 8 prose, scene 9). 'Slowest step' and 'full column' are left ambiguous (see C-level conflict in fixes). |
+| D3 Bounded analogy | pass | No analogy is used. Real instances from the input (the server, the bank branch) stand in for one. |
+| D4 Realistic examples | pass | Uses the input's own deployment example and epics. Four epics a week is fast for epics but is tagged illustrative. |
+| D5 Personal voice | pass | A calm colleague register in the second person ('your board'). |
+| D6 Concise | doubt | The opening says the point four times (title, standfirst, scope line, H2). Scene 7's prose repeats its caption almost word for word. About 10% could go. |
+| E1 Interaction buys thinking | pass | The prediction commits the reader before the reveal and marks the pick on the figure. The slider has a goal, the headline is gated on reaching 6, and at the default of 24 the curves are already drawn. Weak spot: after a pick the page scrolls Figure 1 to the top, so the 'You picked ... / why' text lands below the fold (desktop top 921 px of a 900 px viewport; phone 1322 px of 844). |
+| E2 Explanation, not just output | pass | Below 6 the board strip shows feature acceptance with an empty dashed slot and 'slowest step idle half the time', not only numbers. |
+| E3 Motion only for change | pass | No animation. The reveal scroll respects prefers-reduced-motion. |
+| E4 Generative activity | pass | Prediction (scene 1), own-board prompt (4), why-prompt (7) and two recall prompts (10), each with a disclosure. |
+| F1 (G) Claims traceable | doubt | Every flag links to an open claims-table row (tested with C26). Numbers match the ledger, and the 44% / 29% stock-flow figures match the Cronin raw note. One overreach: scene 8 says the Kanban Guide 'puts the aim the same way' as choosing a limit at the knee. The Guide's sentence (raw note: 'operate neither above nor below the agreed upon control') is about keeping actual WIP at an agreed limit, not about where to set it. |
+| F2 Simplifications flagged | pass | Toy, illustrative, assumption and 'our reading' flags are in place. Figure 4's caption and a details box flag the growing-board use of 24 ÷ 4. 'John Little proved that this reasoning holds' slightly conflates a FIFO wait with a long-run average, though the caption corrects it. |
+| F3 Limits stated | pass | Scene 9 is about the law's limits. Variability and slack are flagged on Figure 8. A 'what this page simplified' box closes the page. |
+| G1 (G) It works | pass | No console errors, page errors or failed requests. No horizontal overflow at 1280, 640, 390 or 320 px. All four picks, slider drag, arrows, Home/End and PageUp/PageDown work. The no-JS fallback shows three marked states and three strips. |
+| G2 (G) Accessibility floor | pass | Text contrast is at least 4.50:1; the bound hues are close to the floor (green 4.50, purple 4.52, vermillion 4.54). Native buttons are in a fieldset. The slider has aria-label, aria-valuetext and an aria-live sentence. The SVGs use role=img with aria-labelledby and aria-describedby. Smallest SVG text is about 12.4-13 px effective. Keyboard order is sensible, with about 30 flag links as tab stops before the slider. |
+| G3 Figure description | pass | Every figure has the fixed order Type, Frame, Facts, Pattern, Claim, plus data tables for Figures 1-3 and 7-9. |
+| G4 Reading system | pass | Literata body about 19 px at 1.6 leading, a 33rem column, and narrow / column / wide width classes applied as planned. The phone layout restacks the boards vertically (like the Reuters approach) instead of shrinking them. |
+| G5 Not the default look | pass | Near-white ground, serif body, hairline details boxes, no gradients, shadows or emoji. The constant left-to-right board is the one variation axis. |
+| H1-H3 Outcome | doubt | Not checkable here; items are frozen elsewhere. Likely confusion hotspot: which column is the bottleneck (feature acceptance per Figures 3 and 8, deployment as the scenes 6-8 prose implies). |
+
+No criterion failed. Gating criteria: A1, G1 and G2 passed; C6 and F1 were doubts.
+
+Beauty note (reviewer): the page sits in the calm, practical register of the better teardown exemplars (Literata on
+near-white, one centred column, hairline details boxes, no gradients, shadows or emoji), with one constant
+left-to-right board and four bound hues used consistently, the Ciechanowski / Red Blob rhythm (colon, figure, "Notice"
+line) and the best phone handling in the teardowns. What keeps it from feeling finished is figure craft rather than
+style: many 13 px grey labels on desktop figures, crossing leader lines in Figure 6, the stop colour misused in
+Figure 7, the desktop time brackets on the column axis, and an opening that repeats itself before the first figure.
+
+### 5.2 Fixes proposed by the reviewer (in its priority order)
+
+1. (highest: concept conflict) The page calls feature acceptance the slowest step (scene 3, Figure 3 label, Figure 8
+   strip and idle label), yet scene 8 says "a limit so low that the slowest step runs dry, the way deployment ran dry
+   in panel 3, does cost output", which makes deployment sound like the bottleneck; scenes 6-7 also put the full and
+   then empty column in deployment. Rewrite the scene-8 sentence to point at the slowest step itself; in scene 6 add
+   one sentence saying the column that is full today shows where work is stuck right now, which need not be the step
+   that is slowest on average.
+2. Scene 10 and Figure 10 arithmetic: limits 4 + 2 + 5 allow 11 epics, not 8, so "the board holds 8, a little above
+   the toy team's knee" and "the honest answer drops ... to about two" are a snapshot, not a consequence of the limits
+   (11 at 4 a week is about 2.75 weeks). Choose limits that sum to 8, or say the limits allow at most 11 and today it
+   holds 8. Drop the comparison with the whole-board toy knee, or state that the toy used one board-wide limit.
+3. Figures 1 and 10, desktop: take the green time brackets off the column geometry; draw them against a separate
+   weeks ruler (0-6 with ticks) below both boards, as the phone layout effectively does; the same for the dashed
+   "your guess" bracket.
+4. Prediction reveal: after a pick the script scrolls Figure 1 to the top, pushing the "You picked ... / why" text
+   below the fold. Scroll so board B's brackets and the first reveal line are both visible, or put the one-line why
+   next to the dashed bracket.
+5. Figure 7: draw deployment's "2 / 5" and "0 / 5" badges grey, not in the purple at-limit style; in panel 3 the
+   purple belongs only on the dashed empty "ready".
+6. Scene 8: replace "The Kanban Guide puts the aim the same way" with a framing the source supports (keeping actual
+   WIP at the agreed control from both sides, not setting the limit at the knee).
+7. Scene 4: remove the back-to-back contradiction between "only the pile changes the wait" and "the only two levers
+   ... are the pile and the finishing rate".
+8. Use one word for the bend: either "bend" everywhere, or define "knee" in the instruction sentence.
+9. Scene 3: restore the refutation order (belief first, then "But finishing is capped by the slowest step ...").
+10. Figure 6: untangle the labels. Route the "help here" arrow below the cards and move "can't move: deployment is
+    full" to the side opposite the arrow.
+11. Opening: cut one of the standfirst or the scope line; keep the scope line's "Not covered" part.
+12. Experiment logging: PageUp and PageDown call update() but fire no "change" event, so keyboard paging is not logged.
+    Call log('slider', value) in the keydown handler.
+13. No-JS Figure 8 (minor): the strip label "slowest step idle half the time" crowds the TOY note; add space below the
+    three strips.
+
+### 5.3 What was changed
+
+No criterion failed, so the doubts were taken first (most are addressed by the numbered fixes), then the fixes in
+order. `page.html` was edited in place with a script, as in the polish pass; the generator scripts outside the
+repository were not updated and no longer reproduce the page.
+
+| Item | What changed |
+|---|---|
+| Fix 1 (D2, H1-H3) | Scene 8 now reads "a limit so low that feature acceptance, the slowest step, runs out of work does cost output". Scene 6, after Figure 6, adds: "A full column shows where work is stuck today; that need not be the step that is slowest on average, which on this board is still feature acceptance." |
+| Fix 2 (C6) | Scene 10: "With a limit on every column, 4, 2 and 5, the board can hold at most 11 epics. While the team still finishes 4 a week, the average wait can grow to about 2.75 weeks (11 ÷ 4), but not to six. Today the board holds 8 ..." Mara's answer is now "about two weeks on average, and under three while the limits hold". The comparison with the toy knee is gone. Figure 10 shows both numbers (today 8, about 2 weeks; every column full, 11, 2.75 weeks, dashed grey); caption, description (Frame, Facts, Pattern) and ledger row C27 (now "at most 11", "11 ÷ 4 = 2.75") follow. The limits themselves were kept, because deployment's five is the source's limit. |
+| Fix 3 (C3) | Figure 1, desktop: the brackets under each board are gone. Below both boards a "Weeks from start to finish" ruler with numbered ticks 0-6 carries rows A (2 weeks), B (6 weeks) and the dashed guess for B; it starts at x = 40, not at the start line, as Figure 4's bracket does, and keeps the 92 units per week of Figures 4 and 10. Figure 10, desktop: the same kind of ruler (0-3). The phone layouts were left as they were (the reviewer found them right). Figure 1's caption now says the brackets are "a length in time, not a place on the board"; its description names the ruler. |
+| Fix 4 (E1) | The reveal no longer scrolls Figure 1 to the top. It scrolls the least distance that shows board B's bracket (desktop: the ruler) and the reveal text below it; if both do not fit, the bracket goes to the top and the reveal follows. Measured after a pick: desktop 1280 x 900, ruler top 16 px, "You picked" bottom 640 px, "why" bottom 722-782 px; phone 390 x 844, B bracket at 16 px, "You picked" bottom 670-697 px, "why" bottom 798-879 px (the longest "why", for pick B, is cut by 35 px). At 320 x 700 the "You picked" line is still below the fold (755 px), because the four stacked buttons sit between figure and reveal. Still respects reduced motion. |
+| Fix 5 (C8) | Figure 7: the "2 / 5" and "0 / 5" badges are grey (ground fill, context stroke, soft text) in both layouts; purple stays on the dashed empty "ready" only. In panel 3 (desktop) the "help here" label moved from among the deployment people to the arrow's target in feature acceptance ("help / here" under the doing card). |
+| Fix 6 (F1) | Scene 8: "Once a limit is agreed, the Kanban Guide asks the team to keep to it from both sides: 'Ideally, the system would operate neither above nor below the agreed upon control.'" (quote checked against `raw/experiment-research/kanban-guide-2025.md`). |
+| Fix 7 (B3) | Scene 4: "For a given finishing rate, only the pile changes the wait. Working harder at the steps that are not the slowest does not change that rate." and later "Therefore the average wait has two levers: the pile, and the finishing rate itself, which only the slowest step can raise." |
+| Fix 8 (B5, D2) | "Knee" everywhere: the JS instruction now reads "find the knee: the smallest limit at which this toy team still finishes 4 a week"; the no-JS line says "The knee is at 6: the smallest limit ..."; scene 8 and scene 9 prose say "knee" instead of "bend". |
+| Fix 9 (B6) | Scene 3 opens with the belief ("Starting more feels productive, and the belief behind it is reasonable: busy people produce.") and then refutes it ("But finishing is capped by the slowest step ..."). This reverses one sentence move of the polish pass (4.1); the heading still states the point first. |
+| Fix 10 (C7) | Figure 6, desktop: the two people icons now stand under the two ready epics they finished; a short arrow goes right from them into deployment, ending at "help here" in the middle of deployment, below its cards. The "can't move: deployment is full" leader runs down-left from the ready cards to a right-aligned label below the board, on the side opposite the arrow. Nothing crosses. Description updated. |
+| Fix 11 (B1, D6) | The scope line's first sentence ("What a limit on work in progress does to the wait, and what the limit tells you.") is cut; it keeps "One team, one board, illustrative numbers unless marked. Not covered: ...". The standfirst stays. |
+| Fix 12 | The PageUp/PageDown handler now calls `log("slider", value)`. Checked: 24 then PgDn x3 logs slider:19, 14, 9. |
+| Fix 13 | No-JS Figure 8: the desktop strip SVG grew from 120 to 136 units high, and the TOY note gets 0.9em top margin when JS is off. |
+| B5 scene 6 | Push and pull moved out of the opening paragraph to their own paragraph after Figure 6, so the scene introduces the limit as a stop first, then names the mechanism. The opening merges the former first two paragraphs ("... takes no more work, so the step before it stops. In the source's example ..."). |
+| B5 scene 9 | "After the fact" moved from the end of the stability paragraph to the start of the SLE paragraph ("Even on a stable board, Little and Graves call the law exact 'after the fact': it measures, it does not forecast. And an average says nothing about any one epic ..."), so it bridges from the conditions to the forecast instead of adding a third idea to the first paragraph. |
+| D6 scene 7 | The prose no longer retells the caption: "The stop signal moves with the work: when deployment runs dry, it points at the step before it, and now the deployment people are the ones stuck. The same holds for every step ..." |
+| F2 note | "John Little proved that this reasoning holds" is now "John Little proved a general form of this reasoning, for long-run averages, ..." |
+
+### 5.4 Skipped, and why
+
+- **A4 Novelty:** no fix proposed; the novelty is in the input's own example and the toy knee, which the page keeps.
+- **B7 (scene 5 could fold into 4), C2 (bank-branch schematic nearly decorative):** passes, no fix proposed. Kept, for
+  the reasons in 3.2 (the bank branch is the source's own example and the polish pass already declined the inset).
+- **G2 note (about 30 flag links as tab stops before the slider):** a pass; changing the flag pattern is a page-system
+  question for all four pages, not this page's.
+- **Fix 4 at 320 px:** the reveal line is still below the fold at 320 x 700, a size the reviewer did not test; moving
+  the reveal text or collapsing the unpicked buttons would change the shared prediction component.
+- **Pre-existing, found while checking, not fixed:** between 577 and about 900 px viewport width the desktop SVGs
+  shrink, and their smallest text falls to 8.8 px at 640 px (unchanged from before this pass; 12.9 px at 1280,
+  12.4 px at 390, 12.1 px at 320). The switch to the phone twins is the shared page system's 36em breakpoint; raising
+  it is a decision for all four pages.
+
+### 5.5 Checks after the second-review fixes
+
+Headless Chromium (Playwright), deviceScaleFactor 1:
+
+- Console and page errors, failed requests: none at 1280, 640, 390 and 320 px, with and without JS.
+- Horizontal overflow: none at any of these widths. No SVG text crosses its SVG's edge. No duplicate ids, no broken
+  in-page anchors. Smallest SVG text unchanged (12.9 / 12.4 / 12.1 px at 1280 / 390 / 320).
+- Prediction: all four picks reveal the result, the dashed guess on the new ruler and the "You picked" line; the
+  scroll positions are those in fix 4. Slider: PageDown x3 from 24 logs three values; stepping to 6 still sets the
+  goal state.
+- Screenshots of Figures 1, 6, 7, 8 (with and without JS) and 10 at 1280 x 900 and 390 x 844, the reveal viewport and
+  viewport slices of the opening and scenes 6 and 10 were looked at; they are in the scratchpad, not in the repository.
