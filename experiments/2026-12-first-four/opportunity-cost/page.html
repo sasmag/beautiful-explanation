@@ -601,7 +601,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1.6rem; }
   @media (max-width: 36em) { .panels { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; } }
   .panels > div { display: flex; flex-direction: column; }
-  .panels > div > svg { margin-top: auto; }
+  .panels > div > svg { margin-top: auto; max-width: 300px; }
   .panel-head { font-size: var(--label-size); line-height: 1.35; color: var(--ink-soft); margin: 0 0 0.35em; }
   .panel-head .ans { display: block; font-size: 1rem; font-weight: 700; color: var(--ink-head); }
   .panel-head .ans.c2 { color: var(--c2-text); }
@@ -626,6 +626,18 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     line-height: 1.45; min-height: 4.4em;
   }
   .verdict .reaction { display: block; font-weight: 400; color: var(--ink); }
+  /* The verdict keeps the height of its longest message, so the waterfall below never jumps while dragging. */
+  @media (max-width: 36em) { .verdict { min-height: 5.8em; } }
+  @media (max-width: 22em) { .verdict { min-height: 7.25em; } }
+  /* Reflow at 320 px: figures use almost the full viewport width and small labels take the normal label size,
+     so no figure text falls below the 12 px floor. */
+  @media (max-width: 22em) {
+    figure > svg {
+      width: calc(100% + 2 * var(--gutter) - 12px); max-width: none; margin-inline: calc(6px - var(--gutter));
+    }
+    figure .layout-narrow { --small-px: var(--label-px); }
+    figure.w-narrow { --fig-text-scale: 1.05; }
+  }
   @media (max-width: 36em) {
     .wf-controls .control-row { grid-template-columns: minmax(0, 1fr) auto; }
     .wf-controls .control-row label { grid-column: 1 / -1; }
@@ -679,8 +691,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   <section aria-labelledby="s1">
     <h2 id="s1"><span class="sec-num">1</span>What does a free ticket cost?</h2>
 
-    <p>Start with a puzzle. It is a textbook question that two economists, Paul Ferraro and Laura Taylor, put to
-      economists at a 2005 conference. Here it is, word for word:</p>
+    <p>Start with a puzzle. It is a textbook question that Paul Ferraro and Laura Taylor put to economists at a
+      2005 conference. Here it is, word for word:</p>
 
     <blockquote class="question" id="question">
       <p>You won a free ticket to see an Eric Clapton concert (which has no resale value). Bob Dylan is performing
@@ -759,7 +771,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 </g>
 <line class="stroke-context dashed" x1="281" y1="60" x2="281" y2="114"/>
 <line class="stroke-context dashed" x1="281" y1="162" x2="281" y2="292"/>
-<g class="pick" data-ans="0" display="none"><rect class="fill-none stroke-ink" x="44" y="72" width="46" height="30" rx="15"/><text class="small anno" x="90" y="119" text-anchor="end">your answer</text></g>
+<g class="pick" data-ans="0" display="none"><rect class="fill-none stroke-ink" x="44" y="72" width="46" height="30" rx="15"/><text class="small anno" x="90" y="66" text-anchor="end">your answer</text></g>
 <text class="big" x="84" y="94" text-anchor="end">$0</text>
 <rect class="fill-context" x="96" y="79" width="185.74" height="18"/>
 <text x="287.74" y="93">25.1 %</text>
@@ -776,8 +788,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <text class="big" x="84" y="268" text-anchor="end">$50</text>
 <rect class="fill-context" x="96" y="253" width="204.24" height="18"/>
 <text x="306.24" y="267">27.6 %</text>
-<text class="small label-soft" x="281" y="40" text-anchor="middle">if everyone had guessed</text>
-<text class="small label-soft" x="281" y="54" text-anchor="middle">at random</text>
+<text class="small label-soft" x="356" y="38" text-anchor="end">if everyone had guessed</text>
+<text class="small label-soft" x="356" y="54" text-anchor="end">at random</text>
 <text class="small axis" x="96" y="310" text-anchor="middle">0 %</text>
 <text class="small axis" x="170" y="310" text-anchor="middle">10 %</text>
 <text class="small axis" x="244" y="310" text-anchor="middle">20 %</text>
@@ -1067,8 +1079,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
 <path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
 <circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="90" y="28">Dylan</text>
-<text class="label-soft" x="90" y="88">Clapton</text>
+<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
+<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
 <rect class="fill-context" opacity="0.4" x="90" y="36" width="35" height="12"/>
 <rect class="fill-context" x="125" y="36" width="140" height="12"/>
 <line class="stroke-context dashed thin" x1="90" y1="94" x2="200" y2="94"/>
@@ -1088,8 +1100,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
 <path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
 <circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="90" y="28">Dylan</text>
-<text class="label-soft" x="90" y="88">Clapton</text>
+<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
+<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
 <rect class="fill-context" opacity="0.4" x="90" y="36" width="35" height="12"/>
 <rect class="fill-c4" x="125" y="36" width="140" height="12"/>
 <text class="c4" x="195" y="66" text-anchor="middle">$40 ticket</text>
@@ -1108,8 +1120,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
 <path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
 <circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="90" y="28">Dylan</text>
-<text class="label-soft" x="90" y="88">Clapton</text>
+<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
+<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
 <rect class="fill-c1" x="90" y="36" width="175" height="12"/>
 <text class="c1" x="177.5" y="66" text-anchor="middle">$50 enjoyment</text>
 <line class="stroke-context dashed thin" x1="90" y1="94" x2="200" y2="94"/>
@@ -1127,8 +1139,8 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 <g class="fill-none"><path class="stroke-context" d="M12 70 L24 70 C50 70 50 42 76 42 L86 42"/>
 <path class="stroke-context" d="M12 70 L24 70 C50 70 50 100 76 100 L86 100"/></g>
 <circle class="fill-ink" cx="12" cy="70" r="4"/>
-<text class="label-soft" x="90" y="28">Dylan</text>
-<text class="label-soft" x="90" y="88">Clapton</text>
+<text class="label-soft" x="292" y="28" text-anchor="end">Dylan</text>
+<text class="label-soft" x="292" y="88" text-anchor="end">Clapton</text>
 <rect class="fill-c1" x="90" y="36" width="35" height="12"/>
 <rect class="fill-c4" x="125" y="36" width="140" height="12"/>
 <line class="stroke-ink" x1="125" y1="30" x2="125" y2="54"/>
