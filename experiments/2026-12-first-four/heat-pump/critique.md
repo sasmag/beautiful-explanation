@@ -1,0 +1,182 @@
+---
+title: "Heat pump: rubric critique of the first render, and the revision"
+date: 2026-12-03
+page: page.html (revised in place; the first render is the previous state of the same file)
+rubric: ../../../wiki/processes/quality-rubric.md
+---
+# Heat pump: rubric critique and revision
+
+This covers protocol steps 5 and 6 of the [experiment README](../README.md) for [page.html](page.html): an independent
+reviewer's rubric critique of the first render, then exactly one revision. The reviewer did not see `items.md`, and
+neither did the reviser. Plan: [plan.md](plan.md). Owner decisions that apply: G11 (this page has no prediction
+prompt and is in the exemplars' style), decision 3 (devices free, added facts sourced), and the plan review of
+2026-12-03 ([review sheet](../review-sheet.md#entscheidungen-des-owners-2026-12-03)).
+
+## 1. Review of the first render
+
+Automatic checks by the reviewer: no console errors, no network requests, and no horizontal overflow at 1280 px or
+390 px.
+
+### 1.1 Rubric
+
+| Criterion | Verdict | Reviewer's note |
+|---|---|---|
+| A1 (G) Finding worth showing | pass | The title "How a heat pump moves heat it did not make" and Figs 4 and 10 carry one point: heat moves downhill twice, and a bigger step costs more work. |
+| A2 Named reader | pass | Written for a lay adult who thinks in °C. Kelvin is built from scratch and jargon goes into details boxes. Jonas's reason to care (judging the "300 %" and "no use in the cold" claims) is served by scenes 1, 3 and 12. |
+| A3 Form matches need | pass | Understanding content only. No buying advice and no flow temperature, as the freeze constraint requires. |
+| A4 Novelty | doubt | A failure-first temperature ladder for lay readers is a good combination, but the ladder itself is textbook. |
+| B1 Motivating opening | pass | The puzzle is stated, not asked, as G11 requires. But the hook figure is weak: two tiny marks at the left end of an axis that is 85 % empty (Fig 1). The puzzle is stated four or five times: standfirst, paragraph 1, annotation, caption and description. |
+| B2 Micro-motivation | pass | Each station opens with the failing lap (scenes 6, 7, 9), and every transition gives a reason. |
+| B3 Causal spine | pass | Every transition is a but/therefore, sometimes mechanically so ("Therefore follow one lap"). |
+| B4 Concrete before abstract | pass | Squares come before the name COP. Skin, hand pump and mountain town come before the station rules. The formula is only in a details box. |
+| B5 One new thing per step | pass | Holds for each scene. Scene 4 adds the energy balance and the name COP together, but in that order, which is acceptable. |
+| B6 Misconception confronted | doubt | M1, M2, M2b, M3, M4 and M5b are each voiced fairly and refuted. But scene 3 answers "cold is a substance" with "it is less heat", under the heading "Cold air still holds heat". That treats heat as stored content, which contradicts the page's own definition in scene 2 ("heat is the energy that flows"): it swaps one substance model for another (the M6 family). |
+| B7 Focused structure | doubt | About 1,840 prose words and about 430 caption words fit in 10-15 minutes. But five near-identical ladders (about 2,700 px on desktop, about 3,700 px on phone) and the repeated hook make the middle feel long. |
+| B8 Rediscoverable steps | pass | "To take heat from cold air without pushing, be colder than it" is a move the reader can make, and the ghost lines show why. |
+| C1 Core ideas have figures | pass | 12 figures, one per scene. |
+| C2 Each figure carries one idea | doubt | Figs 1-9, 11 and 12 each carry their scene's new thing. Fig 10 labels itself "What changed: nothing new" and fails the removal test: it is Fig 9 without the ghost, with every hue at equal weight. Fig 1 spends most of its width on empty axis that only pays off in Fig 12. |
+| C3 Form fits the relation | pass | Each form fits its relation: magnitude as a ruler, counts as a unit chart, the process as key frames on one ladder, the trend as a curve, the comparison as a dot strip. |
+| C4 Emphasis on the point | doubt | Fig 6's failure (dashed grey at −3 °C) sits on the pale blue air band and almost vanishes. It is worst in the phone "Without" panel, which looks empty. Fig 10 mutes nothing, so its two downward heat arrows, which are its point, do not stand out. |
+| C5 Words at the parts | pass | Labels sit on the marks, findings are annotated on the static figures, and each "Notice" paragraph follows its figure. |
+| C6 (G) Graphical integrity | pass | Checked in the SVG. The ruler is proportional from 0 K. The ladder is linear: −3 °C and 7 °C fall exactly where they should. The Fig 12 points sit at 1.0, 2.0 and 29.3, and the Fig 11 table matches the formula to 0.1. |
+| C7 Diagram stands alone | doubt | Fig 2's arrows are never labelled as heat: "by itself" and "only with work" have no subject. Fig 11 says "ideal limit (reversed Carnot)", which the main text never explains. |
+| C8 Consistent colour vocabulary | doubt | The prose is consistent (checked in the DOM): c1 marks the outdoors and outdoor coil, c2 the house and indoor coil, c3 the expansion valve, c4 work and the compressor. Three deviations: (1) vermillion, which is bound to the house and to heat going into it, also marks the machine "heat pump: 3 to 5" (Figs 1 and 12) and the −20 °C marker; (2) the refrigerant line takes the station's hue, so in Figs 6-10 the refrigerant and the air it must be colder or hotter than are drawn in the same hue, although the plan table binds the refrigerant to ink; (3) Fig 11's grey curve has a blue label. |
+| D1 No seductive details | pass | No ornament. Each instance (skin, pump, mountain town) carries a mechanism. |
+| D2 Jargon handled | doubt | Coil, valve and COP are handled well. Leaks: "reversed Carnot" in Fig 11; "the source text" in the formula details, which means nothing to a reader; and "holds heat" and "less heat" after heat was defined as a flow. |
+| D3 Bounded analogy | pass | The water-pump table has a "?" row in scene 2 that is filled in scene 10. Exemplary. |
+| D4 Realistic examples | pass | Shower, hand pump, mountain town and a frosty morning are all familiar. The house at 7 °C is the source's number. |
+| D5 Personal voice | pass | Calm and direct, in the second person ("the coldest day you remember"). The close lands on a frosty morning. |
+| D6 Concise | doubt | About 10 % could go: the duplicate hook (standfirst plus paragraph 1), Fig 10 as a separate figure, and the Frame text and data table repeated verbatim in five ladder descriptions. Twenty-eight inline flag chips also tax the reading flow. |
+| E1 Interaction buys thinking | pass | Two sliders. Fig 3 asks for the reader's own coldest day, and its default already shows the point. Fig 11 sets a goal (9 J at 27 °C, with a sentence that reacts when it is reached). Without JS, a −20 °C mark and a static 27 °C pictogram take their place. Both sliders work from the keyboard, with aria-valuetext and polite live regions. |
+| E2 Explanation, not just output | pass | Fig 3 shows the gap growing while the distance from 0 K barely changes. Fig 11 recomputes the energy split in squares, not only a number. |
+| E3 Motion only for change | pass | No animation at all. |
+| E4 Generative activity | fail | Fails by design: owner answer G11 makes this the no-prompt variant. The page is consistent with that: it has no prediction, recall or self-explanation element. |
+| F1 (G) Claims traceable | doubt | The ledger renders C1-C33, and the flags link to rows. Problems: (1) "adverts that call it 300 % efficient", but the Carbon Brief note documents that framing in the factcheck itself, not in adverts; (2) "the only place the electricity goes in" (scene 7), right after scene 6 introduced an electric fan; (3) "in every figure on this page: the blue squares", but only Figs 4 and 11 have squares; (4) "Better engineering ... cannot pass the ideal" has no flag; (5) the scope-line chip "simplified" links to C9, which the ledger marks "input", and the legend does not define "simplified"; (6) Fig 2's description says the axis runs to 20 °C, but it ends near 14 °C (top tick 10 °C). |
+| F2 Simplifications flagged | pass | Flagged by the scope line, the "ideal limit" tags and the "illustrative" tag on every ladder. |
+| F3 Limits stated | pass | Heating mode only, ideal vs real, refrigerant values illustrative, and "real machines have no such simple formula". |
+| G1 (G) It works | doubt | No console errors, no network requests, and no horizontal overflow at 1280 or 390. Three collisions: (1) Fig 11 on desktop with the house at 5-6 °C, where the dot label "step 8 K" prints over the axis title "ideal COP"; (2) Fig 10 on desktop, where the axis word "warmer" sits on the headline's baseline and reads "warmer Heat only ever flows downhill"; (3) Fig 11 on phone at 35 °C, where the dot covers the "−3 °C outside" label. |
+| G2 (G) Accessibility floor | pass | All SVG text reaches at least 4.5:1 (computed). Native range inputs, a visible focus ring, role=img with title and aria-describedby. The smallest rendered SVG text is 12.4 px on phone. Two caveats: the slider hit area is 28 px high against the plan's 40 px, and about 11 flag links come before the first slider in tab order. |
+| G3 Figure description | pass | Every figure has a layered description (type, frame, facts, pattern, claim) and data tables. Fig 2's frame text is wrong (see F1), and the five ladder descriptions are near duplicates. |
+| G4 Reading system | pass | Literata at 19 px with leading 1.6, a 627 px column (median about 62 characters per line), #444 on #F8F8F8, and figure widths narrow, column and wide (0.64 / 1 / 1.4). Matches the teardown cluster. |
+| G5 Not the default look | pass | No cards, gradients, shadows or emoji. One register throughout; the one variation axis is temperature drawn warmer-up. |
+| H1-H3 Outcome | doubt | Not checkable before the pilot. The heat-as-content wording (B6) and the hidden Fig 6 failure are the likeliest confusion hotspots for the simulated-reader confusion hunt (S3). |
+
+### 1.2 Fixes proposed by the reviewer (in priority order)
+
+1. Standfirst: "A good heat pump turns the same unit into three to five" asserts M1 in the page's own voice, in its
+   first two lines. Rewrite it, e.g. "delivers three to five units of heat for the same unit of electricity", and
+   state the hook once before Fig 1 (cut paragraph 1's restatement or the standfirst).
+2. Scene 3 ("Cold air still holds heat", "it is less heat", Notice "Cold air has less heat, not none") contradicts
+   scene 2's "heat is the energy that flows". Use "energy" or "thermal energy" for content and keep "heat" for the
+   flow. Mirror the change in the Fig 3 claim line and the Fig 6 Notice.
+3. Scene 7, "the only place the electricity goes in", is false next to scene 6's electric fan. Say "the only place
+   work goes into the refrigerant".
+4. Scene 12 Notice, "in every figure on this page: the blue squares": only Figs 4 and 11 have squares.
+5. Scene 1, "adverts that call it '300 % efficient'": C22 documents the framing in public debate, not in adverts.
+   In scene 12, flag "Better engineering ... cannot pass the ideal" or link it to C16/C18.
+6. Scope line: the "simplified" chip links to C9 (an input claim), and the legend does not define "simplified". Fix
+   or drop the chip, and explain the chips where they first appear.
+7. Fig 10 says "What changed: nothing new" and fails the removal test. Merge it into Fig 9, or recast it as accent
+   on grey with only the two downward heat-arrow groups at full strength. Move "warmer" off the headline baseline.
+8. Figs 6, 7 and 9, the failure ghosts: Fig 6's ghost is nearly invisible on the −3 °C band. Offset it or draw it
+   above the band, and add the plan's crossed heat arrow. On phone, shrink the "Without" panels so each ladder fits
+   one 844 px screen (it was 886-905 px).
+9. Colour binding: (a) use ink, not vermillion, for the machine bar in Figs 1 and 12 and for the −20 °C marker;
+   (b) draw the refrigerant in ink, as the plan table says; (c) in Fig 11, label the grey curve in grey, or draw
+   the curve in blue.
+10. Fig 11 label collisions: "step N K" over the axis title at 5-6 °C; on phone at 34-35 °C, the dot covers the
+    "−3 °C outside" label.
+11. Fig 1: two marks crowd the left 15 % of a 0-30 axis. Either draw Fig 1 on 0-6 and let Fig 12 extend the axis
+    to 30, or tell the sighted reader why the axis is long.
+12. Inline flags: the 28 boxed small-caps chips break the prose rhythm. Render them quieter, and flag each claim
+    once (C21 appears twice).
+13. Small text fixes:
+    - Fig 2's description gives the wrong axis range, and its arrows are not labelled as heat.
+    - "reversed Carnot" in Fig 11.
+    - "the source text" in the formula details.
+    - Fig 3's caption stays at −3 °C while the slider moves.
+    - "without any work" in the Fig 9 description is not in the ledger.
+14. Accessibility: raise the slider hit area to 40 px, and reduce or describe the flag tab stops that come before
+    the first slider.
+
+The reviewer's beauty note, in short: the page is well set but not yet beautiful. Its typography, its text-figure
+unit, its colour words, its failure-driven sequence and Figs 3-5 match the exemplars. It falls short on three
+counts:
+
+- **Visual ambition:** thin-line diagrams only, and a weak hero.
+- **Monotony:** five near-identical ladders.
+- **Reading flow:** boxed flag chips.
+
+The reviewer's suggested remedies: put the refrigerant in ink, recast Fig 10 as accent on grey, make the flags
+quieter, and give the opening a memorable picture.
+
+## 2. Revision (one pass, 2026-12-03)
+
+Order: fails first, then doubts, then the fixes list. All edits are in `page.html`. The five ladder figures were
+regenerated by a script kept outside the repository. Pipeline level of each fix, as in README step 6: **R** =
+render, **W** = wording on the page, **P** = would also need a plan change (none was made).
+
+### 2.1 Fail
+
+- **E4, skipped.** It fails by design: owner answer G11 makes this the no-prompt variant. Adding a prompt would
+  contradict the owner's decision and the experiment's deliberate variation.
+
+### 2.2 Doubts and fixes, as applied
+
+| Fix | Rubric | Level | What was done |
+|---|---|---|---|
+| 1 | B1, D6 | W | The standfirst now reads "An electric heater delivers one unit of heat for each unit of electricity. A good heat pump delivers three to five units of heat for the same unit of electricity." Paragraph 1 is cut to the lead-in, which keeps the source's conditions ("for a well-designed heat pump with 10 °C outside and 20 °C inside"). Fig 1's caption is now descriptive and no longer restates the claim. The finding annotation stays, as the plan requires. |
+| 2 | B6, D2 | W | The heading is now "Cold air still holds energy". The text reads "Cold is not a substance; it is less thermal energy", and the Notice and the Fig 3 claim line say "less thermal energy, not none". The misconception is voiced as "feels as if there is nothing in it to take". The Fig 6 Notice now reads "energy leaves the air as heat, downhill". |
+| 3 | F1 | W | "This is the only place work goes into the refrigerant." |
+| 4 | F1 | W | The scene 12 Notice now says "in both square charts". |
+| 5 | F1 | W | Scene 1: "claims that it is '300 % efficient'". Scene 12: "cannot pass the ideal, which is a theoretical maximum" now carries a mark to C16. The C16 ledger row now says "this is the theoretical maximum (Carnot) COP", from the Wikipedia section "Theoretical performance limits", which gives the formula as the maximum theoretical (Carnot) efficiency ([note](../../../raw/experiment-research/wikipedia-en-coefficient-of-performance.md)). |
+| 6 | F1, G2 | W | Both scope-line chips (C9 "simplified", C28) are gone. The scope line now explains the marks: "Small raised marks such as C22 link to the list of sources and claims at the end, which says where each claim comes from." The ledger legend needs no "simplified" entry. |
+| 7 | C2, C4, B7, D6, G1 | R | The merge option was not taken: plan scene 10 has its own figure. Fig 10 is now accent on grey: the refrigerant line, the lift, the drop, the work arrow and the valve are grey. Only the blue and vermillion heat-arrow groups are coloured, drawn heavier, with bold labels. "What changed" now reads "the failing versions are gone and only the heat is in colour: both heat flows point down"; the caption and description match. "warmer" now sits left of the axis tip in every ladder, away from the headline. |
+| 8 | C4, B7 | R | Fig 6's ghost is drawn above the band with a ground-coloured halo at 2.5 px, plus a struck-out grey heat arrow. The label reads "without: refrigerant at −3 °C, the same as the air; no heat flows". The prose and caption name the crossed arrow. The phone "Without" panels are cropped to the temperatures they need, and the phone scale is 3.0 px/°C instead of 3.3. Phone figure heights: Fig 6 886 → 700 px, Fig 7 886 → 689, Fig 8 513 → 463, Fig 9 905 → 807, Fig 10 513 → 503. Each ladder now fits one 844 px screen. |
+| 9 | C8 | R | (a) The machine bars in Figs 1 and 12 and the −20 °C marker in Fig 12 are now ink. (b) The refrigerant line is ink in Figs 6-9 and grey in Fig 10. The station is marked by the column highlight and the hue of its label. The valve symbol from Fig 5 now sits on the drop in c3, which gives the valve its hue on the ladder. Prose and description say "the dark line is the refrigerant". (c) Fig 11's curve labels are grey, because the plan's colour table puts ideal markers in grey. |
+| 10 | G1 | R | In `updHouse`, the step label moves right of the dot when the dot is near the top (py < 80 on desktop, < 290 on phone). The label has a halo. On phone, the "−3 °C outside" label sits above the curve's end. Checked at 5, 6, 27, 34 and 35 °C on both widths. |
+| 11 | B1, C2 | R | The first option was not taken: the plan fixes the 0-30 axis "so that scene 12 can reuse it unchanged", so an axis that changes would contradict the plan. The second option is applied: a visible line, "The scale runs on to 30 for a number at the end.", plus larger marks (bar 22 px high, dot r 8). |
+| 12 | D6, G2 | R, W | The 27 boxed small-caps chips are now quiet raised ledger marks: the claim ID in soft ink at 0.62 em, with no box and no small caps. Each keeps its link and gains an aria-label ("claim C22 in the sources, added"). Repeat marks removed: C21 in the Fig 12 caption, C24 in scene 10, and C9 and C28 in the scope line. 24 marks remain. C22 stays twice because it backs two different statements (the "300 %" framing and "don't work in the cold"). C24 stays at scene 6 and scene 12, for its two halves. |
+| 13 | C7, D2, F1, G3 | W, R | Fig 2's arrows now read "heat, by itself" and "heat, only with work", and the work arrow moved to make room. Fig 2's description now gives "about 14 °C at the top (top tick 10 °C)". Fig 11 says "ideal limit", without "reversed Carnot". The formula details say "the examples above". Fig 3's caption is now true at any slider position. "without any work" is gone from the Fig 9 description. |
+| 14 | G2 | R | Both sliders are now 40 px high (measured). Removing the scope-line chips leaves 8 Tab presses to the first slider: 5 marks, 2 figure-description summaries, then the slider. The marks were left in the tab order, because removing them would make the ledger links unreachable by keyboard. |
+| — | D6, G3 | R | The ladder descriptions are no longer duplicates. Fig 6 keeps the full frame, plus a sentence on the dark refrigerant line. Figs 7-9 say "The same ladder as Figure 6", and Fig 10 states its grey treatment. The station data table appears only in Fig 10, the whole lap. |
+
+### 2.3 Not done, and why
+
+- **E4** (fail): owner decision G11, as above.
+- **A4 Novelty** (doubt): no rubric fix names a change, and a new figure form would go beyond one revision of this
+  plan.
+- **Fix 7, merge option**: the plan gives scene 10 its own figure, so it was recast instead.
+- **Fix 11, the 0-6 axis growing to 30**: this contradicts the plan's fixed 0-30 axis, so the plan-compliant
+  option was applied instead.
+- **Fix 9c, a blue curve**: not taken, because the plan's colour table puts ideal markers in grey. One side
+  effect: the plan's "outdoors printed as a blue label" in Fig 11 is no longer met inside the figure. The
+  outdoor −3 °C is still blue in the lead-in sentence right above the figure.
+- **Fix 14, taking marks out of the tab sequence**: not done, because it would leave the ledger links unreachable
+  by keyboard. The count was reduced instead (see 2.2).
+- **Beauty note, "visual ambition"** (drawn outdoor unit, coil, house; one memorable picture): not in the fixes
+  list, and a new illustration register would be a plan-level change. Left for the pilot and the owner. Fig 1 is
+  less empty, but it is still a number line.
+- **H1-H3**: these can only be checked at the pilot. The two hotspots the reviewer named (heat as content, the
+  hidden Fig 6 failure) were addressed by fixes 2 and 8.
+
+### 2.4 Re-check after the revision
+
+Headless Chromium at 1280x900 and 390x844 (deviceScaleFactor 1), full page plus viewport slices and per-figure
+captures:
+
+- **Console and network:** no console errors and no network requests.
+- **Overflow:** none (scrollWidth 1280 and 390).
+- **IDs and links:** no duplicate IDs, and every ledger link has its target.
+- **Slider states checked:**
+  - Fig 3 at −30, −20, −18 and 5 °C.
+  - Fig 11 at 5, 6, 27, 34 and 35 °C. At 27 °C the reacting sentence appears ("Three times the step, about a
+    third of the COP.").
+- **Keyboard:** the arrow keys move the sliders and update aria-valuetext.
+- **Without JavaScript:** Fig 3 shows the −20 °C mark and Fig 11 shows the static 27 °C pictogram.
+- **Smallest SVG text:** 13.0 px on desktop and 12.4 px on phone (both unchanged).
+- **Page height:** desktop 17,476 → 17,564 px; phone 21,875 → 21,336 px.
+
+The first render is not kept as a separate file in the repository. The README's naming (`page-v1.html`,
+`page-v2.html`, `critique-v1.md`) was not followed, because this task revised `page.html` in place. The previous
+state is recoverable from version control.
