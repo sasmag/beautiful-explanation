@@ -48,7 +48,8 @@ This page names the problem and says how the first experiment handles it.
 
 ## In the first experiment
 
-Applied to the two pages that carry a prompt ([owner decision G11](../syntheses/owner-decisions.md)):
+Applied to the two pages that carry a prompt (owner answer G11 in the
+[review sheet](../../experiments/2026-12-first-four/review-sheet.md)):
 
 - **Kanban:** the scene-1 prompt (8 vs 24 items in progress, 4 finished per week; reveal "about 2 weeks" vs "about 6
   weeks") and transfer item T2 (30 items shrink to 10, 5 finished per week; key "roughly 2 weeks instead of 6") ask

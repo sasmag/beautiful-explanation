@@ -12,8 +12,8 @@ import os
 import re
 import sys
 
-LINK = re.compile(r'<link\b[^>]*\bdata-inline\b[^>]*>', re.I)
-SCRIPT = re.compile(r'<script\b[^>]*\bdata-inline\b[^>]*>\s*</script>', re.I)
+LINK = re.compile(r'<link\b[^>]*\bhref\s*=\s*"[^"]+"[^>]*\bdata-inline\b[^>]*>', re.I)
+SCRIPT = re.compile(r'<script\b[^>]*\bsrc\s*=\s*"[^"]+"[^>]*\bdata-inline\b[^>]*>\s*</script>', re.I)
 ATTR = lambda name: re.compile(r'\b' + name + r'\s*=\s*"([^"]+)"', re.I)
 
 

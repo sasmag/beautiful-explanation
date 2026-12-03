@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Page title: the finding in a few words] | template</title>
+<meta name="description" content="[One sentence: what the reader will understand.]">
+<!--
+  TEMPLATE for the four experiment pages (experiments/2026-12-first-four). Read shared/README.md first.
+
+  How a page is made:
+  1. Copy this file to <text>/page-v1.src.html and replace the placeholders. The two link tags below
+     stay exactly as they are: "../shared/..." resolves from a text folder and from shared/ alike.
+  2. Run:  python3 -I ../shared/inline.py page-v1.src.html page-v1.html
+     It replaces each stylesheet link marked data-inline with a style element holding the file.
+     Never paste the base64
+     font data by hand.
+  3. Page-specific CSS goes in the <style> after the two links and uses the tokens only
+     (var(--c1-mark), var(--measure), ...). No new colours, fonts or sizes.
+-->
+<link rel="stylesheet" href="../shared/fonts.css" data-inline>
+<link rel="stylesheet" href="../shared/page-system.css" data-inline>
+<style>
+  /* Page-specific rules: tokens only. Example: the slider in this template moves a blue quantity. */
+  #demo-slider { --knob-color: var(--c1-mark); }
+</style>
+<script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>[Title: the finding, with a verb]</h1>
+    <p class="standfirst">[Standfirst: one or two sentences that name the reader's question and promise the answer.]</p>
+    <p class="scope">[Scope line: what this page is and is not, and its simplifications. Example: "A first
+      model of X for readers without a background in Y. It leaves out Z; numbers marked
+      <span class="flag flag-simplified">simplified</span> are rounded."]</p>
+  </header>
+
+  <section aria-labelledby="s1">
+    <h2 id="s1">[Section heading]</h2>
+
+    <p>[Main-line prose. Name each bound entity in its colour the first time it appears, next to its
+      mark in the figure: the <span class="c1">first quantity</span>, the <span class="c2">second
+      quantity</span>, and grey <span class="ctx">context</span>. Where a word alone is ambiguous, use a
+      chip: <span class="chip c3">third quantity</span>.<span class="sidenote" role="note">[Sidenote:
+      a short aside at the height of its referent, under about 40 words. In the right margin on wide
+      screens, below the line on narrow ones.]</span> Text figures are lining: 1, 2, 28, 270.]</p>
+
+    <p>[A new factual claim that is not in the input carries a flag linked to its ledger row: this page
+      is set in Literata, a typeface under the SIL Open Font License<a class="flag flag-added"
+      href="#claim-C1">added</a>. An assumption is flagged as such<a class="flag flag-assumption"
+      href="#claim-C3">assumption</a>, and an invented example says so<a class="flag flag-invented"
+      href="#claim-C4">invented</a>. Explanatory devices need no source; facts do.]</p>
+
+    <!-- The text-figure unit: a sentence that names the coloured parts and ends with a colon ... -->
+    <p>[The instruction sits in the sentence above the figure. Name what to look at: the five
+      <span class="c1">bound</span> <span class="c2">hues</span> <span class="c3">sit</span>
+      <span class="c4">on</span> <span class="c5">grey</span>, and the <span class="accent">threshold
+      line</span> is the one highlight:]</p>
+
+    <!-- ... then the figure ... -->
+    <figure class="w-column" id="fig-1">
+      <svg viewBox="0 -10 630 260" role="img" aria-labelledby="fig-1-title" aria-describedby="fig-1-cap">
+        <title id="fig-1-title">[Short alt: the figure's claim in one sentence; details in the description below.]</title>
+        <desc>[Same as the long description's first layer.]</desc>
+        <!-- scaffold: gridlines, faintest layer -->
+        <g class="stroke-scaffold" aria-hidden="true">
+          <line x1="150" y1="20" x2="150" y2="205"/><line x1="300" y1="20" x2="300" y2="205"/>
+          <line x1="450" y1="20" x2="450" y2="205"/><line x1="600" y1="20" x2="600" y2="205"/>
+        </g>
+        <!-- context: grey marks behind -->
+        <g class="fill-context" opacity="0.55">
+          <rect x="150" y="27" width="300" height="16"/><rect x="150" y="62" width="250" height="16"/>
+          <rect x="150" y="97" width="350" height="16"/><rect x="150" y="132" width="200" height="16"/>
+          <rect x="150" y="167" width="280" height="16"/>
+        </g>
+        <!-- focus: one bound hue per entity, each with a label (never colour alone) -->
+        <rect class="fill-c1" x="150" y="27" width="240" height="16"/>
+        <rect class="fill-c2" x="150" y="62" width="330" height="16"/>
+        <rect class="fill-c3" x="150" y="97" width="170" height="16"/>
+        <rect class="fill-c4" x="150" y="132" width="290" height="16"/>
+        <rect class="fill-c5" x="150" y="167" width="210" height="16"/>
+        <text class="c1" x="140" y="40" text-anchor="end">first</text>
+        <text class="c2" x="140" y="75" text-anchor="end">second</text>
+        <text class="c3" x="140" y="110" text-anchor="end">third</text>
+        <text class="c4" x="140" y="145" text-anchor="end">fourth</text>
+        <text class="c5" x="140" y="180" text-anchor="end">fifth</text>
+        <!-- accent: the threshold, with its own text label -->
+        <line class="threshold" x1="420" y1="14" x2="420" y2="212"/>
+        <text class="anno-finding" x="414" y="12" text-anchor="end">[the finding]</text>
+        <text class="axis small" x="150" y="232" text-anchor="middle">0</text>
+        <text class="axis small" x="600" y="232" text-anchor="end">[max]</text>
+        <text class="flag-svg" x="0" y="232">illustrative</text>
+      </svg>
+      <figcaption id="fig-1-cap"><span class="fig-num">Figure 1.</span> [Caption: the claim of the figure,
+        and the encoding if it is not obvious. Instructions belong in the sentence above.]</figcaption>
+      <details class="figure-description">
+        <summary>Figure 1 in words</summary>
+        <p><span class="desc-level">Type</span> [Chart type and one-line gist; details follow.]</p>
+        <p><span class="desc-level">Frame</span> [Title, axes with ranges, encodings, parts.]</p>
+        <p><span class="desc-level">Facts</span> [Extremes, comparisons, ranges; refer to data, not colours.]</p>
+        <p><span class="desc-level">Pattern</span> [The pattern in lay language, no evaluative adverbs.]</p>
+        <table>
+          <caption>[Data behind Figure 1, sorted as in the figure]</caption>
+          <thead><tr><th scope="col">Entity</th><th scope="col" class="num">Value</th></tr></thead>
+          <tbody>
+            <tr><td>first</td><td class="num">[n]</td></tr>
+            <tr><td>second</td><td class="num">[n]</td></tr>
+          </tbody>
+        </table>
+        <p class="authors-claim"><span class="desc-level">Claim</span> [The author's claim, labelled as such.]</p>
+      </details>
+    </figure>
+
+    <!-- ... then a paragraph that says what to see. -->
+    <p>[Notice ... : what the figure shows that the reader should take away.]</p>
+
+    <details class="more">
+      <summary><span class="more-kind">Details</span> [What this box is about]</summary>
+      <p>[Off the main line: technical names, exceptions, the derivation. The main line must read
+        without this box.]</p>
+      <p class="formula"><var class="c1">L</var> = <var class="c2">λ</var> × <var class="c3">W</var></p>
+    </details>
+  </section>
+
+  <section aria-labelledby="s2">
+    <h2 id="s2">[Section heading]</h2>
+
+    <p>[A wide figure for side-by-side views. It carries two drawings: one for wide screens and one
+      for phones, because labels in an 880-unit drawing would shrink below 12 px on a phone:]</p>
+
+    <figure class="w-wide" id="fig-2">
+      <svg class="layout-wide" viewBox="0 0 880 170" role="img" aria-labelledby="fig-2-title" aria-describedby="fig-2-cap">
+        <title id="fig-2-title">The width ladder: narrow 0.64, column 1, wide 1.4 times the text column.</title>
+        <g class="fill-none stroke-context">
+          <rect x="239" y="10" width="402" height="36"/>
+          <rect x="125" y="62" width="630" height="36"/>
+          <rect x="1" y="114" width="878" height="36"/>
+        </g>
+        <text x="440" y="34" text-anchor="middle">narrow · 0.64 × column</text>
+        <text x="440" y="86" text-anchor="middle">column · the text measure</text>
+        <text x="440" y="138" text-anchor="middle">wide · 1.4 × column</text>
+      </svg>
+      <svg class="layout-narrow" viewBox="0 0 360 200" role="img" aria-labelledby="fig-2-title-n" aria-describedby="fig-2-cap">
+        <title id="fig-2-title-n">The width ladder on a phone: every class falls back to the column.</title>
+        <g class="fill-none stroke-context">
+          <rect x="1" y="10" width="358" height="50"/>
+          <rect x="1" y="75" width="358" height="50"/>
+          <rect x="1" y="140" width="358" height="50"/>
+        </g>
+        <text x="180" y="41" text-anchor="middle">narrow → column</text>
+        <text x="180" y="106" text-anchor="middle">column</text>
+        <text x="180" y="171" text-anchor="middle">wide → column</text>
+      </svg>
+      <figcaption id="fig-2-cap"><span class="fig-num">Figure 2.</span> Each figure takes the smallest width
+        class its content needs. On a phone the wide tracks collapse and every class takes the column.</figcaption>
+      <details class="figure-description">
+        <summary>Figure 2 in words</summary>
+        <p><span class="desc-level">Type</span> Three nested outline boxes, centred, one per width class.</p>
+        <p><span class="desc-level">Facts</span> Narrow is 0.64 of the column, wide 1.4 of it; full
+          (not drawn) spans the window.</p>
+      </details>
+    </figure>
+
+    <p>[An action link sets a figure state without spending a hue:
+      <button class="action" type="button" aria-pressed="false">show the second state</button>.]</p>
+
+    <!-- At most one or two interactive elements per page (owner decision 2). Each has a no-JS path. -->
+    <div class="predict js-only" id="predict-1">
+      <p><strong>[Prediction prompt: commit before you see it.]</strong> [Question?]</p>
+      <ul class="choices" role="list">
+        <li><button class="choice" type="button" aria-pressed="false" data-choice="a">[Option A]</button></li>
+        <li><button class="choice" type="button" aria-pressed="false" data-choice="b">[Option B]</button></li>
+        <li><button class="choice" type="button" aria-pressed="false" data-choice="c">[Option C]</button></li>
+      </ul>
+      <div class="reveal" hidden tabindex="-1" id="predict-1-result">
+        <p>[Reveal: the answer, and why the tempting option fails.]</p>
+      </div>
+    </div>
+    <p class="no-js-only">[No-JS path: the same question, followed directly by its answer.]</p>
+
+    <div class="control-row js-only">
+      <label for="demo-slider">[<span class="c1">first quantity</span>]</label>
+      <input id="demo-slider" type="range" min="0" max="30" step="1" value="12"
+             aria-describedby="demo-readout">
+      <output id="demo-readout" for="demo-slider" aria-live="polite">12</output>
+    </div>
+  </section>
+
+  <section class="ledger" id="claims" aria-labelledby="claims-h">
+    <h2 id="claims-h">Sources and claims</h2>
+    <p class="ledger-intro">Every factual claim on this page, where it comes from, and how it is marked.
+      <span class="status">input</span>: in the source text the page explains ([title, licence, link]).
+      <span class="status">added</span>: from outside the input, with its source.
+      <span class="status">assumption</span>: added without a checked source.
+      <span class="status">invented</span>: an explanatory device (example, analogy, illustrative number),
+      not a claim about the world.</p>
+    <table>
+      <thead><tr><th scope="col">#</th><th scope="col">Claim as it appears</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+        <tr id="claim-C1"><td>C1</td><td>This page is set in Literata, a typeface under the SIL Open Font License 1.1.</td>
+          <td class="status">added</td><td>Literata licence file, Google Fonts repository, ofl/literata/OFL.txt
+          (<a href="https://github.com/google/fonts/tree/main/ofl/literata">github.com/google/fonts</a>), read 2026-12-03</td></tr>
+        <tr id="claim-C2"><td>C2</td><td>[A claim from the input.]</td>
+          <td class="status">input</td><td>[Input paragraph, e.g. P3: <q>short quote</q>]</td></tr>
+        <tr id="claim-C3"><td>C3</td><td>[An added claim without a checked source.]</td>
+          <td class="status">assumption</td><td>[Why it is believed; what would check it]</td></tr>
+        <tr id="claim-C4"><td>C4</td><td>[An invented example or illustrative number.]</td>
+          <td class="status">invented</td><td>explanatory device</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p class="byline">[Generated from: input title and licence. Plan: link. Date.] Set in Literata
+      (TypeTogether), SIL Open Font License 1.1.</p>
+  </footer>
+</main>
+
+<script>
+/* Page script: small, vanilla, only for the page's one or two interactive elements. */
+(function () {
+  var gate = document.getElementById("predict-1");
+  if (gate) {
+    gate.addEventListener("click", function (e) {
+      var b = e.target.closest("button.choice");
+      if (!b) return;
+      gate.querySelectorAll("button.choice").forEach(function (x) {
+        x.setAttribute("aria-pressed", String(x === b));
+        x.disabled = true;
+      });
+      var r = document.getElementById("predict-1-result");
+      r.hidden = false;
+      r.focus();
+    });
+  }
+  var s = document.getElementById("demo-slider"), o = document.getElementById("demo-readout");
+  if (s && o) s.addEventListener("input", function () { o.textContent = s.value; });
+  document.querySelectorAll("button.action").forEach(function (b) {
+    b.addEventListener("click", function () {
+      b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"));
+    });
+  });
+})();
+</script>
+</body>
+</html>

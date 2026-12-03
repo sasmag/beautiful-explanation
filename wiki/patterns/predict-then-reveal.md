@@ -2,7 +2,7 @@
 title: Predict, then reveal
 type: pattern
 tags: [strategy, interaction, prediction, retrieval, all-formats]
-sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md]
+sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/experiment-research/kim-reinecke-hullman-2017-explaining-the-gap.md, raw/experiment-research/rogha-2024-elicitation-recall-news-visualization.md, raw/experiment-research/crouch-2004-and-hegarty-2003-predict-before-observing.md]
 updated: 2026-12-03
 ---
 # Predict, then reveal
@@ -48,9 +48,13 @@ answer, then show guess and truth together with one sentence explaining the gap.
   ([genetic, Socratic, exemplary teaching](../concepts/genetic-socratic-exemplary-teaching.md)).
 
 ## Evidence
-- Hohman et al. report that visualisations used as prediction prompts improve recall (Kim, Reinecke and
-  Hullman, CHI 2017, identified from the reference list); showing other readers' predictions was not shown
-  to help ([prediction before reveal](../concepts/prediction-before-reveal.md)).
+- Kim, Reinecke and Hullman (CHI 2017, read in full 2026-12-03): predicting data, then seeing the guess drawn
+  against the truth, lowered recall error by 2-4 percentage points; no effect when the gap was shown as text or the
+  data were familiar, and predicting alone failed on unfamiliar data. A larger Prolific test with news articles
+  (Rogha et al. 2024) found more surprise but no recall gain. Predicting before a demonstration or from static
+  machine diagrams improved conceptual understanding (Crouch et al. 2004; Hegarty et al. 2003). Details and
+  conditions on [prediction before reveal](../concepts/prediction-before-reveal.md); a prompt also acts as a
+  prequestion for test items close to it ([prompt-item overlap](../concepts/prompt-item-overlap.md)).
 - Brod (2021): predicting is a retrieval-based strategy; surprise at unexpected outcomes boosts memory
   (same page; restricted to simple declarative material).
 - Related pooled estimates: practice testing g = 0.50-0.70, self-explanation g = 0.55

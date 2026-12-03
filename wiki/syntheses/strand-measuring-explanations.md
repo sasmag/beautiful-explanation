@@ -2,7 +2,7 @@
 title: "Strand overview: measuring explanations (comprehension and liking)"
 type: synthesis
 tags: [evaluation, measurement, experiment-design, strand-overview, measuring-explanations]
-sources: [raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/hake-1998-normalized-gain.md, raw/measuring-explanations/nissen-2018-normalized-gain-vs-cohens-d.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md, raw/measuring-explanations/mayer-1997-retention-and-transfer-tests.md, raw/measuring-explanations/hestenes-1992-force-concept-inventory.md, raw/measuring-explanations/treagust-two-tier-diagnostic-items.md, raw/measuring-explanations/haladyna-2002-mc-item-writing-guidelines.md, raw/measuring-explanations/rodriguez-2003-2005-item-format-evidence.md, raw/measuring-explanations/adams-wieman-2011-instrument-development.md, raw/measuring-explanations/powers-1993-and-katz-1990-passage-independence.md, raw/measuring-explanations/kaushik-lipton-2018-how-much-reading.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/rhodes-castel-2008-font-size-judgments-of-learning.md, raw/measuring-explanations/lavie-tractinsky-2004-perceived-visual-aesthetics.md, raw/measuring-explanations/moshagen-thielsch-visawi.md, raw/measuring-explanations/he-2022-beauvis-scale.md, raw/measuring-explanations/obrien-2018-user-engagement-scale-short-form.md, raw/measuring-explanations/leppink-2013-cognitive-load-instrument.md, raw/measuring-explanations/klepsch-2017-naive-rating-cognitive-load.md, raw/measuring-explanations/nasa-tlx-and-raw-tlx.md, raw/measuring-explanations/lam-2012-seven-scenarios.md, raw/measuring-explanations/borkin-2013-2016-memorability.md, raw/measuring-explanations/saraiya-2005-insight-based-evaluation.md, raw/measuring-explanations/nielsen-2000-five-users.md, raw/measuring-explanations/peer-2022-online-platform-data-quality.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/measuring-explanations/zheng-2023-llm-as-a-judge.md, raw/measuring-explanations/bavaresco-2025-judge-bench.md, raw/measuring-explanations/maurya-2025-mrbench-tutor-evaluation.md, raw/measuring-explanations/srivatsa-2025-llms-simulate-student-abilities.md, raw/measuring-explanations/acquaye-2026-llm-student-simulations-item-difficulty.md, raw/measuring-explanations/he-yueya-2024-lm-judgments-educational-content.md, raw/measuring-explanations/judd-2012-stimuli-as-random-factor.md]
+sources: [raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/hake-1998-normalized-gain.md, raw/measuring-explanations/nissen-2018-normalized-gain-vs-cohens-d.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md, raw/measuring-explanations/mayer-1997-retention-and-transfer-tests.md, raw/measuring-explanations/hestenes-1992-force-concept-inventory.md, raw/measuring-explanations/treagust-two-tier-diagnostic-items.md, raw/measuring-explanations/haladyna-2002-mc-item-writing-guidelines.md, raw/measuring-explanations/rodriguez-2003-2005-item-format-evidence.md, raw/measuring-explanations/adams-wieman-2011-instrument-development.md, raw/measuring-explanations/powers-1993-and-katz-1990-passage-independence.md, raw/measuring-explanations/kaushik-lipton-2018-how-much-reading.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/rhodes-castel-2008-font-size-judgments-of-learning.md, raw/measuring-explanations/lavie-tractinsky-2004-perceived-visual-aesthetics.md, raw/measuring-explanations/moshagen-thielsch-visawi.md, raw/measuring-explanations/he-2022-beauvis-scale.md, raw/measuring-explanations/obrien-2018-user-engagement-scale-short-form.md, raw/measuring-explanations/leppink-2013-cognitive-load-instrument.md, raw/measuring-explanations/klepsch-2017-naive-rating-cognitive-load.md, raw/measuring-explanations/nasa-tlx-and-raw-tlx.md, raw/measuring-explanations/lam-2012-seven-scenarios.md, raw/measuring-explanations/borkin-2013-2016-memorability.md, raw/measuring-explanations/saraiya-2005-insight-based-evaluation.md, raw/measuring-explanations/nielsen-2000-five-users.md, raw/measuring-explanations/peer-2022-online-platform-data-quality.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/measuring-explanations/zheng-2023-llm-as-a-judge.md, raw/measuring-explanations/bavaresco-2025-judge-bench.md, raw/measuring-explanations/maurya-2025-mrbench-tutor-evaluation.md, raw/measuring-explanations/srivatsa-2025-llms-simulate-student-abilities.md, raw/measuring-explanations/acquaye-2026-llm-student-simulations-item-difficulty.md, raw/measuring-explanations/he-yueya-2024-lm-judgments-educational-content.md, raw/measuring-explanations/judd-2012-stimuli-as-random-factor.md, raw/experiment-research/kim-reinecke-hullman-2017-explaining-the-gap.md, raw/experiment-research/rogha-2024-elicitation-recall-news-visualization.md, raw/experiment-research/belief-elicitation-follow-ups-2017-2025.md, raw/experiment-research/crouch-2004-and-hegarty-2003-predict-before-observing.md, raw/experiment-research/brod-2018-and-theobald-brod-2021-prediction-and-surprise.md, raw/experiment-research/poe-simulations-and-inquiry-guidance-search.md, raw/experiment-research/mosca-ottley-chang-2021-interaction-bayesian-reasoning.md, raw/experiment-research/edgcomb-vahid-2014-interactive-web-native-content.md, raw/experiment-research/mendez-such-2026-scrollytelling-privacy-policies.md, raw/experiment-research/interactive-vs-static-news-and-comics-abstracts.md, raw/experiment-research/heikkila-2016-kanban-board-game.md, raw/experiment-research/dutt-gonzalez-2012-and-kumar-dutt-2018-climate-microworld.md, raw/experiment-research/stock-flow-training-and-queueing-simulation-abstracts.md]
 updated: 2026-12-03
 ---
 # Strand overview: measuring explanations
@@ -190,3 +190,75 @@ Comprehension and liking are never combined into one number
 
 **Cost and time (A).** One pilot round of 5 readers, plus one crowd round of about 175 recruits at roughly 30 minutes
 each, can run within a few days. The fee depends on Prolific's current rates, which were not checked.
+
+## Research block RB2 (2026-12-03): prompts and interaction
+
+Research block RB2 of the [first experiment](../../experiments/2026-12-first-four/README.md) (section 4) asked what
+the evidence predicts for the experiment's prediction prompts and interactive elements. 13 raw notes in
+`raw/experiment-research/`: Kim, Reinecke and Hullman 2017, Rogha et al. 2024, Edgcomb and Vahid 2014 read in full,
+Mosca et al. 2021 in part, the rest from abstracts.
+
+**What it found.**
+
+- **Kim et al. 2017, read in full, is narrower than its citations.** Predicting values and then seeing the guess drawn
+  against the data lowered immediate recall error by 2-4 percentage points (378 crowd workers). There was no effect
+  when the gap was shown as text, none with familiar data, and predicting alone failed with unfamiliar data. The
+  outcome was recall of data, not transfer, and recalled values leaned toward readers' own guesses
+  ([prediction before reveal](../concepts/prediction-before-reveal.md)).
+- **The best-matched replication found no recall gain.** On Prolific, with news articles (N = 306 and 320), eliciting
+  a trend raised surprise but did not lower recall error against no elicitation (Rogha et al. 2024).
+- **Predicting before observing a mechanism helps understanding** (Crouch et al. 2004; Hegarty et al. 2003), through
+  surprise at a wrong guess (Brod et al. 2018; misconception revision d = 0.56 in children, Theobald and Brod 2021).
+  These are abstracts; effect sizes for adults reading a page were not found.
+- **A prompt is a prequestion.** Its benefit should fall mostly on test items close to it (prequestion g = 0.54
+  specific, 0.04 general) ([prompt-item overlap](../concepts/prompt-item-overlap.md)).
+- **Interaction without a question does not raise comprehension.** The same chart, static vs interactive, made no
+  difference or a negative one (Mosca et al. 2021, 530 and 2,149 crowd workers recruited). Scrollytelling vs text raised engagement and
+  perceived clarity but not comprehension (Méndez and Such 2026, N = 454). Where interactive content won (Edgcomb and
+  Vahid 2014), it also had question sets and almost twice the reading time. No test of an explorable explanation
+  against a static or text control was found
+  ([learner control and interactivity evidence](../concepts/learner-control-and-interactivity-evidence.md)).
+- **Flow and queueing.** Simulator practice reduced stock-flow misconceptions compared with no practice (Dutt and
+  Gonzalez 2012; Kumar and Dutt 2018); a Kanban board game was liked and felt instructive but only partly met its
+  learning goals (Heikkilä et al. 2016). No study compares a queueing simulation with an equally good text
+  ([teaching flow and accumulation with simulations](../concepts/teaching-flow-and-accumulation-with-simulations.md)).
+- POE studies with simulations are school classroom comparisons that never isolate the predict step; guidance in
+  simulation-based inquiry has d = 0.50 on learning outcomes (Lazonder and Harmsen 2016), an upper reference for any
+  single prompt.
+
+**What the evidence predicts for the with/without prompt variation** (owner answer G11 in the
+[review sheet](../../experiments/2026-12-first-four/review-sheet.md), summarised in [owner decisions](owner-decisions.md):
+prompts on opportunity cost and Kanban, none on heat pump and legislation):
+
+1. The two prompts meet the favourable conditions (documented misconceptions, a surprising answer, a reveal tied to
+   the reader's pick), so a positive effect is plausible, but a small one, concentrated on prompt-near items (A).
+2. The variation cannot measure it. Prompt is confounded with text, and the differences between texts will be larger
+   than a prompt effect of d = 0.2-0.3 (A). A between-subject prompt effect of that size needs 176-394 readers per
+   group ([power table](../concepts/learning-gain-and-study-design.md)). Page-level differences between the two pairs
+   must not be reported as a prompt effect.
+3. Liking and perceived clarity are more likely to move than transfer, both for prompts (surprise) and for the pages
+   overall (Méndez and Such). Expect the felt-vs-measured gap to be wider on the prompted pages (A).
+
+**What it changes for the experiment** (proposals for the item freeze, step 2):
+
+- **Tag items as prompt-near or prompt-far** and report the page-minus-baseline difference for both. If prompts work
+  as prequestions, the prompted pages gain more on near items than on far ones. Near items now: Kanban T2;
+  opportunity cost T4 and T1.
+- **Change the numbers of Kanban T2 and opportunity-cost T4.** T2's keyed result (6 weeks becoming 2) equals the
+  scene-1 reveal; T4 reuses the prompt's $40 and $50, and its key ($40) is the number the page treats as the M2 trap.
+  Both break the item rule "numbers and cases differ from the page's".
+- **Log the prediction choice** (already planned in section 8) and analyse near items by right or wrong prediction,
+  and whether a wrong guess predicts the matching distractor (the anchoring effect).
+- **Show the gap in the figure.** The opportunity-cost reveal marks "your answer" on the chart; the Kanban reveal names
+  the pick only in text. Kim et al. found no benefit from a text-only gap, so mark the reader's pick on the board
+  figure (A). One "why is it different?" line after each reveal matches the conditions that worked with unfamiliar
+  data.
+- **Log reading time** per page and baseline and report it with the scores: interactive versions held readers longer
+  in Edgcomb and Vahid, and time is a competing explanation for a page's advantage.
+- **Add-on 5.7: leave it out of round 2** (confirms the README's recommendation). The prompt A/B on one text would
+  need about 200-400 readers per arm for the effect sizes the evidence suggests; 30 + 30 is uninformative. The
+  interactive-vs-static-fallback variant is predicted to show no comprehension difference (Mosca; Hegarty; Méndez and
+  Such) and is the lower priority. If either is run later, use the Kanban page, score prompt-near and prompt-far items
+  separately, and give the control the same time with the question turned into a statement.
+- **Kanban interaction 2 (WIP slider)** has no direct evidence behind it; keep it only with its goal, and let the
+  static fallback carry the point with two or three states.

@@ -9,7 +9,8 @@ updated: 2026-12-03
 
 Flow topics (Kanban, Little's law, queues, any stock with an inflow and an outflow) are a classic case for an
 interactive model: the behaviour unfolds over time and people's intuitions about it are wrong in documented ways.
-This page collects what RB2 of the [first experiment](../syntheses/owner-decisions.md) found on whether simulations
+This page collects what research block RB2 of the
+[first experiment](../../experiments/2026-12-first-four/README.md) found on whether simulations
 and games teach these topics better than text. Short answer: they help compared with no practice; nothing found
 compares them with an equally good static explanation.
 

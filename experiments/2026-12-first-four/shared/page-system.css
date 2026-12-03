@@ -160,7 +160,9 @@ h1, h2, h3, h4 {
   margin: 0;
 }
 h1 { font-size: var(--h1); margin-top: 1.2em; margin-bottom: 0.35em; letter-spacing: -0.01em; }
-h2 { font-size: var(--h2); margin-top: var(--space-h2-above); margin-bottom: var(--space-h2-below); }
+/* Grid items do not collapse margins, so space above a block subtracts the paragraph margin that
+   precedes it. */
+h2 { font-size: var(--h2); margin-top: calc(var(--space-h2-above) - var(--space-para)); margin-bottom: var(--space-h2-below); }
 h3 { font-size: var(--h3); margin-top: 1.8em; margin-bottom: 0.3em; }
 h2 + p, h3 + p { margin-top: 0; }
 
@@ -220,7 +222,7 @@ var { font-style: italic; }
     minmax(var(--gutter), 1fr) [full-end];
   padding-bottom: 4em;
 }
-.page > *, .page section > * { grid-column: col; min-width: 0; }
+.page > *, .page > section > *, .page > header > *, .page > footer > * { grid-column: col; min-width: 0; }
 .page > section, .page > header, .page > footer {
   grid-column: full; display: grid; grid-template-columns: subgrid;
 }
@@ -245,7 +247,7 @@ var { font-style: italic; }
 .standfirst { font-size: 1.15em; line-height: 1.45; color: var(--ink-head); margin-bottom: 0.8em; }
 .scope {
   font-size: var(--label-size); line-height: 1.5; color: var(--ink-soft);
-  border-left: 2px solid var(--scaffold); padding-left: 0.8em; margin-bottom: 2em;
+  border-left: 2px solid var(--scaffold); padding-left: 0.8em; margin-bottom: var(--space-para);
 }
 .byline { font-size: var(--label-size); color: var(--ink-soft); margin-bottom: 2em; }
 
@@ -302,24 +304,24 @@ svg .stroke-scaffold, svg .thin { stroke-width: var(--stroke-thin); }
 /* ------------------------------------------------------------------------------------------------ */
 /* 5. Figures, captions, annotations, descriptions                                                  */
 /* ------------------------------------------------------------------------------------------------ */
-figure { margin: var(--space-fig-above) 0 var(--space-fig-below); }
+figure { margin: calc(var(--space-fig-above) - var(--space-para)) 0 var(--space-fig-below); }
 figure svg, figure img { display: block; width: 100%; height: auto; max-width: 100%; }
 figure svg { overflow: visible; }
 /* SVG text is in user units and scales with the figure. Author the viewBox at the desktop width of
    the figure's class (narrow 400, column 630, wide 880; phone layouts 360), so 1 unit = 1 px there.
-   On a phone a column figure shrinks to about 0.55x, so its labels are scaled up by
-   --fig-text-scale (1.45: 15 units -> about 12 px) and the drawing must leave room for that.
-   Wide and full figures with text need a .layout-narrow twin instead. */
+   On a 390 px phone a column figure shrinks to 0.55x, so its labels are scaled up by
+   --fig-text-scale (1.5: 15 units -> 12.4 px; .small becomes 15 units there) and the drawing must
+   leave room for labels 1.5x as long. Wide and full figures with text need a .layout-narrow twin. */
 figure svg text {
   font-family: var(--font-label); font-size: calc(var(--label-px) * var(--fig-text-scale, 1));
   fill: var(--ink); font-variant-numeric: lining-nums tabular-nums;
 }
 svg text.label-soft, svg text.axis { fill: var(--ink-soft); }
-svg text.small { font-size: calc(13px * var(--fig-text-scale, 1)); }
+svg text.small { font-size: calc(var(--small-px, 13px) * var(--fig-text-scale, 1)); }
 svg text.big   { font-size: calc(19px * var(--fig-text-scale, 1)); }
 @media (max-width: 36em) {
-  figure.w-column { --fig-text-scale: 1.45; }
-  figure .layout-narrow { --fig-text-scale: 1; }
+  figure.w-column { --fig-text-scale: 1.5; --small-px: 15px; }
+  figure .layout-narrow { --fig-text-scale: 1; --small-px: 13px; }
 }
 
 /* Annotation: the finding written on the figure, and leader lines to what it names. */
@@ -371,16 +373,18 @@ td.num, th.num { text-align: right; }
 /* 6. Sidenotes and details boxes (main line plus details)                                          */
 /* ------------------------------------------------------------------------------------------------ */
 /* Sidenote: <span class="sidenote" role="note"> inside the paragraph it belongs to. In the right
-   margin on wide screens, at the height of its referent; a block below the line on narrow ones.
-   Keep it short (under about 40 words) and never in the paragraph right before a wide figure. */
+   margin on wide screens, just below the line of its referent; a block below the line on narrow
+   ones. Absolutely positioned, not floated, because grid items contain floats. Keep it short
+   (under about 40 words), at most one per paragraph, and not next to a wide figure. */
+p, li { position: relative; }
 .sidenote {
   display: block; font-size: var(--label-size); line-height: 1.45; color: var(--ink-soft);
   border-left: 2px solid var(--scaffold); padding-left: 0.7em; margin: 0.4em 0 0.6em;
 }
 @media (min-width: 72em) {
   .sidenote {
-    float: right; clear: right; width: 11rem;
-    margin: 0.25em -13.5rem 0.6em 0; padding-left: 0; border-left: 0;
+    position: absolute; left: calc(100% + 2.5rem); width: 11rem;
+    margin: 0.2em 0 0; padding-left: 0; border-left: 0;
   }
 }
 
@@ -422,7 +426,7 @@ a.flag:hover { color: var(--ink-head); border-color: var(--ink-head); }
 .flag-invented   { border-style: dotted; }
 .flag-simplified { border-style: solid; border-color: transparent; text-decoration: underline dotted 1px; }
 svg text.flag-svg {   /* a flag inside a figure: same word, small caps */
-  font-size: calc(13px * var(--fig-text-scale, 1)); fill: var(--ink-soft);
+  font-size: calc(var(--small-px, 13px) * var(--fig-text-scale, 1)); fill: var(--ink-soft);
   font-variant-caps: all-small-caps; letter-spacing: 0.06em;
 }
 
@@ -433,13 +437,21 @@ svg text.flag-svg {   /* a flag inside a figure: same word, small caps */
 .ledger tr:target { background: var(--ground-raised); outline: 2px solid var(--focus); outline-offset: -2px; }
 .ledger .status { font-variant-caps: all-small-caps; letter-spacing: 0.05em; white-space: nowrap; }
 .ledger q { quotes: "\201C" "\201D" "\2018" "\2019"; }
+.ledger td { overflow-wrap: anywhere; }
+@media (max-width: 36em) {   /* one block per claim on a phone */
+  .ledger thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ledger table, .ledger tbody, .ledger tr, .ledger td { display: block; }
+  .ledger tr { border-bottom: 1px solid var(--rule); padding: 0.5em 0; }
+  .ledger td { border: 0; padding: 0.1em 0; }
+  .ledger td:first-child, .ledger td.status { display: inline; margin-right: 0.6em; }
+}
 
 /* ------------------------------------------------------------------------------------------------ */
 /* 8. Controls: prediction gate, choices, sliders, live readouts                                    */
 /* ------------------------------------------------------------------------------------------------ */
 .predict {
   background: var(--ground-raised); border: 1px solid var(--rule); border-radius: var(--radius);
-  padding: 0.9em 1em; margin: var(--space-fig-above) 0 var(--space-fig-below);
+  padding: 0.9em 1em; margin: calc(var(--space-fig-above) - var(--space-para)) 0 var(--space-fig-below);
 }
 .predict > p:first-child { margin-top: 0; }
 .choices { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0.6em 0; padding: 0; list-style: none; }
@@ -451,6 +463,7 @@ button.choice, button.plain {
 button.choice:hover, button.plain:hover { border-color: var(--ink); }
 button.choice[aria-pressed="true"] { border: 2px solid var(--ink-head); padding: calc(0.35em - 1px) calc(0.8em - 1px); font-weight: 700; }
 button:disabled { cursor: default; color: var(--ink-mute); border-color: var(--scaffold); }
+button.choice[aria-pressed="true"]:disabled { color: var(--ink-head); border-color: var(--ink-head); }
 .reveal { transition: opacity var(--motion-reveal) var(--ease); }
 .reveal[hidden] { display: none; }
 
