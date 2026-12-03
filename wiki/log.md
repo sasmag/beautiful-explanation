@@ -127,3 +127,17 @@ four texts (heat-pump 4/2 both; legislation 3/2 and 4/2; opportunity cost 4/2 bo
 the hurried skim of the polished pages. Conclusion: the frozen items leave no model-level headroom for a page
 effect; whether they discriminate for humans is open until the pilot. Reserve swaps proposed per text in
 results/blind-round.md, not applied.
+
+## [2026-12-03] synthesis | Lessons of the first build folded in; lean ad-hoc build test
+
+Pipeline (still DRAFT) gains "What the first build showed": 16 recurring defect classes counted over four pages,
+the skim rule with its refutation exception, cost as this project's measurement (about 11 million subagent tokens
+and about 4 h for four pages including polish). Rubric gains B9 skim test, C9 titles true on their own, E5 prompt
+not given away, F4 flags readable, and a two-independent-reviews protocol. New process page
+testing-explanations-with-simulated-readers.md. Experiment notes on nine pattern pages; 11 new open questions.
+Heat-pump page: two self-explanation prompts added for rubric E4 (conflicts with owner answer G11 in the plan;
+owner to decide). Ad-hoc test (experiments/2026-12-adhoc-1, "Base rate fallacy"): one lean pass with the updated
+wiki; independent review 31 pass, 11 doubt, 0 fail, about on par with the full-process pages on most blocks
+(confounded: simpler topic, shorter page, lessons already in the wiki); losses are the missing review-and-fix
+pass, no evidence beyond the input, no outcome check. Gaps found: no pattern for conditional-probability content
+(natural frequencies, icon arrays, frequency trees).
