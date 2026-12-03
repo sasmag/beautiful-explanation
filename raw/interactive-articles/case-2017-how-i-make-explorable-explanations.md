@@ -11,6 +11,8 @@ Access note: blog.ncase.me was unreachable; the built page was read from the blo
 (https://raw.githubusercontent.com/ncase/blog/master/docs/how-i-make-an-explorable-explanation/index.html),
 markup stripped. Text complete, hand-drawn images not seen. Dated 20 Sep 2017 on the page.
 
+Fact-check note: Fact-check 2026-12-03: blog.ncase.me is reachable; the rendered page confirms the date (20 Sep 2017), the Strogatz epigraph, the Matt Stone & Trey Parker passage, "smart the people up" and "start on the ground".
+
 ## Summary
 Case's three-part shape for an explorable explanation: start with a question, climb the ladder of
 abstraction from a concrete experience, end with a question (usually a sandbox). The process is described

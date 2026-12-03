@@ -15,9 +15,10 @@ github.com/ncase/trust (roughly the first third of the text closely, the rest sk
 markers). The interactive itself was not run.
 
 ## Key points
-- Chapter list in the text: 1 One Game, 2 Repeated Game, 3 One Tournament, (4-6: evolution over
-  repeated tournaments, growth of distrust / zero-sum vs non-zero-sum, mistakes and miscommunication -
-  titles of 4-6 not read exactly), 7 Sandbox Mode, 8 Conclusion.
+- Chapter list in the text (words.html, verified): 0 Introduction, 1 One Game, 2 Repeated Game, 3 One
+  Tournament, 4 Repeated Tournament, 5 The Evolution of Distrust, 6 Making Mistaeks (sic), 7 Sandbox
+  Mode, 8 Conclusion, 9 Credits. notes/notes.md states the guide is "heavily based off" Axelrod's 1984
+  The Evolution of Cooperation.
 - Opening hook is a story framed as a two-sided puzzle: the 1914 Christmas truce versus declining
   trust in peacetime - "Why, even in peacetime, do friends become enemies? And why, even in wartime,
   do enemies become friends?" - followed by "...let's play a game."

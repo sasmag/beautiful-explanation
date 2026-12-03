@@ -7,7 +7,9 @@ type: paper
 accessed: 2026-12-02
 fetched: full
 ---
-Access note: distill.pub was not reachable from the research sandbox. The full article text was read from
+Access note (corrected 2026-12-03 by fact-check): the article was re-read on distill.pub itself; the quotes, DOI
+10.23915/distill.00028, the corpus size, McKenna/Zhi/Kim findings and the NYT remark were checked and match. The
+original note said distill.pub was unreachable and the text was read from
 the article's public source repository
 (https://raw.githubusercontent.com/distillpub/post--communicating-with-interactive-articles/master/public/index.html),
 with markup stripped. Interactive figures, the summary table ("2") and the reference list were not rendered,
@@ -62,8 +64,9 @@ questions, above all the thin empirical evidence that readers use and benefit fr
   authors learned the skill through practice, feedback and iteration; real constraints beyond effective
   encodings: house style, page weight, mobile legibility, implementation time. Archival via WARC files.
 - **Evidence gap.** Limited empirical evaluation; publishers do not share metrics; lab studies may not
-  generalise. The NYT's "only a fraction of readers interact" remark became a rule of thumb; other work
-  found readers do interact when interaction is core to the message. Authors call for research on when
+  generalise. The NYT provided one of the few data points (only a fraction of readers interact with non-static content)
+  and suggested designers move away from interactivity; other work found many readers, even on mobile,
+  want interaction when it is core to the article's message. Authors call for research on when
   interactivity is worth its cost.
 
 ## Short quotes (optional, each < 40 words)

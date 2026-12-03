@@ -2,7 +2,7 @@
 title: The Pudding
 type: entity
 tags: [publication, visual-essay, scrollytelling, process, tools]
-sources: [raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md]
+sources: [raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/production-processes/pudding-pitching-gendered-descriptions.md, raw/production-processes/pudding-how-to-make-dope-shit-part-3.md, raw/production-processes/storybench-pudding-structures-stories.md]
 updated: 2026-12-02
 ---
 # The Pudding
@@ -60,3 +60,14 @@ pitch guidelines.
 
 - [NYT Graphics](nyt-graphics.md), [Reuters Graphics](reuters-graphics.md)
 - [Scroller vs stepper](../concepts/scroller-vs-stepper.md)
+
+## Process: question, data, shape, format (strand: production-processes)
+Sequence stated across sources: idea or question, data, analysis, storyboard, design, build; a
+Method section closes the piece. Editors reject pitches without a finding
+([pitch note](../../raw/production-processes/pudding-pitching-gendered-descriptions.md)); focus is
+question-first, format chosen by iteration cost
+([storytelling guide note](../../raw/production-processes/pudding-how-to-make-dope-shit-part-3.md));
+story shapes such as the V-funnel are chosen once the data is known
+([interview note](../../raw/production-processes/storybench-pudding-structures-stories.md)).
+The full sequence "questions, data, storyboard, design, development" comes from a search summary of a
+course deck (unverified). See [question-first-story-planning](../concepts/question-first-story-planning.md).

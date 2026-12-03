@@ -2,7 +2,7 @@
 title: Nicky Case
 type: entity
 tags: [person, explorable-explanations, game-design, simulation, process]
-sources: [raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-evolution-of-trust.md]
+sources: [raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/production-processes/nicky-case-how-i-make-explorable-explanations.md]
 updated: 2026-12-02
 ---
 # Nicky Case
@@ -63,3 +63,9 @@ and Ian Bogost (procedural rhetoric), and co-runs the community hub [explorabl.e
 Where Victor stresses that interaction is a cost, Case stresses that passive material teaches little;
 the two are reconciled in Case's own rule "no crap-interaction" - see
 [Interaction as a cost](../concepts/interaction-as-a-cost.md).
+
+## Process pattern (strand: production-processes)
+Question first, concrete experience, BUT-chained climb up the ladder of abstraction, end in a sandbox with
+the reader's own questions; Case stresses the real process involves "backtracking and wrong turns"
+([note](../../raw/production-processes/nicky-case-how-i-make-explorable-explanations.md)). See
+[question-first-story-planning](../concepts/question-first-story-planning.md).

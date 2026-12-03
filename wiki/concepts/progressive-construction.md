@@ -17,10 +17,10 @@ exactly one new thing to a picture the reader already understands.
 Start with the smallest thing that works at all. Show what it cannot do. Add the part that fixes that.
 Repeat.
 
-- **Ciechanowski, Internal Combustion Engine** (unverified, from search snippets): begins with a machine
-  that does useful work only once, calls this unsatisfying, and adds what is needed to repeat the cycle
-  before turning to a real car engine. Mechanical Watch is reported to add components in functional order
-  from the mainspring outward.
+- **Ciechanowski, Internal Combustion Engine** (checked 2026-12-03 against the page): begins with a crank, then a cannon that
+  pushes the crank only once (the ball is gone after a partial turn), and replaces the ball with a piston and
+  rod so the push can repeat. Mechanical Watch starts with the mainspring (section "Power") and adds gears,
+  escapement and balance in functional order.
 - **Momentum (Distill)**: gradient descent is analysed first; its failure in badly scaled valleys is shown;
   momentum is then introduced as a small tweak ("We give gradient descent a short-term memory").
 - **Setosa, Markov Chains**: two states before the general matrix; independent draws fail to imitate the

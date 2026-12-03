@@ -10,6 +10,8 @@ fetched: full
 Access note: read from https://raw.githubusercontent.com/ncase/ncase.github.io/master/faq/index.html,
 markup stripped.
 
+Fact-check note: Fact-check 2026-12-03: rendered ncase.me/faq confirms the aspirin, "EXAMPLES FIRST", ADEPT, 90% word-count and "3 days ... 6 years" statements.
+
 ## Summary
 A personal FAQ whose "How do I learn..." answers contain a compact teaching recipe: purpose, then
 intuition, then practice, in that order.

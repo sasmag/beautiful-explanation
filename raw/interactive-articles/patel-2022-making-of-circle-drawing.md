@@ -12,6 +12,8 @@ https://raw.githubusercontent.com/redblobgames/making-of-circle-drawing/master/i
 read; embedded code listings and live step demos were not viewed. Pages it links to on redblobgames.com
 ("little things", "draggable", the 2021 "Redesigning my circle diagrams" blog posts) could not be fetched.
 
+Fact-check note: Fact-check 2026-12-03: the rendered page confirms ~130 versus ~55 lines, "makes my diagrams worse", Penrose and the "documents" / "apps" passage. The "20 years" figure is not in the circle-drawing page text I could extract; it comes from his "little things" page (section 4.3 Reduce build steps): he wants pages working and updatable "in ten or twenty years", reduces build steps, but section 4.4 says he has added some fast build steps under his own control (e.g. markdown). So "no build step" below is too absolute.
+
 ## Summary
 The 2022 counterpart to the line-drawing making-of, using a declarative library (Vue 2) and with much more
 commentary on diagram design. Its central lesson is that a diagram should be designed around the one

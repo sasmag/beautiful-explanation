@@ -11,6 +11,8 @@ Access note: read from
 https://raw.githubusercontent.com/ncase/blog/master/docs/explorable-explanations-4-more-design-patterns/index.html,
 markup stripped; images not seen. Dated 20 Jun 2018.
 
+Fact-check note: Fact-check 2026-12-03: rendered page confirms the Neural Network Playground "information overload" remark (Case says it is overload for him as a newcomer), the "drown" and "wrestled with the question" lines, and the Strogatz reference.
+
 ## Summary
 Four patterns for making the reader think, ordered from most to least constrained, each with the kind of
 topic it suits. The through-line: learning requires thinking, and hands-on activity without thinking

@@ -26,4 +26,4 @@ FAQ entries on the toolchain and on advice to would-be math explainers.
 
 ## Why it matters for this wiki
 Gives a clean statement of the coherence rule for motion (applies equally to interaction) and shows the
-production seam: programmatic clips plus conventional editing. See [[sanderson-dwarkesh-interview-making-videos]].
+production seam: programmatic clips plus conventional editing. See `raw/production-processes/sanderson-dwarkesh-interview-making-videos.md`.

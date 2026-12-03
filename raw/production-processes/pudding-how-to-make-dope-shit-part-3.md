@@ -33,4 +33,4 @@ rather than the tool "how".
 ## Why it matters for this wiki
 Explicit decision tree for choosing question -> structure -> format, with costs. Directly usable as the
 planning stage of a generator: infer the question, pick one-chart-per-point vs stepper vs scroller by
-iteration cost. Pairs with [[pudding-pitching-gendered-descriptions]].
+iteration cost. Pairs with `raw/production-processes/pudding-pitching-gendered-descriptions.md`.

@@ -12,7 +12,7 @@ interactivity. This page collects the rules for deciding **whether** to make som
 and, if so, **what kind** of interaction is worth having.
 
 ## Victor: information first, interaction last
-From *Magic Ink* (read via secondary excerpts):
+From *Magic Ink* (primary text fetched and the relevant sections checked in the fact-check pass):
 - Most software - and every explanation - exists so that someone can learn something. Design it
   "initially and primarily as a graphic design project": what is shown and how it is arranged.
 - Begin with the reader's questions and the decisions they face. **Show the data** that answers them;
@@ -53,9 +53,8 @@ interactivity repays its cost.
 On the surface: Victor says minimise interaction; Case says "always be interactive" (low
 non-interaction). They are talking about different things. Victor's target is interaction as
 *navigation* - work the reader does to get at information the page could have shown. Case's target
-is interaction as *thinking* - choices whose consequences are the lesson. Search summaries of
-*Magic Ink* report the same exception in Victor: interaction is fine where it is "enjoyable or
-educational in itself" (unverified against the primary). Remaining real disagreement: Case found
+is interaction as *thinking* - choices whose consequences are the lesson. *Magic Ink* itself contains the same exception (verified): "Unless it is enjoyable or educational in
+and of itself, interaction is an essentially negative aspect of information software." Remaining real disagreement: Case found
 players wanted the *option* to act at all times even if they did not use it; Victor's argument would
 predict that unused options are clutter. Not resolved by our sources.
 

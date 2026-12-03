@@ -2,7 +2,7 @@
 title: New York Times Graphics desk and The Upshot
 type: entity
 tags: [newsroom, data-storytelling, static-first, annotation, tools]
-sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md]
+sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/production-processes/storybench-nyt-graphics-ebola.md, raw/production-processes/corum-see-think-design-produce-3.md]
 updated: 2026-12-02
 ---
 # New York Times Graphics desk and The Upshot
@@ -74,3 +74,10 @@ OpenVis Conf 2015 notes) and the desk's year-end collections remain to be read.
 
 - [The Pudding](the-pudding.md), [Reuters Graphics](reuters-graphics.md),
   [FT Visual Vocabulary](ft-visual-vocabulary.md)
+
+## Desk workflow (strand: production-processes)
+Assess resources and visual potential; read drafts for opportunities; brainstorm; sketch; assign; graphics
+editor shapes the piece; final edit and art direction by the graphics director; separate desktop and mobile
+versions as planned cost ([note](../../raw/production-processes/storybench-nyt-graphics-ebola.md)).
+Sketching philosophy: [Jonathan Corum](jonathan-corum.md),
+[sketch-before-build](../concepts/sketch-before-build.md).

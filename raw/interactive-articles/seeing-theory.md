@@ -4,10 +4,10 @@ author: Daniel Kunin, with Jingru Guo, Tyler Devlin, Daniel Xiang (co-creator na
 year: 2016-2017 (copyright years in README)
 url: https://seeing-theory.brown.edu/
 type: example
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: partial
 ---
-Access note: seeing-theory.brown.edu was unreachable. Read from the public repository
+Access note (fact-check 2026-12-03): the live home page is reachable and says "This site is archived for reference". It lists SIX chapters, not five: Basic Probability (Chance Events, Expectation, Variance), Compound Probability (Set Theory, Counting, Conditional Probability), Probability Distributions (Random Variables, Discrete and Continuous, Central Limit Theorem), Frequentist Inference (Point Estimation, Interval Estimation, The Bootstrap), Bayesian Inference (Bayes' Theorem, Likelihood, Prior to Posterior), Regression Analysis (Ordinary Least Square, Correlation, Analysis of Variance). The About text says "created by Daniel Kunin while an undergraduate at Brown University" and credits Jingru Guo, Tyler Dae Devlin and Daniel Xiang; a draft textbook is mentioned. The Brown Daily Herald host is still unreachable, so the origin story stays (unverified). Originally: seeing-theory.brown.edu was unreachable. Read from the public repository
 https://raw.githubusercontent.com/danielkunin/Seeing-Theory/master/ : README.md, index.html and
 basic-probability/index.html (text only; visuals not run). This repository appears to hold an earlier
 version of the site (five units; the README links students.brown.edu/seeing-theory). The current site's

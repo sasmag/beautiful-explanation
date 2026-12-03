@@ -10,7 +10,7 @@ updated: 2026-12-02
 "A visual introduction to probability and statistics" at https://seeing-theory.brown.edu/, created by
 Daniel Kunin at Brown University with D3.js; source at https://github.com/danielkunin/Seeing-Theory
 ([note](../../raw/interactive-articles/seeing-theory.md)). The repository version read for this wiki has
-five units of three sections each; the live site may differ (not checked).
+five units of three sections each. The live site (checked 2026-12-03) is marked "archived for reference" and lists six chapters (Basic Probability, Compound Probability, Probability Distributions, Frequentist Inference, Bayesian Inference, Regression Analysis), three sections each; the template analysis below comes from the older repository chapter.
 
 Seeing Theory is the **textbook form** of the genre. Where a Distill or Ciechanowski article is one long
 argument, Seeing Theory is a grid of uniform units meant to sit beside a course.

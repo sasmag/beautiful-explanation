@@ -48,7 +48,7 @@ insufficient, which creates the need for the article.
 - Alammar: a two-word input sentence; a six-word output vocabulary.
 - Setosa: a two-state chain.
 - Seeing Theory: a coin, a die.
-- Ciechanowski: a toy engine that fires once (unverified).
+- Ciechanowski: a crank, then a cannon that fires once, then a piston engine (checked 2026-12-03).
 
 Every exemplar picks the smallest instance that still shows the behaviour and keeps the same instance on
 screen across many figures. This is also what makes [layered diagrams](one-diagram-per-concept.md)

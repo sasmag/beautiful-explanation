@@ -32,4 +32,4 @@ studio's authoritative statement of artefacts and order.
 ## Why it matters for this wiki
 Gives the canonical text-first pipeline: the script is fixed before any picture is made, visuals are chosen
 per scene in a separate sketching step, and a public sourcesheet makes claims auditable. Maps directly onto a
-text -> outline -> scene list -> render pipeline for an LLM. See also [[kurzgesagt-1200-hours-video]].
+text -> outline -> scene list -> render pipeline for an LLM. See also `raw/production-processes/kurzgesagt-1200-hours-video.md`.

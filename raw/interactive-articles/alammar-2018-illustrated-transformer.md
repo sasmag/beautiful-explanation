@@ -13,6 +13,8 @@ Read closely up to "Matrix Calculation of Self-Attention", plus "The Beast With 
 Side", "Recap Of Training" and the ending; remaining sections by heading. The images themselves were not
 seen; their roles are inferred from file names, captions and surrounding text.
 
+Fact-check note: Fact-check 2026-12-03: the rendered page was fetched. The header lists translations (13 links) and "Featured in courses at Stanford, Harvard, MIT, Princeton, CMU and others" and an update that the post became a book; the rendered HTML has 40 img tags versus 37 in the Markdown source (so the density figure is approximate); section headings match. Still not viewed: the images.
+
 ## Summary
 A static (not interactive) illustrated walkthrough of the Transformer architecture. Its method is
 progressive zoom: begin with the model as one black box and open it one level at a time, a new picture at

@@ -11,6 +11,8 @@ Access note: explorabl.es was unreachable. Read from the site's repository:
 https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/faq/index.html
 (full, static text only) and the tutorials page shell (its list is loaded by script and was not seen).
 
+Fact-check note: Fact-check 2026-12-03: explorabl.es/faq is reachable and the quoted definition and the intrinsic-rewards passage match.
+
 ## Summary
 The community hub's own definition of the genre and its stance on gamification.
 

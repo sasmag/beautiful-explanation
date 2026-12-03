@@ -27,4 +27,4 @@ as a process that "involves a lot of backtracking and wrong turns".
 
 ## Why it matters for this wiki
 A ready-made generator outline: question -> concrete experience -> BUT chain -> sandbox. The linked
-concepts already exist: [[ladder-of-abstraction]], [[and-but-therefore]], [[explorable-explanation]].
+concepts already exist: `wiki/concepts/ladder-of-abstraction.md`, `wiki/concepts/and-but-therefore.md`, `wiki/concepts/explorable-explanation.md`.

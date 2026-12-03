@@ -14,7 +14,7 @@ Read two stylesheets from the Distill article template (`styles-base.css` fully;
 - Base: `html` font-size 14px, 16px from 768px up; `line-height:1.6em`; font stack is the system stack (-apple-system, Segoe UI, Roboto, ... Helvetica Neue, Arial) with "Libre Franklin" commented out.
 - Links `#004276`. Captions: 12px (13px from 1024px), line-height 1.5em, colour `rgba(0,0,0,0.6)`; `<strong>` in caption goes to full black, weight 600. Kicker/marker 15px weight 600 at 50% black.
 - Figure margins: 1.5em top, 2.5em bottom. `figure.external img` gets 1px border, soft shadow, 18px padding.
-- Layout is a CSS grid with named lines: `screen`, `page`, `text`, `middle`, `gutter`, `kicker`. Classes pick a span: default text (8 columns), `l-middle` (+1 column each side), `l-page` (all columns), `l-screen` (full bleed), `l-gutter` (margin, for notes).
+- Layout is a CSS grid with named lines: `screen`, `page`, `text`, `middle`, `gutter`, `kicker`. Article children default to the `text` span (8 columns); `.l-page` spans `page` (seen in the file). Further classes `l-middle`, `l-screen`, `l-gutter` match the named lines but their rules were not seen in the output (unverified).
 - Column widths: 8px gutters on mobile; 45px columns + 16px gap from 768px; 50px from 1000px; 60px + 32px gap from 1180px (so text span is about 8 columns).
 - Hierarchy of figure widths: text < middle < page < screen, chosen by how much horizontal room the figure's content needs.
 

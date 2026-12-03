@@ -37,8 +37,8 @@ photographs of people do help interest and recall. On layout: McKenna et al. fou
 or step-based stories to static ones with no engagement difference between the two; Zhi et al. found
 better comprehension with slideshow (stepper) than vertical scroll. Both were desktop studies.
 
-**Making systems playful.** The stand-out pattern, in the authors' words, is the sandbox simulation in
-which readers change parameters with no setup. The article's list of exemplars is long (Boids, t-SNE,
+**Making systems playful.** The pattern the survey highlights is the sandbox simulation in
+which readers change parameters with no setup (the survey says this works when a system can be modelled in real time "without setup"; "stand-out" is our wording). The article's list of exemplars is long (Boids, t-SNE,
 UMAP, particle physics). Nicky Case adds the caveat the survey lacks: a rich unguided sandbox (the Neural Network
 Playground) was "information overload" for Case as a newcomer to the topic; a sandbox belongs at the end
 or must be very simple
@@ -60,7 +60,7 @@ let the reader step through them.
 
 - Whether readers actually use interactive elements. The one public data point, from The New York Times,
   was that only a fraction do; other research found readers engage when the interaction is central to the
-  message. The authors think designers over-learned the NYT anecdote.
+  message. The NYT suggested designers move away from interactivity; the survey sets that against contrary findings and does not itself say designers over-learned it (an earlier draft of this page claimed so; corrected).
 - When interactivity is worth its cost: "More research is needed".
 - Effectiveness on mobile, and accessibility for readers with disabilities.
 

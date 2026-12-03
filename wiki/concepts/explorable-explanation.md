@@ -11,16 +11,23 @@ An explanation whose reader can change things and watch the consequences: text, 
 model woven together so that reading becomes experimenting. The term comes from
 [Bret Victor](../entities/bret-victor.md)'s 2011 essay; the practice was developed most visibly by
 [Nicky Case](../entities/nicky-case.md) and the [explorabl.es](../entities/explorabl-es.md) community.
+Caveat from Victor himself: a postscript added in February 2024 says the term has been applied so
+broadly that it "seems to mean 'any article with interactive pictures'", and that this is not what he
+meant. His meaning is "a written argument whose assertions are backed by explorable computational
+models, whose facts, assumptions, and calculations are all visible and editable": the author's role is
+to convince, the reader's to evaluate and rebut by changing the models. The community usage (mostly
+pedagogical, e.g. Case's) is therefore wider than the original; this wiki uses the wide sense and
+flags where Victor's narrower sense matters (the reactive document and its transparency rationale).
 Neighbouring names for the same family: interactive article, active essay, interactive non-fiction,
 playable post, exploranation (Hohman et al.).
 
 ## The goal: active reading
-Victor's aim is "truly active reading": a reader who asks questions, considers alternatives and
-tests the author's assumptions instead of accepting them (search snippets of the essay; primary not
-read). Two later formulations of the same idea:
+Victor's aim is "truly active reading": a reader who asks questions, considers alternatives, questions
+assumptions and even the author's trustworthiness, instead of accepting the text; he wants text "to be
+used as an environment to think in" (primary essay, March 10, 2011, read in the fact-check pass). Two later formulations of the same idea:
 - Case: "Learning requires thinking" - hands-on activity with a prescribed result teaches nothing.
 - Matuschak: books succeed only for readers who bring their own metacognition; the medium itself does
-  none of that work (snippets; see [Mnemonic medium](mnemonic-medium.md)).
+  none of that work (verified in the primary essay, May 2019; see [Mnemonic medium](mnemonic-medium.md)).
 
 An explorable tries to build the questioning into the artifact.
 
@@ -31,8 +38,10 @@ An explorable tries to build the questioning into the artifact.
    instance, so the reader builds intuition for how the system behaves (e.g. a filter whose parameters
    are dragged on its response curve).
 3. **Contextual information** - definitions, background and sources available in place, so the
-   reader can learn prerequisites just in time and cross-check claims. In later vocabulary:
-   details-on-demand (Hohman et al.).
+   reader can learn prerequisites just in time and cross-check claims. In Victor's example, hovering
+   a word in a wind-power passage and pressing a key looks it up in Wikipedia in place, which shows the
+   passage is outdated (Texas and Iowa now lead California). In later vocabulary: details-on-demand
+   (Hohman et al.).
 
 ## What the community added
 - A **narrative arc**: hook question, concrete experience, stepwise abstraction, sandbox
@@ -60,8 +69,9 @@ interaction is central to the message. Practitioner evidence is playtesting (Cas
 
 ## Relevance to generation from text
 The static fallback matters: an explorable should read as a complete explanation with every control
-at its default (Victor's "multiple reading depths"; assumption that this is the right reading of the
-snippet). This also makes the same content exportable to static pages and slides.
+at its default. Verified in the primary: the example "works as a static explanation - it can be read
+like normal text", the reader "is not forced to interact in order to learn", and the document can be
+skimmed, read as is, adjusted, or explored with the reader's own scenarios. This also makes the same content exportable to static pages and slides.
 
 See also: [Affordances of interactive articles](affordances-of-interactive-articles.md) for the
 research-side taxonomy of the same genre, and [Cost of interactivity](cost-of-interactivity.md).

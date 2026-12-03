@@ -11,8 +11,7 @@ fetched: full
 Home page and "Getting Started" guide of Tangle, read in full from the source repository
 (github.com/worrydream/Tangle: index.html, guide.html; API reference not read). Tangle is a small
 library for "reactive documents": prose in which some numbers are draggable and other numbers are
-recomputed immediately. Tagline: "explorable explanations made easy". Year 2011 is inferred from the
-companion essay (assumption).
+recomputed immediately. Tagline: "explorable explanations made easy". Year 2011 is confirmed by the Explorable Explanations essay (March 2011), which says "I released Tangle". Re-checked against the live pages (home and guide.html) in the fact-check pass; the three quotes are verbatim (the second is on the home page, the first and third on the guide).
 
 ## Key points
 - Minimal example: "When you eat [3] cookies, you consume [150] calories." The count is adjustable by

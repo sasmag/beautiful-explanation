@@ -36,4 +36,4 @@ errors. Numbers below are the team's self-reported figures, not independently ve
 ## Why it matters for this wiki
 Quantifies where effort goes (script weeks-to-years, illustration 8-12 weeks, animation 8-10 weeks) and
 confirms the hardest step is the script, not the pictures. An LLM pipeline mirrors the script/sketch/scene
-steps cheaply but cannot replace the expert fact-check loop. Complements [[kurzgesagt-our-video-process]].
+steps cheaply but cannot replace the expert fact-check loop. Complements `raw/production-processes/kurzgesagt-our-video-process.md`.

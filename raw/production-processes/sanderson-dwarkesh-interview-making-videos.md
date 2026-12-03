@@ -30,4 +30,4 @@ gives his account of why explanations are scarce.
 
 ## Why it matters for this wiki
 Primary evidence from a top explainer on where an LLM pipeline fails: visual judgement and
-intent-in-code. Supports render-look-fix loops. See [[3blue1brown-faq]].
+intent-in-code. Supports render-look-fix loops. See `raw/production-processes/3blue1brown-faq.md`.

@@ -11,9 +11,10 @@ updated: 2026-12-02
 must provide for a learner to understand a program. Read as advice on explaining **any step-by-step
 process** (an algorithm, a mechanism, a procedure, a derivation), the list is a compact checklist.
 
-**Source status.** The essay was read only through a third party's notes that reproduce its headings
-and excerpts; the demos were not seen. Headings are reliable; our generalisation beyond programming
-is an (assumption).
+**Source status.** The primary essay (September 2012) was fetched in the fact-check pass; the headings,
+principles and the three quoted lines were confirmed verbatim. The demos were not run. Our
+generalisation beyond programming is an (assumption); Victor himself says the principles "apply
+universally" and "are not training wheels".
 
 ## The five environment principles
 

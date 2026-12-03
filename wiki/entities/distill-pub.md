@@ -2,7 +2,7 @@
 title: Distill (distill.pub)
 type: entity
 tags: [publication, interactive-articles, machine-learning, review, editing]
-sources: [raw/interactive-articles/olah-carter-2017-research-debt.md, raw/interactive-articles/distill-2021-hiatus.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/distill-reviewer-worksheet.md]
+sources: [raw/aesthetics/distill-template-css.md, raw/interactive-articles/olah-carter-2017-research-debt.md, raw/interactive-articles/distill-2021-hiatus.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/distill-reviewer-worksheet.md, raw/production-processes/distill-review-process-and-worksheet.md]
 updated: 2026-12-02
 ---
 # Distill (distill.pub)
@@ -23,11 +23,13 @@ argument, and as a documented experiment in what it costs to produce explanation
 - Reviews were public and linked from the article; "Why Momentum Really Works" lists its two reviewers
   and credits one with finding two non-trivial errors
   ([momentum note](../../raw/interactive-articles/goh-2017-why-momentum-really-works.md)).
-- Reviewers used a worksheet with separate scores for article structure, writing style and
-  diagram/interface style, plus scientific correctness and integrity (unverified; known only from a
-  search summary, see [worksheet note](../../raw/interactive-articles/distill-reviewer-worksheet.md)).
+- Reviewers used a worksheet (v0.3, frozen) with separate 1-5 scores for article structure, writing style,
+  diagram/interface style, the impact of diagrams and new abstractions, and readability, plus a block on
+  scientific correctness and integrity; the journal page says it reviews for advancing dialogue, outstanding
+  communication and scientific integrity (checked against the primary documents, see
+  [worksheet note](../../raw/interactive-articles/distill-reviewer-worksheet.md)).
 - Each article lives in its own public GitHub repository (`distillpub/post--<name>`), which is how this
-  wiki could read them while distill.pub itself was unreachable.
+  wiki could read them while distill.pub itself was unreachable; the key claims were later re-checked against distill.pub (2026-12-03).
 
 ## How the articles got good
 
@@ -87,3 +89,11 @@ needed to call these universal (assumption):
 - [Cost of interactivity](../concepts/cost-of-interactivity.md)
 - [Anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)
 - [Strand overview](../syntheses/strand-interactive-articles.md)
+
+## Editorial process and worksheet (strand: production-processes)
+Complete submissions, GitHub-issue review, three review stages, "100+ hours" per article, and the 1-5
+Reviewer Worksheet are summarised in [explanation-quality-rubrics](../concepts/explanation-quality-rubrics.md)
+([note](../../raw/production-processes/distill-review-process-and-worksheet.md)).
+
+## Visual design tokens (aesthetics strand)
+Template stylesheets: 14px/16px root, line-height 1.6, system sans, caption 12-13px at 60% black, link `#004276`, named-line grid with text/page/screen spans. See [page layout](../concepts/page-layout-and-figure-width-ladder.md) and [raw note](../../raw/aesthetics/distill-template-css.md).

@@ -11,6 +11,8 @@ Access note: redblobgames.com was not reachable; the page's Org-mode source was 
 https://raw.githubusercontent.com/redblobgames/making-of-line-drawing/master/index.org. The embedded step
 demos (iframes) and included code files were not viewed.
 
+Fact-check note: Fact-check 2026-12-03: the rendered page confirms D3.js v4, SVG over Canvas/WebGL, Tangle credit and "only 8 lines of code". The page says the first half of the tutorial is recreated; the number of saved steps (thirteen) was not re-counted.
+
 ## Summary
 Patel rebuilds the first half of his line-drawing tutorial in thirteen saved steps to show the process
 behind his interactive tutorials, using D3 v4 and SVG. The page is itself "an interactive tutorial about

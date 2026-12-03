@@ -10,11 +10,14 @@ fetched: partial
 ## Summary
 Distill article that connects practice in interactive articles (a corpus of "over sixty") to research
 in education, HCI, visualisation and journalism, organised around five affordances, followed by
-authoring challenges and reflections from running The Parametric Press. Main body text read in full
-from the article's repository (github.com/distillpub/post--communicating-with-interactive-articles,
-src/index.ejs). Citations render as blanks in the source, so the individual studies behind each claim
-were NOT identified; figures, tables and interactive demos were not viewed. Year 2020 is taken from
-the canonical URL (unverified otherwise).
+authoring challenges and reflections from running The Parametric Press. Main body text first read from the article's
+repository, with citations blank; in the fact-check pass the rendered article on distill.pub (published
+September 2020 per the page; URL year 2020) was fetched, which includes the reference list. Studies
+named for the claims checked: scrollytelling vs stepper = McKenna et al., "Visual narrative flow" (Computer
+Graphics Forum 2017) and Zhi, Ottley and Metoyer, "Linking and layout" (CGF 2019); prediction prompts =
+Kim, Reinecke and Hullman, "Explaining the gap: Visualizing one's predictions improves recall and
+comprehension of data" (CHI 2017). Other citations were not matched claim by claim. Figures, tables and
+interactive demos were not viewed.
 
 ## Key points
 - Five affordances:
@@ -26,8 +29,8 @@ the canonical URL (unverified otherwise).
   2. **Making systems playful** - in-browser sandboxes and simulations remove setup barriers; multiple
      linked representations of one idea; Multimedia and Redundancy principles (3Blue1Brown, Primer);
      "Parable of the Polygons" cited for letting the reader manually run an algorithm later simulated.
-  3. **Prompting self-reflection** - self-explanation; prediction prompts ("You Draw It"; a study is
-     cited as showing improved recall; showing other readers' guesses was not shown to help recall);
+  3. **Prompting self-reflection** - self-explanation; prediction prompts ("You Draw It"; Kim et al. is
+     cited as showing that visualisations as prompts encourage self-explanation and improve recall; showing other readers' guesses was not shown to help recall);
      testing effect with low-stakes quizzes and feedback; spaced repetition embedded in writing.
   4. **Personalising reading** - location/input-driven stories; non-linear paths; segmenting content
      into small pieces with reader-controlled pacing ("A Visual Introduction to Machine Learning";

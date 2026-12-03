@@ -20,13 +20,13 @@ something a static element cannot.
 | Momentum article 2017 | A designer redid many of the author's widgets; an editor worked from structure down to equation alignment |
 | Amit Patel 2022 | Drag handles took about 130 lines of JavaScript against about 55 with plain sliders for the same diagrams |
 | Parametric Press (via Hohman et al.) | Four months of supported development per issue; every hour on one graphic is an hour not spent on the text |
-| Ciechanowski (unverified) | Months per article, or about one article a year; sources disagree |
+| Ciechanowski | Effort per article unknown; the archive lists 22 articles 2014-2024, 1 to 5 a year |
 
 Other recurring costs:
 
 - **Rot.** Web technology changes break pages "after just a few years" (Hohman et al.). The Setosa
-  repository's README says its code is "quite outdated" and only builds with Node v9. Patel avoids any build step so that pages
-  stay editable for 20 years. The Parametric Press ships a WARC archive with each article.
+  repository's README says its code is "quite outdated" and only builds with Node v9. Patel reduces build steps so that pages
+  stay updatable in ten or twenty years (he still uses some fast build steps he controls). The Parametric Press ships a WARC archive with each article.
 - **Devices.** Bespoke figures must be redesigned for small screens and touch (Hohman et al.; Patel's
   larger touch targets and pointer capture).
 - **Accessibility.** Called an open challenge by Hohman et al.; dynamic figures need alternative
@@ -66,7 +66,7 @@ Other recurring costs:
 - **One-offs or a library.** Patel: no general framework; early abstraction "makes my diagrams worse". Sam
   Rose rewrote his posts' code onto a shared web-component base and publishes it
   ([Sam Rose](../entities/sam-rose-samwho.md)). Distill shipped a shared page template but bespoke figures.
-- **Dependencies.** Patel: no build step. Idyll, the Distill template and Setosa: toolchains. Ciechanowski
+- **Dependencies.** Patel: as few build steps as possible. Idyll, the Distill template and Setosa: toolchains. Ciechanowski
   reportedly writes everything by hand without libraries (unverified).
 
 ## What changes when an LLM writes the code
@@ -75,8 +75,8 @@ This section is our inference (assumption), not a claim from the sources.
 
 - The implementation cost in the table (lines of JavaScript, widget redesign) falls sharply. The design
   cost does not fall by itself: choosing what each figure is about, what the reader may change, and what
-  to leave static. Patel reportedly observed the same shift in his own practice: the hard part moved from
-  making diagrams interactive to designing them (unverified).
+  to leave static. Patel observed the same shift in his own practice: on his Diagram Design page (3 Nov 2022) he writes that the hard
+  part used to be making diagrams interactive and is now designing them (checked).
 - The Distill finding becomes the central risk: without the 50 hours of editorial critique the result is
   an interactive page that is not an explanation. Patel's phrase for this state is exact: "Now I have an
   interactive diagram. But this isn't an explanation."

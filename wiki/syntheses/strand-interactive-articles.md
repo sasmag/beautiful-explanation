@@ -19,8 +19,13 @@ The research sandbox could reach only raw GitHub content and web search. This sh
 - **Read in primary source** (via public repositories): three Distill articles and the momentum article in
   part; both Red Blob Games making-of pages; four Nicky Case texts; The Illustrated Transformer; two Setosa
   pages; one Seeing Theory chapter; the samwho.dev code README.
-- **Search snippets only**: everything about Ciechanowski's articles; the Distill reviewer worksheet;
-  Patel's "little things" and retrospective posts; Sam Rose's interviews.
+- **Search snippets only** (first pass): everything about Ciechanowski's articles; the Distill reviewer
+  worksheet; Patel's "little things" and retrospective posts; Sam Rose's interviews.
+- **Fact-check pass 2026-12-03** (network unrestricted): distill.pub articles and journal page, the reviewer
+  worksheet, the three Ciechanowski articles and archive, three Red Blob Games pages and the ten-year post,
+  setosa.io, seeing-theory.brown.edu, jalammar.github.io, ncase.me pages, explorabl.es FAQ and one Sam Rose
+  interview were re-read; corrections are marked on the pages and raw notes. Still unchecked: the Brown Daily Herald
+  article (host not reachable), most Sam Rose posts.
 - **Not seen at all**: any rendered figure. Statements about how figures look or behave are inferred from
   markup, captions and prose.
 
@@ -90,14 +95,14 @@ editing practice and the Hohman survey (assumption as a whole, each step sourced
 - **Can distillation be delegated?** Research Debt: not to non-experts; it needs as much understanding as
   the research. This wiki's premise assumes a model can do much of it from text. Unresolved.
 - **Do readers interact?** NYT anecdote: only a fraction. Other research cited by Hohman et al.: yes, when
-  interaction is core. Hohman et al. say the anecdote was over-generalised; no decisive data.
+  interaction is core. Hohman et al. note that publishers do not share metrics and lab studies may not generalise; no decisive data.
 - **Scroll or step?** McKenna et al.: no engagement difference. Zhi et al.: stepper better for
   comprehension. Both desktop only (via Hohman et al.).
 - **Is animation better than static?** Contested in general; supported for transitions, uncertainty,
   causality, narrative (Hohman et al.). Alammar uses it twice in 37 images.
 - **Reusable library or one-offs?** Patel: one-offs; early abstraction makes diagrams worse. Sam Rose:
   shared component base. Distill: shared page template, bespoke figures. Idyll: a language for it.
-- **Toolchain or none?** Patel: no build step, for 20-year editability. Setosa and Idyll: build pipelines;
+- **Toolchain or none?** Patel: minimal build steps, for ten-to-twenty-year updatability (not strictly none). Setosa and Idyll: build pipelines;
   the Setosa build has since rotted.
 - **Sandbox value.** Hohman et al. call the parameter sandbox a stand-out pattern. Case warns it can drown
   novices and places it last.
@@ -107,23 +112,21 @@ editing practice and the Hohman survey (assumption as a whole, each step sourced
 
 ## Open questions
 
-1. What do Ciechanowski's articles actually do, figure by figure? Read Mechanical Watch, GPS and Internal
-   Combustion Engine in the primary source and replace the tentative page.
-2. What exactly are Distill's published review criteria and the worksheet questions?
+1. What do Ciechanowski's articles actually do, figure by figure? Section structure, dates and article count were
+   checked on 2026-12-03; the figures themselves were not operated. Run them and update the page.
+2. ~~What exactly are Distill's published review criteria and the worksheet questions?~~ Answered 2026-12-03: see [Distill](../entities/distill-pub.md) and the worksheet note.
 3. Is there any process documentation by Ciechanowski at all? None was found.
 4. Which of the techniques above have controlled evidence, beyond prediction prompts, segmenting and the
    multimedia principle? Belongs to a learning-science strand.
 5. How much of the editorial critique that Distill supplied can a model supply to its own draft? What
    rubric and how many rounds?
-6. If implementation becomes cheap, is diagram design the new bottleneck, as Patel reportedly found
-   (unverified)? What does a "diagram design" step need as input?
+6. If implementation becomes cheap, is diagram design the new bottleneck, as Patel wrote on his Diagram Design page (3 Nov 2022; checked)? What does a "diagram design" step need as input?
 7. How should bespoke interactive figures degrade on phones and for screen readers? Called open by Hohman
    et al.; not answered by any exemplar read.
 8. Does Sam Rose's component library, which he invites agents to use, suffice as a style base, and what
    does his claim that the prose is the protected part imply for generated text?
 9. Does the uniform Seeing Theory template teach as well as a narrative article? No evidence in the strand.
-10. Remaining unread sources: Patel's "little things", "diagram design" and A* making-of pages; Sam Rose's
-    posts; the full reference list of Hohman et al.
+10. Remaining unread sources: Patel's A* making-of page; Sam Rose's posts; the full reference list of Hohman et al.
 
 ## Pages from this strand
 

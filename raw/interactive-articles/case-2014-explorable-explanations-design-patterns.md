@@ -11,6 +11,8 @@ Access note: read from
 https://raw.githubusercontent.com/ncase/blog/master/docs/explorable-explanations/index.html, markup
 stripped. The post's diagrams (it calls them "crappy diagrams") were not seen. Dated 8 Sep 2014.
 
+Fact-check note: Fact-check 2026-12-03: rendered page confirms the 20-person weekend workshop (Case attended; the post is his write-up), the "Use interactivity only when ..." and "paradoxically ... learned more" lines.
+
 ## Summary
 Notes from a 20-person weekend workshop on teaching through interactivity, written up as a list of design
 patterns and considerations.

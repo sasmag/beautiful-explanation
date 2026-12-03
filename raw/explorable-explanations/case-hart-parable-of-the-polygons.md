@@ -11,8 +11,7 @@ fetched: partial
 Explorable based on Thomas Schelling's segregation model. All page text was read from the source
 repository (github.com/ncase/polygons, index.html); the interactive panels themselves were not run,
 so their behaviour is inferred from the surrounding text and from Case's own descriptions
-(`case-i-do-and-i-understand.md`, `case-how-i-make-explorable-explanations.md`). Year 2014 is
-(unverified); the page text read carries no date.
+(`case-i-do-and-i-understand.md`, `case-how-i-make-explorable-explanations.md`). Year 2014 is confirmed by secondary sources found in the fact-check pass: Wikipedia (via a search summary) gives December 2014, with development from September 2014, and a MetaFilter post dated December 8, 2014 links to it; the page text itself carries no date. Quote check: the premise, the 1/3 rule, "slightly shapist", Schelling 1971, Clark 1991, "real life is more nuanced" and "Thank you for playing this blog post!" were re-verified on the rendered page.
 
 ## Key points
 Sequence of the piece, as text + interactive panels:

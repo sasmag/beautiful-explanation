@@ -13,6 +13,9 @@ results" comes from web-search summaries of interviews and posts that could not 
 (https://writethatblog.substack.com/p/sam-rose-on-technical-blogging ,
 https://www.fafo.fm/animating-the-stack-with-sam-rose/ , posts on x.com) and is (unverified).
 
+## Fact-check update (2026-12-03)
+The README quotes ("largely rewritten in October 2026 to use Lit", the "samwho style" invitation, old.samwho.dev) were re-checked against the raw README and match. One interview was fetched (https://writethatblog.substack.com/p/sam-rose-on-technical-blogging, 6 Feb 2025) and confirms: contradictory feedback on every post since 2023; early feedback that the dog characters were infantilising (he reports later feedback mostly positive); Memory Allocation as the hardest technical post; wishing he had found his "thing" (visuals, interactivity, vibrant colours for boring or scary topics) earlier. Not found there and still (unverified): simplest-possible-example, off-screen pausing, full simulations, the Ciechanowski inspiration.
+
 ## Summary
 Sam Rose writes visual, interactive explanations of programming topics. The code behind them is public;
 the prose is not.

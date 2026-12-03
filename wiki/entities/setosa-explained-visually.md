@@ -8,11 +8,10 @@ updated: 2026-12-02
 # Setosa "Explained Visually"
 
 A series of short interactive explanations of mathematical and statistical ideas at https://setosa.io/ev/
-(Markov chains and image kernels were read for this wiki; the series also covers eigenvectors, PCA and conditional probability (unverified, from memory of the site)), led by Victor
-Powell; source at https://github.com/vicapow/explained-visually. The project describes itself as "an
+(Markov chains and image kernels were read for this wiki; the index of 2026-12-03 lists ten entries dated 30 Oct 2014 to 17 Feb 2015: conditional probability, Markov chains, exponentiation, sine and cosine, pi, eigenvectors and eigenvalues, image kernels, PCA, ordinary least squares), led by Victor
+Powell (Markov Chains: "By Victor Powell with text by Lewis Lehe"); source at https://github.com/vicapow/explained-visually. The project describes itself as "an
 experiment in making hard ideas intuitive"
-([note](../../raw/interactive-articles/setosa-explained-visually.md)). Individual page authorship and
-dates were not confirmed.
+([note](../../raw/interactive-articles/setosa-explained-visually.md)). Authorship of the other pages was not checked.
 
 It is the **short form** of the genre: one concept, a handful of paragraphs, three to five figures, done
 in a few minutes of reading.
@@ -49,7 +48,7 @@ long written sum ([survey note](../../raw/interactive-articles/hohman-2020-commu
 ## Caveat: longevity
 
 The README says the code is "quite outdated" and needs an old Node version to build. The pages depend on
-Angular 1 and a build pipeline. Compare Amit Patel's no-build-step rule
+Angular (the version, 1.x, is our inference from directive-style templates; assumption) and a build pipeline. Compare Amit Patel's reduce-build-steps rule
 ([Red Blob Games](red-blob-games.md)) and [cost of interactivity](../concepts/cost-of-interactivity.md).
 
 ## Related

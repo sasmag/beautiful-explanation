@@ -2,7 +2,7 @@
 title: Julia Evans (wizard zines, jvns.ca)
 type: entity
 tags: [static-visual-formats, person, comics, zines, programming, process]
-sources: [raw/static-visual-formats/evans-2016-zines-and-cute-drawings.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/evans-2020-how-i-write-useful-programming-comics.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md]
+sources: [raw/static-visual-formats/evans-2016-zines-and-cute-drawings.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/evans-2020-how-i-write-useful-programming-comics.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md]
 updated: 2026-12-02
 ---
 # Julia Evans
@@ -73,3 +73,9 @@ lowering the threshold.
 
 - [Comics grammar](../concepts/comics-grammar-closure-and-transitions.md)
 - [Research debt and distillation](../concepts/research-debt-and-distillation.md)
+
+## Feedback process (strand: production-processes)
+Beta-reader loop (recruit, specify the feedback wanted, consolidate per page, find patterns, change) and
+the five feedback categories of the 2023 feedback site are summarised in
+[learner-feedback-loops](../concepts/learner-feedback-loops.md)
+([note](../../raw/production-processes/evans-zine-beta-readers-and-feedback-site.md)).

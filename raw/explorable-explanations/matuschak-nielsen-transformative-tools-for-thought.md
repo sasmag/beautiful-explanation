@@ -5,15 +5,14 @@ year: 2019
 url: https://numinous.productions/ttft/
 type: article
 accessed: 2026-12-02
-fetched: search-snippets-only
+fetched: partial
 ---
 ## Summary
-Long essay introducing the "mnemonic medium" through Quantum Country (https://quantum.country), an
-online text on quantum computing with spaced-repetition review prompts embedded in the prose. NOT
-fetched (host blocked). Sources for this note: search snippets, the Orbit repository readme
-(`matuschak-orbit-readme.md`), and the description of Quantum Country in
-`hohman-communicating-with-interactive-articles.md`. Year 2019 is from a search-result title
-(unverified against primary).
+Long essay (October 2019, per the page) introducing the "mnemonic medium" through Quantum Country
+(https://quantum.country), an online text on quantum computing with spaced-repetition review prompts
+embedded in the prose. In the fact-check pass the primary text was fetched and searched for the
+specific claims below (opening, the emotional-connection and video discussion, "Executable books",
+card-writing, early impact data); it was not read cover to cover, so "partial".
 
 ## Key points
 - Quantum Country is presented as "a prototype for a new type of mnemonic medium" and a memory
@@ -25,15 +24,26 @@ fetched (host blocked). Sources for this note: search snippets, the Orbit reposi
   not only to learn isolated facts.
 - The authors, not the readers, write the cards; the essay says this was a major concern at the
   outset, and that card writing deserves great care (snippets).
-- (unverified, recalled) The essay also discusses emotional connection to the material as something
-  video achieves and text does not, "executable books", and the slow, insight-through-making nature of
-  research on tools for thought. Not confirmed by any source read here.
-- Retention figures: none were retrieved; do not cite numbers from this note.
+- Verified: the essay argues video (Wanderers; Grant Sanderson's 3Blue1Brown, a video "viewed more
+  than 1.2 million times") creates an emotional connection that is much easier in video than in text,
+  but that high-affect videos do little to change detailed intellectual understanding; it proposes a
+  future "mnemonic video form" to combine both.
+- Verified: a section "Executable books" defines the term for interactive essays in the manner of
+  Peter Norvig's, and floats an executable version of the latest IPCC climate assessment report.
+- Verified: the essay asks "What would it take to achieve virtuoso skill in writing the cards" and gives
+  three card-writing principles (e.g. most questions should be atomic); the authors write the cards.
+- Early impact data (reported by the authors as preliminary): the essay has 112 review questions and
+  takes about 4 hours to read; after the first review users typically show just over 2 days of
+  "demonstrated retention" per card, rising to an average of 54 days by the sixth review, which takes
+  about 95 minutes of review time (less than 50% overhead). Review intervals start at five days and
+  rise on each success (two weeks, a month, ...); a failed recall drops one level.
+- Part two sketches other prototypes and asks why industry has made little effort on transformative
+  tools for thought.
 
 ## Short quotes (optional, each < 40 words)
-None taken (primary not read).
+None taken.
 
 ## Why it matters for this wiki
 Represents the strand's main dissent: understanding in the moment (what explorables optimise) is
 not retention. For generated course material it suggests emitting review prompts alongside the
-explanation. Must be read in full before any pattern is built on it.
+explanation. The retention numbers are the authors' own preliminary, uncontrolled figures; read the whole essay before building a pattern on it.

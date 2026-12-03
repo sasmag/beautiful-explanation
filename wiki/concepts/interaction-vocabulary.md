@@ -39,7 +39,7 @@ and then I show the outputs." This covers items 4 to 7 and is the backbone of Re
 Seeing Theory and the Distill momentum figures. To design one, decide:
 
 - **What varies and what is fixed.** Few inputs. Patel's diagrams expose two or three. (His 2021 redesign
-  posts reportedly make this choice the centre of diagram design; unverified.)
+  posts reportedly make this choice the centre of diagram design; unverified. His Diagram Design page of 3 Nov 2022 does show him trying many variants of one diagram.)
 - **Slider or direct manipulation.** Slider for abstract scalars (a rate, a probability, a count). Drag the
   thing itself for positions and sizes. Patel prototypes with sliders, then upgrades; drag handles more
   than doubled his code (about 130 versus 55 lines).

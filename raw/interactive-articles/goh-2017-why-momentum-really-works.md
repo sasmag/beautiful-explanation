@@ -12,6 +12,8 @@ Access note: read from the public source
 Read in full: introduction, "First Steps: Gradient Descent", closing section, acknowledgements. Other
 sections: headings only. The interactive figures themselves were not run.
 
+Fact-check note: Fact-check 2026-12-03: the rendered article (published 4 Apr 2017) confirms the hero caption "What is going on?", the quoted sentence, "short-term memory" phrase, reviewers Matt Hoffman and Anonymous Reviewer B and the two non-trivial errors, and Shan Carter's redesign credit. Section headings in the rendered page differ slightly from the list below (not every heading was extracted).
+
 ## Summary
 The Distill article most often cited as the model of the form (the hiatus post names it first). It explains
 momentum in optimisation by replacing the usual "heavy ball rolling downhill" story with an exact analysis

@@ -12,6 +12,8 @@ Access note: read from the article's public source
 stripped; illustrations by Shan Carter not seen. The source contains commented-out earlier drafts of some
 paragraphs; only the visible versions are summarised.
 
+Fact-check note: Fact-check 2026-12-03: rendered page (published 22 Mar 2017) confirms the three quotes, the USD 10,000 Distill Prize "to acknowledge outstanding explanations of machine learning", and the 100,000 readers / one second / 30 hours example (about "Christopher's average blog post").
+
 ## Summary
 An essay arguing that the difficulty of reaching the research frontier is not a sign of progress but an
 accumulated debt of missing explanation. It names the forms of this debt, introduces "interpretive labor"

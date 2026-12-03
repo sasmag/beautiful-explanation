@@ -2,7 +2,7 @@
 title: Red Blob Games (Amit Patel)
 type: entity
 tags: [person, interactive-tutorials, algorithms, process, svg, diagram-design]
-sources: [raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/interactive-articles/patel-redblobgames-secondary.md]
+sources: [raw/aesthetics/red-blob-games-css.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/interactive-articles/patel-redblobgames-secondary.md, raw/production-processes/redblobgames-making-of.md]
 updated: 2026-12-02
 ---
 # Red Blob Games (Amit Patel)
@@ -39,8 +39,9 @@ pages that rebuild a tutorial step by step:
 
 ## Positions worth recording
 
-- **Documents, not apps.** He starts from HTML and SVG and lets JavaScript power it, and avoids a build
-  step so pages stay editable for 20 years (circle-drawing note).
+- **Documents, not apps.** He starts from HTML and SVG and lets JavaScript power it, and reduces build
+  steps so pages stay updatable in "ten or twenty years" (his little-things page, sections 4.3-4.4; he does add
+  some fast build steps he controls, so "no build step" is too absolute; correction 2026-12-03).
 - **Diagram code is not the algorithm.** "The point of the diagram is help the reader understand the
   concepts. It's not to demonstrate that I know how to implement the algorithm."
 - **Early abstraction makes diagrams worse**, because the author starts serving the abstraction instead of
@@ -50,8 +51,10 @@ pages that rebuild a tutorial step by step:
   distances was dominated by the red colour of the algorithm's output, and redesigned it.
 - **Cost of direct manipulation**, with numbers: about 130 lines of JavaScript with drag handles versus
   about 55 with sliders for the same diagrams.
-- (unverified) In a ten-year retrospective he says the hard part moved from making diagrams interactive to
-  designing them ([secondary note](../../raw/interactive-articles/patel-redblobgames-secondary.md)).
+- On the Diagram Design page (3 Nov 2022, https://www.redblobgames.com/making-of/diagram-design/) he writes that
+  the hard part used to be making diagrams interactive and is now designing them (checked 2026-12-03; an
+  earlier draft attributed this to the ten-year retrospective, which does not say it)
+  ([secondary note](../../raw/interactive-articles/patel-redblobgames-secondary.md)).
 
 ## Signature techniques
 
@@ -64,8 +67,7 @@ pages that rebuild a tutorial step by step:
 
 ## Not yet read
 
-The "little things", "diagram design" and "diagram structure" pages, the A* making-of and the interview on
-"making things" could not be fetched; see the
+The A* making-of page and the interview on "making things" have not been read (the other "making of" pages were fetched on 2026-12-03 and skimmed); see the
 [secondary note](../../raw/interactive-articles/patel-redblobgames-secondary.md).
 
 ## Related
@@ -74,3 +76,12 @@ The "little things", "diagram design" and "diagram structure" pages, the A* maki
 - [Interaction vocabulary](../concepts/interaction-vocabulary.md)
 - [Cost of interactivity](../concepts/cost-of-interactivity.md)
 - [Anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)
+
+## Diagram structure and project selection (strand: production-processes)
+Diagram = controls, input, algorithm, output, visualisation; default to redraw-everything and re-run, then
+optimise; timeboxed learning projects kept apart from scope-limited tutorials; pages treated as
+"always-improving" ([note](../../raw/production-processes/redblobgames-making-of.md)). Generator
+relevance: [llm-mirror-of-human-production](../concepts/llm-mirror-of-human-production.md).
+
+## Stylesheet as design system (aesthetics strand)
+Fluid measure token (66 characters), font-size derived from width, line-height 1.5x, one line of margin between blocks, a single `--hue` per page, serif body with sans headings. See [typography](../concepts/typography-for-long-form-reading.md) and [raw note](../../raw/aesthetics/red-blob-games-css.md).

@@ -32,4 +32,4 @@ extrinsic motivation; explorables aim at curiosity, mastery, autonomy, expressio
 ## Use for this wiki
 A tagged corpus of exemplars for pattern mining (not yet done: only the catalogue metadata was read,
 not the works). History: Case dates the first Explorable Explanations meetup to 2014 and reports
-"100+ Explorables" by mid-2018; an Explorables Jam is mentioned by Hohman et al.
+"100+ Explorables" by mid-2018; Hohman et al. mention a mixed in-person and online Jam; their reference list dates it 2018 ("Explorable Explanations Game Jam").

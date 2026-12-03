@@ -2,7 +2,7 @@
 title: Distributional convergence and the "AI look"
 type: concept
 tags: [ai-look, prompting, design-defaults, skills]
-sources: [raw/llm-generated-explanations/anthropic-frontend-design-blog.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/anthropic-artifact-and-canvas-skills.md, raw/llm-generated-explanations/napkin-and-gamma-tools.md]
+sources: [raw/aesthetics/explanation-site-css-survey.md, raw/llm-generated-explanations/anthropic-frontend-design-blog.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/anthropic-artifact-and-canvas-skills.md, raw/llm-generated-explanations/napkin-and-gamma-tools.md]
 updated: 2026-12-02
 ---
 # Distributional convergence and the "AI look"
@@ -22,3 +22,6 @@ updated: 2026-12-02
 **Warning: bans become defaults.** The blog itself says Claude converges again on new picks (Space Grotesk). The skill's own list of tells includes Anthropic's cream/terracotta look. A fixed avoid-list therefore needs rotating or a plan/review step that forces a deliberate choice (assumption: the rotation need is inferred from these two facts).
 
 **Open.** Whether "distinctive" improves *learning* is untested in these sources; see [open questions](../syntheses/strand-llm-generated-explanations.md).
+
+## Observed counter-examples (aesthetics strand)
+The admired sites each make one non-default typographic choice and keep a small flat palette with named roles; see [teardowns](../syntheses/explanation-site-design-teardowns.md) and the token approach in [explanation design tokens](explanation-design-tokens.md).

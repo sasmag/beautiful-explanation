@@ -7,7 +7,7 @@ type: article
 accessed: 2026-12-02
 fetched: full
 ---
-Access note: read from the public source
+Access note (fact-check 2026-12-03: also checked against distill.pub/2021/distill-hiatus/, published July 2, 2021; the quotes, "more than 50 hours", "may be extended indefinitely" and "adapter" wording match): read from the public source
 (https://raw.githubusercontent.com/distillpub/post--distill-hiatus/master/public/index.html), markup stripped.
 
 ## Summary
@@ -29,7 +29,7 @@ made the articles good was unsustainable and in conflict with the role of a gate
 - Problems with mentoring through an editorial role: help arrives too late, when the article's foundation
   is set; authors underestimate the effort; the editor is both champion and judge; deep editing amounts to
   co-authorship, which conflicts with independence.
-- Articles by editors were read as self-dealing although the editors consider them a public good.
+- Distill is sometimes criticised for publishing too many articles with editors as authors (a political risk); offering editors co-authorship would create a conflict of interest for an independent decision maker.
 - Self-publication (one-off sites built with the Distill template on GitHub Pages; VISxAI workshop) is
   seen as the future for most such work.
 - Burnout causes: conflicting goals and unachievable standards.

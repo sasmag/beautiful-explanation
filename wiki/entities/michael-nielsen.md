@@ -14,12 +14,15 @@ matter for this wiki:
    transformational one adds new "elements of cognition". Two heuristics for designing them: reify
    the hidden representations experts actually think with, and reify the subject's deep principles.
    See [Reify hidden representations](../concepts/reify-hidden-representations.md).
-2. **Quantum Country and the mnemonic medium (with Andy Matuschak)** - not read in the original; see
+2. **Quantum Country and the mnemonic medium (with Andy Matuschak)** - the October 2019 essay was
+   partly checked against the original in the fact-check pass; see
    [Mnemonic medium](../concepts/mnemonic-medium.md).
 
 Also listed on the [explorabl.es](explorabl-es.md) reading list but not read here: "Reinventing
-Explanation" (http://michaelnielsen.org/reinventing_explanation/), described there as about "the
-potential of non-traditional media for serious explanations", and "Toward an Exploratory Medium for
+Explanation" (listed at http://michaelnielsen.org/reinventing_explanation/, which now returns 404; a
+search result points to https://michaelnielsen.org/blog/reinventing-explanation/, also 404 when
+fetched; a search summary dates the essay to January 2014 - secondary), described on the hub as about
+"the potential of non-traditional media for serious explanations", and "Toward an Exploratory Medium for
 Mathematics" (2016), which the essay cites for a "logic of heuristic discovery".
 
 ## Position within the strand

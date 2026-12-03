@@ -5,16 +5,13 @@ year: 2012
 url: https://worrydream.com/LearnableProgramming/
 type: article
 accessed: 2026-12-02
-fetched: partial
+fetched: full
 ---
 ## Summary
-Essay (September 2012) on what a programming environment and language must do so that learners can
-understand programs. Primary NOT fetched (host blocked). "partial" here means: read through the
-detailed secondary reading notes in the Future of Coding archive
-(github.com/futureofcoding/futureofcoding.org, notes/bret-victor/learnable-programming.md, attributed
-to Steve Krouse), which reproduce the essay's section headings and many verbatim excerpts; the five
-environment principles were cross-checked against search results (Maggie Appleton's summary). The
-essay's interactive demos were not seen.
+Essay (September 2012, per the page) on what a programming environment and language must do so that
+learners can understand programs. The first pass read it only through secondary notes; in the
+fact-check pass the primary text was fetched and the headings, principles and all three quotes below
+were checked against it (all confirmed). The essay's interactive demos were not run.
 
 ## Key points
 - Framing: a programming system has two parts - the environment (installed on the computer) and the
@@ -38,7 +35,7 @@ essay's interactive demos were not seen.
   they are not training wheels.
 
 ## Short quotes (optional, each < 40 words)
-All as excerpted in the secondary notes, not checked against the primary:
+Verified against the primary text:
 - "People understand things that they can see and touch."
 - "Modularity is the human mind's lever against complexity."
 - "The environment can make flow tangible, by enabling the programmer to explore forward and backward

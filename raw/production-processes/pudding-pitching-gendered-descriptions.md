@@ -34,4 +34,4 @@ author's own sequence of work.
 ## Why it matters for this wiki
 Documents the earliest gate in a data-story pipeline: a pitch must contain a finding and a reason to care, not
 just data. For an LLM: the "so what" test must run before any rendering. Complements
-[[storybench-pudding-structures-stories]] and [[pudding-how-to-make-dope-shit-part-3]].
+`raw/production-processes/storybench-pudding-structures-stories.md` and `raw/production-processes/pudding-how-to-make-dope-shit-part-3.md`.

@@ -1,13 +1,13 @@
 ---
 title: "Explained Visually (Setosa): project README and source of 'Markov Chains' and 'Image Kernels'"
-author: Victor Powell (repository owner vicapow) and collaborators
-year: 2014-2015 (unverified; not stated in the files read)
+author: Victor Powell (repository owner vicapow) and collaborators; Markov Chains is "By Victor Powell with text by Lewis Lehe" (page byline, checked)
+year: 2014-2015 (index page lists EV 1 on 2014/10/30 to EV 10 on 2015/02/17; checked 2026-12-03)
 url: https://setosa.io/ev/
 type: example
 accessed: 2026-12-02
 fetched: partial
 ---
-Access note: setosa.io was unreachable. Read in full: the project README and the page templates for two
+Access note (fact-check 2026-12-03: setosa.io is reachable now; the index and the Markov Chains page were read in rendered form, confirming the baby example, the "stickyness" passage, the PageRank remark and the "Did you notice" sentence; the playground behaviour was not run): originally setosa.io was unreachable. Read in full: the project README and the page templates for two
 explanations, from https://raw.githubusercontent.com/vicapow/explained-visually/master/README.md,
 .../client/explanations/markov-chains/index.jade and .../client/explanations/image-kernels/index.jade.
 The running visuals were not seen; behaviour is inferred from template markup. Other explanations in the

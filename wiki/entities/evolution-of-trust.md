@@ -13,8 +13,9 @@ Evolution of Cooperation*. Stated playing time: 30 minutes. The text file of the
 (first third closely, the rest by chapter markers); the interactive was not run.
 
 ## Structure
-Eight chapters: One Game -> Repeated Game -> One Tournament -> (evolution across tournaments ->
-how distrust spreads -> mistakes) -> Sandbox Mode -> Conclusion. Case describes the spine as a chain
+An introduction plus eight chapters (verified in the text file): 1 One Game, 2 Repeated Game, 3 One
+Tournament, 4 Repeated Tournament, 5 The Evolution of Distrust, 6 Making Mistaeks (sic), 7 Sandbox Mode,
+8 Conclusion. Case describes the spine as a chain
 of BUTs: both win by cooperating BUT in a single game both cheat BUT in a repeated game cooperation
 can succeed BUT cheaters take over in the short term BUT cooperators win in the long term BUT ...
 giving "a new counter-intuitive idea every few minutes".

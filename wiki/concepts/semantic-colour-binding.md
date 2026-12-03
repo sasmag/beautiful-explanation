@@ -1,0 +1,27 @@
+---
+title: Semantic colour binding between text and figure
+type: concept
+tags: [colour, signaling, text-figure, interactive, aesthetics]
+sources: [raw/aesthetics/ciechanowski-site-css.md, raw/aesthetics/3b1b-manim-palette-and-site.md, raw/aesthetics/wilke-color-in-dataviz.md]
+updated: 2026-12-02
+---
+# Semantic colour binding
+
+**Definition.** One concept, one colour, everywhere: the same hue marks the term in a sentence, the mark in the figure, the symbol in the equation and the control that changes it. The reader learns the mapping once and can then read prose and picture as one object. This is an applied form of [signaling](signaling-and-contiguity.md).
+
+**Documented practice.**
+- Ciechanowski's stylesheet defines colour classes for inline text (`color_red #E75B55`, `color_blue #4590ce`, `color_violet #ab70b6`, ...) and recolours sliders per concept (`.slider_crown_turn #D87070`, `.slider_crown_pull #738DC2`). Turning the crown vs pulling it are two actions, each with a persistent hue ([raw](../../raw/aesthetics/ciechanowski-site-css.md)). That the figure side uses the same colours is inferred (assumption; WebGL models not inspected).
+- 3Blue1Brown's tooling exposes a named colour constant per hue and shade, so scripts can bind a symbol to a colour once (BLUE, YELLOW, RED ...); that equations are coloured by symbol is common in his videos (assumption from viewing knowledge, not verified in the files read) ([raw](../../raw/aesthetics/3b1b-manim-palette-and-site.md)).
+- Wilke warns of the failure side: too many colours cannot be matched to a legend; use at most 3-5 and direct labels.
+
+**Rules.**
+1. Bind only things that *recur*; a one-off gets no colour.
+2. Max 4-5 bound colours per page; reserve grey for context.
+3. Define the binding at first appearance (coloured word next to the coloured mark), never in a separate legend alone.
+4. Keep the binding stable across figures, sections and, for courses, across lessons.
+5. Colour is redundant with a second cue (label, position, shape), see [colour for explanation](colour-for-explanation.md).
+6. Do not reuse a bound hue for emphasis or links.
+
+**Generating it from text.** Step 1: list the key terms the text uses repeatedly. Step 2: assign hues in token form (`--c-force`, `--c-mass`). Step 3: wrap the first and subsequent mentions in `<span class="c-force">`, render the figure from the same token. A linter can check that every figure colour appears in the text and vice versa.
+
+**Open.** No controlled study in this strand measures the benefit of colour-matching beyond the multimedia-signaling literature in [signaling and contiguity](signaling-and-contiguity.md).

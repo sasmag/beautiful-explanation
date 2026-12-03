@@ -30,4 +30,4 @@ Editorial process and quality rubric of a journal that rated communication as a 
 
 ## Why it matters for this wiki
 A published rubric for explanation quality that a generator's self-critic step can reuse; and a statement of
-effort that sets expectations for human-made benchmark exemplars. See [[corum-see-think-design-produce-3]].
+effort that sets expectations for human-made benchmark exemplars. See `raw/production-processes/corum-see-think-design-produce-3.md`.

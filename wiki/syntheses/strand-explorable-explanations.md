@@ -13,17 +13,19 @@ Matuschak, the [explorabl.es](../entities/explorabl-es.md) community - teaches a
 explanations, and how much of it we were able to verify.
 
 ## Coverage and reliability
-The research session had no access to worrydream.com, blog.ncase.me, numinous.productions,
-andymatuschak.org or quantum.country. Material was read from public source repositories where they
-exist.
+The first research session had no access to worrydream.com, blog.ncase.me, numinous.productions,
+andymatuschak.org or quantum.country and read from public source repositories instead. A fact-check pass
+(2026-12-02) with open network access re-read the Victor essays, the mnemonic-medium and books essays,
+Nielsen's essay, Hohman et al. (with references) and Case's posts against the live pages, and corrected the
+ladder-of-abstraction page.
 
 | Source group | How it was read | Trust |
 |---|---|---|
 | Nicky Case: six process posts/talk, text of two explorables | full text from Case's repositories | high |
 | Tangle docs; Nielsen "Thought as a Technology"; Hohman et al. (Distill) | full text from repositories (figures/demos unseen; Hohman citations stripped) | high for text |
-| Victor: *Magic Ink*, *Learnable Programming* | third-party notes with excerpts | medium |
-| Victor: *Explorable Explanations*, *Ladder of Abstraction* | search snippets + citations by others | low |
-| Matuschak & Nielsen: mnemonic medium essay, "Why books don't work" | search snippets | low |
+| Victor: *Explorable Explanations*, *Ladder of Abstraction*, *Learnable Programming*, *Tangle*, *Ten Brighter Ideas* | primary text re-read in the fact-check pass | high for text |
+| Victor: *Magic Ink* | primary text, key sections checked (not the long demonstrations) | medium-high |
+| Matuschak & Nielsen: mnemonic medium essay; Matuschak "Why books don't work" | primary text fetched, claims checked, not read cover to cover | medium |
 | Victor: *Media for Thinking the Unthinkable*, *Scientific Communication As Sequential Art*; Quantum Country itself | not read | none |
 
 None of the interactives was operated; observations about them come from their text and their
@@ -96,9 +98,9 @@ stage; have testers interrupt at the first unclear moment and then summarise and
   tools carry no knowledge of *where* interaction helps. Case's "no plug-and-chug formulas" agrees.
 
 ## Open questions
-1. Read the primaries that were blocked: Victor's four essays and two unread works, the mnemonic
-   medium essay, "Why books don't work", Quantum Country. Several pages carry (unverified) rungs and
-   claims that depend on them.
+1. Read what is still unread: Victor's *Media for Thinking the Unthinkable* and *Scientific
+   Communication As Sequential Art*, Nielsen's "Reinventing Explanation" (its URLs return 404; a
+   search summary dates it January 2014), the full mnemonic-medium essay, Quantum Country itself.
 2. Which topics have no model to explore? The canon's exemplars are systems with parameters. What is
    the explorable-grade treatment of a concept, a history, a legal rule, an organisational practice?
    Role play and prediction are the only patterns offered.
@@ -107,7 +109,8 @@ stage; have testers interrupt at the first unclear moment and then summarise and
 4. How much of the benefit survives in static form? The ladder's upper rungs and the BUT-chain do
    (assumption); the "proved it to myself" effect may not.
 5. Is there evidence comparing explorables with well-made static explanations on recall and
-   transfer? Identify the studies behind Hohman et al.'s claims.
+   transfer? Hohman et al.'s reference list is now available (e.g. Kim, Reinecke and Hullman, CHI 2017 on
+   prediction; McKenna et al. 2017 and Zhi et al. 2019 on scroll vs stepper); read those studies.
 6. Can generation include a stand-in for playtesting - e.g. simulated readers who must summarise and
    apply - given that every documented process depends on tests with people?
 7. Adaptive, non-linear explorables that respond to the reader's prior knowledge are on Case's 2017

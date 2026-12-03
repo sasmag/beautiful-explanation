@@ -8,7 +8,7 @@ updated: 2026-12-02
 # Reactive document
 
 Prose in which some values are inputs the reader can change and others are outputs that recompute
-immediately. Introduced by [Bret Victor](../entities/bret-victor.md) (*Ten Brighter Ideas?*, 2010;
+immediately. Introduced by [Bret Victor](../entities/bret-victor.md) (*Ten Brighter Ideas?*, dated March 29, 2010 on the page;
 *Explorable Explanations*, 2011) and packaged as the library [Tangle](../entities/tangle.md).
 
 ## The idea in one example
@@ -30,6 +30,8 @@ Reactive: the 3 is draggable; 150 and 7% follow. Each reader makes the sentence 
 ## Why it explains better than the static sentence
 - It shows the *dependency*, not just one point of it: the reader finds out how sensitive the
   conclusion is to each assumption, and where it flips.
+- It differs from a spreadsheet in that an author interprets the model in prose: "a spreadsheet is not
+  an explanation. It is merely a dataset and model; it cannot be read" (Victor, verified).
 - It exposes the model behind a claim to checking. Victor's civic example: if both sides of a ballot
   proposition published reactive analyses, readers could compare models instead of soundbites.
 - It stays a readable text. With nothing touched it is an ordinary paragraph stating the author's

@@ -34,8 +34,10 @@ fails when it answers questions the student has not thought to ask).
 Hohman et al. report: self-explanation has a positive effect on learning; a study of visualisations
 as prediction prompts found they encourage self-explanation and improve recall; adding the
 predictions of *other* readers was not shown to improve recall; quizzes improve later recall (testing
-effect), more so with feedback and when repeated over time. The individual studies were not
-identified in our notes (citations were stripped in the source we read) - verify before quoting.
+effect), more so with feedback and when repeated over time. The prediction study is, per the article's reference list, Kim, Reinecke and Hullman, "Explaining the
+gap: Visualizing one's predictions improves recall and comprehension of data" (CHI 2017); the match between
+claim and reference is by position in the text (the article's inline citations are not numbered), so
+verify before quoting effect sizes, which are not given.
 
 **Added from the learning-science strand.** Brod (2021, a theory review restricted to simple
 declarative material) treats predicting as a retrieval-based learning strategy in its own right:

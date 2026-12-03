@@ -2,7 +2,7 @@
 title: Grant Sanderson / 3Blue1Brown
 type: entity
 tags: [person, visual-math-craft, video, animation, manim, process]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2021-some1-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md]
+sources: [raw/aesthetics/3b1b-manim-palette-and-site.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2021-some1-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/production-processes/sanderson-dwarkesh-interview-making-videos.md, raw/production-processes/3blue1brown-faq.md]
 updated: 2026-12-02
 ---
 # Grant Sanderson / 3Blue1Brown
@@ -71,3 +71,14 @@ discovery fiction; Manu Kapur's productive-failure study. See
 His podcast interviews with other explainers (started alongside SoME1), written FAQ and blog
 posts, and long-form interviews were not accessible. His visual conventions (colour, pacing,
 transformation of one object into another, the "pi creature" characters) are not documented here.
+
+## Production and LLM comments (strand: production-processes)
+The FAQ and a podcast transcript were read after the note above was written. Process: animations laid on a
+timeline, voiceover recorded, editing about a day; Manim clips are edited together in conventional
+software; advice "avoid pointless animations", each movement purposeful and reinforcing narration
+([FAQ note](../../raw/production-processes/3blue1brown-faq.md)). He reports LLM code assistants failing on
+his animation code because output must be judged visually
+([interview note](../../raw/production-processes/sanderson-dwarkesh-interview-making-videos.md)).
+
+## Colour system in manim (aesthetics strand)
+manim's config defines five shades A-E per hue (BLUE_C #58C4DD, GREEN_C #83C167, YELLOW_D #F4D345, GOLD_C #F0AC5F, RED_C #FC6255 ...), greys #DDDDDD-#222222 and background `#333333`; layout gaps 0.1 / 0.25 / 0.5 / 1.0 units. The 3blue1brown.com site uses Source Serif 4, Figtree and Sometype Mono. See [colour for explanation](../concepts/colour-for-explanation.md) and [raw note](../../raw/aesthetics/3b1b-manim-palette-and-site.md).

@@ -8,12 +8,11 @@ accessed: 2026-12-02
 fetched: partial
 ---
 ## Summary
-Long essay arguing that most software is "information software" whose job is to help people learn
+Long essay (draft released March 15, 2006, per the page) arguing that most software is "information software" whose job is to help people learn
 something, that such software should be designed primarily as graphic design, and that interaction
-is a cost to be minimised. Primary NOT fetched (host blocked). "partial" = read via the secondary
-reading notes in the Future of Coding archive (github.com/futureofcoding/futureofcoding.org,
-notes/bret-victor/magic-ink.md, attributed to Steve Krouse), which contain long verbatim excerpts,
-plus search-result summaries. The 2006 date comes from search results.
+is a cost to be minimised. "partial" = the primary text was fetched in the fact-check pass and checked at the Contents, "What is
+software for", "graphic design project", "Interactivity considered harmful" and "Reducing interaction"
+sections; the long demonstrations (Amazon, BART, train schedules) were not re-read.
 
 ## Key points
 - Three kinds of software: information, manipulation, communication. Asking "Why is a person using
@@ -31,17 +30,18 @@ plus search-result summaries. The 2006 date comes from search results.
 - When interaction is unavoidable, reduce it: graphical manipulation in an informative setting,
   relative navigation (the user corrects a guess instead of constructing from scratch), tight feedback
   loops (the user can stop when close enough).
-- Search summaries add: interaction is acceptable where it is enjoyable or educational in itself
-  (unverified against primary).
+- Verified in the primary: "Unless it is enjoyable or educational in and of itself, interaction is an
+  essentially negative aspect of information software." Further costs listed there: the hand is slower
+  than the eye, hands are occupied, repetitive stress injuries.
 - Design tools: designing by drawing concrete snapshots for example data and letting the tool infer the
   general graphic ("elimination of abstraction").
 
 ## Short quotes (optional, each < 40 words)
-As excerpted in the secondary notes:
+Verified against the primary (the third is two adjacent contents-list lines, not one sentence):
 - "These designers start by specifying functionality, but the essence of information software is the
   presentation."
 - "Relative navigation lets the user correct the model, not construct it."
-- "Manipulation software design is hard, but most software is information software."
+- "Manipulation software design is hard." ... "Most software is information software." (contents summary lines)
 
 ## Why it matters for this wiki
 The counterweight inside the explorables canon: a good explanation should answer the reader's

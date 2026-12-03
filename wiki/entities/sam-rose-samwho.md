@@ -10,7 +10,7 @@ updated: 2026-12-02
 Sam Rose writes visual, interactive explanations of computing topics at https://samwho.dev/: bloom filters,
 hashing, memory allocation, load balancing, turing machines, reservoir sampling, big O. The code is public
 at https://github.com/samwho/visualisations ([note](../../raw/interactive-articles/rose-samwho-visualisations.md)).
-His site and interviews could not be fetched; only the repository README was read directly.
+His site could not be fetched; the repository README and one interview (Feb 2025) were read directly.
 
 ## Verified from the README
 
@@ -28,8 +28,8 @@ From search summaries of interviews and posts (unverified):
 - He starts from the simplest, most stripped-down example possible.
 - Animated components pause when scrolled out of view.
 - He defends small details that few readers notice as the source of memorable moments.
-- Every post since 2023 drew contradictory feedback; his rule is to listen to all of it and act on some.
-- Playful framing has a cost: dog characters in one post were called infantilising by some early readers.
+- Every post since 2023 drew contradictory feedback; his rule is to listen to all of it and act on some (checked in a Feb 2025 interview, writethatblog.substack.com).
+- Playful framing has a cost: dog characters in one post were called infantilising by some early readers; he says later feedback was mostly positive (checked, same interview).
 - He names Bartosz Ciechanowski as an inspiration ([Ciechanowski](bartosz-ciechanowski.md)).
 
 ## Why he matters here

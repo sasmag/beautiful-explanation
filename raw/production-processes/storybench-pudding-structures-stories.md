@@ -28,4 +28,4 @@ Short interview (2018-03-02) on how the team thinks about story shape and proces
 
 ## Why it matters for this wiki
 Gives "shape of the story" as an explicit design object (funnel then widen; personal entry then widen then
-narrow), decided after data familiarity and before build. See [[pudding-how-to-make-dope-shit-part-3]].
+narrow), decided after data familiarity and before build. See `raw/production-processes/pudding-how-to-make-dope-shit-part-3.md`.
