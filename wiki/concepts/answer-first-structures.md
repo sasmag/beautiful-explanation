@@ -92,3 +92,5 @@ counterpart.
 4. Choose the order: answer-first for decision/reference readers; question-first with the answer
    after the build-up for learners.
 5. Emit headings as statements; map groups to visual forms per the table.
+
+Strand context: [strand overview: explanation structure](../syntheses/strand-explanation-structure.md).

@@ -23,5 +23,5 @@ white space, key points each with a picture or diagram.
 Why it matters: the on-screen-text rules from multimedia research (redundancy, see
 [CTML](cognitive-theory-of-multimedia-learning.md)) apply to narrated slides; a read document has no
 narration, so more text is correct there. A common failure is one deck serving both purposes. Reynolds
-and Doumont's audience law point the same way: decide the audience and mode first
+and [Doumont](../entities/jean-luc-doumont.md)'s audience law point the same way: decide the audience and mode first
 ([audience-specific explanation](audience-specific-explanation.md)).

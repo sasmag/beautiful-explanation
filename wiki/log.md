@@ -1,3 +1,70 @@
 # Log
 
 ## [2026-12-02] setup | Repository scaffold and schema
+
+## [2026-12-02] ingest | Strand: learning science
+17 raw notes in `raw/learning-science/`, all search-snippets-only (abstracts and secondary summaries). Feeds about 40 pages, among them cognitive load theory, CTML, ICAP, worked examples, self-explanation, retrieval practice and the learner-control evidence page. Overview: [strand: learning science](syntheses/strand-learning-science.md).
+
+## [2026-12-02] ingest | Strand: explanation structure
+18 raw notes in `raw/explanation-structure/`, all search-snippets-only. Feeds about 35 pages (answer-first structures, And-But-Therefore, curse of knowledge, examples and non-examples, explanation types). Overview: [strand: explanation structure](syntheses/strand-explanation-structure.md).
+
+## [2026-12-02] ingest | Strand: explorable explanations
+19 raw notes in `raw/explorable-explanations/` (11 full, 8 partial). Victor, Case, Nielsen, Matuschak, explorabl.es. Overview: [strand: explorable explanations](syntheses/strand-explorable-explanations.md).
+
+## [2026-12-02] ingest | Strand: interactive articles
+18 raw notes in `raw/interactive-articles/` (9 full, 9 partial). Distill, Red Blob Games, Ciechanowski, Setosa, Alammar, Hohman et al. Overview: [strand: interactive articles](syntheses/strand-interactive-articles.md).
+
+## [2026-12-02] ingest | Strand: data storytelling
+21 raw notes in `raw/data-storytelling/` (8 full, 12 partial, 1 snippets). NYT, The Pudding, Reuters, FT, scrollytelling. Overview: [strand: data storytelling](syntheses/strand-data-storytelling.md).
+
+## [2026-12-02] ingest | Strand: information design
+16 raw notes in `raw/information-design/` (1 full, 6 partial, 9 snippets). Tufte, Bertin, Cleveland and McGill, Munzner, Shneiderman, Few, Draco. Overview: [strand: information design](syntheses/strand-information-design.md).
+
+## [2026-12-02] ingest | Strand: static visual formats
+19 raw notes in `raw/static-visual-formats/` (7 full, 12 partial). Diagrams with a grammar, comics, one-pagers, timelines, Isotype. Overview: [strand: static visual formats](syntheses/strand-static-visual-formats.md).
+
+## [2026-12-02] ingest | Strand: visual math craft
+16 raw notes in `raw/visual-math-craft/` (5 full, 10 partial, 1 snippets). 3Blue1Brown, SoME, Veritasium, Strogatz, Freya Holmer. Overview: [strand: visual math craft](syntheses/strand-visual-math-craft.md).
+
+## [2026-12-02] ingest | Strand: aesthetics
+13 raw notes in `raw/aesthetics/` (1 full, 12 partial). Served CSS of admired sites, typography, palettes, contrast, motion. Overview: [strand: aesthetics](syntheses/strand-aesthetics.md); teardown: [explanation site design teardowns](syntheses/explanation-site-design-teardowns.md).
+
+## [2026-12-02] ingest | Strand: slides and course material
+12 raw notes in `raw/slides-course-material/`, all search-snippets-only (no host could be fetched). Assertion-evidence, slidedocs, Presentation Zen, course sequencing. Overview: [strand: slides and course material](syntheses/strand-slides-course-material.md).
+
+## [2026-12-02] ingest | Strand: tooling
+15 raw notes in `raw/tooling/` (2 full, 12 partial, 1 snippets). Vega-Lite, Observable Plot, Mermaid, D2, Penrose, Bluefish, Rough.js, slide tools, LLM chart/TikZ generation papers. Overview: [strand: tooling](syntheses/strand-tooling.md).
+
+## [2026-12-02] ingest | Strand: LLM-generated explanations
+14 raw notes in `raw/llm-generated-explanations/` (2 full, 4 partial, 8 snippets; most paper hosts did not resolve). Generative UI, GenUI, Learn Your Way, Code2Video, DiagrammerGPT, Anthropic skills, screenshot-feedback loops. Overview: [strand: LLM-generated explanations](syntheses/strand-llm-generated-explanations.md).
+
+## [2026-12-02] ingest | Strand: accessible and inclusive explanations
+15 raw notes in `raw/accessible-and-inclusive-explanations/` (4 full, 9 partial, 2 snippets). Figure description, Chartability, Olli, COGA, plain and easy-read language, accessible slides. Overview: [strand: accessible and inclusive explanations](syntheses/strand-accessible-and-inclusive-explanations.md).
+
+## [2026-12-02] ingest | Strand: non-STEM and professional explanation
+22 raw notes in `raw/non-stem-and-professional-explanation/` (12 full, 9 partial, 1 snippets). Legal design, process diagrams, scenarios, argument maps, Wardley maps, C4. Overview: [strand: non-STEM and professional explanation](syntheses/strand-non-stem-and-professional-explanation.md).
+
+## [2026-12-02] ingest | Strand: other traditions and critiques
+23 raw notes in `raw/other-traditions-and-critiques/` (8 full, 12 partial, 3 snippets). Wagenschein, Sendung mit der Maus, Metaplan, zukai and bansho, French TV explainers, critiques of the explainer canon. Overview: [strand: other traditions and critiques](syntheses/strand-other-traditions-and-critiques.md).
+
+## [2026-12-02] ingest | Strand: production processes
+17 raw notes in `raw/production-processes/` (11 full, 5 partial, 1 snippets) plus 1 note in `raw/process-layer/` (Alley's assertion-evidence tutorial, partial). Documented processes of Kurzgesagt, 3Blue1Brown, Distill, The Pudding, Nicky Case, Red Blob Games, Julia Evans, newsroom desks. Overview: [strand: production processes](syntheses/strand-production-processes.md).
+
+## [2026-12-02] synthesis | Pattern catalogue, process layer, open questions
+- [Pattern catalogue](patterns/README.md): 46 pattern pages merged from about 230 candidate patterns proposed by the strands; all carry the schema's eight sections.
+- Process layer: 12 pages in `processes/`, eight documented maker processes plus [common shape](processes/common-shape.md), [text-to-explanation pipeline](processes/text-to-explanation-pipeline.md), [quality rubric](processes/quality-rubric.md) and [assertion-evidence slide making](processes/assertion-evidence-slide-making.md).
+- [Open questions](syntheses/open-questions.md): contradictions, research gaps and prioritised decisions for the owner.
+
+## [2026-12-02] lint | Whole-wiki lint and index rebuild
+Checked mechanically (script, re-run until clean): front matter (title, type, tags, sources, updated) on all 316 pages, type matches folder, every `sources:` path exists, every relative link resolves (3,888 relative links after fixes, 0 broken), orphans, pattern sections.
+Fixed:
+- Merged duplicate concept page `render-validate-repair-loop` into [render, look, fix loops](concepts/render-look-fix-loops.md) (content, sources and tags folded in; 8 pages relinked).
+- Added about 190 cross-links where a page named an entity that has its own page without linking it (first mention per page).
+- Linked three orphans: [Jean-luc Doumont](entities/jean-luc-doumont.md), [Napkin.ai and Gamma](entities/napkin-ai-and-gamma.md), [strand: explanation structure](syntheses/strand-explanation-structure.md).
+- Rebuilt [index](index.md): every page with a one-line summary, grouped by type, Start here section, raw-note counts per strand (276 notes).
+Left as is:
+- Concept/pattern pairs on the same subject (e.g. assertion-evidence slide, contrasting cases, plan then render / plan before render) are kept: concept pages hold the evidence, pattern pages the recipe, and they link each other.
+- [Interaction as a cost](concepts/interaction-as-a-cost.md) and [cost of interactivity](concepts/cost-of-interactivity.md) overlap but split reader cost from author cost explicitly; kept, already cross-linked.
+- Overlapping chooser pages (format selection by question, visual form decision rules, chart choice by relationship) and rubric pages (explanation quality rubrics, evaluating generated explanations, quality rubric) are not merged; candidates for a later consolidation.
+- 4 entity mentions remain unlinked because they occur only in headings or inside existing link text.
+- Unsourced-claim audit was not done page by page; three strands (learning science, explanation structure, slides) rest wholly on search snippets.

@@ -42,7 +42,7 @@ backward design) are consistent across several snippets and the most reliable pa
 
 ## Open questions
 
-- Primary-source check of Alley's numbers (15 words per minute per the Penn State checklist snippet, corrected from 20; two-line limit confirmed by snippets), Doumont's laws, Duarte's slide:ology methods.
+- Primary-source check of Alley's numbers (15 words per minute per the Penn State checklist snippet, corrected from 20; two-line limit confirmed by snippets), [Doumont](../entities/jean-luc-doumont.md)'s laws, Duarte's slide:ology methods.
 - Independent (non-proponent) replications of assertion-evidence.
 - Are the sequencing models empirically better than ad hoc order for generated decks?
 - Not covered for lack of access: progressive build/reveal in slides, worked-example sequencing in decks, visual handouts.

@@ -27,7 +27,7 @@ A checklist assembled from the sources, grouped by where the failure arises. Ite
 
 **5. Right content, wrong form**
 - Generic "AI look" ([convergence](distributional-convergence-and-the-ai-look.md)); decoration without information.
-- Dense paragraph in, confused visual out (Napkin reviews, low-quality source).
+- Dense paragraph in, confused visual out ([Napkin](../entities/napkin-ai-and-gamma.md) reviews, low-quality source).
 - Too much interactivity or flourish for the idea (assumption; see [cost of interactivity](cost-of-interactivity.md)).
 
 **6. Process failures**

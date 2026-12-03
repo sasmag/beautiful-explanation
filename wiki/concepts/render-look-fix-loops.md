@@ -3,7 +3,7 @@ title: Render, look, fix loops (screenshot feedback; render, validate, repair)
 type: concept
 tags: [feedback-loop, vlm-critic, screenshots, verification, tooling, quality-assurance]
 sources: [raw/llm-generated-explanations/screenshot-feedback-loops-web-coding.md, raw/llm-generated-explanations/anthropic-artifact-and-canvas-skills.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/genui-salt-nlp-generative-interfaces.md, raw/tooling/vegachat-2026.md, raw/tooling/text2vis-2025.md, raw/tooling/automatikz-and-tikzilla.md, raw/tooling/jsxgraph-and-idyll.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md]
-updated: 2026-12-03
+updated: 2026-12-02
 ---
 # Render, look, fix loops
 
@@ -25,7 +25,7 @@ updated: 2026-12-03
 **Limits.** VLM judges align only moderately with human design preference ([DesignPref and others](../../raw/llm-generated-explanations/screenshot-feedback-loops-web-coding.md)), and screenshots show one viewport and one state, not interaction. Disagreement: web-artifacts-builder tells the model not to test before delivery, to keep latency low - a trade-off, not a refutation.
 
 ## Render, validate, repair: the tooling strand's version
-(Merged here from the former page "Render, validate, repair loop" during the 2026-12-03 lint.)
+(Merged here from the former page "Render, validate, repair loop" during the 2026-12-02 lint.)
 Generated visual code should never ship unrendered. Documented practice in the tooling sources:
 1. **Schema/syntax validation** ([Vega-Lite](../entities/vega-lite.md) JSON schema; [Mermaid](../entities/mermaid.md) parse). VegaChat adds algorithmic fixes and checks for "empty" charts via Vega's scene graph.
 2. **Render and look.** Text2Vis's actor-critic agent critiques answer and code jointly and lifts GPT-4o from 26% to 42% pass rate. TikZilla trains on rendered-image reward because text-only training misses spatial errors.

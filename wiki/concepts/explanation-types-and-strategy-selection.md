@@ -74,3 +74,5 @@ Decide the reader's prior knowledge, then choose a level ([levels of explanation
 
 For procedure, norm, argument, history and judgement content, which strategy replaces the simulation is
 set out in [explaining without a simulatable model](explaining-without-a-simulatable-model.md).
+
+Strand context: [strand overview: explanation structure](../syntheses/strand-explanation-structure.md).

@@ -17,7 +17,7 @@ updated: 2026-12-03
 3. *Ground in the subject*: use the brief's real content and vocabulary; open with the subject's most characteristic element.
 4. *Make structure carry information*: numbering only for real sequences, dividers only where they separate something ([skill](../../raw/llm-generated-explanations/anthropic-frontend-design-skill.md)). This lines up with [explanatory vs decorative illustration](explanatory-versus-decorative-illustration.md) and [data-ink](data-ink-and-chartjunk.md).
 5. *Spend boldness in one place*; check with "remove one accessory".
-6. *Supply specific input.* Gamma and Napkin outputs get more specific when the text is specific.
+6. *Supply specific input.* [Gamma and Napkin](../entities/napkin-ai-and-gamma.md) outputs get more specific when the text is specific.
 
 **Warning: bans become defaults.** The blog itself says Claude converges again on new picks (Space Grotesk). The skill's own list of tells includes a cream background with terracotta accent, and notes #D97757 is Anthropic's own accent (confirmed on re-read). A fixed avoid-list therefore needs rotating or a plan/review step that forces a deliberate choice (assumption: the rotation need is inferred from these two facts).
 
