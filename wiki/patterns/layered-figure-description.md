@@ -1,0 +1,57 @@
+---
+title: Layered figure description
+type: pattern
+tags: [accessibility, alt-text, figure, description, data-table, all-formats]
+sources: [raw/accessible-and-inclusive-explanations/lundgard-satyanarayan-2022-four-level-model.md, raw/accessible-and-inclusive-explanations/jung-2021-visualization-alt-text.md, raw/accessible-and-inclusive-explanations/w3c-wai-complex-images-tutorial.md, raw/accessible-and-inclusive-explanations/diagram-center-poet-image-description-guidelines.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/accessible-and-inclusive-explanations/olli-and-data-navigator.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md]
+updated: 2026-12-02
+---
+# Layered figure description
+
+Merges "Short alt plus visible long description plus data table", "Four-level figure description",
+"Navigable structure beside the graphic" and "Per-step alt text" (description side).
+
+## Intent
+Emit every non-trivial figure as a figure element with a short alt text and a visible long description in a
+fixed order (type and gist, frame, computed facts, perceived pattern, sorted data table), keeping the author's
+claim in a separate, labelled caption; for complex data offer a navigable tree beside the chart.
+
+## When to use / when not
+- Use for every explanatory figure and every step state.
+- A decorative image (which should be rare) gets empty alt text instead.
+
+## How it works
+1. Short alt: names the figure and says where the long description is.
+2. Long description, visible, in order: (a) type and one-line gist, with "details follow"; (b) frame (title,
+   axes with ranges, encodings, legend, parts); (c) facts (extrema, comparisons, ranges over which a trend
+   holds), referring to data not colours; (d) pattern in lay language; (e) a data table sorted like the chart,
+   with a caption.
+3. Claim (Level 4) kept separate and labelled as the author's claim.
+4. Diagrams: flow charts and cycles as nested or numbered lists; line labels, not line appearance.
+5. Steps: each step's description says what the graphic shows now and what changed.
+6. Rich data: a tree with a summary root, an encodings branch, an annotations branch and the data.
+
+## Exemplars
+- Olli and Data Navigator (https://github.com/umwelt-data/olli, https://dig.cmu.edu/data-navigator/).
+- DIAGRAM Center's Poet guidelines (https://poet.bornaccessible.org/how.html).
+- Highcharts accessibility module (https://www.highcharts.com/docs/accessibility/accessibility-module).
+
+## Evidence
+- Lundgard and Satyanarayan 2022: blind readers (n = 30) ranked Levels 2 and 3 most useful; 63% wanted no
+  author interpretation, versus 4% of sighted readers (n = 90) ([describing explanatory figures](../concepts/describing-explanatory-figures.md)).
+- Jung et al. 2021: blind readers wanted chart type first, and every participant wanted the data (same page).
+- W3C and Highcharts argue visible descriptions help everyone (same page); no direct study found that they help
+  non-disabled learners (open, [strand: accessible and inclusive explanations](../syntheses/strand-accessible-and-inclusive-explanations.md)).
+- Navigable structures: [Olli and Data Navigator](../entities/olli-and-data-navigator.md).
+
+## Generating it from text
+A generator already holds the spec: compute Levels 1-2 from the data, let the model write Level 3, take Level
+4 from the plan's claim. Lint for evaluative adverbs ("only", "huge") in Levels 1-3. Add "what changed" to each
+step in the steps document ([one step list, many renders](one-step-list-many-renders.md)).
+
+## Fits
+All. HTML: `figure > img/svg + figcaption` with headings, prose and table. Slides: alt on the image, long
+description in notes. Static/print: caption plus appendix table.
+
+## Related patterns
+[Annotate the finding](annotate-the-finding.md) · [One step list, many renders](one-step-list-many-renders.md) ·
+[Render, look, fix loop](render-look-fix-loop.md)

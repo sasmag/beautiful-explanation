@@ -43,7 +43,7 @@ Variants:
 ## Exemplars
 - Distill, "Why Momentum Really Works": a live figure with two sliders above the first paragraph, caption
   ending "What is going on?" (https://distill.pub/2017/momentum/).
-- The Evolution of Trust opens with a story (the WWI Christmas truce) (https://ncase.me/trust/).
+- The Evolution of Trust opens with a story (a WWI truce) (https://ncase.me/trust/).
 - Parable of the Polygons opens with a game (https://ncase.me/polygons/).
 - Randall Munroe's What If? answers absurd reader questions seriously (https://what-if.xkcd.com/).
 - Sanderson's catalogue of hook types from Summer of Math Exposition entries, e.g. the falling pitch of an
