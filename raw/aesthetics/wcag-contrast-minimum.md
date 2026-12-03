@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: partial
 ---
 ## Summary
-Read the intent and definitions part (first ~140 text lines); did not read the techniques list.
+Second pass re-checked the 4.5:1 / 3:1 thresholds, the 18 pt / 14 pt bold definition, the no-rounding note, the ISO-9241-3 and ANSI-HFES-100 rationale and the 20/40 acuity rationale for 4.5:1 against the page. Read the intent and definitions part (first ~140 text lines); did not read the techniques list.
 
 ## Key points
 - Text needs contrast ratio at least **4.5:1** against background; **large text 3:1**.
@@ -21,4 +21,4 @@ Read the intent and definitions part (first ~140 text lines); did not read the t
 none
 
 ## Why it matters for this wiki
-A mechanically checkable gate; many pastel-on-dark or grey-caption designs fail it (e.g. Distill's 60% black captions on white would be about 5.7:1 (assumption: computed mentally, check)). Used in [colour-for-explanation](../../wiki/concepts/colour-for-explanation.md).
+A mechanically checkable gate; many pastel-on-dark or grey-caption designs fail it (e.g. Distill's 60% black captions on white is 5.74:1 (computed with the WCAG luminance formula on #666666 over #FFFFFF, second pass)). Used in [colour-for-explanation](../../wiki/concepts/colour-for-explanation.md).

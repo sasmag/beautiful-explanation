@@ -8,16 +8,16 @@ accessed: 2026-12-02
 fetched: full
 ---
 ## Summary
-Read the stylesheet itself (via a summarising fetch tool, so values are as reported by that tool, not eyeballed from raw CSS - treat exact numbers as (unverified) at the digit level). It encodes Edward Tufte's book layout as CSS: a narrow text column with a wide right margin used for sidenotes, margin notes and figure captions.
+Read the stylesheet itself. First pass used a summarising fetch tool; second pass (fact-check, 2026-12-02) downloaded the raw CSS and checked every number below against it. It encodes Edward Tufte's book layout as CSS: a narrow text column with a wide right margin used for sidenotes, margin notes and figure captions.
 
 ## Key points
 - Root font size 15px; body `87.5%` wide, left padding `12.5%`, max-width 1400px.
-- Text column: `55%` of the body width for p, tables and footers; lists 50%.
+- Text column: `55%` of the body width for p, tables and footers; lists 50% (plus 5% start padding, so they align with the 55% paragraph edge).
 - Body font stack: et-book, Palatino, Palatino Linotype, Book Antiqua, Georgia, serif. Sans (`.sans`): Gill Sans / Calibri. Code: Consolas, Liberation Mono, Menlo.
 - Scale (rem on 15px root): h1 3.2, h2 2.2 italic, h3 1.7 italic, subtitle 1.8 italic, body 1.4 with line-height 2rem (about 1.43), sidenotes 1.1 with line-height 1.3.
 - Colours: light bg `#fffff8`, text `#111`; dark mode via `prefers-color-scheme`: bg `#151515`, text `#ddd`; rules `#ccc`. Links inherit text colour, subtle underline (offset .1em, thickness .05em).
 - Sidenote mechanics: note floated right with `width:50%; margin-right:-60%` so it hangs into the margin; CSS counters number them; a hidden checkbox + label toggles them inline on narrow screens.
-- Figures: `max-width:55%` default (inside text column); `figure.fullwidth` / `.fullwidth` to 90-100% width; captions float right at 40% max width, 1.1rem.
+- Figures: `max-width:55%` default (inside text column); `figure.fullwidth` / `.fullwidth` to 90-100% width; captions float right at 40% max width, 1.1rem, line-height 1.6.
 - Breakpoint `max-width:760px`: column becomes ~84% wide, sidenotes and margin notes hidden until their toggle is checked, then shown inline.
 - `span.newthought` = small caps lead-in for a new section.
 

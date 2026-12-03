@@ -23,7 +23,7 @@ Beauty in the admired explanation sites is mostly **restraint expressed as a few
 - Dark mode: Tufte CSS swaps to `#151515`/`#ddd` via `prefers-color-scheme`; 3b1b's `#333333` ground with A-E shade ladders shows the dark-ground palette. No source here tests dark-mode legibility or learning effects.
 
 ## Disagreements and tensions
-- **Leading**: Butterick 120-145% versus sites at 150-160% (Distill, Ciechanowski, Red Blob Games). Craft opinion versus practice; no study read.
+- **Leading**: Butterick 120-145% versus sites at 150-160% (Distill, Ciechanowski, Red Blob Games). Craft opinion versus practice; no study read. Note Butterick also rejects modular type scales, so the `--h-scale` token in the design tokens page is not his rule.
 - **System fonts vs professional fonts**: Butterick advises against system fonts, Distill uses them. Single-file output favours system stacks (assumption).
 - **Staging**: Heer and Robertson find simple staging helps, but heavy staging hurts and in scatter plots staging increased tracking error; "do one thing at a time" is not uniformly good.
 - **Colour for identity vs accessibility**: Ciechanowski's red/green/blue inline hues are unsafe for CVD on hue alone; Okabe-Ito is safe but less "pretty" (assumption). Reconcile with redundant cues.
@@ -34,7 +34,7 @@ Beauty in the admired explanation sites is mostly **restraint expressed as a few
 - Margin notes versus footnotes: any experiment?
 - Ideal motion durations for scroll-driven steps (Heer and Robertson tested chart transitions only).
 - Does a distinctive look improve learning or only perceived quality?
-- Not accessed: Butterick's font recommendations page (404 on guessed URL), original Okabe-Ito site (HTTP 500), Wong 2011 full text (paywall), Material motion specs (JS-rendered, empty), Disney principles primary source (only a Wikipedia summary), rendered screenshots of any site, Ciechanowski's figures. Distill's article stylesheet (404 on guessed path) and Heer and Robertson's related-work and some results were not read.
+- Not accessed (after the second fact-check pass): Butterick's font catalogue (only the intro of the font-recommendations page was read), Wong 2011 full text (paywall; the opening paragraph is read), Material motion specs (JS-rendered, empty), Disney principles primary source (only a Wikipedia summary), rendered screenshots of any site, Ciechanowski's figures. Distill's article stylesheet (`styles-article.css`) and parts of Heer and Robertson's related-work and results tables were not read. Resolved in the second pass: the original Okabe-Ito page now loads (dated 2002, revised 2008), Distill layout classes confirmed, all CSS values for Tufte CSS, Ciechanowski, Red Blob Games, 3b1b re-checked against the served files.
 
 ## Pages from this strand
 [typography](../concepts/typography-for-long-form-reading.md), [layout](../concepts/page-layout-and-figure-width-ladder.md), [colour](../concepts/colour-for-explanation.md), [colour binding](../concepts/semantic-colour-binding.md), [motion](../concepts/motion-and-transition-design.md), [tokens](../concepts/explanation-design-tokens.md), [teardowns](explanation-site-design-teardowns.md), entities [Butterick](../entities/matthew-butterick.md), [Heer](../entities/jeffrey-heer.md), [Okabe-Ito](../entities/okabe-ito-palette.md). Compare the adjacent [information design strand](strand-information-design.md).

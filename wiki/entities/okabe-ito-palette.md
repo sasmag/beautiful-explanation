@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Okabe-Ito palette
 
-Eight colours devised by Masataka Okabe and Kei Ito (2008) for readers with colour-vision deficiency, and used as default qualitative scale in Claus Wilke's book ([entity](claus-wilke.md)).
+Eight colours devised by Masataka Okabe (Jikei Medical School) and Kei Ito (University of Tokyo), both themselves protanopes, for readers with colour-vision deficiency. Their web page is dated 2002 and was revised in 2008 (Wilke cites it as Okabe and Ito 2008), and used as default qualitative scale in Claus Wilke's book ([entity](claus-wilke.md)).
 
 | Name | Hex |
 |---|---|
@@ -20,4 +20,4 @@ Eight colours devised by Masataka Okabe and Kei Ito (2008) for readers with colo
 | vermillion | #D55E00 |
 | reddish purple | #CC79A7 |
 
-Hex values from the Siegal lab reference page ([raw](../../raw/aesthetics/okabe-ito-palette.md)); the original site (jfly.uni-koeln.de) returned HTTP 500 when accessed. Usage in [colour for explanation](../concepts/colour-for-explanation.md). Caveat: yellow `#F0E442` on white is far below text contrast; use it only for filled marks with a dark outline, or on dark ground (assumption, not computed).
+Hex values from the Siegal lab reference page ([raw](../../raw/aesthetics/okabe-ito-palette.md)); the original page (https://jfly.uni-koeln.de/color/) returned HTTP 500 on the first pass and loaded on the second; the authors themselves advise that thin lines and small text in sky blue or yellow are hard to read and that a darker blue and orange should be used instead. Usage in [colour for explanation](../concepts/colour-for-explanation.md). Caveat: yellow `#F0E442` on white is 1.32:1 on white (computed), far below text contrast; use it only for filled marks with a dark outline, or on dark ground (13.8:1 on `#151515`, computed).

@@ -19,7 +19,7 @@ updated: 2026-12-02
   --measure-ch: 66;                 /* Red Blob Games; Butterick 45-90 */
   --size: 1.2rem;                   /* Butterick 15-25px; Ciechanowski 1.2em */
   --leading: 1.5;                   /* Butterick 1.2-1.45; sites use 1.5-1.6 */
-  --h-scale: 1.25;                  /* few levels, small steps (Butterick) */
+  --h-scale: 1.25;                  /* few levels, small steps; our choice. Butterick wants small increments but explicitly rejects modular scales */
   /* space */
   --unit: calc(var(--size) * var(--leading));   /* one line = rhythm unit (RBG) */
   /* colour: neutral ground, 1 ink, <=5 bound hues */
@@ -33,7 +33,7 @@ updated: 2026-12-02
 }
 @media (prefers-reduced-motion: reduce) { :root { --dur-step: 0ms; } }
 ```
-Contrast-check `--ink` on `--ground` and each `--c*` on the ground (4.5:1 text, 3:1 marks) before shipping ([WCAG](../../raw/aesthetics/wcag-contrast-minimum.md)); Okabe-Ito yellow and orange need dark outlines on light ground.
+Contrast-check `--ink` on `--ground` and each `--c*` on the ground (4.5:1 text, 3:1 marks) before shipping ([WCAG](../../raw/aesthetics/wcag-contrast-minimum.md)); Okabe-Ito yellow and orange need dark outlines on light ground. Computed on `#F8F8F8`: `--c4` reddish purple is 2.9:1 and `--c5` orange 2.1:1, both below 3:1 for marks; `--c1` blue 4.9, `--c2` vermillion 3.6 and `--c3` bluish green 3.2 pass. `--ink` `#444` is 9.2:1 and `--ink-soft` `#666` 5.4:1.
 
 ## Layout tokens
 Width classes `column | wide | full | margin` ([layout page](page-layout-and-figure-width-ladder.md)); caption style one rule; one image frame treatment.

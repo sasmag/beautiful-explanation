@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: partial
 ---
 ## Summary
-Fetched five pages of the online book: summary-of-key-rules, line-length, line-spacing, point-size, headings (the `fonts.html` guess was a 404; font recommendations not read). The summary page gives numeric rules for body text.
+Fetched and re-read (2026-12-02, second pass) six pages of the online book: summary-of-key-rules, line-length, line-spacing, point-size, headings and font-recommendations (intro only; the font catalogue itself not read). Every numeric rule below was re-checked against the page text. The summary page gives numeric rules for body text.
 
 ## Key points
 - Four decisions determine body text: point size, line spacing, line length, font.
@@ -19,7 +19,9 @@ Fetched five pages of the online book: summary-of-key-rules, line-length, line-s
 - Bold or italic sparingly, never together; no underline except links; all caps only under one line, with 5-12% extra letterspacing; kerning on.
 - Paragraphs: first-line indent 1-4x point size OR 4-10 pt space between paragraphs, not both.
 - Headings: at most three levels, two better; no all caps or title case; no underline; emphasise with space above and below; bold not italic; size increase as small as possible (12 pt text -> 12.5 or 13 pt heading).
-- Size emphasis should be subtle: for 11 pt text start at +0.5 pt.
+- Size emphasis should be subtle: for 11 pt text start at +0.5 pt (point-size page).
+- Headings page explicitly rejects modular scales: "When your headings look right, they are right. The ratio is irrelevant." He says he has never sized type with a modular scale. (Added in fact-check; relevant to any `--h-scale` token.)
+- Font-recommendations page: concedes system fonts are the best option for emails and draft documents; he is a designer of the professional fonts used in the book, so the recommendation is not neutral.
 
 ## Short quotes (optional, each < 40 words)
 - "Point size should be 10-12 points in printed documents, 15-25 pixels on the web." (summary page)

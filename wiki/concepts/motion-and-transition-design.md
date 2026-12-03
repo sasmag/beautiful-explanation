@@ -17,14 +17,14 @@ Congruence (motion must mean what the data means):
 4. Avoid ambiguous motion: filtering and value change should look different.
 Apprehension (motion must be perceivable):
 5. Group similar changes so they move together (common fate).
-6. Avoid occlusion (they reverse ring order to fix it; stacked-to-grouped bars move x/width first, then y/height).
+6. Avoid occlusion (they use counter-clockwise ordering for radial graphs to fix it; stacked-to-grouped bars move x/width first, then y/height).
 7. Ease in and out for predictability.
 8. Prefer translation and expand/contract to rotation.
 9. Stage complex changes into simple steps, but not too many: heavy staging raised error in stacked bars and donuts.
-10. Duration: as long as needed, no longer; about 1 second per stage was recommended after the experiments (they used 1.25 s total in one study and suggest a full second per stage rather than half a second).
+10. Duration: as long as needed, no longer. The paper cites Robertson et al. for transitions around 1 second in total; after their own experiments they recommend timing each stage around a full second rather than half a second for staged scatter plots. Experiment 1 used 1.25 s transitions, experiment 2 used 2 s to fit multi-stage ones; 24 participants.
 
 ## Borrowed craft (Disney principles)
-Johnston and Thomas's *staging* (direct attention to what matters) and *slow in / slow out* are the principles the paper explicitly adopts ([Wikipedia summary](../../raw/aesthetics/disney-principles-wikipedia.md); secondary). Anticipation, squash and stretch, exaggeration are not evidenced for data graphics; treat as taste (assumption).
+*Staging* (direct attention to what matters) and *slow in / slow out* are the Disney principles the paper adopts; it takes them from Lasseter's 1987 adaptation, not directly from Johnston and Thomas's 1981 book ([Wikipedia summary](../../raw/aesthetics/disney-principles-wikipedia.md); secondary). The paper also reports that Zongker and Salesin endorse anticipation and staging but reject squash-and-stretch and exaggeration for presentations. None of these is tested for data graphics beyond the paper's own staging and easing; treat the rest as taste (assumption).
 
 ## Implementation tokens (assumption: sensible defaults consistent with the above)
 `--dur-step: 1000ms` for chart state changes, 150-250ms for hover/colour micro-feedback (Ciechanowski uses 0.15s link transitions), ease-in-out for position, no bounce, stagger only to separate operations.

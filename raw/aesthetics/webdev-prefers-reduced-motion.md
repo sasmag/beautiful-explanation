@@ -13,6 +13,7 @@ Read the introduction (what the media query does and why). Code samples not read
 ## Key points
 - `prefers-reduced-motion` detects the OS setting asking to minimise motion.
 - Some users get motion sickness from parallax scrolling, zooming effects and similar; a motion-reduced variant should be offered.
+- The page also describes motion-triggered vestibular spectrum disorders and says scrolling animations can trigger them (second pass).
 - Browser support listed from Chrome 74, Firefox 63, Safari 10.1 (as printed on page).
 
 ## Short quotes (optional, each < 40 words)

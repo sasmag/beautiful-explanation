@@ -15,7 +15,7 @@ updated: 2026-12-02
 | Body size on screen | 15-25 px | Tufte CSS root 15px with body 1.4rem (21px); Ciechanowski body 1.2em; Distill 14-16px root |
 | Line spacing | 120-145% of size | Tufte CSS 2rem/1.4rem (about 143%); Ciechanowski 1.6; Distill 1.6; Red Blob Games 1.5 |
 | Measure | 45-90 characters (2-3 alphabets) | Red Blob Games targets 66; Tufte CSS 55% column; Ciechanowski 44rem max box |
-| Headings | max 3 levels, small size steps, no caps/title case | Tufte CSS h1-h3 only, italic h2/h3 |
+| Headings | max 3 levels (two is better), small size steps judged by eye (he rejects modular scales), no caps/title case | Tufte CSS h1-h3 only, italic h2/h3 |
 Sources: [Butterick](../../raw/aesthetics/butterick-practical-typography.md), [Tufte CSS](../../raw/aesthetics/tufte-css-source.md), [Red Blob Games](../../raw/aesthetics/red-blob-games-css.md), [Ciechanowski](../../raw/aesthetics/ciechanowski-site-css.md). Note Distill and Ciechanowski leading (1.6) exceeds Butterick's 1.45 ceiling slightly; Butterick's range is for continuous prose, and he judges by eye, not by a study (assumption: no experiment cited on the pages read).
 
 ## Derive size from measure (Red Blob Games trick)
