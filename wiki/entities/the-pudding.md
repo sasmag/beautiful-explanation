@@ -2,7 +2,7 @@
 title: The Pudding
 type: entity
 tags: [publication, visual-essay, scrollytelling, process, tools]
-sources: [raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/production-processes/pudding-pitching-gendered-descriptions.md, raw/production-processes/pudding-how-to-make-dope-shit-part-3.md, raw/production-processes/storybench-pudding-structures-stories.md]
+sources: [raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/production-processes/pudding-pitching-gendered-descriptions.md, raw/production-processes/pudding-how-to-make-dope-shit-part-3.md, raw/production-processes/storybench-pudding-structures-stories.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md]
 updated: 2026-12-03
 ---
 # The Pudding
@@ -51,11 +51,33 @@ guidelines.
 - Agnostic about effectiveness: "Whether scrollytelling increases interest and comprehension is up for
   debate, but it doesn't hide content."
 
-## Exemplars (URLs from the Scrollama README and Davis's post; not opened by us)
+## Exemplars (URLs from the Scrollama README and Davis's post; the first two opened on 2026-12-03, see Teardown)
 
 - "Women's Pockets are Inferior": https://pudding.cool/2018/08/pockets/
 - "Life After Death on Wikipedia": https://pudding.cool/2018/08/wiki-death/
 - Davis's essay on gendered physical descriptions in about 2,000 books (2020; process post: https://pudding.cool/process/pitching-gendered-descriptions/)
+
+## Teardown (2026-12-03)
+
+Two essays rendered and measured in a real browser (1280x900 and 390x844):
+[pockets](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md) (Diehm and Thomas, 2018) and
+[wiki-death](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md) (Samora, 2018).
+
+- **Scroll, then stack.** Each has exactly one sticky scroll sequence (3 and 6 steps) near the top, where
+  the transitions carry the argument (grey crowd -> accent averages -> overlay; one person -> one death ->
+  all deaths -> comparison events). Everything after it is stacked figures with light controls (click an
+  object, filter, highlight, show more, annotation toggle). This matches Goldenberg's advice above.
+- **One or two accent colours on grey.** Pockets: women red, men yellow, 80 pockets pale blue-grey, and the
+  words "women" and "men" boxed in the figure colours. Wiki-death: one purple for callouts and comparison
+  events, data in near-black and grey.
+- **Typography differs per essay**, no single house text style: Publico 17px / 1.7 at 640px (about 66
+  characters) on pale blue; Atlas Grotesk light 21px / 1.7 at 560px (about 49 characters) on light grey.
+  Figures run 1.0x (scroll graphic in pockets) to 2.3x the text column (full-width sticky chart in
+  wiki-death).
+- **Reader's questions as headings** ("What about back pockets?"), anticipated objections answered in the
+  prose, methods at the end with data or code links.
+- **Accessibility move:** pockets offers a "jump ahead to the final state" link before its scroll sequence.
+- **Absent:** prediction prompts, recall questions, reader inputs beyond selection.
 
 ## Related
 

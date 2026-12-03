@@ -2,8 +2,8 @@
 title: Reuters Graphics
 type: entity
 tags: [newsroom, data-storytelling, components, scrollytelling, accessibility]
-sources: [raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/nyt-ai2html-and-archieml.md]
-updated: 2026-12-02
+sources: [raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md]
+updated: 2026-12-03
 ---
 # Reuters Graphics
 
@@ -39,6 +39,26 @@ scroll, with words kept in a document.
 
 Reuters' published stories, any written house rules and process talks were not reachable; the "why" behind
 these components is inferred from the docs (assumption).
+
+## Teardown (2026-12-03)
+
+The gap above is partly closed: one story was rendered and measured in a real browser,
+[the drone rescue of a Ukrainian soldier](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md)
+(Hunder, Hnidyi and Zafra, Oct. 2026).
+
+- **No scrollytelling.** Three annotated Illustrator graphics (ai2svelte: artwork plus HTML labels) sit in
+  the text flow after the paragraph they explain: the machine with three numbered callouts, the harness
+  procedure in two steps, the rescue in three steps. Interaction is limited to a header that lets the
+  reader pick Takeoff / Flight / Landing clips, and video controls.
+- **Width tiers.** Text 660px (Newsreader Text 20.9px / 1.5, about 66 characters); figures at 660, 930
+  ("wide") and 1200px ("wider"), i.e. up to 1.8x the column. Labels in the house sans (Knowledge) 16px;
+  step numbers in yellow circles that echo the yellow harness.
+- **Mobile artboards.** On a 390px screen the graphics switch to separately drawn narrow layouts (callouts
+  stacked, steps vertical), the ai2html practice described for the NYT.
+- **Alt text per graphic** of about 700 characters walking through the numbered steps, matching the
+  `altText` field in the component docs.
+- This confirms the desk pattern inferred from the component library: hand-made static graphic states with
+  words kept close to them, sequenced by the reader's scrolling, not driven by it.
 
 ## Related
 

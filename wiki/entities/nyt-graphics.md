@@ -69,6 +69,15 @@ could not be reached from the research sandbox, so the page is thinner on people
 No NYT page could be opened; Amanda Cox's talks, Hannah Fairfield's "The Power of the Reveal" (listed in
 OpenVis Conf 2015 notes) and the desk's year-end collections remain to be read.
 
+## Teardown (2026-12-03)
+
+A browser teardown of "You Draw It" was attempted on 2026-12-03
+(https://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html).
+Both curl (HTTP 403) and headless Chromium were refused: the page rendered only a bot wall ("You have been
+blocked from The New York Times because we suspect that you're a robot."). No measurements were taken and
+no raw note was written; the claims about "You Draw It" on this page still rest on Sarma and Kay. A
+teardown needs either a logged-in browser run by the owner or a different access route.
+
 ## Related
 
 - [The Pudding](the-pudding.md), [Reuters Graphics](reuters-graphics.md),
