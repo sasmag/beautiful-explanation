@@ -2,8 +2,8 @@
 title: Julia Evans (wizard zines, jvns.ca)
 type: entity
 tags: [static-visual-formats, person, comics, zines, programming, process]
-sources: [raw/static-visual-formats/evans-2016-zines-and-cute-drawings.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/evans-2020-how-i-write-useful-programming-comics.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md]
-updated: 2026-12-02
+sources: [raw/static-visual-formats/evans-2016-zines-and-cute-drawings.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/evans-2020-how-i-write-useful-programming-comics.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/how-to-exemplars/evans-2022-pocket-guide-to-debugging.md, raw/how-to-exemplars/evans-2021-notes-on-building-debugging-puzzles.md]
+updated: 2026-12-03
 ---
 # Julia Evans
 
@@ -79,3 +79,17 @@ Beta-reader loop (recruit, specify the feedback wanted, consolidate per page, fi
 the five feedback categories of the 2023 feedback site are summarised in
 [learner-feedback-loops](../concepts/learner-feedback-loops.md)
 ([note](../../raw/production-processes/evans-zine-beta-readers-and-feedback-site.md)).
+
+## Debugging guide and debugging puzzles (strand: how-to exemplars, added 2026-12-03)
+
+- *The Pocket Guide to Debugging* (2022): a catalogue of 47 strategies whose table of contents doubles as a printable
+  poster for use mid-bug; one artefact for beginners (learning) and experienced programmers (reference). The hardest part
+  was specificity: turning "Reproduce the bug! Be rigorous!" into "specific things that you can actually do" took six
+  months of daily sessions; 40 beta readers ([note](../../raw/how-to-exemplars/evans-2022-pocket-guide-to-debugging.md)).
+- Debugging mysteries (2021): one real bug per mystery, real tool output that the player interprets in a free-text box
+  before the interpretation is revealed and the relevant part highlighted; a wrong choice costs only time; she rejected
+  a debugging flowchart ([note](../../raw/how-to-exemplars/evans-2021-notes-on-building-debugging-puzzles.md)).
+
+Use here: an exemplar for strategy catalogues as job aids and for teaching cue reading
+([knowledge-types hub](../concepts/knowledge-types-for-explanation.md), [checklists and job aids](../concepts/checklists-and-job-aids.md),
+[generated-explanation failure modes](../concepts/generated-explanation-failure-modes.md#action-knowledge-failure-modes)).

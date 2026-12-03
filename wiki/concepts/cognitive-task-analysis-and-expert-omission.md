@@ -75,4 +75,5 @@ version of eliciting what experts do but do not say.
    ([knowledge-types hub](knowledge-types-for-explanation.md)).
 
 Related: [Gary Klein](../entities/gary-klein.md), [cognitive apprenticeship](cognitive-apprenticeship.md),
-[illusion of explanatory depth](illusion-of-explanatory-depth.md).
+[illusion of explanatory depth](illusion-of-explanatory-depth.md), [curse of knowledge](curse-of-knowledge.md) (the same
+expert blind spot for concepts and wording).

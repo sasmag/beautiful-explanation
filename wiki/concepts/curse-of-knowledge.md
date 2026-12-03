@@ -2,7 +2,7 @@
 title: Curse of knowledge
 type: concept
 tags: [explanation-structure, audience, jargon, pinker, heath, failure-modes]
-sources: [raw/explanation-structure/pinker-2014-curse-of-knowledge.md, raw/explanation-structure/curse-of-knowledge-camerer-newton-birch.md, raw/explanation-structure/heath-2007-made-to-stick.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md]
+sources: [raw/explanation-structure/pinker-2014-curse-of-knowledge.md, raw/explanation-structure/curse-of-knowledge-camerer-newton-birch.md, raw/explanation-structure/heath-2007-made-to-stick.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/decision-and-tacit-knowledge/sullivan-et-al-2014-expert-omissions-in-teaching.md]
 updated: 2026-12-03
 ---
 # Curse of knowledge
@@ -87,3 +87,10 @@ could not follow - an approximation whose validity is an open question.
 - The curse concerns what the *explainer* fails to see in the reader. Its mirror image, what
   explainers and readers fail to see in themselves, is the
   [illusion of explanatory depth](illusion-of-explanatory-depth.md).
+
+## For action knowledge (added 2026-12-03)
+
+The procedural counterpart is **expert omission**: experts teaching a procedure leave out most decision steps and
+rarely describe *how* an action is done, because automated skill is hard to notice and verbalise
+([Sullivan et al. 2014](../../raw/decision-and-tacit-knowledge/sullivan-et-al-2014-expert-omissions-in-teaching.md),
+abstract). Remedies and evidence: [cognitive task analysis and expert omission](cognitive-task-analysis-and-expert-omission.md).

@@ -141,9 +141,21 @@ and decaying). See the linked concept pages for numbers and caveats.
 
 ## Which forms carry each kind
 
-Forms already in the wiki, plus the concept pages that hold the evidence. Pattern pages for the newer forms
-(two-track model, observation checklist, if-then closer, situation-recognition drill and others) were proposed by
-the strands and are not linked here unless they exist.
+Forms already in the wiki, plus the concept pages that hold the evidence. The pattern pages written for these forms
+on 2026-12-03 are mapped to the rows in the catalogue's
+[selection guide by kind of knowledge](../patterns/README.md#selection-guide-by-kind-of-knowledge) and listed in
+[section 7](../patterns/README.md#7-action-knowledge-procedures-judgement-interpersonal-motor-and-tool-skills-habits-and-attitudes):
+[modelled performance with visible thinking](../patterns/modelled-performance-with-visible-thinking.md),
+[good and weak model pair](../patterns/good-and-weak-model-pair.md), [rules, model, rehearse](../patterns/rules-model-rehearse.md),
+[phase map and move cards](../patterns/phase-map-and-move-cards.md), [observable behaviour checklist](../patterns/behaviour-checklist.md),
+[commit, then compare with the expert](../patterns/commit-then-compare-with-expert.md),
+[situation-recognition drill](../patterns/situation-recognition-drill.md),
+[mistake gallery and error-framed practice](../patterns/mistake-gallery-and-error-framed-practice.md),
+[do-see-fix step](../patterns/do-see-fix-step.md), [operator-view demonstration](../patterns/operator-view-demonstration.md),
+[lesson plus job aid](../patterns/lesson-plus-job-aid.md),
+[pause-point checklist and trigger card](../patterns/pause-point-checklist-and-trigger-card.md),
+[if-then decision card](../patterns/if-then-decision-card.md), [why, how, you can](../patterns/why-how-you-can.md),
+[hand-over close](../patterns/hand-over-close.md). The table below keeps the form names the strands used.
 
 | Kind | Forms (page, static, slides) | Evidence page |
 |---|---|---|
@@ -220,4 +232,7 @@ cut), [explaining without a simulatable model](explaining-without-a-simulatable-
 [examples and non-examples](examples-and-non-examples.md), [expertise reversal](expertise-reversal-effect.md),
 [transfer of training](transfer-of-training.md), [non-STEM strand](../syntheses/strand-non-stem-and-professional-explanation.md),
 [interpersonal strand](../syntheses/strand-interpersonal-skills.md), [how-to exemplars strand](../syntheses/strand-how-to-exemplars.md),
-[measuring performance strand](../syntheses/strand-measuring-performance.md).
+[measuring performance strand](../syntheses/strand-measuring-performance.md),
+[action knowledge synthesis](../syntheses/action-knowledge.md) (ten findings, what transfers, limits),
+[pipeline step 0](../processes/text-to-explanation-pipeline.md#step-0-classify-the-knowledge-types-in-the-input),
+[quality rubric group I](../processes/quality-rubric.md#i-action-knowledge-when-the-input-teaches-a-performance).

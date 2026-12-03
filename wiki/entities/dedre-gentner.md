@@ -2,7 +2,7 @@
 title: Dedre Gentner
 type: entity
 tags: [explanation-structure, analogy, cognitive-science, structure-mapping]
-sources: [raw/explanation-structure/gentner-1983-structure-mapping.md]
+sources: [raw/explanation-structure/gentner-1983-structure-mapping.md, raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md, raw/decision-and-tacit-knowledge/gentner-loewenstein-thompson-2003-analogical-encoding.md]
 updated: 2026-12-03
 ---
 # Dedre Gentner
@@ -19,3 +19,12 @@ Cognitive scientist; author of the **structure-mapping theory** of analogy (Cogn
 ## Use in this wiki
 
 The theory gives an LLM a testable criterion for choosing and vetting analogies, and a way to state where an analogy breaks (see [limited analogy and visual metaphor](../concepts/limited-analogy-and-visual-metaphor.md)). Contrast [Lakoff and Johnson](../concepts/conceptual-metaphor.md), who treat metaphor as pervasive in thought rather than as a chosen teaching device.
+
+## Analogical encoding for action knowledge (added 2026-12-03)
+
+With Jeffrey Loewenstein and Leigh Thompson she showed that comparing two cases of one negotiation principle, side by
+side with a prompt for the parallels, made its later use in face-to-face negotiations far more likely (48% vs 16% of
+dyads; giving the strategy a name did nothing) ([1999 note](../../raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md);
+[2003 note](../../raw/decision-and-tacit-knowledge/gentner-loewenstein-thompson-2003-analogical-encoding.md)). Details:
+[structure-mapping and analogy](../concepts/structure-mapping-and-analogy.md#analogical-encoding-comparing-two-cases-of-one-principle),
+[knowledge-types hub](../concepts/knowledge-types-for-explanation.md).

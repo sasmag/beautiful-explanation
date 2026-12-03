@@ -141,3 +141,23 @@ wiki; independent review 31 pass, 11 doubt, 0 fail, about on par with the full-p
 (confounded: simpler topic, shorter page, lessons already in the wiki); losses are the missing review-and-fix
 pass, no evidence beyond the input, no outcome check. Gaps found: no pattern for conditional-probability content
 (natural frequencies, icon arrays, frequency trees).
+
+## [2026-12-03] ingest | Action knowledge: seven strands
+
+Owner request: close the wiki's gap in action knowledge (knowing how to do something), generally and not only for
+conversations. Seven research strands with 106 new raw notes (59 full, 47 partial, none snippet-only):
+skill-learning-science 16, procedural-instructions 16, decision-and-tacit-knowledge 13, interpersonal-skills 15,
+motor-tool-and-behaviour 16, how-to-exemplars 14, measuring-performance 16; one strand overview each in
+wiki/syntheses/. Concept synthesis: hub concepts/knowledge-types-for-explanation.md (six kinds of action knowledge,
+recognition cues, forms, hand-over to practice, measurement) plus 27 further concept pages and 5 entities (Klein,
+Bandura, van Merriënboer, Ericsson, Calgary-Cambridge guide); 16 concept and 3 entity pages extended. Pattern
+synthesis: 15 new patterns in catalogue section 7 (now 61 patterns) and a selection guide by kind of knowledge; 13
+existing patterns extended. Integration: pipeline (still DRAFT) gains step 0 "classify the knowledge type(s)" with
+default patterns and hand-over per kind; quality rubric gains group I (14 action-knowledge criteria, each with source)
+and H4 (readers can do); new synthesis syntheses/action-knowledge.md (ten findings, what transfers from concept
+patterns and what does not, page vs practice, contradictions, measuring skills as assumption about the owner's
+marketplace); open-questions section 6 (17 questions); hub linked to the new patterns. Core finding: a page reaches at
+most the declarative stage of a skill, so the output is a kit (show, train, aid, hand over, check); no source tests a
+written or generated explanation of action knowledge on its own. Lint of all pages dated 2026-12-03 (242): no dead
+links, anchors or sources: paths; no orphans. Fixed an unsupported "Bandura-based" attribution in
+strand-interpersonal-skills.md (the Fukkink note names Dowrick and Hosford).

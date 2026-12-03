@@ -123,7 +123,7 @@ Cochrane).
    e-learning about equal on empathy and rapport, possibly worse on information-giving. Kron: a digital simulation
    beat a digital module.
 4. **Showing errors.** Baldwin and Taylor: negative models help transfer. The video feedback tradition moved
-   towards **positive self-modelling** (show people their own successful moments, Bandura-based) and away from
+   towards **positive self-modelling** (show people their own successful moments; Dowrick, Hosford, as named in the Fukkink note) and away from
    self-confrontation (Fukkink). These address different things - other people's errors vs one's own - but give
    opposite tonal advice. Unresolved; also see the error-management dispute in the skill-learning strand.
 5. **Praise.** Kluger & DeNisi: praise attenuates feedback effects (d .09 vs .34). VitalTalk lists praise as a way

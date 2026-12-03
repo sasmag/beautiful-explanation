@@ -1,8 +1,8 @@
 ---
 title: "Text-to-explanation pipeline (DRAFT proposal)"
 type: process
-tags: [process, pipeline, llm, generation, proposal, draft, experiment]
-sources: [raw/llm-generated-explanations/diagrammergpt.md, raw/llm-generated-explanations/genui-salt-nlp-generative-interfaces.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/screenshot-feedback-loops-web-coding.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/tooling/text2vis-2025.md, raw/tooling/vegachat-2026.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/corum-see-think-design-produce-3.md, raw/production-processes/storybench-nyt-graphics-ebola.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md]
+tags: [process, pipeline, llm, generation, proposal, draft, experiment, action-knowledge, knowledge-types]
+sources: [raw/llm-generated-explanations/diagrammergpt.md, raw/llm-generated-explanations/genui-salt-nlp-generative-interfaces.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/screenshot-feedback-loops-web-coding.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/tooling/text2vis-2025.md, raw/tooling/vegachat-2026.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/corum-see-think-design-produce-3.md, raw/production-processes/storybench-nyt-graphics-ebola.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/skill-learning-science/de-jong-ferguson-hessler-1996-types-and-qualities-of-knowledge.md, raw/skill-learning-science/anderson-1982-acquisition-of-cognitive-skill.md, raw/procedural-instructions/eiriksdottir-catrambone-2011-procedural-instructions-principles-examples.md, raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md, raw/decision-and-tacit-knowledge/sullivan-et-al-2014-expert-omissions-in-teaching.md, raw/how-to-exemplars/wikihow-writers-guide.md, raw/interpersonal-skills/fukkink-trienekens-kramer-2011-video-feedback-meta-analysis.md, raw/motor-tool-and-behaviour/sheeran-listrom-gollwitzer-2024-implementation-intentions-642-tests.md]
 updated: 2026-12-03
 ---
 # Text-to-explanation pipeline (DRAFT proposal)
@@ -24,11 +24,11 @@ plan, a claims ledger and a critique report.
 ## Overview
 
 ```
- text ─▶ 1 ANALYSE ─▶ 2 STRATEGY ─▶ 3 STORYBOARD ─▶ 4 MEDIUM+TOOLS ─▶ 5 RENDER ─▶ 6 CRITIQUE ─▶ 7 REVISE ─┐
-          │ gate: finding?   │ checks written   │ gate: plan review        │              │ screenshots,  │
-          ▼ stop / ask       ▼ first            ▼ (lint + sim. reader)     ▼              │ rubric, quiz  │
-                                                        ▲                                  ▼               │
-                                                        └──── failures routed to the level they came from ◀┘
+ text ─▶ 0 KIND ─▶ 1 ANALYSE ─▶ 2 STRATEGY ─▶ 3 STORYBOARD ─▶ 4 MEDIUM+TOOLS ─▶ 5 RENDER ─▶ 6 CRITIQUE ─▶ 7 REVISE ─┐
+                    │ gate: finding?   │ checks written   │ gate: plan review        │              │ screenshots,  │
+                    ▼ stop / ask       ▼ first            ▼ (lint + sim. reader)     ▼              │ rubric, quiz  │
+                                                                  ▲                                  ▼               │
+                                                                  └──── failures routed to the level they came from ◀┘
 ```
 
 The human analogues: steps 1-3 are the research, script and sketch phases that every documented process
@@ -36,10 +36,93 @@ front-loads ([Kurzgesagt](kurzgesagt-video-process.md), [newsroom desks](newsroo
 step 6 combines the expert review ([Distill](../entities/distill-pub.md), [Kurzgesagt](../entities/kurzgesagt.md)) with the learner review (Evans, Case) that human teams
 do separately ([LLM mirror of human production](../concepts/llm-mirror-of-human-production.md)).
 
+Step 0 (added 2026-12-03) decides the kind of knowledge before anything else: for concepts and mechanisms steps 1-7
+run as described; for action knowledge (procedures, judgement, interpersonal, motor and tool skills, habits and
+attitudes) the output becomes a kit of show, train, aid, hand-over and check, and steps 1-3 and 6 change as listed
+there.
+
+## Step 0. Classify the knowledge type(s) in the input
+> **Added 2026-12-03, DRAFT (assumption throughout).** Steps 1-7 were built from sources about explaining concepts
+> and mechanisms, and the first build tested them only on texts explained for understanding. When a text teaches someone to *do*
+> something, the reader's target is a performance, not an understanding, and a page reaches at most the first,
+> declarative stage of it ([knowledge types for explanation](../concepts/knowledge-types-for-explanation.md),
+> [declarative-to-procedural shift](../concepts/declarative-to-procedural-shift.md)). So the kind of knowledge is
+> decided before anything else; it changes what steps 1-7 produce. Cross-cutting answer:
+> [action knowledge](../syntheses/action-knowledge.md).
+
+**Do.**
+- **Classify each section and each step** by the rows of the [knowledge-types hub](../concepts/knowledge-types-for-explanation.md):
+  1 conceptual or mechanistic; 2a procedure to perform now; 2b procedure to learn for later; 2c verifying known steps
+  under pressure; 3a validated conditional rule; 3b judgement under cues; 3c strategies without fixed order;
+  4 interpersonal and communication; 5 motor and tool; 6 habits, attitudes and self-efficacy. Use the hub's
+  recognition cues (imperatives and expected results for 2; "if ... then" for 3a; "depends", "watch for", "signs
+  that" for 3b; quoted speech and "the other person" for 4; hand verbs and UI names for 5; frequency and value words
+  for 6). Real texts mix kinds; a text on feedback conversations typically holds rows 1, 2b, 3b, 4 and 6.
+- **Make the two cuts** for every non-conceptual step: perform now or learn for later
+  ([perform now versus learn for later](../concepts/perform-now-versus-learn-for-later.md)); routine or non-routine
+  ([4C/ID](../concepts/four-component-instructional-design.md)).
+- **If only row 1 is present**, continue with step 1 unchanged.
+- **If any other row is present, the output becomes a kit**, not one page: show, train, aid for the moment of work,
+  hand-over and check. Before step 1:
+  - Write the **target behaviour** as four to eight observable, tickable behaviours plus two global qualities
+    ([observable behaviour checklist](../patterns/behaviour-checklist.md)). This list drives the model, the contrast,
+    the practice feedback and the check, the way the check questions drive a concept page.
+  - **Look for what the expert author left out**: decisions, cues ("how do I know"), conditions ("when not"), typical
+    errors and recovery, the *how* of each action. Experts omit most decision steps when they teach
+    ([cognitive task analysis and expert omission](../concepts/cognitive-task-analysis-and-expert-omission.md)). Ask the
+    author or trainer CTA-style questions, or flag the gap; never fill it silently
+    ([flagged simplification](../concepts/flagged-simplification.md)).
+  - **Lint for generic steps**: a step that could appear in a how-to for a different task is not a step
+    ([do-see-fix step](../patterns/do-see-fix-step.md);
+    [failure modes 7-13](../concepts/generated-explanation-failure-modes.md#action-knowledge-failure-modes)).
+- **Gate.** If the text is action knowledge and no observable target behaviour can be written without inventing one,
+  stop and ask (the action-knowledge analogue of step 1's "no finding" gate).
+
+**Default patterns and hand-over per kind.** From the [selection guide by kind of knowledge](../patterns/README.md#selection-guide-by-kind-of-knowledge),
+which is itself a synthesis (assumption); evidence per row is on the hub and the pattern pages.
+
+| Kind (hub row) | Show | Train | At the moment of work | Hand over to practice | Cheapest check |
+|---|---|---|---|---|---|
+| 1 Conceptual / mechanistic | steps 1-7 as they stand | [predict, then reveal](../patterns/predict-then-reveal.md), [self-explanation and recall prompts](../patterns/self-explanation-and-recall-prompts.md) | none | retrieval practice later | what-if and sorting questions ([test with questions, not ratings](../patterns/test-with-questions-not-ratings.md)) |
+| 2a Procedure, perform now | [do-see-fix step](../patterns/do-see-fix-step.md), [operator-view demonstration](../patterns/operator-view-demonstration.md), [key-frame panels](../patterns/key-frame-panels.md) (action diagrams) | none (one run with the aid) | the aid itself ([lesson plus job aid](../patterns/lesson-plus-job-aid.md), aid only) | none; the aid stays | does a naive user complete the task (time, errors) |
+| 2b Procedure, learn for later | [worked example, then faded twin](../patterns/worked-example-then-faded-twin.md), [rules, model, rehearse](../patterns/rules-model-rehearse.md) (Peyton variant) | faded practice, narrate the next step, [mistake gallery](../patterns/mistake-gallery-and-error-framed-practice.md) | job aid from the same source ([lesson plus job aid](../patterns/lesson-plus-job-aid.md)) | varied practice with fading support; [hand-over close](../patterns/hand-over-close.md) | do it from memory on a changed case, later; [behaviour checklist](../patterns/behaviour-checklist.md) |
+| 2c Verify known steps | (routine known) | rehearse the pause points once | [pause-point checklist and trigger card](../patterns/pause-point-checklist-and-trigger-card.md) | a social routine: who reads, who confirms, who may stop the work | observed use |
+| 3a Validated conditional rule | [if-then decision card](../patterns/if-then-decision-card.md) with a validity line | trace cases through the card | the card | cases to trace | trace a new case to the right exit |
+| 3b Judgement under cues | [modelled performance with visible thinking](../patterns/modelled-performance-with-visible-thinking.md), [contrasting cases](../patterns/contrasting-cases.md) (two cases, one principle) | [situation-recognition drill](../patterns/situation-recognition-drill.md), [commit, then compare with the expert](../patterns/commit-then-compare-with-expert.md), [branching scenario](../patterns/branching-scenario.md) | case library or cue card | many varied cases with expert-rationale feedback | "what should you do" items with an expert key ([situational judgement tests](../concepts/situational-judgement-tests.md)) |
+| 3c Strategies | narrated expert performance ([modelled performance](../patterns/modelled-performance-with-visible-thinking.md)) | use on real problems | strategy catalogue as job aid ([lesson plus job aid](../patterns/lesson-plus-job-aid.md)) | real problems | pick a fitting move for a new impasse |
+| 4 Interpersonal | [phase map and move cards](../patterns/phase-map-and-move-cards.md), [good and weak model pair](../patterns/good-and-weak-model-pair.md), [modelled performance](../patterns/modelled-performance-with-visible-thinking.md) | [rules, model, rehearse](../patterns/rules-model-rehearse.md), [predict, then reveal](../patterns/predict-then-reveal.md) (stop before the turn), branching dialogue | move cards | rehearsal with specific feedback against the checklist; manager support; [hand-over close](../patterns/hand-over-close.md) | several short "what would you say next" tasks scored with the [behaviour checklist](../patterns/behaviour-checklist.md) |
+| 5 Motor / tool | [operator-view demonstration](../patterns/operator-view-demonstration.md), [key-frame panels](../patterns/key-frame-panels.md) | practice on a matching start state; enacted errors for software | in-context help, faded ([guided path, then sandbox](../patterns/guided-path-then-sandbox.md)) | unguided attempt on a new file or object | task outcome, not only form |
+| 6 Habits, attitudes, self-efficacy | [why, how, you can](../patterns/why-how-you-can.md), coping model | a small first attempt that can succeed | a cue in the environment (card, agenda item) | [hand-over close](../patterns/hand-over-close.md): if-then plan rehearsed aloud, who notices, realistic time line | none cheap and valid (assumption); later behaviour rated by others |
+
+**How the later steps change for a kit** (assumption):
+- **Step 1**: the core insight becomes the target behaviour plus the one or two distinctions the learner must make
+  (for example "defensive reaction vs factual disagreement"); misconceptions become **typical errors of action**.
+- **Step 2**: plan show, train, aid and hand-over per kind; write the check as performance tasks and judgement items,
+  not only comprehension questions ([measuring action knowledge](../concepts/measuring-action-knowledge.md)).
+- **Step 3**: lesson and job aid are separate storyboards; the model performance and the weak version are written as
+  scripts before anything is drawn.
+- **Step 6**: add rubric group I ([quality rubric](quality-rubric.md#i-action-knowledge-when-the-input-teaches-a-performance)).
+
+**Artefact.** Classification record (part of the plan): `{sections:[{kind, now_or_later, routine, target_behaviours[],
+missing:{decisions[], cues[], conditions[], errors[]}, questions_for_author[], kit:{show, train, aid, hand_over, check}}]}`.
+
+**Rests on.** [Knowledge types for explanation](../concepts/knowledge-types-for-explanation.md),
+[pattern catalogue, section 7](../patterns/README.md#7-action-knowledge-procedures-judgement-interpersonal-motor-and-tool-skills-habits-and-attitudes),
+[perform now versus learn for later](../concepts/perform-now-versus-learn-for-later.md),
+[four-component instructional design](../concepts/four-component-instructional-design.md),
+[cognitive task analysis and expert omission](../concepts/cognitive-task-analysis-and-expert-omission.md),
+[observable behaviour checklist](../patterns/behaviour-checklist.md), [transfer of training](../concepts/transfer-of-training.md),
+[action knowledge](../syntheses/action-knowledge.md).
+
+**Assumptions.** That an LLM classifies sections into these kinds as a human would (untested; the taxonomy itself is
+this wiki's merge of four proposals); that a generated model performance or contrast works like the filmed and live
+models the evidence comes from (no study found); that a trainer will answer CTA-style questions before generation
+(untested). No generated kit has been built or tested yet.
+
 ## Step 1. Analyse the text
 **Do.**
-- Split by reader need (understanding vs how-to vs reference vs tutorial) and classify each section by explanation
-  type: mechanistic, functional, contrastive, conceptual, structural, procedural, narrative, justificatory.
+- Take the kind of knowledge from step 0. Split by reader need (understanding vs how-to vs reference vs tutorial)
+  and classify each conceptual section by explanation type: mechanistic, functional, contrastive, conceptual, structural, procedural, narrative, justificatory.
 - State the **core insight** as one sentence with a verb and the question it answers. **Gate**: if the text has no
   finding, stop or ask (the Pudding's "stronger narrative coming out of the data").
 - Name the **reader**: prior knowledge, start and target level, purpose, time available.
@@ -70,6 +153,9 @@ inventing one (open).
   made to fail; question-arriving reader → answer first; interaction only where it buys thinking).
 - Always add the system-level patterns: plan, annotate, accent on grey, colour-coded vocabulary, main line plus details,
   flagged sources, lint, render loop.
+- For action-knowledge sections, take the kit from step 0 and pick its patterns from the
+  [selection guide by kind of knowledge](../patterns/README.md#selection-guide-by-kind-of-knowledge); the check is
+  performance tasks and judgement items scored against the behaviour checklist.
 - **Write the check questions now** (backward design): questions that separate the target model from the
   misconception. Keep them out of the generator's later context.
 
@@ -151,7 +237,8 @@ for the same prompt was found. Whether a distinctive look improves learning, not
    keyboard reachability, reflow, number of bound colours, number match between figures and claims ledger.
 3. **Screenshot review**: a vision model looks at each step's screenshot (and the default state of each interactive
    figure) with the plan beside it; critiques are anchored to element IDs or regions.
-4. **Rubric passes**, one prompt per group of the [quality rubric](quality-rubric.md), each with output
+4. **Rubric passes**, one prompt per group of the [quality rubric](quality-rubric.md) (group I only when step 0
+   found action knowledge), each with output
    `{location, criterion, pass/fail, fix}`; per-input criteria derived from the plan (does the default state show the
    finding? is the accent on the concept of this step?).
 5. **Simulated reader**, then a **model quiz** with the held-out check questions (TeachQuiz-style proxy).
@@ -352,6 +439,9 @@ location-tied feedback categories; store results per pattern so the catalogue's 
 ## What this pipeline cannot do (from the sources)
 - Expert verification of facts not in the input (Kurzgesagt's 2-3 collaborating experts).
 - Real learner testing; simulated readers are a supplement.
+- Produce a skill. For action knowledge a page reaches at most the declarative stage; fluency, transfer to the job and
+  habits need practice with feedback and a supportive work environment, outside the pipeline
+  ([action knowledge](../syntheses/action-knowledge.md), [transfer of training](../concepts/transfer-of-training.md)).
 - Guarantee that the chosen representation is the *best* one: the human sources describe that this step is hard and
   sketched, not how it is done ([find the representation](../patterns/find-the-representation.md)).
 
@@ -359,4 +449,6 @@ location-tied feedback categories; store results per pattern so the catalogue's 
 [Common shape](common-shape.md) · [Quality rubric](quality-rubric.md) ·
 [Testing explanations with simulated readers](testing-explanations-with-simulated-readers.md) ·
 [Open questions](../syntheses/open-questions.md) ·
-[Plan then render](../concepts/plan-then-render.md)
+[Plan then render](../concepts/plan-then-render.md) ·
+[Knowledge types for explanation](../concepts/knowledge-types-for-explanation.md) ·
+[Action knowledge synthesis](../syntheses/action-knowledge.md)

@@ -214,3 +214,68 @@ Everything they rest on is this project's observation on four pages with model r
     asked for about 10 % less in the first review; whether length, two-line headings and repeated claims change reading time or
     comprehension is untested.
 
+
+## 6. Questions opened by action knowledge (2026-12-03)
+
+From the seven action-knowledge strands, the hub [knowledge types for explanation](../concepts/knowledge-types-for-explanation.md),
+the [pattern catalogue's section 7](../patterns/README.md#open-questions-for-the-catalogue) and the cross-cutting
+[action knowledge](action-knowledge.md) synthesis. Ordered by what blocks a first generated kit for a leadership-conversation
+text (prioritisation is this page's judgement, assumption).
+
+**Decisions for the owner**
+
+1. **First action-knowledge experiment.** Which text and which kind (proposed: one difficult leadership conversation,
+   hub rows 3b and 4), and is the output a full kit (lesson, job aid, practice, hand-over, check) or one lesson page plus
+   a check? No generated kit has been built ([pipeline step 0](../processes/text-to-explanation-pipeline.md#step-0-classify-the-knowledge-types-in-the-input)).
+2. **Who answers the expert-omission questions?** The decisions and cues an expert leaves out have to come from the
+   trainer (CTA-style questions before generation) or be flagged as gaps; which of the two the marketplace offers is a
+   product decision ([cognitive task analysis](../concepts/cognitive-task-analysis-and-expert-omission.md)).
+3. **Whose key is the expert key?** In leadership and communication an SJT key or a ShadowBox expert ranking encodes a
+   school of thought; ShadowBox excluded five of eight experts whose answers did not fit its frame. Show a minority view,
+   or let each trainer key their own items? ([situational judgement tests](../concepts/situational-judgement-tests.md))
+4. **Persuasion in material about attitudes and values** (psychological safety, outcome orientation): label persuasive
+   elements and keep them out by default, or allow them in courses learners chose? Works councils are a likely reader of
+   such material (assumption) ([intention-behaviour gap and persuasion](../concepts/intention-behaviour-gap-and-persuasion.md)).
+
+**Research questions the sources do not settle**
+
+5. **Does a generated model performance work?** Every modelling result comes from filmed or live models; whether a
+   written dialogue with a thought track does the same is untested ([modelled performance with visible thinking](../patterns/modelled-performance-with-visible-thinking.md)).
+6. **Concurrent visible thinking or learning points before and after?** Cognitive apprenticeship narrates during the
+   model; behaviour modelling puts rule codes before or after it ([skill-learning strand](strand-skill-learning-science.md)).
+7. **Can an LLM classify knowledge kinds as humans do?** The hub's taxonomy merges four proposals and its recognition
+   cues are untested as a classifier.
+8. **Can an LLM write plausible near-miss options, weak models that are real temptations, and expert rationales that
+   experts accept?** The SJT and ShadowBox literature assumes panels of subject-matter experts
+   ([commit, then compare](../patterns/commit-then-compare-with-expert.md), [good and weak model pair](../patterns/good-and-weak-model-pair.md)).
+9. **Can an LLM score written or transcribed answers against a behaviour list as reliably as trained raters?** A 2026
+   study on LLM coding of motivational interviewing was found by search but not read (unverified); measure agreement
+   before any use ([measuring action knowledge](../concepts/measuring-action-knowledge.md)).
+10. **Does a written "what would you say next" answer predict spoken performance?** Methods for the same task converged
+    at about .42 in science tasks (Shavelson et al.); no source tests the conversational case.
+11. **How many tasks give a reliable person-level score for leadership conversations?** 8-35 tasks in Shavelson's data
+    sets; communication generalised across OSCE stations less than clinical skills, so probably more (inference).
+12. **Does vicarious error management work?** The adaptive-transfer gain (0.80) comes from active errors in software
+    training; whether an annotated mistake gallery delivers any of it rests on one firefighter study
+    ([mistake gallery](../patterns/mistake-gallery-and-error-framed-practice.md)).
+13. **Do practice-schedule principles hold for interpersonal skills?** Interleaving, faded feedback and variability come
+    from simple motor and verbal tasks ([practice schedules](../concepts/retrieval-practice-and-desirable-difficulties.md#skill-practice-schedules-performance-versus-learning)).
+14. **Which micro-behaviours of difficult leadership conversations are observable and trainable** in the way open
+    questions and empathic responses were in oncology? Needs a domain source.
+15. **Branching scenario vs static decision points vs paired-case comparison** on the same content: no head-to-head.
+16. **Is situational knowledge the first interpersonal skill?** ("this is a defensive reaction, not a factual
+    disagreement"). The hub assumes it; no source tests it.
+17. **Can an LLM simulate the counterpart in a scored role play** without changing what is measured? Expert and
+    simulated-patient ratings already diverge (Gilligan et al.).
+
+**Contradictions added** (recorded on the pages; summary in [action knowledge](action-knowledge.md#contradictions-between-sources-recorded-not-resolved)):
+errors in training; rules vs exact wording; commonalities vs differences in case comparison; static vs branching and
+how branching gives feedback; decision trees vs recognition; one best way vs the map; nouns vs imperatives in job aids;
+every step vs omit; animation for procedures; external focus; if-then plan effect size and writing it down; surgical
+checklists; efficacy levers and the direction of self-efficacy; praise; practice vs didactic; counts vs global
+ratings; self-assessment for well-defined procedures; SJT validity and instructions; deliberate practice variance.
+
+**Gaps in the evidence base**: no source tests a written or generated explanation of action knowledge on its own; the
+populations are health care, aviation, software labs and students; leadership, agile and OKR topics are reached only by
+assumption; workplace communication is named as under-studied in the if-then plan meta-analysis; habits and attitudes
+have no evidence for any instructional format on its own.
