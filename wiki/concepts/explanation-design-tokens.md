@@ -2,14 +2,22 @@
 title: Explanation design tokens (a reproducible style system)
 type: concept
 tags: [design-system, tokens, css, aesthetics, generation, ai-look]
-sources: [raw/aesthetics/butterick-practical-typography.md, raw/aesthetics/tufte-css-source.md, raw/aesthetics/red-blob-games-css.md, raw/aesthetics/ciechanowski-site-css.md, raw/aesthetics/3b1b-manim-palette-and-site.md, raw/aesthetics/okabe-ito-palette.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/explanation-site-css-survey.md]
-updated: 2026-12-02
+sources: [raw/aesthetics/butterick-practical-typography.md, raw/aesthetics/tufte-css-source.md, raw/aesthetics/red-blob-games-css.md, raw/aesthetics/ciechanowski-site-css.md, raw/aesthetics/3b1b-manim-palette-and-site.md, raw/aesthetics/okabe-ito-palette.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/explanation-site-css-survey.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md]
+updated: 2026-12-03
 ---
 # Explanation design tokens
 
 **Why.** The admired sites are not hand-styled element by element; each reduces to a handful of variables ([Red Blob Games](../entities/red-blob-games.md) literally: measure, hue, line-height). An LLM that emits *tokens plus semantic markup* gets consistency for free, and the token set is the place to be deliberately non-generic ([distributional convergence](distributional-convergence-and-the-ai-look.md)).
 
-## A starter token set (synthesised from the sources; values are our synthesis, assumption where not quoted)
+## Superseded by the measured default (2026-12-03)
+Browser teardowns of 16 admired pages ([exemplar teardowns](../syntheses/exemplar-teardowns.md)) gave measured values for most of these tokens. The proposed default now lives on [page system from tokens](../patterns/page-system-from-tokens.md#default-token-set-derived-from-the-teardowns). The main changes from the starter set below:
+- Body in one sans family (IBM Plex Sans at 18-19.2 px, leading 1.6, as measured on Ciechanowski), with a serif-body variation (Newsreader, 20 px, leading 1.5, as measured on Reuters). The starter set's Source Serif 4 body plus Plex/Inter UI pairing was not observed on any measured page.
+- Measure as a column width in em (about 35em for 66-72 characters per line) rather than a character count.
+- Okabe-Ito hues as contrast-gated ladders (mark at least 3:1, text at least 4.5:1, tint), computed on #F8F8F8, which fixes the two hues that failed below.
+- Links in the text colour with an underline, so no bound hue is spent on links.
+- Figure width classes as multiples of the column (0.64 / 1.0 / 1.4 / full), taken from the measured pages.
+
+## Earlier starter set (2026-12-02; synthesised from the sources; values are our synthesis, assumption where not quoted)
 ```css
 :root {
   /* type */

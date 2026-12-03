@@ -2,8 +2,8 @@
 title: Instances before the rule
 type: pattern
 tags: [strategy, sequencing, concrete-before-abstract, all-formats]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/learning-science/fyfe-2014-concreteness-fading.md, raw/other-traditions-and-critiques/maus-bpb-saldecki-2015.md]
-updated: 2026-12-02
+sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/learning-science/fyfe-2014-concreteness-fading.md, raw/other-traditions-and-critiques/maus-bpb-saldecki-2015.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md]
+updated: 2026-12-03
 ---
 # Instances before the rule
 
@@ -41,6 +41,10 @@ reader has already noticed.
   unfamiliar." (https://ncase.me/StanfordTalk/transcript.html).
 - Die Sendung mit der Maus: pictures of an everyday object before words
   ([Sendung mit der Maus](../entities/sendung-mit-der-maus.md)).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Pudding Wiki death shows one living celebrity (Beyoncé), then one death (Prince), then
+  all 84 ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md)). Polygons shows the rule as three labelled cases before any
+  run ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)). Counter-case: Seeing Theory chapter 1 gives the definition and
+  formula before the experiment ([raw](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)).
 
 ## Evidence
 - Practitioner testimony: [concrete before abstract](../concepts/concrete-before-abstract.md). Sanderson

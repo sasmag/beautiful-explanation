@@ -2,8 +2,8 @@
 title: Black-box zoom
 type: pattern
 tags: [structure, sequencing, architecture, overview, zoom, all-formats]
-sources: [raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/static-visual-formats/brown-c4-model.md, raw/information-design/shneiderman-1996-the-eyes-have-it.md, raw/explanation-structure/minto-pyramid-principle.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/static-visual-formats/brown-c4-model.md, raw/information-design/shneiderman-1996-the-eyes-have-it.md, raw/explanation-structure/minto-pyramid-principle.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md]
+updated: 2026-12-03
 ---
 # Black-box zoom
 
@@ -35,6 +35,10 @@ shows where the reader is.
   (https://jalammar.github.io/illustrated-transformer/).
 - C4 model for software architecture: context, containers, components, code, one diagram per level, with a
   key for every shape (https://c4model.com/).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): the zoom order of the Illustrated Transformer is confirmed in the rendered page
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md)). Reuters boxes the winch on a small drone and enlarges
+  it below ([raw](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md)). Ciechanowski shows the whole movement first, then builds
+  bottom-up rather than opening levels ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)).
 
 ## Evidence
 - Documented practice: [progressive construction](../concepts/progressive-construction.md) (variant B),

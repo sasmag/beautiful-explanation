@@ -2,7 +2,7 @@
 title: One new thing per step
 type: pattern
 tags: [structure, sequencing, segmenting, pre-training, layered-diagrams, all-formats]
-sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/principle-specific-meta-analyses.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md]
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/principle-specific-meta-analyses.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md]
 updated: 2026-12-03
 ---
 # One new thing per step
@@ -43,6 +43,15 @@ built so far.
 - [Parable of the Polygons](../entities/parable-of-the-polygons.md): each panel adds exactly one element (https://ncase.me/polygons/).
 - The Illustrated Transformer: one picture per step of self-attention, then a consolidation picture
   (https://jalammar.github.io/illustrated-transformer/).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Red Blob A* goes breadth-first search, early exit, movement costs, heuristic, A*; each
+  section repeats the ten-line code with the changed lines highlighted pale yellow
+  ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-a-star.md)). samwho re-runs one simulation scene 15 times with one change each
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md)). Polygons: 19 panels for about 1,000 words, each adding one
+  rule, parameter or starting condition ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)). Pudding Wiki death: each of six
+  scroll steps changes one thing (series, scale or set) ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md)).
+  Ciechanowski Watch: 77 of 93 figures have exactly one slider ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)).
+- Rhythm, measured: one figure per 1.7 prose paragraphs in Ciechanowski's Watch and Engine; 8.6-19 figures per 1,000
+  words on Alammar, samwho load balancing, Polygons and Ciechanowski against 1.5-2 on Distill, Pudding and Reuters.
 
 ## Evidence
 - Segmenting: Mayer's 2021 median d = 0.67 over 7 of 7 tests (2023 chapter, read); independent g = 0.34

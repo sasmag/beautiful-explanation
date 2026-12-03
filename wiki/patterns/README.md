@@ -3,7 +3,7 @@ title: Pattern catalogue
 type: synthesis
 tags: [patterns, catalogue, selection-guide, generation]
 sources: []
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Pattern catalogue
 
@@ -50,7 +50,7 @@ section says which. Patterns with the strongest research support: [annotate the 
 
 ### 3. Visual form
 - [Annotate the finding](annotate-the-finding.md) - finding headline, direct labels, data-bound callouts, reading instruction, all as real text.
-- [Accent on grey](accent-on-grey.md) - one accent on the 1-3 marks the sentence is about; context grey; ink ranked by role.
+- [Accent on grey](accent-on-grey.md) - one accent on the 1-3 marks the sentence is about (or each named entity in its bound hue, up to about five); context grey; ink ranked by role.
 - [Colour-coded vocabulary](colour-coded-vocabulary.md) - one entity, one colour (and picture) across prose, formula, figure and control.
 - [Small multiples with shared scale](small-multiples-shared-scale.md) - one panel per case on identical axes in a meaningful order.
 - [Form from the question](form-from-the-question.md) - classify structure and asserted relation or question, then pick the form family.

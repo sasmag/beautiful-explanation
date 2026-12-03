@@ -2,8 +2,8 @@
 title: Guided path, then sandbox
 type: pattern
 tags: [structure, interaction, martini-glass, sandbox, playground, interactive]
-sources: [raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/interactive-articles/setosa-explained-visually.md, raw/visual-math-craft/sanderson-2023-some3-results.md]
-updated: 2026-12-02
+sources: [raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/interactive-articles/setosa-explained-visually.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md]
+updated: 2026-12-03
 ---
 # Guided path, then sandbox
 
@@ -38,6 +38,17 @@ already introduced, never blank, followed by explicit takeaways.
 - [Nicky Case](../entities/nicky-case.md)'s explorables end in a sandbox after all parts are introduced (https://ncase.me/trust/).
 - SoME3 "Matrix Arcade", as described by Sanderson (entry not seen).
 - Hans Rosling's talks impose a stem on a fully explorable tool ([Hans Rosling](../entities/hans-rosling.md)).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Distill GP ends with a constrained playground in which checkboxes combine only the
+  kernels already introduced ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md),
+  https://distill.pub/2019/visual-exploration-gaussian-processes/). samwho load balancing ends with a playground of 8
+  sliders and a select, next to a limits disclaimer ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md)). Polygons
+  ends with "a big ol' sandbox" and three numbered lessons ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)). Setosa's
+  playground no longer loads (an `http://` iframe in an `https://` page; inferred from the URL)
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md)), which is a maintenance risk for the bowl. Pudding Pockets
+  hands over a filterable 80-card explorer mid-essay, after the guided scroll
+  ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)).
+- Not used: Ciechanowski's three articles end with a true-scale figure or further reading and a reflective close,
+  with no sandbox ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)).
 
 ## Evidence
 - Segel and Heer 2010 name the martini glass as the most common structure among the interactive examples

@@ -2,8 +2,8 @@
 title: Input-output figure
 type: pattern
 tags: [interaction, figure, default-state, goal, ICAP, interactive]
-sources: [raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/production-processes/redblobgames-making-of.md, raw/explorable-explanations/victor-magic-ink.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/learning-science/chi-wylie-2014-icap-framework.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/production-processes/redblobgames-making-of.md, raw/explorable-explanations/victor-magic-ink.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/learning-science/chi-wylie-2014-icap-framework.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/red-blob-and-distill-hexagons.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md]
+updated: 2026-12-03
 ---
 # Input-output figure
 
@@ -31,8 +31,9 @@ every control has a stated goal; the prose above says exactly what to do.
    answers the reader's main question; remove clicks that carry no choice.
 4. **Constraints**: clamp ranges, snap to meaningful values, handle degenerate inputs, show invalid input
    visibly.
-5. **Instruction line**: one imperative line before the widget saying what to do or look for; prose after it
-   reacts to what was just seen in one to four short lines.
+5. **Instruction line**: one imperative line before the widget saying what to do or look for, ending in a
+   colon (in the sentence above, not in a caption: the majority practice measured); prose after it reacts to
+   what was just seen in one to four short lines ("Notice that ...").
 6. **Goal**: attach a question or target state ("make the line reach the corner in fewer steps"), with
    commit-then-check where possible. Optional **gate**: withhold the next part until the reader shows the
    prerequisite (explicit task or a puzzle solvable only with the idea).
@@ -45,6 +46,28 @@ every control has a stated goal; the prose above says exactly what to do.
   (https://distill.pub/2017/momentum/).
 - [Red Blob Games](../entities/red-blob-games.md) diagrams; Patel's checklist and diagram structure (https://www.redblobgames.com/making-of/diagram-structure/).
 - Setosa: invalid matrix input turns red instead of failing (https://setosa.io/ev/).
+
+Measured in a browser on 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)):
+- One control per figure is the norm on the most admired page: 77 of 93 figures in Ciechanowski's Mechanical Watch
+  have exactly one slider, 14 none (watch only). The Engine has 29 watch-only figures; GPS has the most multi-control
+  figures (15 with two or three sliders) ([Watch](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md),
+  [Engine](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md), [GPS](../../raw/exemplar-teardowns/ciechanowski-gps.md)).
+- Instruction above: Ciechanowski ends the introducing sentence with a colon; Red Blob A* sets it in bold inside the
+  paragraph ("Step through to see the expansion process:"); Polygons sets a separate bold centred 25 px line; samwho
+  writes an instruction paragraph ("When you're ready, press play")
+  ([A*](../../raw/exemplar-teardowns/red-blob-and-distill-a-star.md), [Polygons](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md),
+  [load balancing](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md)).
+- Exceptions: Distill GP puts instructions in the caption below ("By dragging the handles you can adjust ...") and the
+  momentum hero has only a question caption, "What is going on?"
+  ([GP](../../raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md), [momentum](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md)). This partly
+  contradicts step 5.
+- Informative default varies: samwho's hashing grids start in their end state; its load-balancing simulations wait for
+  play ([hashing](../../raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md)).
+- Goals are rare. The nearest are GPS's clock-bias figures (find the one value where all circles meet), Pockets'
+  object test ("Click an item below to test the fit in each pocket") and Seeing Theory's drag-the-true-distribution
+  task ([GPS](../../raw/exemplar-teardowns/ciechanowski-gps.md), [Pockets](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md),
+  [Seeing Theory](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)). None of the 16 measured pages asks for a commitment
+  before the reveal, so step 6 is our addition from learning science, not exemplar practice.
 
 ## Evidence
 - Observed practice: [interaction vocabulary](../concepts/interaction-vocabulary.md) ("let the reader change

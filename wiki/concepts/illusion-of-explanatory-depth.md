@@ -96,6 +96,10 @@ procedures and facts are much less affected. See
 
 ## Related
 
+As a measurement instrument: the rate-explain-rerate sequence can expose readers whose sense of understanding
+exceeds what they can explain; see [perceived versus actual learning](perceived-versus-actual-learning.md)
+(assumption: used there as a pilot instrument, not a validated score).
+
 [Curse of knowledge](curse-of-knowledge.md) is the complementary error (underestimating the
 reader's gap rather than one's own). [Misconceptions first](misconceptions-first.md) addresses
 wrong models; this page addresses hollow ones.

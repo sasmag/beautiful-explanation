@@ -2,8 +2,8 @@
 title: Slider becomes axis
 type: pattern
 tags: [structure, abstraction, ladder-of-abstraction, interaction, small-multiples, process]
-sources: [raw/explorable-explanations/victor-ladder-of-abstraction.md, raw/explorable-explanations/victor-learnable-programming.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/interactive-articles/seeing-theory.md]
-updated: 2026-12-02
+sources: [raw/explorable-explanations/victor-ladder-of-abstraction.md, raw/explorable-explanations/victor-learnable-programming.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/interactive-articles/seeing-theory.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md]
+updated: 2026-12-03
 ---
 # Slider becomes axis
 
@@ -39,6 +39,12 @@ always step back down.
 - [Parable of the Polygons](../entities/parable-of-the-polygons.md): board, automatic run with a segregation-over-time graph, bias slider
   (https://ncase.me/polygons/).
 - [Seeing Theory](../entities/seeing-theory.md): flip once / flip many against the expected value (https://seeing-theory.brown.edu/).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): in Ciechanowski's Engine the crank angle the reader scrubbed by hand in earlier figures
+  becomes the x-axis of the late plots (pressure, torque, angular velocity), with the traced part red and the rest
+  grey and the stroke names as axis labels ([raw](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md),
+  https://ciechanow.ski/internal-combustion-engine/). Polygons sets a segregation-over-time graph beside each
+  automatic board ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)); Seeing Theory's running mean converges to the dashed
+  expected value after "Roll 100 times" ([raw](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)).
 
 ## Evidence
 - Verified against Victor's essay in the fact-check pass ([ladder of abstraction](../concepts/ladder-of-abstraction.md));

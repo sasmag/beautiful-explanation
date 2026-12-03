@@ -2,8 +2,8 @@
 title: Minimal running example
 type: pattern
 tags: [strategy, example, anchor, all-formats]
-sources: [raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/interactive-articles/setosa-explained-visually.md, raw/interactive-articles/seeing-theory.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/data-storytelling/rosling-presentation-technique-secondary.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/interactive-articles/setosa-explained-visually.md, raw/interactive-articles/seeing-theory.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md]
+updated: 2026-12-03
 ---
 # Minimal running example
 
@@ -37,6 +37,11 @@ instance on screen through the whole piece so every general statement is made ov
 - [Seeing Theory](../entities/seeing-theory.md): a coin and a die (https://seeing-theory.brown.edu/).
 - Rosling-style data talks follow single countries across the chart
   ([Hans Rosling](../entities/hans-rosling.md); secondary source).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Ciechanowski's GPS keeps one small landscape with a figurine and three landmarks for
+  about 25 figures ([raw](../../raw/exemplar-teardowns/ciechanowski-gps.md)). samwho Hashing reuses three datasets and two functions in every
+  figure ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md)). Momentum alternates theory with "Example:" sections on the
+  convex quadratic ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md)). Alammar keeps "Thinking Machines" through the
+  attention walk-through ([raw](../../raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md)).
 
 ## Evidence
 - Every interactive-article exemplar read uses this device

@@ -2,8 +2,8 @@
 title: Learner feedback loops (beta readers, think-aloud, categorised comments)
 type: concept
 tags: [process, testing, user-testing, feedback, clarity]
-sources: [raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/production-processes/nngroup-thinking-aloud.md, raw/production-processes/mom-test-site.md, raw/production-processes/distill-review-process-and-worksheet.md, raw/production-processes/addie-instructional-design.md]
-updated: 2026-12-02
+sources: [raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/production-processes/nngroup-thinking-aloud.md, raw/production-processes/mom-test-site.md, raw/production-processes/distill-review-process-and-worksheet.md, raw/production-processes/addie-instructional-design.md, raw/measuring-explanations/nielsen-2000-five-users.md]
+updated: 2026-12-03
 ---
 # Learner feedback loops
 
@@ -45,6 +45,9 @@ A simulated naive reader that narrates per scene "what I think this means / wher
 Evans categories as output schema. Caveat: Evans's own warning that people (and by extension models that
 know the answer) are poor at simulating confusion (paraphrase) suggests this should supplement, not
 replace, a small human test. Related: [curse-of-knowledge](curse-of-knowledge.md),
+[cheap-reader-studies](cheap-reader-studies.md) (how many readers: Nielsen's model gives about 85% of problems
+found with five users and recommends three rounds of five, [source](../../raw/measuring-explanations/nielsen-2000-five-users.md);
+pilot rounds find problems but do not measure effects),
 [evaluating-generated-explanations](evaluating-generated-explanations.md),
 [pedagogical-clarity-checklist](pedagogical-clarity-checklist.md),
 [instructional-design-models-for-course-sequencing](instructional-design-models-for-course-sequencing.md)

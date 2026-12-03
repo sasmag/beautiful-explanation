@@ -2,8 +2,8 @@
 title: Concrete hook
 type: pattern
 tags: [strategy, opening, motivation, hook, all-formats]
-sources: [raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/explanation-structure/loewenstein-1994-information-gap.md]
-updated: 2026-12-02
+sources: [raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/explanation-structure/loewenstein-1994-information-gap.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/red-blob-and-distill-hexagons.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md]
+updated: 2026-12-03
 ---
 # Concrete hook
 
@@ -60,6 +60,22 @@ Variants:
   ([SUCCESs](../concepts/success-sticky-ideas.md)); strand notes are search-snippet level.
 - Every interactive-article exemplar read shows the phenomenon within the first screen, before definitions
   ([anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)).
+- Measured openings of 16 admired pages (browser teardowns, 2026-12-03, [exemplar teardowns](../syntheses/exemplar-teardowns.md)). Concrete openings: the finished
+  object as a draggable figure plus a promise to build it from something simpler (Ciechanowski, all three
+  articles, [raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)); a working demo, then input and output
+  ([A*](../../raw/exemplar-teardowns/red-blob-and-distill-a-star.md)); a puzzle figure ([momentum](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md));
+  a relatable frustration ([Pockets](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)); a living celebrity as yardstick
+  before the first death ([Wiki death](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md)); a story premise
+  ([Polygons](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)); the event itself in a three-clip header
+  ([Reuters](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md)). Non-concrete openings, also admired: scope and
+  provenance ([hexagons](../../raw/exemplar-teardowns/red-blob-and-distill-hexagons.md)), a chapter cover
+  ([Seeing Theory](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)), a definition with an everyday anchor
+  ([Setosa](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md)), a link to the previous post and a black box
+  ([Alammar](../../raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md)), a promise subtitle plus result hero, then
+  relevance claims ([GP](../../raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md)), context and a road map below an
+  animated hero ([samwho](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md)). The hook holds on roughly half; reference
+  and textbook pages open with scope. This contradicts the hook as a universal default and supports keying it to
+  the reader's goal (see When to use).
 - Caveat: hook material that does not carry the idea can become a seductive detail
   ([coherence and seductive details](../concepts/coherence-and-seductive-details.md)).
 

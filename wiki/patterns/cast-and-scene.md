@@ -2,8 +2,8 @@
 title: Cast and scene
 type: pattern
 tags: [strategy, personification, comics, dialogue, static, slides]
-sources: [raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/other-traditions-and-critiques/french-tv-explainers-wikipedia-fr.md, raw/other-traditions-and-critiques/educational-manga-search-snippets.md]
-updated: 2026-12-02
+sources: [raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/other-traditions-and-critiques/french-tv-explainers-wikipedia-fr.md, raw/other-traditions-and-critiques/educational-manga-search-snippets.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md]
+updated: 2026-12-03
 ---
 # Cast and scene
 
@@ -39,6 +39,10 @@ Speech and thought bubbles state what each component is trying to do, and only s
 - C'est pas sorcier's split between a field reporter and an explainer with models
   ([raw note](../../raw/other-traditions-and-critiques/french-tv-explainers-wikipedia-fr.md); Wikipedia only).
 - Muller's "dialogue" treatment: one speaker voices misconceptions, both work through them.
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): samwho's Hashing uses a cartoon husky, Haskie, as the reader's proxy: four full-bleed
+  grey asides with a drawing and an italic quote voice the reader's objection, and the next paragraph answers it
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md)). This is a variant where the character is the reader, not a system
+  component. Polygons personifies its agents with faces and moods ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)).
 
 ## Evidence
 - Practitioner documentation: [personification and staged scenes](../concepts/personification-and-staged-scenes.md);

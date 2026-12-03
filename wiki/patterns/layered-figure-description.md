@@ -2,8 +2,8 @@
 title: Layered figure description
 type: pattern
 tags: [accessibility, alt-text, figure, description, data-table, all-formats]
-sources: [raw/accessible-and-inclusive-explanations/lundgard-satyanarayan-2022-four-level-model.md, raw/accessible-and-inclusive-explanations/jung-2021-visualization-alt-text.md, raw/accessible-and-inclusive-explanations/w3c-wai-complex-images-tutorial.md, raw/accessible-and-inclusive-explanations/diagram-center-poet-image-description-guidelines.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/accessible-and-inclusive-explanations/olli-and-data-navigator.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md]
-updated: 2026-12-02
+sources: [raw/accessible-and-inclusive-explanations/lundgard-satyanarayan-2022-four-level-model.md, raw/accessible-and-inclusive-explanations/jung-2021-visualization-alt-text.md, raw/accessible-and-inclusive-explanations/w3c-wai-complex-images-tutorial.md, raw/accessible-and-inclusive-explanations/diagram-center-poet-image-description-guidelines.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/accessible-and-inclusive-explanations/olli-and-data-navigator.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md]
+updated: 2026-12-03
 ---
 # Layered figure description
 
@@ -34,6 +34,12 @@ claim in a separate, labelled caption; for complex data offer a navigable tree b
 - Olli and Data Navigator (https://github.com/umwelt-data/olli, https://dig.cmu.edu/data-navigator/).
 - DIAGRAM Center's Poet guidelines (https://poet.bornaccessible.org/how.html).
 - Highcharts accessibility module (https://www.highcharts.com/docs/accessibility/accessibility-module).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Reuters gives each annotated illustration a screen-reader description of about
+  690-730 characters that walks through the numbered parts ("Annotated three-step illustration of ... In step 1,
+  ...") ([raw](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md)). Pudding Pockets offers a skip link before its scroll
+  animation ("you can jump ahead to the final state"), a move no pattern page named yet
+  ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)). Seeing Theory names its colours in the prose ("on the right in
+  blue") ([raw](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)).
 
 ## Evidence
 - Lundgard and Satyanarayan 2022: blind readers (n = 30) ranked Levels 2 and 3 most useful; 63% wanted no

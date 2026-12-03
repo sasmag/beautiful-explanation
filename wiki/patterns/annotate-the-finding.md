@@ -2,7 +2,7 @@
 title: Annotate the finding
 type: pattern
 tags: [visual-form, annotation, headline, direct-labels, contiguity, all-formats]
-sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/ft-visual-vocabulary.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/learning-science/principle-specific-meta-analyses.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/llm-generated-explanations/notebooklm-nano-banana-overviews.md]
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/ft-visual-vocabulary.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/learning-science/principle-specific-meta-analyses.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/llm-generated-explanations/notebooklm-nano-banana-overviews.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md]
 updated: 2026-12-03
 ---
 # Annotate the finding
@@ -49,6 +49,28 @@ instruction when the encoding is new, and a few lines of top matter, all as real
 - [FT Visual Vocabulary](../entities/ft-visual-vocabulary.md): "Don't be afraid to highlight the points of interest"
   (https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary).
 
+Measured in a browser on 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)):
+- Reuters, drone rescue: three ai2svelte graphics (artwork plus HTML text). Part names are set at 16 px weight 300,
+  and two or three numbered callouts per graphic are full sentences with the key phrase bold. Step numbers are
+  21 px weight 900 in yellow circles. On a phone the graphics switch to separately laid-out narrow artboards
+  ([raw](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md),
+  https://www.reuters.com/graphics/UKRAINE-CRISIS/DRONE-RESCUE/znvngmqxzpl/). This confirms live-text labels and
+  re-composition per width.
+- Pudding Pockets: the third scroll step labels both averages on the figure (5.6" vs 9.1" deep) and the step text
+  states the finding ("48% shorter and 6.5% narrower") ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)). Wiki death:
+  boxed purple callouts anchored to people in a ridgeline chart, with an annotations on/off toggle
+  ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md)).
+- Distill momentum: labels on the marks ("Starting Point", "Optimum", "Solution") and a short phrase on each term of
+  the update rule; Distill GP: annotations written on the hero plot, colour-matched to the marks they name
+  ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md), [raw](../../raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md)).
+- Counter-practice: Ciechanowski's figures have no captions or finding headlines; labels are drawn in the canvas,
+  and the finding is said in the prose after the figure ("Notice that ...", 25 times in Watch). His engine plots
+  carry titles that name the quantity, not the conclusion ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md),
+  [raw](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md)). Explorables thus put the finding next to the figure in
+  the prose; newsrooms put it on the figure.
+- Failure case for labels baked into images: Alammar's raster figures scale to 0.39x on a phone, so 20 px labels
+  render at about 8 px ([raw](../../raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md)).
+
 ## Evidence
 - Spatial contiguity: g = 0.63 [0.55, 0.71] over 58 comparisons (Schroeder and Cenkci 2018) and 0.74 over 46 for
   contiguity generally (Ginns 2006); signaling g = 0.43 over 209 effects (Schneider et al. 2018) - quoted in Noetel
@@ -62,7 +84,11 @@ instruction when the encoding is new, and a few lines of top matter, all as real
   description) ([strand: accessible and inclusive explanations](../syntheses/strand-accessible-and-inclusive-explanations.md)).
 - Image-model text is hard to edit and unreliable; code-rendered labels stay exact
   ([NotebookLM visual overviews](../entities/notebooklm-visual-overviews.md), [strand: LLM-generated explanations](../syntheses/strand-llm-generated-explanations.md)).
-- No study on annotation density was found (open).
+- No study on annotation density was found (open). Measured practice: Reuters uses two or three numbered
+  callouts per graphic; Pudding one finding statement per scroll step ([exemplar teardowns](../syntheses/exemplar-teardowns.md)).
+- The finding sentence can sit in the prose directly after the figure instead of on it (Ciechanowski, samwho,
+  Polygons); for generated pages with figures at column width that is the cheaper default (assumption). On static
+  slides and in stand-alone figures the headline stays on the figure.
 
 ## Generating it from text
 This is the most direct text-to-graphic mapping available: headline = the passage's claim; for every sentence

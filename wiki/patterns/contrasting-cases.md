@@ -2,7 +2,7 @@
 title: Contrasting cases
 type: pattern
 tags: [strategy, comparison, concept-teaching, contrastive, all-formats]
-sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/non-stem-and-professional-explanation/spiro-1988-cognitive-flexibility-theory.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md]
+sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/non-stem-and-professional-explanation/spiro-1988-cognitive-flexibility-theory.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md]
 updated: 2026-12-03
 ---
 # Contrasting cases
@@ -44,6 +44,13 @@ Variants:
   (https://www.gapminder.org/dollar-street).
 - Evolution of Trust tournaments compare strategies under identical rules (https://ncase.me/trust/).
 - Bansho boards place several solutions side by side ([zukai and bansho](../concepts/zukai-and-bansho.md)).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Red Blob A* compares algorithms as half-width pairs and triples with title labels
+  above (Breadth First Search / Dijkstra's Algorithm; Dijkstra / Greedy Best-First / A*)
+  ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-a-star.md)). samwho Hashing carries a good-bad pair (murmur3 vs stringSum) through
+  every figure ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md)). Setosa: coin flips vs a sticky chain
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md)). Pudding: living-celebrity events as the comparison set for
+  deaths, and women's vs men's pockets superimposed ([Wiki death](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md),
+  [Pockets](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)).
 
 ## Evidence
 - Schwartz and Bransford 1998 ("a time for telling", full paper read): analysing contrasting cases before

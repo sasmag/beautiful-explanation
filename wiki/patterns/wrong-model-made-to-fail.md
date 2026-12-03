@@ -2,7 +2,7 @@
 title: Wrong model made to fail
 type: pattern
 tags: [strategy, misconceptions, refutation, conceptual-change, all-formats]
-sources: [raw/learning-science/schroeder-kucera-2022-refutation-text-meta-analysis.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/visual-math-craft/sanderson-2022-some2-results.md]
+sources: [raw/learning-science/schroeder-kucera-2022-refutation-text-meta-analysis.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md]
 updated: 2026-12-03
 ---
 # Wrong model made to fail
@@ -48,6 +48,12 @@ look like real weather; ask the reader to spot the difference before naming the 
   (https://www.gapminder.org/dollar-street).
 - Sanderson's hook: the falling pitch of an approaching plane is commonly attributed to the Doppler
   effect, which cannot be right ([motivation](../concepts/motivation-macro-and-micro.md)).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): the Momentum prose voices the heavy-ball story and says it "isn't wrong, but it fails
+  to explain many important behaviors of momentum" ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md)). samwho's Hashing
+  shows a "hash function" that always returns 0 as useless, then lets stringSum look fine on sequential numbers before
+  it fails with over 90% collisions on three datasets ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md)). Setosa contrasts
+  real weather with a coin-flip simulation and asks "Did you notice ...?" ([raw](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md)).
+  Ciechanowski attaches a hand to the barrel and it "spins way too fast" ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)).
 
 ## Evidence
 - Muller (2008, 364 students; abstract-level): refutation and dialogue videos produced the largest gains,

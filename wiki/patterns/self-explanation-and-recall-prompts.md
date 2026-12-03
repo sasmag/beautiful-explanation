@@ -2,8 +2,8 @@
 title: Self-explanation and recall prompts
 type: pattern
 tags: [structure, retrieval, self-explanation, mnemonic-medium, evaluation, all-formats]
-sources: [raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/chi-wylie-2014-icap-framework.md, raw/explorable-explanations/matuschak-nielsen-transformative-tools-for-thought.md, raw/explorable-explanations/matuschak-orbit-readme.md, raw/explorable-explanations/matuschak-why-books-dont-work.md]
-updated: 2026-12-02
+sources: [raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/chi-wylie-2014-icap-framework.md, raw/explorable-explanations/matuschak-nielsen-transformative-tools-for-thought.md, raw/explorable-explanations/matuschak-orbit-readme.md, raw/explorable-explanations/matuschak-why-books-dont-work.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md]
+updated: 2026-12-03
 ---
 # Self-explanation and recall prompts
 
@@ -43,6 +43,12 @@ reread; optionally re-present them on a spaced schedule.
 - Mnemonic medium: argued by Matuschak and Nielsen; its effect is unproven in what was read
   ([mnemonic medium](../concepts/mnemonic-medium.md), [critiques of the explainer canon](../concepts/critiques-of-the-explainer-canon.md)).
 - Learning-science notes are search-snippet level ([strand: learning science](../syntheses/strand-learning-science.md)).
+- Absent from admired practice: none of the 16 pages measured in a browser on 2026-12-03 has recall questions,
+  quizzes or self-explanation prompts ([exemplar teardowns](../syntheses/exemplar-teardowns.md)). Ciechanowski uses "Recall" only as a backward reference (3 times in
+  Watch, [raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)). Pudding turns the reader's questions into headings ("What about
+  back pockets?") and answers them, which is the author asking on the reader's behalf, not the reader explaining
+  ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)). The admired canon is not evidence for or against this pattern; the
+  evidence above comes from lessons, not from voluntary reading.
 
 ## Generating it from text
 From the plan's key claims, generate per section one reason-prompt with options built from plausible wrong

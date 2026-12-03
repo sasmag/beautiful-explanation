@@ -2,7 +2,7 @@
 title: Predict, then reveal
 type: pattern
 tags: [strategy, interaction, prediction, retrieval, all-formats]
-sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md]
+sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md]
 updated: 2026-12-03
 ---
 # Predict, then reveal
@@ -35,9 +35,13 @@ answer, then show guess and truth together with one sentence explaining the gap.
 
 ## Exemplars
 - NYT Upshot "You Draw It": readers draw a trend line before the data appears (described via Case and
-  Hohman et al.; story pages not opened).
+  Hohman et al.; story pages not opened; a browser teardown on 2026-12-03 was blocked by HTTP 403 and a bot
+  wall, see [NYT Graphics](../entities/nyt-graphics.md)).
 - [The Evolution of Trust](../entities/evolution-of-trust.md): bet on which strategy wins (https://ncase.me/trust/).
-- [Parable of the Polygons](../entities/parable-of-the-polygons.md): "run this simulation a few times. what happens?" (https://ncase.me/polygons/).
+- [Parable of the Polygons](../entities/parable-of-the-polygons.md): "run this simulation a few times. what happens?"
+  (https://ncase.me/polygons/). Measured in the browser on 2026-12-03, this is an observation prompt: the panel runs
+  and the next paragraph reacts. The reader is never asked to commit first, so Polygons is not a full exemplar of this
+  pattern ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)).
 - Sanderson's praised entries: which path does a ball take when the rope is released? (three-way choice;
   [motivation](../concepts/motivation-macro-and-micro.md)).
 - Wagenschein classrooms collect pupils' own spoken expectations before the experiment
@@ -62,6 +66,18 @@ answer, then show guess and truth together with one sentence explaining the gap.
   ([illusion of explanatory depth](../concepts/illusion-of-explanatory-depth.md)).
 - Both the explorable and the newsroom camps endorse this one interaction type
   ([strand: data storytelling](../syntheses/strand-data-storytelling.md)).
+- **Contradicting practice.** None of the 16 admired pages measured in a browser on 2026-12-03 asks the reader to
+  predict before a reveal ([exemplar teardowns](../syntheses/exemplar-teardowns.md)). This covers three Ciechanowski articles, two Red Blob Games pages, two Distill
+  articles, two Pudding essays, Reuters, two samwho posts, Alammar, Seeing Theory, Polygons and Setosa. Their
+  interaction is vary-and-watch, run-and-watch or select-and-see; surprise is named after the fact ("did you
+  notice", "You might not have expected it", the Momentum hero's "What is going on?")
+  ([Watch](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md), [load balancing](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md),
+  [Setosa](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md), [momentum](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md)). The
+  closest is the GPS clock-bias task (find the value where all circles meet), which is a goal, not a prediction
+  ([GPS](../../raw/exemplar-teardowns/ciechanowski-gps.md)). The pattern therefore rests on the learning-science evidence above, not on what
+  makes admired pages admired. Whether adding it to such pages raises comprehension is untested; it is a candidate
+  for the first experiment ([open questions](../syntheses/open-questions.md) 1.6,
+  [exemplar teardowns section 7](../syntheses/exemplar-teardowns.md#7-research-to-plan-learning-success)).
 
 ## Generating it from text
 Scan the input for quantitative, comparative or counter-intuitive claims. For each candidate: write the

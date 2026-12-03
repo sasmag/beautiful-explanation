@@ -2,7 +2,7 @@
 title: Key-frame panels
 type: pattern
 tags: [visual-form, process, animation, comics, motion, reduced-motion, all-formats]
-sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/webdev-prefers-reduced-motion.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/tooling/manim-ce-readme.md]
+sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/webdev-prefers-reduced-motion.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/tooling/manim-ce-readme.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md, raw/exemplar-teardowns/ciechanowski-gps.md]
 updated: 2026-12-03
 ---
 # Key-frame panels
@@ -40,6 +40,14 @@ then as a reader-driven, eased, staged transition with a static twin.
   (https://jalammar.github.io/illustrated-transformer/).
 - [Julia Evans](../entities/julia-evans.md)'s comics as stepwise panels (https://jvns.ca/teach-tech-with-cartoons/).
 - [Manim](../entities/manim.md)'s animation vocabulary (https://github.com/ManimCommunity/manim).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Reuters draws a two-step harness procedure and a three-step rescue sequence as
+  numbered panels with one sentence per step; on a phone the three steps are re-laid out vertically
+  ([raw](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md)). Distill GP sets a static three-panel strip (test points,
+  covariance matrix, one sample) in a shared colour ramp between interactive figures, and a static kernel figure
+  before the interactive one ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md)). Ciechanowski's GPS signal
+  section stacks waveform strips on one shared time axis ([raw](../../raw/exemplar-teardowns/ciechanowski-gps.md)).
+- Correction: the rendered Illustrated Transformer has 36 content figures (34 PNG, 2 animated GIF); the count of 37
+  above included the author avatar ([raw](../../raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md)).
 
 ## Evidence
 - Tversky, Morrison and Betrancourt 2002 (read in full 2026-12-03): the early pro-animation results came from

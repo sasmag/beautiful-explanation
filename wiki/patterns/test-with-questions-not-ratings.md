@@ -2,8 +2,8 @@
 title: Test with questions, not ratings
 type: pattern
 tags: [system, evaluation, fluency, learner-testing, process]
-sources: [raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/production-processes/nngroup-thinking-aloud.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/other-traditions-and-critiques/bastani-2025-guardrails.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md]
-updated: 2026-12-02
+sources: [raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/production-processes/nngroup-thinking-aloud.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/other-traditions-and-critiques/bastani-2025-guardrails.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md, raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md]
+updated: 2026-12-03
 ---
 # Test with questions, not ratings
 
@@ -44,7 +44,21 @@ places.
   ([distributional convergence](../concepts/distributional-convergence-and-the-ai-look.md)).
 - Evaluation methods ladder ([evaluating generated explanations](../concepts/evaluating-generated-explanations.md));
   reader-testing practice ([learner feedback loops](../concepts/learner-feedback-loops.md)).
-- Simulated-learner critics finding the same confusions as real readers is untested (assumption).
+- Deslauriers et al. 2019: in a randomized classroom crossover, active learning scored higher on the test of
+  learning (+0.46 SD) and lower on the feeling of learning (-0.56 SD)
+  ([perceived versus actual learning](../concepts/perceived-versus-actual-learning.md)).
+- Sitzmann et al. 2010 (meta-analysis): self-assessed knowledge correlates .34 with learning, .51 with
+  satisfaction ([note](../../raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md)).
+- A pretest on the same items is itself an intervention: specific prequestions improve later performance on those
+  items (g = 0.54), so use a no-text group as baseline
+  ([learning gain and study design](../concepts/learning-gain-and-study-design.md)).
+- Simulated-learner critics finding the same confusions as real readers is untested (assumption). LLM readers know
+  too much to stand in for novices ([simulated readers and LLM judges](../concepts/simulated-readers-and-llm-judges.md)).
+- How to write the questions, how many readers, and which rating scales to use alongside them:
+  [comprehension test design](../concepts/comprehension-test-design.md),
+  [cheap reader studies](../concepts/cheap-reader-studies.md),
+  [measuring liking and aesthetics](../concepts/measuring-liking-and-aesthetics.md); the full protocol is in the
+  [measuring-explanations strand](../syntheses/strand-measuring-explanations.md).
 
 ## Generating it from text
 Generate the question set from the plan before writing the explanation (backward design); keep it out of the

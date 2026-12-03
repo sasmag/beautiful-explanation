@@ -2,7 +2,7 @@
 title: Accent on grey
 type: pattern
 tags: [visual-form, colour, emphasis, signaling, layering, all-formats]
-sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/tufte-principles-secondary.md, raw/information-design/preattentive-and-gestalt-secondary.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/aesthetics/wilke-color-in-dataviz.md, raw/learning-science/principle-specific-meta-analyses.md]
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/tufte-principles-secondary.md, raw/information-design/preattentive-and-gestalt-secondary.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/aesthetics/wilke-color-in-dataviz.md, raw/learning-science/principle-specific-meta-analyses.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md]
 updated: 2026-12-03
 ---
 # Accent on grey
@@ -14,7 +14,9 @@ highlighting", "One emphasis per view", "One diagram per concept, one accent col
 ## Intent
 In each figure state, draw the one to three marks the sentence is about in a single reserved accent colour
 at full weight, and everything they are compared against in grey, so the focus pops out while the context
-stays available. Rank all ink: focus, labels, context, scaffolding.
+stays available. Rank all ink: focus, labels, context, scaffolding. When the sentence names several bound
+entities (parts, roles), each keeps its bound hue and only the rest goes grey: multi-accent on grey, up to
+about five hues at once, as Ciechanowski does.
 
 ## When to use / when not
 - Use on every figure that serves a claim; it is the visual form of "one figure, one concept".
@@ -33,6 +35,20 @@ stays available. Rank all ink: focus, labels, context, scaffolding.
 6. Optionally reveal the layers one at a time as a build.
 
 ## Exemplars
+Measured in a browser on 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)):
+- Single accent: Pudding's Wiki death, one purple `rgb(153,50,204)` for callouts and the comparison events on
+  near-black and grey ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md), https://pudding.cool/2018/08/wiki-death/);
+  Distill momentum, an orange iterate path on grey-blue contours, and equations with focus terms black and the rest
+  `rgb(170,170,170)` ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md), https://distill.pub/2017/momentum/);
+  Ciechanowski's engine plots, the traced curve red and the rest light grey
+  ([raw](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md), https://ciechanow.ski/internal-combustion-engine/).
+- Two accents: Pudding Pockets, women red and men yellow over 80 pale blue-grey pocket outlines; the scroll goes grey
+  crowd, then the two averages in colour, then the overlay ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)).
+- Multi-accent on grey: Ciechanowski's Mechanical Watch colours up to five named parts at once in their prose hues and
+  draws the rest of the movement pale grey ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)). This contradicts the
+  single-accent wording above; the pattern now allows it for bound entities.
+- Weak or absent: Seeing Theory uses two full-weight hues (theory, observation) with no grey context layer
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)).
 - [Red Blob Games](../entities/red-blob-games.md) circle drawing: red tile fill removed from the output, red reassigned to the radius measure
   line, the concept being taught (https://www.redblobgames.com/making-of/circle-drawing/).
 - Wilke's accent colour scales in "Fundamentals of Data Visualization" (https://clauswilke.com/dataviz/color-pitfalls.html).
@@ -46,11 +62,16 @@ stays available. Rank all ink: focus, labels, context, scaffolding.
 - Tufte's layering and separation, via a secondary distillation ([layering and separation](../concepts/layering-and-separation.md)).
 - Patel's redesign as documented practice ([one diagram per concept](../concepts/one-diagram-per-concept.md)).
 - Wilke: use few colours, grey for context ([colour for explanation](../concepts/colour-for-explanation.md)).
+- Practice: grey context with one to five strong hues appears on at least 6 of 16 admired pages measured in a browser
+  ([exemplar teardowns](../syntheses/exemplar-teardowns.md)). Admired context greys are often below the 3:1 graphics minimum (Distill's equation grey #AAA is 2.2:1 on
+  white, computed); the default tokens use #8C8C8C (3.2:1) for context that carries data and lighter greys only for
+  scaffolding ([page system from tokens](page-system-from-tokens.md#default-token-set-derived-from-the-teardowns)).
 
 ## Generating it from text
 Extract from each step's sentence the focus set (entities named) and the comparison set; colour the focus
-with the accent token and render all else with grey tokens. Lint: exactly one accent hue per view (bound
-concept colours from [colour-coded vocabulary](colour-coded-vocabulary.md) excepted), accent present on at
+with the accent token (or each focus entity with its bound hue) and render all else with grey tokens. Lint: at
+most one free accent hue per view, at most five hues in all (bound concept colours from
+[colour-coded vocabulary](colour-coded-vocabulary.md) included), accent present on at
 least one mark, scaffolding lighter than context. A two-second glance test by a VLM critic can check that X
 is seen first (assumption).
 

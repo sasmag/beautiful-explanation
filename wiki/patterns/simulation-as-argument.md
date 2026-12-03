@@ -2,8 +2,8 @@
 title: Simulation as argument
 type: pattern
 tags: [strategy, interaction, simulation, explorable, counter-intuitive]
-sources: [raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/non-stem-and-professional-explanation/ncase-wbwwb-postmortem.md]
-updated: 2026-12-02
+sources: [raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/non-stem-and-professional-explanation/ncase-wbwwb-postmortem.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md]
+updated: 2026-12-03
 ---
 # Simulation as argument
 
@@ -37,6 +37,13 @@ result; state the model's limits at the end.
   slider ([Parable of the Polygons](../entities/parable-of-the-polygons.md)).
 - [The Evolution of Trust](../entities/evolution-of-trust.md) (https://ncase.me/trust/).
 - We Become What We Behold (https://ncase.itch.io/wbwwb), discussed in Case's post-mortem.
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): samwho load balancing builds the argument from 15 runs of one simulation component, then
+  switches to static percentile charts for the latency comparison, and ends with a limits disclaimer
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md)). Polygons: 19 embedded canvases, six large playables on dark
+  full-bleed bands ([raw](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)).
+- Maintenance risk, observed: Setosa's playground no longer loads (inferred mixed-content block) and Seeing Theory is
+  marked "archived for reference" ([raw](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md),
+  [cost of interactivity](../concepts/cost-of-interactivity.md)).
 
 ## Evidence
 - Practitioner reports: [proving it to yourself](../concepts/proving-it-to-yourself.md) (Case's

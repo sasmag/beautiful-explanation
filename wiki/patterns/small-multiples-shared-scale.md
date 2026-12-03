@@ -2,8 +2,8 @@
 title: Small multiples with shared scale
 type: pattern
 tags: [visual-form, comparison, small-multiples, data, static]
-sources: [raw/information-design/uw-visualization-curriculum-marks-encoding.md, raw/information-design/tufte-principles-secondary.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/holtz-from-data-to-viz.md, raw/information-design/draco-soft-constraints.md, raw/tooling/observable-plot-docs.md, raw/tooling/vega-lite-docs.md]
-updated: 2026-12-02
+sources: [raw/information-design/uw-visualization-curriculum-marks-encoding.md, raw/information-design/tufte-principles-secondary.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/holtz-from-data-to-viz.md, raw/information-design/draco-soft-constraints.md, raw/tooling/observable-plot-docs.md, raw/tooling/vega-lite-docs.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md]
+updated: 2026-12-03
 ---
 # Small multiples with shared scale
 
@@ -35,6 +35,11 @@ in each panel to restore cross-panel comparison.
   ([raw note](../../raw/information-design/wilke-2019-fundamentals-of-data-visualization.md)).
 - Victor's third rung uses small multiples when the overlay becomes unreadable
   (https://worrydream.com/LadderOfAbstraction/).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Pudding Pockets shows two sets of four panels (women's and men's, skinny and straight),
+  each 200x250 px in a 900 px row, with buttons to highlight the average, biggest or smallest outline
+  ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)). Red Blob A* pairs and triples half-width canvases with title labels
+  ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-a-star.md)). Momentum uses small multiples of 122 and 170 px
+  ([raw](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md)). On a phone the Pockets grid drops to two columns.
 
 ## Evidence
 - Design canon and perception ranking: cross-panel comparison is position on identical non-aligned scales,

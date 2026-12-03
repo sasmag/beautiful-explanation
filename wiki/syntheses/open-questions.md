@@ -3,7 +3,7 @@ title: Open questions, contradictions and decisions for the owner
 type: synthesis
 tags: [open-questions, contradictions, decisions, research-gaps, lint]
 sources: []
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Open questions, contradictions and decisions for the owner
 
@@ -36,6 +36,10 @@ building the [text-to-explanation pipeline](../processes/text-to-explanation-pip
 6. **Defaults for the contested pattern pairs** (section 3): answer-first vs tension-first, analogy-first vs
    instance-first, worked example vs attempt-first, scroller vs stepper, grey context vs removing context for novices.
    Proposed rule on each page is "key it to reader goal and expertise" (assumption); the owner should confirm or pick.
+   New evidence (2026-12-03): none of 16 admired pages measured in a browser uses predict-then-reveal, recall or
+   self-explanation prompts, and only some end in a sandbox; the concrete hook holds on about half
+   ([exemplar teardowns](exemplar-teardowns.md)). The learning-science side and the admired-practice side therefore
+   disagree on prompts; the research plan in that page's section 7 and an A/B in the first experiment address it.
 7. **Aesthetic policy.** One house style from tokens versus per-document variation to avoid convergence; register
    (precise vs hand-drawn) by topic or fixed ([page system from tokens](../patterns/page-system-from-tokens.md),
    [distributional convergence and the AI look](../concepts/distributional-convergence-and-the-ai-look.md)).
@@ -77,6 +81,10 @@ building the [text-to-explanation pipeline](../processes/text-to-explanation-pip
     [strand: accessible and inclusive explanations](strand-accessible-and-inclusive-explanations.md)).
 14. **Estimating reader expertise cheaply**: one diagnostic question, self-report, or inference from the request?
     ([strand: learning science](strand-learning-science.md)).
+15. **Do the admired pages teach, and would learning prompts make them teach better?** The most admired explanation
+    pages use no prediction, recall or self-explanation prompts, yet those are the best-supported moves in the
+    learning-science pages. Planned research (reading list and an own A/B test) is in
+    [exemplar teardowns, section 7](exemplar-teardowns.md#7-research-to-plan-learning-success).
 
 ## 3. Contradictions between sources (recorded, not resolved)
 
@@ -98,7 +106,10 @@ building the [text-to-explanation pipeline](../processes/text-to-explanation-pip
 | Tester: expert or learner? | Kurzgesagt, [Distill](../entities/distill-pub.md): experts | Evans: learners, not experts | [common shape](../processes/common-shape.md) |
 | Interpretation in figure descriptions | Blind readers mostly wanted none | Sighted readers wanted a story | [strand: accessible and inclusive explanations](strand-accessible-and-inclusive-explanations.md) |
 | Motion duration | [Chartability](../entities/chartability.md): 2 s ceiling | Heer-Robertson transition timings used elsewhere | same |
-| Leading and fonts | Butterick 120-145%, no system fonts | Admired sites 150-160%, Distill uses system fonts | [strand: aesthetics](strand-aesthetics.md) |
+| Leading and fonts | Butterick 120-145%, no system fonts | Admired sites 150-170% (12 of 16 measured), Distill 2019 uses system fonts | [strand: aesthetics](strand-aesthetics.md), [exemplar teardowns](exemplar-teardowns.md) |
+| Learning prompts | Learning science: prediction, recall, self-explanation prompts | No admired page measured uses any of them | [predict, then reveal](../patterns/predict-then-reveal.md), [exemplar teardowns](exemplar-teardowns.md) |
+| Colour budget and contrast | Wiki rules: at most 4-5 bound hues, text at 4.5:1 | Ciechanowski binds 14-33 hues per article (about 5 per figure) with prose hues at 2.1-3.5:1 | [colour-coded vocabulary](../patterns/colour-coded-vocabulary.md), [colour for explanation](../concepts/colour-for-explanation.md) |
+| Phone figures | "Reflow, don't shrink" | Admired interactive pages shrink vector figures and stay usable; only Reuters reflows | [page layout](../concepts/page-layout-and-figure-width-ladder.md) |
 | Kapur's study as described | Sanderson: basketball, middle school | Kapur 2015: soccer, ninth grade, Singapore | [problem before instruction](../concepts/problem-before-instruction.md) |
 | Explanation taxonomies | Keil: by causal pattern | [Diataxis](../entities/diataxis.md): by reader need | [explanation types and strategy selection](../concepts/explanation-types-and-strategy-selection.md) |
 
@@ -106,8 +117,10 @@ building the [text-to-explanation pipeline](../processes/text-to-explanation-pip
 - Many learning-science numbers and most LLM-paper figures are **search-snippet level** (the slide strand was upgraded on 2026-12-03: 16 of its 17 notes now rest on full or partial reading of primary or open secondary texts; only the Reynolds note is still snippet-level, see [strand: slides](strand-slides-course-material.md)); see the
   `fetched:` fields and the evidence warnings on [cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)
   and [strand: LLM-generated](strand-llm-generated-explanations.md).
-- **Exemplars were read, not looked at**: no Ciechanowski figure operated, no NYT story stepped through, no 3Blue1Brown or
-  Kurzgesagt video watched frame by frame, SoME non-video entries not located.
+- **Exemplars were read, not looked at**: partly closed on 2026-12-03, when 16 pages (Ciechanowski, Red Blob Games,
+  Distill, Pudding, Reuters, samwho, Alammar, Seeing Theory, Polygons, Setosa) were rendered, measured and sampled in a
+  browser ([exemplar teardowns](exemplar-teardowns.md)). Still open: NYT stories (bot wall), 3Blue1Brown or Kurzgesagt
+  videos frame by frame, SoME non-video entries.
 - **Processes not documented**: Ciechanowski, Quanta's illustration desk, SAM / course-design teams, Vox; Kurzgesagt's
   script and metaphor design; 3Blue1Brown's own written process ([common shape](../processes/common-shape.md)).
 - **Slide making** rests on one tutorial read through a summarising tool; the headline rules were rechecked against Alley's ASEE

@@ -3,11 +3,13 @@ title: Design teardowns of admired explanation sites
 type: synthesis
 tags: [teardown, fonts, colour, layout, aesthetics]
 sources: [raw/aesthetics/ciechanowski-site-css.md, raw/aesthetics/distill-template-css.md, raw/aesthetics/tufte-css-source.md, raw/aesthetics/red-blob-games-css.md, raw/aesthetics/3b1b-manim-palette-and-site.md, raw/aesthetics/explanation-site-css-survey.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Design teardowns of admired explanation sites
 
 Method: read each site's served CSS (regex summaries; no rendering or screenshots), so statements are about declared styles, not perceived look. Figures drawn by JS/WebGL were not inspected.
+
+**Update 2026-12-03.** Sixteen pages were rendered and measured in a browser: [exemplar teardowns](exemplar-teardowns.md). That page takes precedence where the two disagree. Corrections to the table below: Ciechanowski body renders at 19.2 px / 1.6 in a 704 px column (44rem), and the prose uses about 8 (Engine), 14 (Watch) and 33 (GPS) colour classes per article, of which about five show in one figure. Distill has two template generations (2017: Georgia 20 px / 1.55, figures about 1.5x the column; 2019: system sans 16.96 px / 1.7, figures at column width); the 14-16 px / 1.6 row fits only the second. Red Blob Games measures about 70 characters per line at 20 px / 1.5.
 
 | Site | Type | Ground / ink | Accent hues | Layout | Distinct move |
 |---|---|---|---|---|---|
@@ -26,7 +28,7 @@ Method: read each site's served CSS (regex summaries; no rendering or screenshot
 - Interactivity styled as quiet controls (Ciechanowski: 4px track, grey knob that takes the concept hue).
 
 ## What the AI look does instead
-Purple gradients, rounded cards on every block and fade-in on all elements ([distributional convergence](../concepts/distributional-convergence-and-the-ai-look.md)). None of the sites above use these defaults (assumption, from palettes and CSS, no visual check).
+Purple gradients, rounded cards on every block and fade-in on all elements ([distributional convergence](../concepts/distributional-convergence-and-the-ai-look.md)). None of the sites above use these defaults as a whole (assumption, from palettes and CSS). The browser teardowns found single elements of the list on admired pages (Inter headings on Ciechanowski, 16 px rounded figure frames on samwho, shadowed scroll cards on Pudding Wiki death), see [exemplar teardowns](exemplar-teardowns.md).
 
 ## Gaps
-Ciechanowski's figures themselves (WebGL/canvas) were not viewed or rendered. See [strand overview](strand-aesthetics.md).
+Ciechanowski's figures were rendered and sampled in the browser teardowns on 2026-12-03 ([exemplar teardowns](exemplar-teardowns.md)); canvas content was judged from screenshots, not measured. See [strand overview](strand-aesthetics.md).

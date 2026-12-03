@@ -2,8 +2,8 @@
 title: Main line plus details
 type: pattern
 tags: [structure, progressive-disclosure, sidenotes, audience, expertise-reversal, all-formats]
-sources: [raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/explanation-structure/minto-pyramid-principle.md, raw/explanation-structure/nng-inverted-pyramid-and-progressive-disclosure.md, raw/explanation-structure/wired-5-levels-format.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/information-design/tufte-css.md, raw/aesthetics/tufte-css-source.md, raw/accessible-and-inclusive-explanations/plain-language-sources-digital-gov-iso-din.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/explanation-structure/minto-pyramid-principle.md, raw/explanation-structure/nng-inverted-pyramid-and-progressive-disclosure.md, raw/explanation-structure/wired-5-levels-format.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/information-design/tufte-css.md, raw/aesthetics/tufte-css-source.md, raw/accessible-and-inclusive-explanations/plain-language-sources-digital-gov-iso-din.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/ciechanowski-gps.md]
+updated: 2026-12-03
 ---
 # Main line plus details
 
@@ -44,6 +44,11 @@ levels instead of one compromise.
   ([anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)).
 - WIRED 5 Levels ([WIRED 5 Levels](../entities/wired-5-levels.md)).
 - GOV.UK step-by-step collapses steps by default ([process and procedure diagrams](../concepts/process-and-procedure-diagrams.md)).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Pudding Wiki death places a definition in a small italic note under the first chart and
+  the full rules in "Data & Methods" ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md)); Pockets ends with a methods box
+  and data download ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)). Ciechanowski's GPS offers the maths as an aside
+  ("it may be worth pausing for a second to show the math") and a units toggle (imperial / metric) for the whole prose
+  ([raw](../../raw/exemplar-teardowns/ciechanowski-gps.md)).
 
 ## Evidence
 - Expertise reversal: robust, medium-sized interaction in a 2025 meta-analysis known via summaries

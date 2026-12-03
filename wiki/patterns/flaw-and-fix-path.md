@@ -2,8 +2,8 @@
 title: Flaw-and-fix path
 type: pattern
 tags: [strategy, sequencing, rediscovery, motivation, mechanism, all-formats]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/nielsen-discovery-fiction.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/ciechanowski-articles-secondary.md, raw/interactive-articles/case-faq-accessible-explanations.md, raw/other-traditions-and-critiques/wagenschein-theilmann-2021-genetic-slides.md, raw/explanation-structure/lombrozo-explanation-research.md]
-updated: 2026-12-02
+sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/nielsen-discovery-fiction.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/ciechanowski-articles-secondary.md, raw/interactive-articles/case-faq-accessible-explanations.md, raw/other-traditions-and-critiques/wagenschein-theilmann-2021-genetic-slides.md, raw/explanation-structure/lombrozo-explanation-research.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md]
+updated: 2026-12-03
 ---
 # Flaw-and-fix path
 
@@ -46,6 +46,13 @@ absence ("first give them the headache, then give them the aspirin").
   ([raw note](../../raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md)).
 - Wagenschein's genetic lessons start from an observed phenomenon and defer formal terms
   ([genetic, Socratic, exemplary teaching](../concepts/genetic-socratic-exemplary-teaching.md)).
+- Measured and operated 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): the Engine's toy arc goes crank, cannon (the ball is "long gone" after a
+  partial turn), piston and rod, valves, four strokes, then "While functional, the engine we've built is more of a toy
+  example" and a realistic rebuild with its own flaws (crankshaft rubbing in the block, then bearings and oil)
+  ([raw](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md)). GPS runs measuring tapes, drones, sound with responding
+  landmarks ("a fatal flaw" once a second user appears), passive emitters, unknown clock bias, then a fourth emitter,
+  "exactly what GPS uses" ([raw](../../raw/exemplar-teardowns/ciechanowski-gps.md)). Watch: each failure motivates the next section
+  ([raw](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md)).
 
 ## Evidence
 - Documented practice across craft strands: [progressive construction](../concepts/progressive-construction.md)

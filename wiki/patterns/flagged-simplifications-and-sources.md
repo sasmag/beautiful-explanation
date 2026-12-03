@@ -2,8 +2,8 @@
 title: Flagged simplifications and sources
 type: pattern
 tags: [system, honesty, sources, scope, integrity, all-formats]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/kurzgesagt-process.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/pudding-how-to-make-dope-shit-part-3.md, raw/other-traditions-and-critiques/kurzgesagt-can-you-trust-video.md, raw/other-traditions-and-critiques/french-tv-explainers-wikipedia-fr.md, raw/information-design/cairo-how-charts-lie-secondary.md, raw/data-storytelling/propublica-data-style-guide.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md]
-updated: 2026-12-02
+sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/kurzgesagt-process.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/pudding-how-to-make-dope-shit-part-3.md, raw/other-traditions-and-critiques/kurzgesagt-can-you-trust-video.md, raw/other-traditions-and-critiques/french-tv-explainers-wikipedia-fr.md, raw/information-design/cairo-how-charts-lie-secondary.md, raw/data-storytelling/propublica-data-style-guide.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md]
+updated: 2026-12-03
 ---
 # Flagged simplifications and sources
 
@@ -37,6 +37,12 @@ sources-and-method block that maps claims to evidence.
 - Le Dessous des cartes ends every episode with sources and further reading
   ([Le Dessous des cartes](../entities/le-dessous-des-cartes.md); Wikipedia only).
 - [Parable of the Polygons](../entities/parable-of-the-polygons.md) names its source model and says "real life is more nuanced" (https://ncase.me/polygons/).
+- Measured 2026-12-03 ([exemplar teardowns](../syntheses/exemplar-teardowns.md)): Ciechanowski flags the flame front as "a simplified visualization" and lists what the
+  Engine leaves out ([raw](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md)). Reuters states in the prose that it "could
+  not independently verify all elements of his account" ([raw](../../raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md)). Alammar
+  puts simplification notes in grey captions ("We'll represent those vectors with these simple boxes")
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md)). samwho ends with "Obligatory disclaimer"
+  ([raw](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md)).
 
 ## Evidence
 - Practitioner consensus: [flagged simplification](../concepts/flagged-simplification.md),
