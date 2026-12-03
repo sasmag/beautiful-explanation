@@ -38,6 +38,12 @@ Modules programme.
   no-feedback group 14 of 31 improved, 17 got worse.
 - **Evaluation 2** (30 Army second lieutenants, Android tablet app, about 47 minutes, no control group): .48 to .58,
   d = .38; 20 of 30 improved.
+- **Internal inconsistencies in the paper (checked 2026-12-03 against the full text):** Evaluation 1 is reported as
+  N = 59, but the group sizes given add to 60 (feedback group 15 + 14 = 29, no-feedback group 31), the between-group
+  test is t(58) and the within-group test t(29). Evaluation 2 is called "1 hr" in the abstract but averaged 47 min in
+  the text. The abstract's "28% / 21% improvement" are relative changes, not points (Marines .46 to .59; soldiers
+  .48 to .58). Hintze's "18% difference" is relative too (86.9 vs 73.6 = 13.3 points). Evaluation 1 participants were
+  lieutenants, captains and staff sergeants; Evaluation 2 second lieutenants.
 - **Expert selection is a value choice.** Of eight SMEs recruited, five were excluded because their answers did not fit
   the Good Stranger frame (trust-building); trainees first assumed "experts" meant security-first warfighters, so a
   description of who the experts were had to be read out before training.

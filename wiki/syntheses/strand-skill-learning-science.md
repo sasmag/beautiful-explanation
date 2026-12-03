@@ -28,8 +28,8 @@ Sixteen raw notes, one per source, all accessed 2026-12-03.
   1989; Ericsson, Krampe & Tesch-Römer 1993 itself (known through quotations in two replies); Anderson & Krathwohl 2001
   book; Renkl 2014; Kluger & DeNisi 1996 on feedback.
 
-The populations matter. Error management evidence is almost all **software** training of students in the lab
-(21 of 24 studies). Behaviour modelling is the main evidence base for **interpersonal** skills at work. 4C/ID evidence
+The populations matter. Error management evidence is almost all **software and database-search** training in the lab
+(21 of 24 studies; mostly students, six samples of community employees). Behaviour modelling is the main evidence base for **interpersonal** skills at work. 4C/ID evidence
 comes from small, often uncontrolled studies in higher and professional education. Schmidt & Bjork's practice
 principles come from **simple motor and verbal** tasks. None of the sources tests an explanation page on its own:
 they test training, which includes practice.
@@ -49,14 +49,14 @@ variation - and disagrees on errors, on feedback frequency and on how much guida
 
 | Finding | Best available number | Confidence | Source note |
 |---|---|---|---|
-| Error management training vs error-avoidant or exploratory training | d = 0.44 overall (k = 24, N = 2,183); within training n.s.; post-training transfer 0.56; analogical transfer 0.20, **adaptive transfer 0.80**; vs exploratory only 0.19 | medium-high for software; untested for social skills | [Keith & Frese](../../raw/skill-learning-science/keith-frese-2008-error-management-training.md) |
+| Error management training vs error-avoidant or exploratory training | d = 0.44 overall (k = 24, N = 2,183); within training -0.15, n.s. (k = 4); post-training transfer 0.56; analogical transfer 0.20 (k = 13), **adaptive transfer 0.80** (k = 11, N = 536); vs proceduralised 0.58, vs exploratory only 0.19 | medium-high for software; untested for social skills | [Keith & Frese](../../raw/skill-learning-science/keith-frese-2008-error-management-training.md) |
 | Behaviour modelling training (rules, model, practice, feedback, transfer support) | 117 studies; learning > job behaviour > results; d around 1.0 for knowledge and 0.27 for job behaviour (secondary, unverified) | direction high, sizes unverified | [Taylor et al. 2005](../../raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md) |
 | Self- vs other-rated transfer of management training | self and superior ratings largest and most variable; subordinate ratings much smaller (no values in abstract) | medium | [Taylor et al. 2009](../../raw/skill-learning-science/taylor-russ-eft-taylor-2009-transfer-of-management-training.md) |
-| Transfer predictors | cognitive ability rho .37; work environment .23; **open skills .26 vs closed .04**; supervisor support .31 vs peer .14; transfer interventions small to moderate | medium (second-hand) | [Blume et al.](../../raw/skill-learning-science/blume-2010-transfer-of-training-meta-analysis.md) |
-| Whole 4C/ID programmes | d = 0.79 [0.50, 1.08], 12 studies, I² = 78.6%, mixed designs; pre-post g = 0.76 [0.15, 1.38], 12 studies, no controls | low-medium | [Costa et al.](../../raw/skill-learning-science/costa-miranda-melo-2022-4cid-meta-analysis.md), [Neck et al.](../../raw/skill-learning-science/neck-leuders-reinhold-2025-4cid-professional-development.md) |
-| Deliberate practice and performance | variance explained: games 26%, music 21%, sports 18%, education 4%, **professions < 1%**; 14% overall; 29% (61% corrected) in Ericsson's stricter re-analysis | contested | [Macnamara 2014](../../raw/skill-learning-science/macnamara-hambrick-oswald-2014-deliberate-practice-meta-analysis.md), [Ericsson & Harwell](../../raw/skill-learning-science/ericsson-harwell-2019-deliberate-practice-definition.md) |
-| Seminal violin study, replicated double-blind | 48% of variance originally, 26% in replication; best vs good not different | medium | [Macnamara & Maitra](../../raw/skill-learning-science/macnamara-maitra-2019-deliberate-practice-replication.md) |
-| Communication skills training, oncology RCTs | open questions SMD 0.25; empathy 0.18; facts-only -0.26; no effect on patient outcomes | moderate to very low certainty | [Cochrane 2018](../../raw/skill-learning-science/moore-2018-cochrane-communication-skills-training.md) |
+| Transfer predictors (89 studies) | cognitive ability rho .37; work environment .23, and for the work environment **open skills .26 vs closed .04**; supervisor support .31 vs peer .14; transfer interventions small to moderate | medium (second-hand) | [Blume et al.](../../raw/skill-learning-science/blume-2010-transfer-of-training-meta-analysis.md) |
+| Whole 4C/ID programmes | d = 0.79 [0.50, 1.08], 12 studies (9 quasi-experimental, 3 non-experimental, none randomised), I² = 78.6%; pre-post g = 0.76 [0.15, 1.38], 12 studies, no controls | low-medium | [Costa et al.](../../raw/skill-learning-science/costa-miranda-melo-2022-4cid-meta-analysis.md), [Neck et al.](../../raw/skill-learning-science/neck-leuders-reinhold-2025-4cid-professional-development.md) |
+| Deliberate practice and performance | variance explained: games 26%, music 21%, sports 18%, education 4%, **professions < 1%**; 14% overall; 29% (61% after a correction using assumed reliabilities) in Ericsson's own stricter re-analysis | contested | [Macnamara 2014](../../raw/skill-learning-science/macnamara-hambrick-oswald-2014-deliberate-practice-meta-analysis.md), [Ericsson & Harwell](../../raw/skill-learning-science/ericsson-harwell-2019-deliberate-practice-definition.md) |
+| Seminal violin study, replicated double-blind | 48% of variance originally (best + good vs less accomplished, N = 30), 26% in replication (three groups, N = 39); best vs good not different | medium | [Macnamara & Maitra](../../raw/skill-learning-science/macnamara-maitra-2019-deliberate-practice-replication.md) |
+| Communication skills training, oncology RCTs | open questions SMD 0.25; empathy 0.18; facts-only -0.26; no difference in patient satisfaction or perceived communication (very low certainty), no evidence of benefit on patient health | moderate to very low certainty | [Cochrane 2018](../../raw/skill-learning-science/moore-2018-cochrane-communication-skills-training.md) |
 | Practice that is harder in training (random order, less frequent feedback, variable cases) | worse in acquisition, better in delayed retention or transfer; single experiments, no pooled size | medium for simple skills | [Schmidt & Bjork](../../raw/skill-learning-science/schmidt-bjork-1992-new-conceptualizations-of-practice.md) |
 | Worked examples (existing wiki) | g = 0.48, mathematics | high for well-structured procedures | [worked examples](../concepts/worked-examples-and-fading.md) |
 
@@ -121,7 +121,7 @@ involve their superiors. Effects on knowledge and skill are larger and more dura
 
 **Error management (Keith & Frese 2008).** Letting learners explore difficult tasks with an explicit "errors are
 information" frame beats step-by-step error-avoidant training on transfer, most for tasks that differ from training
-(adaptive transfer), and does nothing visible during training. Implication: for skills whose cases vary, include
+(adaptive transfer), and shows no significant effect during training (k = 4). Implication: for skills whose cases vary, include
 practice where errors are likely and say so; judge by a novel task. The vicarious form - studying other people's
 errors in realistic stories - is the form a page or deck can deliver; it rests on one study.
 
@@ -144,7 +144,8 @@ Self-reports overstate transfer. Implication: generated course material should e
 first occasion of use, what to ask of one's manager) and should not be evaluated by participants' self-reports.
 
 **Communication skills in difficult conversations (Cochrane 2018).** Training moved concrete micro-behaviours (open
-questions, responding to emotion, not giving facts only) by small amounts and did not move patient outcomes; whether
+questions, responding to emotion, not giving facts only) by small amounts and did not move patient satisfaction or
+patients' perception of communication (very low certainty), and no benefit on patient health was found; whether
 effects last is unknown. Implication: name and model specific observable behaviours; do not promise outcome change.
 
 **Taxonomies (Krathwohl 2002; de Jong & Ferguson-Hessler 1996).** Useful as audit tools for a generated lesson (which
@@ -173,7 +174,9 @@ knowledge types and processes does it actually address?) and as an extraction sc
    view seems closer to 4C/ID's non-routine aspects (assumption); Costa et al. define the complex skills they pooled
    as skills that "can never be fully automated".
 5. **How much does practice explain?** 14% (Macnamara et al. 2014) versus 29% or 61% after correction (Ericsson &
-   Harwell 2019, stricter inclusion); the 1993 study's 48% versus 26% in a double-blind replication. The dispute is
+   Harwell 2019, stricter inclusion; the 61% assumes reliabilities of .6 for practice estimates and .8 for performance
+   that the authors chose); the 1993 study's 48% (a two-group comparison) versus 26% in a three-group double-blind
+   replication. The dispute is
    partly about the definition of deliberate practice, which Macnamara & Maitra show to be inconsistent across
    Ericsson's writings.
 6. **When to show the learning points.** Behaviour modelling found concurrent learning points harmful (present rules
@@ -183,8 +186,9 @@ knowledge types and processes does it actually address?) and as an extraction sc
 7. **Expert or peer as model.** Expert models give more abstract instructions that help transfer; novices follow
    somewhat advanced peers better (Hinds et al. via van Gog & Rummel); in one physiotherapy study expert examples
    beat advanced-student examples for both years. Mixed.
-8. **How big is the 4C/ID effect?** d = 0.79 and g = 0.76 come from small, heterogeneous, partly uncontrolled sets;
-   in Neck et al. the medicine subgroup was descriptively zero, and implementation is often not described. The
+8. **How big is the 4C/ID effect?** d = 0.79 and g = 0.76 come from small, heterogeneous sets without a randomised
+   trial (Costa) or without controls (Neck); in Neck et al. the medicine subgroup was descriptively zero (g = -0.03) and
+   crafts alone was large (g = 2.12), and implementation is often not described. The
    design logic is better supported (through its components: worked examples, fading, variability) than the whole.
 9. **Terminology.** "Declarative" is a stage (Anderson), a quality (de Jong), or absent (Krathwohl); "strategic
    knowledge" is a type of domain knowledge (de Jong), a subcategory of metacognitive knowledge (Krathwohl), or split
@@ -281,3 +285,26 @@ management training; practice schedules for skills (performance vs learning); de
 transfer of training. Patterns: narrated expert performance (two-track model); rules-model-rehearse-transfer sequence;
 replay against the model; situation-recognition drill; error-inviting practice with an error frame; transfer close.
 See the strand's structured output for details and the existing pages each would extend.
+
+## Verification (2026-12-03)
+
+Re-fetch and check of the strand's most load-bearing numbers against the sources (full texts via author or
+repository PDFs; abstracts via Crossref and Europe PMC because PubMed and PMC pages were blocked by a bot check).
+Raw notes were corrected in place.
+
+| # | Claim | Source re-read | Outcome |
+|---|---|---|---|
+| 1 | Error management: d = 0.44, k = 24, N = 2,183; transfer 0.56; analogical 0.20; adaptive 0.80; vs exploratory 0.19; within-training n.s.; 21 of 24 software | Keith & Frese manuscript, text and Table 2 | **Confirmed.** Detail added: adaptive transfer rests on k = 11, N = 536; within-training d = -0.15 (k = 4); vs proceduralised d = 0.58. "21 of 24 software" is the authors' discussion wording; the method section splits it into 18 software and 3 database-search trainings. Six samples were community employees, not students. |
+| 2 | 4C/ID: d = 0.79 [0.50, 1.08], 12 studies, I² = 78.6% [63.1, 87.6]; d range 0.02 to 1.48 | Costa et al. accepted manuscript | **Confirmed.** Corrected: designs were 9 quasi-experimental and 3 non-experimental (Kolcu, Peng, Rosenberg-Kima), not "one single-group study"; none randomised. Grade moderator explains 76.22% of heterogeneity. The p-curve result is still not reported in the text. |
+| 3 | 4C/ID pre-post: g = 0.76 [0.15, 1.38], 32 effect sizes in 12 studies, 55 studies, 19 without data | Neck et al. 2025 full text | **Confirmed.** Added subgroup values (4 components reported g = 1.33; not reported g = 0.39 n.s.; crafts 2.12; education 0.41 n.s.; medicine -0.03). The paper's own 37 + 19 = 56 versus 55 inconsistency stands. |
+| 4 | Transfer: rho .37, .23, open .26 vs closed .04, supervisor .31 vs peer .14, 1 day vs 7.5 weeks; "89 studies" | Bell & Moore 2018 chapter (all rho values); Crossref abstract of Blume et al. | **Confirmed as reported by Bell & Moore.** "89 studies" and the open-versus-closed moderation (leadership development vs computer software) confirmed in the Blume abstract. Clarified that .26 vs .04 is the work-environment relationship only. Paper itself still unread, so values stay second-hand. |
+| 5 | Deliberate practice by domain: games 26%, music 21%, sports 18%, education 4%, professions < 1%; 14% overall | Crossref abstract (domains); Ericsson & Harwell text (14%) | **Confirmed.** The 2018 corrigendum could not be read (indexed as an erratum only); whether it changed any figure is unknown. Wording fixed: "over 9,000 studies matched keywords", not "records screened". |
+| 6 | Ericsson & Harwell: 29% of variance, 61% after correction | Ericsson & Harwell full text (Europe PMC XML) | **Confirmed**, with a caveat now recorded: 29% is r = 0.54 [0.44, 0.63]; the 61% depends on reliabilities the authors assumed (.6 and .8), and the re-analysis is the authors' own on a subset. |
+| 7 | Violin replication: 26% vs 48%; best and good not different | Macnamara & Maitra 2019 full text | **Corrected.** The replication had 13 violinists in each of three groups (N = 39), not "13 for the top two groups"; the original had 10 per group (N = 30). The 48% came from a two-group comparison (best + good vs less accomplished), the 26% from three groups, so they are not like-for-like. Other numbers (23%, d = -0.42, CI 2,894 to 11,926 h, good-group mean 5,301 h) confirmed. |
+| 8 | Cochrane: 17 RCTs, 1,240 HCPs; open questions SMD 0.25 [0.02, 0.48]; empathy 0.18 [0.05, 0.32]; facts only -0.26 [-0.51, -0.01]; no effect on patient outcomes | Cochrane abstract (Europe PMC) | **Confirmed**, wording corrected: the abstract reports no difference in patient satisfaction and perception of communication (very low certainty) and no evidence of benefit on patient health, not a general "no effect on patient outcomes". Certainty levels and I² (62%, 0%, 68%) added. |
+| 9 | Behaviour modelling: 117 studies; learning > behaviour > results; rule codes, mixed models, trainee scenarios, goals, superiors | Taylor et al. 2005 abstract (Europe PMC); QIC-WD practitioner summary | **Confirmed** for all qualitative points and the 117 studies. **Unverifiable:** the effect sizes d about 1.0 (knowledge) and d = 0.27 (job behaviour) remain (unverified); no open copy of the paper was found. |
+| 10 | Management training transfer by rater: self and superiors largest, subordinates smallest; 107 evaluations; 14-study subset | Taylor et al. 2009 abstract (Europe PMC) | **Confirmed.** No effect sizes in the abstract. |
+
+**Not re-checked in this pass:** Schmidt & Bjork 1992 (the Bjork lab host reset the connection during this
+session; its numbers such as 52 vs 38 ms and the feedback-frequency results were not re-verified), Anderson 1982,
+Collins, Brown & Holum 1991, van Gog & Rummel 2010, de Jong & Ferguson-Hessler 1996, Krathwohl 2002.

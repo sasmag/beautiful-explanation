@@ -12,7 +12,11 @@ Journal of Applied Psychology 93(1), 59-69 (doi 10.1037/0021-9010.93.1.59). Read
 hosted by TU Darmstadt in full (introduction, hypotheses, method, results, discussion); tables were read only
 where quoted in the text. Meta-analysis of 24 studies (N = 2,183) comparing error management training (EMT)
 with error-avoidant proceduralised training or with exploratory training that lacks error encouragement.
-Overall d = 0.44; the effect is concentrated in post-training transfer, especially adaptive transfer.
+Overall d = 0.44 (k = 24, N = 2,183, 90% CI 0.27 to 0.61); the effect is concentrated in post-training
+transfer, especially adaptive transfer.
+
+Verification (2026-12-03): all figures in this note re-checked against the manuscript text and its Table 2;
+they match. Additions above (k, N, within-training d, comparison-condition d) come from Table 2.
 
 ## Key points
 - Definition. EMT has two elements: (1) minimal guidance and active exploration on difficult tasks, so errors
@@ -25,11 +29,14 @@ Overall d = 0.44; the effect is concentrated in post-training transfer, especial
   which treats errors as costly and favours guided, error-free practice and praise.
 - Results (all d, Cohen):
   - Overall: d = 0.44 across 24 studies; homogeneity test not significant (authors note low power).
-  - Evaluation phase: within-training performance, non-significant (p = .45); post-training transfer, d = 0.56.
-  - Type of transfer: analogical (similar to training tasks) d = 0.20; adaptive (structurally different,
-    requires modifying the learned procedure) d = 0.80.
-  - Comparison: EMT beats proceduralised training by more than it beats exploratory training; EMT vs
-    exploratory still d = 0.19, read by the authors as the added value of the error instructions alone.
+  - Evaluation phase: within-training performance d = -0.15, non-significant (p = .45; k = 4, N = 505);
+    post-training transfer d = 0.56 (k = 20, N = 1,678).
+  - Type of transfer: analogical (similar to training tasks) d = 0.20 (k = 13, N = 1,647); adaptive
+    (structurally different, requires modifying the learned procedure) d = 0.80 (k = 11, N = 536, 90% CI
+    0.56 to 1.05). The adaptive estimate rests on fewer participants than the analogical one.
+  - Comparison: EMT beats proceduralised training (d = 0.58, k = 16) by more than it beats exploratory
+    training (d = 0.19, k = 13); the latter is read by the authors as the added value of the error
+    instructions alone. (Five studies contribute to both subgroups, so k and N do not add up to 24 and 2,183.)
   - Clarity of task feedback: moderator p = .08; only clear-feedback tasks gave a significant effect
     (d = 0.56); interrater reliability for this code was low (kappa = .65).
 - Earlier single studies had gone both ways: d of about 1 in favour (four studies summarised by Frese 1995);
@@ -40,9 +47,11 @@ Overall d = 0.44; the effect is concentrated in post-training transfer, especial
 - Practical reading by the authors: trainers should not optimise within-training performance; when the goal
   is one fixed procedure, direct instruction may be as effective and cheaper; EMT fits when job demands are
   too diverse to cover in training.
-- Limits stated by the authors: 21 of 24 studies taught software, the other 3 computerised decision tasks;
-  nearly all lab studies, mostly students; no study measured on-the-job behaviour; generalisation to social or
-  managerial skills is untested. They mention a "vicarious EMT" variant (Joung et al. 2006): firefighters
+- Limits stated by the authors: 21 of 24 studies taught software skills, the other 3 computerised decision
+  tasks (the method section splits the 21 into 18 new-software trainings and 3 electronic database
+  searches); all but one were experimental lab studies; six samples were employees recruited in the
+  community, the rest university students; no study measured on-the-job behaviour; generalisation to
+  social or managerial skills is untested. They mention a "vicarious EMT" variant (Joung et al. 2006): firefighters
   studied incident stories containing other people's errors and later identified more problems in new
   scenarios than those who studied success stories; not in the meta-analysis.
 

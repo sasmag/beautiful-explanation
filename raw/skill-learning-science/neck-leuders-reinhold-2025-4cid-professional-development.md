@@ -39,9 +39,12 @@ professional (in-service) training, with a multilevel meta-analysis of pre-post 
   data (the text says 37 papers had data and 19 had none, which sums to 56, not 55); only 11 papers concerned in-service teacher training.
 - Meta-analysis (32 effect sizes in 12 studies, pre-post, no control groups): g = 0.76, SE 0.31, 95% CI
   [0.15, 1.38]; large unexplained heterogeneity (Q(31) = 1,230.78). Studies reporting all four components:
-  g = 1.33 [0.42, 2.24]; studies not reporting them: not significant; the difference between the two was not
-  significant. By field: crafts significant, education descriptively positive but not significant, medicine
-  descriptively zero.
+  g = 1.33 [0.42, 2.24] (SE 0.46); studies not reporting them: g = 0.39 [-0.33, 1.12], not significant; the
+  difference between the two was not significant (p = .115). By field: crafts g = 2.12 [1.31, 2.93],
+  education g = 0.41 [-0.14, 0.96] (not significant), medicine g = -0.03 [-0.88, 0.82] (descriptively zero);
+  crafts differed significantly from education. Only 12 of the 16 pre-post papers supplied usable data.
+  Implementation reporting: 30 of 55 texts (54%) described the four components, only 6 of 56 (11%; the paper's
+  own count) described the ten steps in detail.
 
 ## Short quotes (optional, each < 40 words)
 - "many studies referencing the 4C/ID model lack detailed descriptions of its implementation"

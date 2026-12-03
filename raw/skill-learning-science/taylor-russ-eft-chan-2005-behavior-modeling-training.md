@@ -39,6 +39,11 @@ for job behaviour (unverified; the search tool itself flagged the snippet as gar
   scenarios help when trainees know the job. Mentally rehearsing (visualising) oneself performing before
   practice increased skill gains.
 
+- Verification (2026-12-03): the abstract was re-read via Europe PMC (PMID 16060787) and matches every abstract-based
+  point above. The practitioner summary (QIC-WD, re-read) says BMT's effects on knowledge and skills are large and on
+  attitudes and job behaviour modest, which agrees in direction with the figures attributed to Aguinis & Kraiger,
+  but no effect-size value could be checked against a primary text: d about 1.0 and d = 0.27 remain (unverified).
+
 ## Short quotes (optional, each < 40 words)
 - Abstract: "Transfer was greatest when mixed (negative and positive) models were presented, when practice
   included trainee-generated scenarios, when trainees were instructed to set goals"

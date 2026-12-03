@@ -52,6 +52,13 @@ better.
   random-effects model is reported (weighting unverified). Several comparisons come from the same study.
 - A prior unpublished meta-analysis (Lee 2005) reportedly found gains triple those of non-CTA training.
 
+## Verification (2026-12-03)
+Re-checked: overall Hedges' g = 0.871 and the statement that effects vary substantially by CTA method and training
+context (abstract via OpenAlex). Not re-checkable in this pass: all subgroup values, the "approximately 70%" omission
+figure, the cited Sullivan 2007 range and the 0.872 vs 0.830 inconsistency, because the open repository copy (Utah
+State University digital commons) answered with a bot-challenge page and the third-party copy read earlier was not
+re-fetched; these remain as read on the first pass (unverified in this pass).
+
 ## Short quotes (optional, each < 40 words)
 - "as decision making in these situations becomes automatic, it also becomes more difficult to notice and articulate
   the decision points and strategies used."

@@ -22,6 +22,7 @@ manager's behaviour after training: the manager (self), superiors, peers or subo
   manager had attended training, when criteria targeted the training content, when content came from an
   analysis of tasks and skill requirements, and when training included practice.
 - No effect-size values are given in the abstract.
+- Verification (2026-12-03): abstract re-read via Europe PMC (PMID 19186899); all points above match it.
 
 ## Short quotes (optional, each < 40 words)
 None recorded.

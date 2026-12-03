@@ -27,8 +27,11 @@ the detailed coding of excluded effect sizes and the genetics section were skimm
   e.g. serious chess study alone) and **naive practice** (merely doing the activity; in professions, simply doing the
   job as demands arrive).
 - Re-analysis: after excluding effect sizes not meeting three criteria for reproducible performance and
-  purposeful/deliberate practice, accumulated practice explained 29% of variance, 61% after correction for attenuation
-  (abstract). Macnamara et al.'s overall figure is given as 14%.
+  purposeful/deliberate practice, accumulated practice explained 29% of variance (r = 0.54, 95% CI [0.44, 0.63]),
+  61% after correction for attenuation (abstract and results). The correction rests on reliabilities the authors
+  assume: 0.6 for the practice estimates and 0.8 for the performance measures ("we suggest that a reliability of 0.8
+  would be a reasonable estimate" is their wording for the performance side). Macnamara et al.'s overall figure is
+  given as 14%. This is the authors' own re-analysis of a subset, not an independent one.
 - Expert performers keep refining mental representations rather than automating, in contrast to everyday skills where
   people automate within weeks or months (Fitts & Posner); experts can verbalise planning and evaluation when thinking aloud.
 - Disowns the "10,000-hour rule" popularised by Gladwell (2008): no magic number; Gladwell never used the term.

@@ -108,12 +108,15 @@ Gentner, Loewenstein & Thompson 2003, negotiation strategy, novices
 |---|---|---|
 | Exp. 1 (N = 48), written test case | guided comparison of two cases vs no cases | 47% vs 6% used the taught strategy |
 | Exp. 2 (N = 128), written test case | same two cases: "compare" vs "analyse each separately" | 48% vs 19%; full principle stated 42% vs 13% |
-| Exp. 3 (N = 158), live face-to-face negotiation | guided analogy / compare / separate / no cases | 90% / 70% / 55% / 37% formed a contingent contract |
+| Exp. 3 (N = 158 individuals, scored per negotiating pair: 20/20/20/19 pairs), live face-to-face negotiation | guided analogy / compare / separate / no cases | 90% / 70% / 55% / 37% of pairs formed a contingent contract (18/20, 14/20, 11/20, 7/19) |
 
 Earlier studies with MBA students and managers reported a two- to threefold advantage and an advantage over reading
 the abstract principle (cited in the paper). Alfieri et al.'s meta-analysis of case comparison, already in the wiki at
 abstract level, gives about d = .50 ([contrasting cases](../concepts/contrasting-cases.md)). This is the best measured
-result in the strand for an *interpersonal* strategy transferring to *live behaviour*.
+result in the strand for an *interpersonal* strategy transferring to *live behaviour*, with small cells (about 20 pairs
+per condition) and a transfer task built to make the opportunity visible: a pilot with a harder two-round design found
+weak transfer (5% to 15% after comparison, 5% to 25% after guided analogy), and the paper does not test guided analogy
+against plain comparison (90% vs 70%) separately.
 
 ### 6. Expert rationale as feedback on a judgement trains judgement without an expert present
 
@@ -125,7 +128,7 @@ they had not**. Decision points ask about actions, but also goals to prioritise,
 | Study | Result |
 |---|---|
 | Hintze (fire lieutenants, n = 14 vs 15) | match to expert ranking 86.9 vs 73.6 after one day |
-| Marines, paper, 3 h (N = 59) | feedback vs no feedback at scenario 4: .59 vs .44 agreement, **d = .63**; within-group .46 to .59, d = .51 |
+| Marines, paper, 3 h (reported N = 59; the paper's group sizes add to 60) | feedback vs no feedback at scenario 4: .59 vs .44 agreement, **d = .63**; within-group .46 to .59, d = .51 |
 | Army lieutenants, tablet, 47 min (N = 30, no control) | .48 to .58, d = .38 |
 
 Outcome = agreement with the experts' top choice, not field performance; small samples; both authors are affiliated
@@ -133,8 +136,9 @@ with companies that offer the method (ShadowBox LLC, MacroCognition LLC).
 
 Reiser et al. 2026, an RCT with 269 medical students on a video SJT of doctor-patient communication: expert
 explanations (about 350 words of rationale per item, based on the Calgary-Cambridge guide) raised germane load
-compared with a score profile and raised perceived usefulness compared with both the profile and reflection prompts; feedback after the whole test was felt
-fairer and more motivating than after each item. Only perceptions and load were measured
+compared with a score profile and raised perceived usefulness compared with both the profile and reflection prompts;
+feedback after the whole test was rated fairer and raised perceived competence and positive affect more than feedback
+after each item (self-report). Only perceptions and load were measured
 ([note](../../raw/decision-and-tacit-knowledge/reiser-et-al-2026-feedback-in-online-sjt.md)).
 
 ### 7. Situational judgement items are a mature format for *checking* judgement
@@ -200,7 +204,10 @@ controlled outcomes).
   better for motivation and fairness. Outcomes differ (agreement vs perceptions), so not a real contradiction yet.
 - **Domain transfer of CTA.** The CTA effect comes from technical domains; the only social-services comparisons were
   slightly negative. A small internal inconsistency in Tofel-Grehl & Feldon: procedural g is 0.872 in the text and
-  0.830 in Table 4.
+  0.830 in Table 4 (as read on the first pass; not re-checked on 2026-12-03, see the verification section).
+- **Internal inconsistencies in ShadowBox.** Klein & Borders report Evaluation 1 as N = 59 but their group sizes add to
+  60 and their test degrees of freedom imply 60 and 30; the abstract calls Evaluation 2 "1 hr" while the text says 47
+  minutes. The effect sizes (d = .63, .51, .38) are as printed.
 
 ## What it means for generating explanations of action knowledge from text
 
@@ -266,3 +273,74 @@ contested, show the minority view, and prefer case comparison and rationale over
 - More recent meta-analyses of implementation intentions and of situational judgement for learning were not checked.
 - Primary CDM papers (Klein et al. 1989; Hoffman et al. 1998), Clark et al. 2008, Klein 2008, Kahneman & Klein 2009 full
   text, Jonassen & Hernandez-Serrano 2002 and Wright & Reid 1973 should be read to upgrade the partial notes.
+
+## Verification (2026-12-03)
+
+The 13 sources were re-fetched where possible and eight load-bearing claim groups were checked against the text.
+Corrections were made in place in the raw notes and in this page; what could not be re-checked is marked
+`(unverified)`.
+
+**Checked and confirmed**
+
+1. Sullivan et al. 2014 (abstract, Europe PMC): omitted 71% of clinical knowledge steps (10/14), 51% of action steps
+   (14/27), 73% of decision steps (3.6/5); "how" described for 13% (3.6/27) of action steps; steps described rose from
+   44% (20/46) to 66% (31/46) when prompted. Three teaching experts, one procedure (abstract level only).
+2. Klein 1995 (full HTML): "About 80 percent of the decisions were made in less than a minute"; each commander said
+   he had "never made any decisions"; the three RPD levels; the training implications; 25 poor decisions with the three
+   causes; the claim that people who followed the rational-choice model exactly decided worse is asserted without a
+   study (confirmed as unsourced in the talk).
+3. Gentner, Loewenstein & Thompson 2003 (full PDF): Exp. 1 47% (15/32) vs 6% transfer, 72% vs 100% compromises;
+   Exp. 2 48% vs 19% (chi2 = 11.85, N = 128), full principle 42% vs 13%, schema-transfer link 20% vs 40-46%; Exp. 3
+   90/70/55/37% and 73/68/48/47% for the "ideal" settlement; the "two- to threefold" claim for earlier MBA and manager
+   studies is in the paper's introduction, cited from other papers.
+4. Klein & Borders 2016 (full text): Hintze 86.9 vs 73.6 (F = 14.09, p < .001, 14 vs 15 officers); Marines .46 to .59
+   (d = .51) and .59 vs .44 (d = .63); 20 of 29 improved with feedback vs 14 of 31 without; soldiers .48 to .58
+   (d = .38, 20 of 30); five of eight experts excluded; minority view; "just the hook".
+5. Gollwitzer & Sheeran 2006 (scan, pages 86, 91-97): d = .65, 95% CI .60-.70, k = 94, N = 8461; shielding .77;
+   prosocial 1.01, antiracist .87, environmental 1.12; if-component .80; immediacy .77, efficiency .85, lack of intent
+   .72; Tables II-V as listed.
+6. Marewski & Gigerenzer 2012 (PMC full text): 90% of severe chest pain patients sent to the coronary care unit; tree of
+   at most three yes/no questions with the ST-segment, chest-pain and composite questions; larger sensitivity and lower
+   false-positive rate than both the instrument and physicians (figure, no values in the text); 72% vs 75% sensitivity
+   for the macrolide tree; 60% of 160 gynaecologists answered 8-9 of 10; "transparent and generally easy to teach";
+   n + 1 exits vs 2^n; Box 2 on prediction vs fit.
+7. Patterson et al. 2016 (accepted manuscript): validity .25-.47 (Christian et al. 2010) and r = .34 (McDaniel et al.
+   2001), as reported in the guide; knowledge-based formats correlate better with performance and are less susceptible
+   to faking and coaching than behavioural-tendency formats; coaching advantage of 0.5 SD in one study.
+   Reiser et al. 2026 (PMC full text): N = 269, five versions, about 350-word explanations, five-SME validation, 14-item
+   short form of the 117-item test; contrasts as listed in the raw note.
+8. Militello 2026 (report PDF): CDM interviews up to two hours; ACTA task diagram 3-6 steps in 20 minutes or less;
+   knowledge-audit categories; simulation-interview matrix ending with where a less experienced person would struggle;
+   12 and 11 student interviewers, 6-hour workshop; 27 articles in 11 domains; sepsis recognised in 19 of 54
+   simulations, odds ratio 2.6 (95% CI 0.5-13.8). Kahneman & Klein 2009 (abstract) and Klein's 2024 retrospective
+   (criteria, "somewhat misleading", about six years from 2004): confirmed. Kolodner & Guzdial: case components,
+   indexes, impasse and ARCHIE-2 builders' learning claims confirmed in the manuscript. van Gog et al. 2006 and 2008:
+   abstracts confirmed (more effort but no transfer gain from process information with worked examples; 2008 confirms
+   the expertise-reversal pattern).
+
+**Corrected**
+
+- Gentner et al. Exp. 3: the unit is the negotiating pair (n = 20, 20, 20, 19), not the 158 individuals; the guided vs
+  plain comparison difference is not tested separately; a pilot with a harder two-round design found weak transfer.
+  Corrected in the raw note and in section 5.
+- Klein & Borders: Evaluation 1 N = 59 vs group sizes adding to 60, "1 hr" vs 47 minutes, and the relative nature of
+  the 28% / 21% / 18% figures are recorded in the raw note and under "contested".
+- Marewski & Gigerenzer: the authors say charts and calculators "tend to be dropped" when researchers leave; the raw
+  note had stated it as an outcome in the Michigan hospital. Only about 25% of those sent to the unit had an infarction
+  (added).
+- Reiser et al.: "more motivating" narrowed to perceived competence and positive affect (self-report); the planned
+  contrasts were each version against the score profile.
+- Militello 2026: the report's reference list has no Klein et al. 1998 entry, only Klein, Calderwood & MacGregor 1989,
+  so the quoted CDM probe description is probably a date typo; the raw note now says so.
+- Gollwitzer & Sheeran: Table II's k adds to 96 (two samples disaggregated); effects are variance-weighted.
+
+**Unverifiable in this pass (marked in the raw note, left as first read)**
+
+- Tofel-Grehl & Feldon 2013: only the abstract was re-checked (overall g = 0.871; variation by method and context). The
+  subgroup values (CDM 0.33, PARI 1.60, setting values including government -0.17), the "approximately 70%" omission
+  figure (Clark 2009), the cited Sullivan 2007 range of 46% to 61% and the 0.872 vs 0.830 inconsistency could not be
+  re-read: the open repository copy returned a bot-challenge page and was not circumvented. (unverified)
+- Gollwitzer & Sheeran: the criteria defining the comparison condition (pages 88-90) were not re-read; "versus goal
+  intentions alone" follows the chapter's framing. (unverified)
+- Klein & Borders and Klein 1995: figures (RPD diagram, trainee score plots) not read; the ShadowBox full text was
+  checked from the copy fetched earlier on the same day because the publisher-hosted PDF now answers 403.

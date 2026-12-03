@@ -23,8 +23,9 @@ two CTA methods by their developer.
   taken. Grounding the interview in a lived incident is the strategy for getting accounts experts cannot otherwise
   articulate. The report quotes a CDM paper as describing probes that elicit "perceptual discriminations, conceptual
   discriminations, typicality judgments, and critical cues", citing it as "Klein et al., 1998, p. 642"; elsewhere
-  in the same chapter CDM is dated Klein et al. 1989. Which paper the quote comes from is unverified (possible
-  date typo in the report).
+  in the same chapter CDM is dated Klein et al. 1989. Which paper the quote comes from is unverified: the report's reference list (checked
+  2026-12-03) has no Klein et al. 1998 entry, only Klein, Calderwood & MacGregor 1989, so the date is probably a typo
+  for 1989.
 - Hoffman, Crandall & Shadbolt (1998, Human Factors 40(2)) reviewed CDM reliability (incidents re-told consistently
   3 and 5 months later; inter-rater agreement in analysis) and content validity (nurse findings judged accurate and
   useful by an independent sample of nurses and revealing expertise missing from existing training materials) - as

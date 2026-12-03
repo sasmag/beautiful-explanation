@@ -18,7 +18,9 @@ obtained.
 ## Key points
 - **Coronary care example** (Green & Mehr): in a rural Michigan hospital doctors sent 90% of patients with severe chest
   pain to the coronary care unit. The Heart Disease Predictive Instrument (a chart of about 50 probabilities and a
-  logistic regression on a pocket calculator) was dropped once researchers left. A **fast-and-frugal tree** asks at
+  logistic regression on a pocket calculator) is described by the authors in general terms ("charts and calculators
+  tend to be dropped the moment the researchers leave the hospital"), not as an observed outcome in that hospital;
+  of the roughly 90% sent to the unit, only roughly 25% actually had a myocardial infarction. A **fast-and-frugal tree** asks at
   most three yes/no questions: ST-segment change? -> coronary care unit; else, chief complaint chest pain? no ->
   regular bed; else one composite question (any of five other predictors). In the reported comparison it had higher
   sensitivity and a lower false-positive rate than both the instrument and the physicians (figure caption; exact
@@ -35,7 +37,7 @@ obtained.
   logistic scoring system; a three-test bedside exam (a tallying heuristic: alarm if at least one test is positive) for stroke in emergency patients with dizziness, reported to have higher sensitivity than MRI with a slightly higher false-positive rate.
 - **Natural-frequency trees** as a teaching aid: 160 gynaecologists given sensitivity 90%, false-positive rate 9%,
   prevalence 1%; 60% thought 8-9 of 10 women with a positive mammogram have cancer (best answer about 1 in 10);
-  representing the numbers as natural frequencies in a tree helps.
+  representing the numbers as natural frequencies in a tree helps (87% of the gynaecologists then understood).
 - **Ecological rationality:** whether a heuristic is good depends on the environment; "trust your doctor" or "if there
   is a default, do nothing" (organ donation opt-in vs opt-out) are rational only where the environment supports them.
 - Box 2: a heuristic should be tested by prediction on new data with fixed parameters, not by fit.

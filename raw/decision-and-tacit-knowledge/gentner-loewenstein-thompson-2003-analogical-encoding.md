@@ -20,16 +20,24 @@ cases one after the other.
   surface-based. Untrained participants in this paper proposed compromises (100% of the baseline group in Exp. 1).
 - **Analogical encoding** = learning by comparing two examples of the same principle while both are new; comparison
   highlights the shared relational structure and backgrounds incidental details.
-- **Exp. 1** (N = 48): guided comparison of two ~200-word cases vs no cases. 47% of the analogy groups proposed a
+- **Exp. 1** (N = 48; 32 in the two analogy groups, 16 baseline): guided comparison of two ~200-word cases vs no cases. 47% of the analogy groups proposed a
   trade-off or contingent contract in the test case vs 6% of baseline; 72% still proposed compromises vs 100%.
 - **Exp. 2** (N = 128): same two cases, "compare them" vs "read each and answer questions" on separate pages. Transfer
   48% vs 19% (chi2 = 11.85); full statement of the principle 42% vs 13%; better schemas went with more transfer (20%
   transfer with no schema elements vs 40-46% with some or all). Comparison gains were specific to the principle in the
   cases (no rise in using the other principle).
-- **Exp. 3** (N = 158, face-to-face job negotiation in dyads, about 10 minutes): contingent contracts formed by 90%
-  (guided analogy: definition, diagrams, stepwise comparison), 70% (compare), 55% (separate cases), 37% (no training);
-  linear trend significant. Comparison groups also judged a contingency to be the ideal settlement more often (73% and
-  68% vs 48% and 47%).
+- **Exp. 3** (N = 158 individuals, face-to-face job negotiation in dyads, about 10 minutes; the unit of analysis is
+  the negotiating pair, 20/20/20/19 pairs per condition): contingent contracts formed by 90% = 18/20 pairs (guided
+  analogy: definition, diagrams, stepwise comparison), 70% = 14/20 (compare), 55% = 11/20 (separate cases), 37% = 7/19
+  (no training); the two comparison groups together beat the two non-comparison groups (chi2(1, N = 79) = 9.74, p < .01)
+  and the linear trend is significant; the paper does not report a separate test of guided analogy vs plain
+  comparison (90% vs 70%) for this measure (checked 2026-12-03). Comparison groups also judged a contingency to be the
+  ideal settlement more often (73% and 68% vs 48% and 47%, individuals).
+- **Pilot for Exp. 3 (reported in the paper):** with 120 participants and two simulated negotiations before and after
+  training, transfer was weak: separate cases 10% in both rounds, comparison 5% to 15%, guided analogy 5% to 25%. The
+  authors changed the transfer task (single-issue employer-employee negotiation, role materials making the future event
+  salient) before getting the 90/70/55/37 pattern, so the live-negotiation effect depends on a task designed to make
+  the opportunity visible.
 - Prior work with MBA students and managers (Thompson, Gentner & Loewenstein 2000 and others): comparing two cases and
   writing out commonalities made strategy use in a later negotiation nearly three times as likely as analysing the
   cases one at a time; analogical encoding also beat reading statements of the abstract principle (cited, not read).

@@ -22,7 +22,12 @@ randomised evidence on training an interpersonal skill for difficult conversatio
   low certainty), to **show empathy** (SMD 0.18, 0.05 to 0.32; I² = 0%; moderate certainty) and less likely to
   **give facts only** (SMD -0.26, -0.51 to -0.01; low certainty).
 - No difference on eliciting patient concerns or providing appropriate information (moderate certainty), on clarifying
-  or summarising, negotiation, burnout, or patient satisfaction and patients' perception of communication.
+  or summarising, negotiation, burnout (low certainty), or patient satisfaction and patients' perception of
+  communication (very low certainty); doctors and nurses did not differ on any outcome. The review found no
+  evidence of a benefit on the mental or physical health or satisfaction of people with cancer. Further pooled
+  details: open questions P = 0.03, 5 studies, 796 interviews; empathy P = 0.008, 6 studies, 844 interviews; facts
+  only P = 0.05, I² = 68%, 5 studies, 780 interviews. The 11 CST-versus-nothing trials sit among three
+  follow-up-CST trials, two CST-plus-patient-coaching trials and one CST-versus-CST trial.
 - Unknown: whether effects last, whether consolidation sessions are needed, and which types of CST work best. 15 of
   17 trials at low overall risk of bias.
 

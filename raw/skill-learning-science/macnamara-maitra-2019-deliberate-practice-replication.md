@@ -19,12 +19,13 @@ paper and in Ericsson & Harwell (2019).
   group; Ericsson et al. concluded individual differences in ultimate performance "can largely be accounted for" by
   practice and rejected "any important role for innate ability" except height and body size (quotations reproduced
   in this paper).
-- Replication: Cleveland Institute of Music and Case Western Reserve; 13 per group for the top two groups; double-blind
-  interviews; analyses including all three groups.
+- Replication: Cleveland Institute of Music and Case Western Reserve; 13 violinists in each of the three groups
+  (N = 39; original N = 30, 10 per group); double-blind interviews; analyses including all three groups.
 - Results: the less accomplished group had practised less, but **best and good violinists did not differ** in practice
   alone to age 18; most of the best had practised less than the good group's average. Practice explained **26%** of
-  variance across the three groups versus **48%** in the original comparison; the 26% is close to the 23% music
-  average of Macnamara et al. (2014).
+  variance across the three groups versus **48%** in the original, which compared best and good violinists combined
+  against the less accomplished group (a two-group comparison, so the figures are not like-for-like); the 26% is
+  close to the 23% music average of Macnamara et al. (2014).
 - Teacher-designed practice (the theoretical definition) was rated less relevant to improvement than practice alone
   (d = -0.42) and explained similar variance (23% vs 26%).
 - Possible reasons for the difference: higher overall expertise of the new sample (practice may matter less at the

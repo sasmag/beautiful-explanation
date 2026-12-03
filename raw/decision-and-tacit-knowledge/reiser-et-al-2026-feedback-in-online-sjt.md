@@ -32,6 +32,12 @@ benefit - all self-report; learning or later performance was not measured.
   feedback was rated fairer and better for motivation than immediate feedback. Immediate reflection had the lowest
   intrinsic load but the lowest germane load and was rated least informative. Immediate expert explanation reduced
   some motivational and affective outcomes; post-test explanation was the more balanced trade-off (authors).
+- **Checked 2026-12-03 against the planned contrasts (each task-based version vs the score profile, Table 4):**
+  germane load higher for both explanation versions (IE p < .001, PE p = .004); perceived utility for medical
+  communication higher for both explanation versions (IE and PE, both p < .001); fairness, positive affect and perceived
+  competence higher for the two post-test versions (PR, PE) but not for the immediate versions; interest, acceptance
+  and willingness to improve did not differ. "More motivating" in the wiki therefore means perceived competence and
+  positive affect, measured by self-report.
 - **Authors' caveats:** trade-off between information richness and text length (suggest a brief explanation first with
   optional detail); selection bias; no behavioural data on whether students used the feedback (data protection rules
   prevented log analysis); single short session.

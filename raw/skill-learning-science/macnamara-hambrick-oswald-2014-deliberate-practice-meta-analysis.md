@@ -20,9 +20,14 @@ abstract, plus descriptions of the paper's method and overall result in two late
   education 4%, professions less than 1%**.
 - Overall figure: 14% of variance, as reported by Ericsson & Harwell (2019) when describing the paper (not in the
   abstract read).
-- Inclusion (as described by Ericsson & Harwell): over 9,000 records screened; studies had to cite a deliberate-practice
-  publication by Ericsson and colleagues and report accumulated practice and a performance measure; 88 studies
-  measured activities "interpretable as deliberate practice".
+- Inclusion (as described by Ericsson & Harwell): they write that the authors "identified over 9,000 studies" matching
+  keywords such as "practice" and "deliberate practice"; the report had to refer to at least one deliberate-practice
+  publication by Ericsson and colleagues (p. 1610, quoted by E&H); 88 studies measured activities "interpretable as
+  deliberate practice" (p. 1611, quoted by E&H).
+- Verification (2026-12-03): the five domain percentages and the quoted conclusion were re-checked against the
+  abstract served by the Crossref API (doi 10.1177/0956797614535810) and match. The corrigendum (Psychological Science
+  2018, 29(7), 1202-1204) is indexed by Europe PMC as an erratum, but its text was not available; whether it changed
+  any figure remains unknown.
 - Ericsson & Harwell dispute the definition used (they call it "structured practice") and re-analyse a subset; see
   their note.
 

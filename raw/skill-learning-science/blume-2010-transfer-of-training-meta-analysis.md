@@ -24,13 +24,21 @@ Cornell eCommons author copy linked above (sections on transfer, active learning
 - Training design received the most research attention, but Blume et al. note that existing meta-analyses do
   not consider the training's objectives (quote below). Three post-training transfer interventions (optimistic
   preview, goal setting, relapse prevention) had small to moderate effects, based on few studies.
-- Work environment: overall rho = .23; **open skills .26 versus closed skills .04**; transfer climate .27;
+- Work environment: overall rho = .23; the work-environment relationship is **.26 for open skills versus .04 for
+  closed skills** (so this contrast is about the environment predictor, not all predictors); transfer climate .27;
   overall support .21; supervisor support .31 versus peer support .14; organisational constraints .05 (two
   studies only).
 - Method warnings: many relationships are inflated by same-source and same-measurement-context effects; median
   time between training and transfer measure was 1 day in lab studies and 7.5 weeks in field studies.
 - Bell & Moore also summarise Keith & Frese (2008) and Taylor et al. (2005) as effective methods for transfer
   (separate notes).
+
+- Verification (2026-12-03): the number of studies (89) and the open/closed contrast were checked against the
+  article abstract as served by the Crossref API (https://api.crossref.org/works/10.1177/0149206309352880): "89
+  empirical studies"; most predictors (e.g. motivation, work environment) related more strongly to transfer
+  for open skills (example given: leadership development) than closed skills (example: computer software);
+  same-source, same-context measurement inflated relationships. All rho values above were re-checked against
+  the Bell & Moore chapter text and match; they remain second-hand.
 
 ## Short quotes (optional, each < 40 words)
 - Blume et al. (p. 1069, quoted by Bell & Moore): "missing from current meta-analytic studies on training

@@ -34,6 +34,11 @@ versus goal intentions alone.
   then-component - immediacy .77, efficiency .85, lack of conscious intent .72: the authors read this as "strategic
   automaticity" of the planned response.
 - Most tests were with university students; several cells rest on k = 1-3.
+- **Checked 2026-12-03** against pages 86, 91-97 of the repository scan: overall d = .65, 95% CI .60-.70, k = 94,
+  N = 8461 (p. 92); average effect sizes are weighted by the reciprocal of the variance; Table II's k adds to 96
+  because two samples were disaggregated (table note); Tables II-V values above are as printed. Table III lists
+  personal goals d = .58 and laboratory tasks d = .70. The criteria for the comparison condition (pp. 88-90) were not
+  re-read.
 
 ## Short quotes (optional, each < 40 words)
 - "If situation Y is encountered, then I will initiate goal-directed behavior X!" (abstract)
