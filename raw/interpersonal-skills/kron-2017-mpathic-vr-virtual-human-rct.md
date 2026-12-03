@@ -12,7 +12,8 @@ Patient Education and Counseling 100(4), 748-759 (doi 10.1016/j.pec.2016.10.024)
 full through the PMC OAI service. Randomised trial at three US medical schools comparing **MPathic-VR**, a
 branching conversation with virtual humans, against a conventional computer-based learning (CBL) module of
 text, images and videos of effective and ineffective doctor-nurse communication. Second-year medical students,
-N = 210 vs 211. Note: the system was developed by several of the authors (commercial grant funding, R44).
+N = 210 vs 211. Conflict of interest stated in the paper: the first author is president and the second holds stock
+options in Medical Cyberworlds, Inc., the company receiving the SBIR grant funds for the system.
 
 ## Key points
 - Structure of the intervention: a multimedia introduction to communication principles; a readiness quiz (pass at
@@ -42,8 +43,8 @@ N = 210 vs 211. Note: the system was developed by several of the authors (commer
 
 ## Why it matters for this wiki
 The best-controlled test found of a **branching dialogue with consequences and an after-action review** against
-an explanation-with-video-examples module of equal length. It favours the branching form on a blind transfer
+an explanation-with-video-examples module (similar time on the compared part; the simulation arm had an extra module). It favours the branching form on a blind transfer
 test, but the effect is small (about 1.5% of variance on the composite, which was built post hoc) and the
-developers ran the trial. Design details worth copying: near-miss options that differ in one principle, the
+trial was run by people with a financial interest in the system. Design details worth copying: near-miss options that differ in one principle, the
 other person's reaction as consequence, a review that names principles rather than marking answers, and a
 replay of the same scenario.
