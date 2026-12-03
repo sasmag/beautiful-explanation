@@ -69,3 +69,8 @@ Decide the reader's prior knowledge, then choose a level ([levels of explanation
 
 - Whether "conceptual", "structural" and "narrative" deserve to be separate types or are better treated as modifiers (disagreement between psychology typologies, which centre on causation, and documentation typologies, which centre on reader need). No source reviewed here gives a unified taxonomy; this one is constructed.
 - Validation: would an LLM classifier using this table agree with human labels? Untested.
+
+## Addendum: no model to simulate
+
+For procedure, norm, argument, history and judgement content, which strategy replaces the simulation is
+set out in [explaining without a simulatable model](explaining-without-a-simulatable-model.md).

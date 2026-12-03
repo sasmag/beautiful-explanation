@@ -2,7 +2,7 @@
 title: Assertion-evidence slide
 type: concept
 tags: [slides, assertion-evidence, headline, evidence, dual-coding]
-sources: [raw/slides-course-material/alley-assertion-evidence-guidelines.md, raw/slides-course-material/garner-alley-2013-slide-design-study.md]
+sources: [raw/slides-course-material/alley-assertion-evidence-guidelines.md, raw/slides-course-material/garner-alley-2013-slide-design-study.md, raw/accessible-and-inclusive-explanations/microsoft-accessible-powerpoint.md]
 updated: 2026-12-02
 ---
 # Assertion-evidence slide
@@ -33,3 +33,8 @@ Test: reading only the headlines in order must tell the argument
 **Limits.** A headline sentence needs a claim; definitions, procedures and reference tables do not always
 have one. Tufte-style dense evidence ([bullets page](bullets-and-the-cost-of-the-list.md)) argues against
 shrinking everything to one picture.
+
+## Accessibility (accessibility strand)
+A sentence headline in the real title placeholder is a usable, unique slide title for screen-reader navigation (Microsoft's rule: every
+slide needs a unique, descriptive title); the visual needs a short alt and a longer description, which can live in the notes.
+See [accessible slides and documents](accessible-slides-and-documents.md).

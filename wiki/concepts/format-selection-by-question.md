@@ -108,3 +108,11 @@ recorded; neither source tests comprehension.
 - [Chart choice by relationship](chart-choice-by-relationship.md) for the "how much" row.
 - [Visual information-seeking mantra](visual-information-seeking-mantra.md) for overview versus detail.
 - [Finding before form](finding-before-form.md): the router runs only after the message is known.
+
+## Addendum: non-quantitative professional content
+
+Which diagram for procedures, roles, arguments, history and norms (swimlane, blueprint, journey map,
+argument map, Wardley map, chronograph) is tabulated in the
+[strand overview](../syntheses/strand-non-stem-and-professional-explanation.md) and
+[process and procedure diagrams](process-and-procedure-diagrams.md). Measured support: Passera's
+diagram guide (roles -> swimlane, consequences -> flowchart, endings -> timeline).

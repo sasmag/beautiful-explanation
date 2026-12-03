@@ -75,3 +75,10 @@ variants that change only that variable (plus one variant that changes a temptin
 variable and leaves the outcome unchanged). Render as aligned panels; put the principle after them.
 For categorical concepts the same construction is
 [examples and non-examples](examples-and-non-examples.md).
+
+## Extension: judgement domains
+
+In ill-structured domains one pair is not enough: Spiro's cognitive flexibility theory recommends many
+short cases cross-coded by theme, with commentary per theme, compared along each theme in turn
+([cognitive flexibility](cognitive-flexibility-and-ill-structured-domains.md)). A branching scenario
+ends well with a contrast of the paths taken ([scenario-based learning](scenario-based-learning.md)).

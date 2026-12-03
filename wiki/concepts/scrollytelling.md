@@ -2,8 +2,8 @@
 title: Scrollytelling (scroll-driven sequence with a pinned graphic)
 type: concept
 tags: [data-storytelling, scrollytelling, layout, sticky-graphic, responsive, implementation]
-sources: [raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md]
-updated: 2026-12-03
+sources: [raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md]
+updated: 2026-12-02
 ---
 # Scrollytelling (scroll-driven sequence with a pinned graphic)
 
@@ -132,3 +132,8 @@ Interactive HTML: native. Slides: each step becomes a build of one slide. Static
   [Interactive article anatomy](interactive-article-anatomy.md)
 - [The Pudding](../entities/the-pudding.md), [Scrollama](../entities/scrollama.md),
   [Mike Bostock](../entities/mike-bostock.md)
+
+## Accessibility (accessibility strand)
+Chartability fails scroll-driven experiences that cannot be altered (must be optional, with a "next" control for keyboard
+users); WCAG 2.3.3 allows scrolling but not added scroll-linked motion such as parallax unless disableable. No empirical
+study of scrollytelling with screen readers was found. Rules and the stacked fallback: [accessible interactive figures](accessible-interactive-figures.md).

@@ -128,3 +128,9 @@ visible structure.
 - [Research debt and distillation](research-debt-and-distillation.md).
 - [Comics grammar](comics-grammar-closure-and-transitions.md).
 - [Finding before form](finding-before-form.md).
+
+## Addendum: procedure and norm one-pagers
+
+Question-per-diagram guides (swimlane, flowchart, timeline) and GOV.UK-style step lists are one-page
+formats for professional content; see [process and procedure diagrams](process-and-procedure-diagrams.md)
+and [legal and policy design](legal-and-policy-design.md).

@@ -2,7 +2,7 @@
 title: Colour for explanation (palettes, accessibility, contrast)
 type: concept
 tags: [colour, accessibility, palette, contrast, aesthetics]
-sources: [raw/aesthetics/okabe-ito-palette.md, raw/aesthetics/wilke-color-in-dataviz.md, raw/aesthetics/wcag-contrast-minimum.md, raw/aesthetics/3b1b-manim-palette-and-site.md, raw/aesthetics/ciechanowski-site-css.md]
+sources: [raw/aesthetics/okabe-ito-palette.md, raw/aesthetics/wilke-color-in-dataviz.md, raw/aesthetics/wcag-contrast-minimum.md, raw/aesthetics/3b1b-manim-palette-and-site.md, raw/aesthetics/ciechanowski-site-css.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/accessible-and-inclusive-explanations/jung-2021-visualization-alt-text.md]
 updated: 2026-12-02
 ---
 # Colour for explanation
@@ -27,3 +27,12 @@ Tufte CSS ships a `prefers-color-scheme: dark` variant: bg `#151515`, text `#ddd
 
 ## Generating it from text
 Extract the *entities that recur* in the text (the quantities, parts, actors), assign each one hue from the safe set, and reuse it in prose highlights, figure marks, equations and slider thumbs. Cap at 5; the rest are grey. See [explanation design tokens](explanation-design-tokens.md).
+
+## Accessibility cross-links (accessibility strand)
+- Chartability's critical contrast test uses the same thresholds as the gate above (marks and large text above 3:1, regular text above 4.5:1) and reports
+  failing it in 88% of its own audits; it also requires texture, shape or dash patterns where colour is the only cue and 1 px
+  separation between touching marks ([Chartability](../entities/chartability.md)).
+- Colour in text descriptions: DIAGRAM/Poet says arbitrary colours need not be named; several blind readers in Jung et al.
+  wanted them named, briefly. Name colours only where they carry meaning, and then name the *thing* the colour stands for
+  ([describing explanatory figures](../concepts/describing-explanatory-figures.md)). Leichte Sprache layout: dark text on light matte ground, no images behind text.
+- The semantic-binding rule has a linguistic twin for easy-read text: one word for one thing ([plain language](plain-language-and-easy-read.md)).

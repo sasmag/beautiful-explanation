@@ -2,7 +2,7 @@
 title: Steps as data (the text-to-graphic interface newsrooms already use)
 type: concept
 tags: [data-storytelling, pipeline, archieml, schema, generation, accessibility]
-sources: [raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md]
+sources: [raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md]
 updated: 2026-12-02
 ---
 # Steps as data (the text-to-graphic interface newsrooms already use)
@@ -102,3 +102,10 @@ which mirrors the newsroom division of labour.
   [Progressive construction](progressive-construction.md)
 - [Reuters Graphics](../entities/reuters-graphics.md), [NYT Graphics](../entities/nyt-graphics.md),
   [The Pudding](../entities/the-pudding.md)
+
+## Accessible linear fallback (accessibility strand)
+Because order, per-step text and per-step `altText` are data, a static renderer can emit the whole sequence as a stacked
+document (step text, figure, caption, long description) for no-JS, print, narrow or reduced-motion viewing, and a stepper
+with Next/Previous buttons gives keyboard operation. This follows from the schema; no newsroom documentation read here
+describes such a fallback (assumption). Extend `altText` with a longer description field and a "what changed" sentence.
+Details: [accessible interactive figures](accessible-interactive-figures.md), [describing explanatory figures](describing-explanatory-figures.md).

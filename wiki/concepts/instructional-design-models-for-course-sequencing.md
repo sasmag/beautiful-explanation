@@ -36,3 +36,9 @@ activities.
 
 Disagreements: Gagné is content-presentation-first within a lesson; Merrill and 4C/ID are
 task-first. Not resolved here.
+
+## Addendum: action mapping
+
+Cathy Moore's action mapping starts from a business goal and the behaviours needed, builds practice
+scenarios, and adds information last ([scenario-based learning](scenario-based-learning.md)); evidence
+is practitioner-level.
