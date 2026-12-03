@@ -1,0 +1,350 @@
+---
+title: "Strand overview: motor and tool skills, habits and attitudes"
+type: synthesis
+tags: [strand, action-knowledge, motor-skills, tool-skills, software-tutorials, video-modelling, attentional-focus, habits, implementation-intentions, self-efficacy, behaviour-change-techniques, attitudes, persuasion]
+sources: [raw/motor-tool-and-behaviour/chua-2021-external-focus-meta-analysis.md, raw/motor-tool-and-behaviour/mckay-2024-reporting-bias-not-external-focus.md, raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md, raw/motor-tool-and-behaviour/ashford-bennett-davids-2006-observational-modeling-meta-analysis.md, raw/motor-tool-and-behaviour/kelleher-pausch-2005-stencils-based-tutorials.md, raw/motor-tool-and-behaviour/grossman-fitzmaurice-2010-toolclips.md, raw/motor-tool-and-behaviour/van-der-meij-2013-eight-guidelines-software-video.md, raw/motor-tool-and-behaviour/michie-2013-bct-taxonomy-v1.md, raw/motor-tool-and-behaviour/bandura-1977-self-efficacy.md, raw/motor-tool-and-behaviour/ashford-edmunds-french-2010-changing-self-efficacy.md, raw/motor-tool-and-behaviour/sheeran-listrom-gollwitzer-2024-implementation-intentions-642-tests.md, raw/motor-tool-and-behaviour/webb-sheeran-2006-intention-behaviour-meta-analysis.md, raw/motor-tool-and-behaviour/sheeran-harris-epton-2014-risk-appraisals-meta-analysis.md, raw/motor-tool-and-behaviour/peters-ruiter-kok-2013-threatening-communication.md, raw/motor-tool-and-behaviour/bezrukova-2016-diversity-training-meta-analysis.md, raw/motor-tool-and-behaviour/lally-2010-how-habits-are-formed.md, raw/decision-and-tacit-knowledge/gollwitzer-sheeran-2006-implementation-intentions-meta-analysis.md, raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md, raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md, raw/procedural-instructions/de-koning-tabbers-2011-movements-in-dynamic-visualizations.md, raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md]
+updated: 2026-12-03
+---
+# Strand: motor and tool skills, habits and attitudes
+
+Question: the wiki explains concepts and mechanisms well. For the parts of action knowledge that are furthest from
+"understanding" - **moving the body and handling tools or software**, and **building habits and shifting attitudes**
+- what can an explanation page, a static visual or a slide deck actually do, where does it have to hand over to
+practice, and how should a generator build such material from plain text?
+
+This strand complements four parallel strands written the same day:
+[skill learning science](strand-skill-learning-science.md) (ACT, 4C/ID, behaviour modelling, deliberate practice),
+[procedural instructions](strand-procedural-instructions.md) (step lists, checklists, animation vs static),
+[decisions and tacit knowledge](strand-decision-and-tacit-knowledge.md) and
+[interpersonal skills](strand-interpersonal-skills.md). The procedural strand lists "habits and attitudes" as a gap
+with no instruction format found; this strand is meant to fill it.
+
+## Read this first: how far to trust this strand
+
+Sixteen raw notes in `raw/motor-tool-and-behaviour/`, one per source, all accessed 2026-12-03.
+
+- **Read in full (11):** Chua et al. 2021 and McKay et al. 2024 (external focus meta-analysis and its re-analysis);
+  Fiorella et al. 2017 (first-person video); Kelleher & Pausch 2005 (Stencils); Grossman & Fitzmaurice 2010
+  (ToolClips); van der Meij & van der Meij 2013 (software video guidelines); Michie et al. 2013 (BCT taxonomy);
+  Bandura 1977 (self-efficacy); Sheeran, Listrom & Gollwitzer 2024 (implementation intentions, 642 tests);
+  Peters, Ruiter & Kok 2013 (fear appeals); Bezrukova et al. 2016 (diversity training).
+- **Abstract or secondary only (5):** Ashford, Bennett & Davids 2006 (observational modelling); Ashford, Edmunds &
+  French 2010 (changing self-efficacy); Webb & Sheeran 2006 (intention-behaviour); Sheeran, Harris & Epton 2014 (risk
+  appraisals); Lally et al. 2010 (habit formation; abstract plus two summaries, the "66 days" figure is second-hand).
+- **Not obtained:** Wulf 2013 review and the OPTIMAL theory paper (known through Chua and McKay); Stajkovic & Luthans
+  1998 (self-efficacy and work performance; only a truncated abstract seen, so not used); Grossman et al.'s
+  learnability survey; any study of screencasts for *interpersonal* skills.
+
+The populations matter even more here than in the neighbouring strands. Motor evidence is from lab tasks (balance
+platforms, golf putts, circuit boards). Tool evidence is from small HCI studies (10 to 22 participants per
+study) in one application each. Habit and planning evidence is mostly **health behaviour** (diet, exercise,
+screening). Attitude evidence is mostly **diversity training**. None of it tests leadership conversations, OKR or
+agile practice; every transfer to the owner's topics below is an assumption unless marked otherwise.
+
+## What this strand teaches, in one paragraph
+
+An explanation can carry the **form** of an action and the **reason** to do it, but not the **outcome**, the
+**automaticity** or the **belief that one can**. Demonstrations change how a movement is made far more than what it
+achieves (movement form 0.77 vs outcome 0.17; Ashford et al. 2006). In-context tool guidance makes the first run fast
+and error-free without making people learn more (Kelleher & Pausch). Changing what people intend changes behaviour by
+only about half as much (d 0.66 -> 0.36; Webb & Sheeran). Attitudes move least of all training outcomes and fade
+(g = .30, decaying; Bezrukova et al.), while knowledge stays. Habits take weeks to months of cued repetition (18 to
+254 days; Lally et al.). So for these kinds of action knowledge the useful output is a page that **shows the form,
+gives the reason honestly, and ends in a hand-over**: an if-then plan tied to a cue in the learner's work, a small
+first task the learner can succeed at, a practice and feedback loop, and something in the environment that keeps
+prompting. Several popular single-lever effects (external focus wording, implementation intentions) shrink sharply
+once publication bias is modelled, so the generator should treat them as cheap defaults, not as guaranteed gains.
+
+## The evidence at a glance
+
+| Finding | Best available number | Confidence | Source note |
+|---|---|---|---|
+| External vs internal focus of attention (instruction wording), motor skills | Chua: performance g = 0.26, retention 0.58, transfer 0.58 (73 and 40 studies). **Bias-corrected** (McKay): 0.01, 0.15, 0.09; Bayes factors favour the null | **contested**; direction plausible, size unknown | [Chua 2021](../../raw/motor-tool-and-behaviour/chua-2021-external-focus-meta-analysis.md), [McKay 2024](../../raw/motor-tool-and-behaviour/mckay-2024-reporting-bias-not-external-focus.md) |
+| Watching a demonstration vs practice only (motor) | movement form 0.77 vs outcome 0.17; serial tasks 1.62 / 0.61; discrete 0.56 / 0.10 | medium (abstract only) | [Ashford et al. 2006](../../raw/motor-tool-and-behaviour/ashford-bennett-davids-2006-observational-modeling-meta-analysis.md) |
+| First-person vs third-person demonstration video (assembly) | accuracy partial eta squared .06 and .08 in two experiments; larger for complex task | medium-low (one task, immediate test) | [Fiorella et al. 2017](../../raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md) |
+| Animation/video for procedural-motor knowledge | d = 1.06 (5 comparisons) vs procedural overall g = 0.39 n.s. (video excluded) | contested, see procedural strand | [Höffler & Leutner](../../raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md), [Berney & Bétrancourt](../../raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md) |
+| In-application overlay tutorial (Stencils) vs paper | 26% faster, fewer errors, less help; **same learning**; confidence 3.55 vs 4.18 (p = .051) | low (n = 22 children) | [Kelleher & Pausch](../../raw/motor-tool-and-behaviour/kelleher-pausch-2005-stencils-based-tutorials.md) |
+| Contextual short video help (ToolClips) vs function-oriented online help | task completion 70% vs 10%; vs operative static help 83.3% vs 56.7% (n.s.) | low-medium (about 10 users) | [Grossman & Fitzmaurice](../../raw/motor-tool-and-behaviour/grossman-fitzmaurice-2010-toolclips.md) |
+| If-then plans (implementation intentions) | 2006: d = .65 (k = 94). **2024: d = .36 (k = 642); behaviour .27, affect regulation .66; bias-adjusted .15-.35** | effect robust, size small; workplace untested | [Sheeran et al. 2024](../../raw/motor-tool-and-behaviour/sheeran-listrom-gollwitzer-2024-implementation-intentions-642-tests.md), [Gollwitzer & Sheeran 2006](../../raw/decision-and-tacit-knowledge/gollwitzer-sheeran-2006-implementation-intentions-meta-analysis.md) |
+| Plan features | if-then .43 vs schedule .29; rehearsed .45 vs .33; **written down .31 vs .44**; in person > online | medium (moderator analyses) | Sheeran et al. 2024 |
+| Changing intention -> changing behaviour | intention d = 0.66 produced behaviour d = 0.36 (47 experiments) | medium-high (abstract only) | [Webb & Sheeran 2006](../../raw/motor-tool-and-behaviour/webb-sheeran-2006-intention-behaviour-meta-analysis.md) |
+| Explaining risks and consequences | intention d = .31, behaviour .23; with response efficacy and self-efficacy also raised: .98 and .45 | medium (abstract only) | [Sheeran, Harris & Epton 2014](../../raw/motor-tool-and-behaviour/sheeran-harris-epton-2014-risk-appraisals-meta-analysis.md) |
+| Threat messages | threat works only under high efficacy (d = 0.31); efficacy works only under high threat (0.71); 6 studies | medium-low | [Peters et al. 2013](../../raw/motor-tool-and-behaviour/peters-ruiter-kok-2013-threatening-communication.md) |
+| Interventions targeting self-efficacy (physical activity) | mean d = 0.16; feedback and vicarious experience associated with higher, persuasion and graded mastery with lower self-efficacy | low-medium (abstract only, moderator correlations) | [Ashford, Edmunds & French 2010](../../raw/motor-tool-and-behaviour/ashford-edmunds-french-2010-changing-self-efficacy.md) |
+| Professional training aimed at attitudes (diversity) | reactions .61, knowledge .57, behaviour .48, **attitudes .30**; attitudes and reactions decay, knowledge stable; integrated > standalone (behaviour .86 vs .42); awareness-only weakest | medium-high (260 samples, full text) | [Bezrukova et al. 2016](../../raw/motor-tool-and-behaviour/bezrukova-2016-diversity-training-meta-analysis.md) |
+| Habit formation by daily cued repetition | 18 to 254 days to 95% of plateau; reported average 66 days; one missed day harmless | medium (abstract plus summaries) | [Lally et al. 2010](../../raw/motor-tool-and-behaviour/lally-2010-how-habits-are-formed.md) |
+| Behaviour change techniques | 93 techniques in 16 groups; 23 of 26 frequent ones coded reliably (kappa >= .60) | high as a vocabulary; says nothing about effects | [Michie et al. 2013](../../raw/motor-tool-and-behaviour/michie-2013-bct-taxonomy-v1.md) |
+
+## What is established
+
+### 1. Demonstrations carry the form of an action, not its result
+
+Observational modelling helps movement **form** about four times as much as movement **outcome**, and helps most for
+**serial** tasks - sequences of movements - (Ashford et al. 2006). This matches the behaviour-modelling result one
+level up: modelling raises knowledge and skill in training much more than behaviour on the job
+([Taylor et al. 2005](../../raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md),
+effect sizes second-hand). Consequence for generation: a page can show *what doing it looks like*; getting the result
+right needs practice with feedback on the result.
+
+### 2. For manual and tool demonstrations, viewpoint, segmentation, signals and brevity matter
+
+- **Viewpoint.** Show hands and work from the learner's own position; the advantage was larger for the more complex
+  task (Fiorella et al. 2017). The proposed mechanism is avoiding a mental left-right transformation.
+- **Segments at subgoal boundaries, short clips, deliberate pauses.** ToolClips settled on 10-25 second clips, the
+  first giving the bare minimum to act (Grossman & Fitzmaurice); van der Meij & van der Meij cut tasks into sub-task
+  videos of about one minute, with pauses of a few seconds at event boundaries.
+- **Signals on the real interface.** A red circle or arrow large enough not to be mistaken for interface, plus zoom
+  (van der Meij); a translucent mask with a hole over the one control to use (Kelleher & Pausch).
+- **Operative, not descriptive.** Help that says how to do the task beats help that says what the tool is
+  (Grossman & Fitzmaurice's own caveat; van der Meij guideline 5, "procedural rather than conceptual"). This is the
+  same finding as minimalism in the [procedural strand](strand-procedural-instructions.md).
+- **Demonstration, then practice with a stated start and goal state** (van der Meij guideline 8).
+
+These are consistent with [segmenting and pre-training](../concepts/segmenting-and-pre-training.md),
+[signaling and contiguity](../concepts/signaling-and-contiguity.md) and
+[worked example, then faded twin](../patterns/worked-example-then-faded-twin.md); what is new is the tool-specific
+form: in-context, operator viewpoint, one control at a time.
+
+### 3. Guidance that prevents errors speeds the first run but does not by itself produce learning
+
+Stencils users were 26% faster with fewer errors and needed less help, but learned the same as paper users and felt
+slightly less able to build a world alone (p = .051) (Kelleher & Pausch; small sample). This is the
+[guided path, then sandbox](../patterns/guided-path-then-sandbox.md) logic and the
+[expertise reversal effect](../concepts/expertise-reversal-effect.md) applied to tools: in-context constraint is a
+good **job aid** and a good **first exposure**; for learning it has to be faded into unguided attempts.
+
+### 4. Changing minds changes behaviour only partly, and less with time
+
+A real change in intention produces about half as large a change in behaviour (Webb & Sheeran 2006). Explaining risks
+moves behaviour by d = .23 on its own (Sheeran et al. 2014). Training aimed at attitudes moves them least of all
+outcomes and the effect decays, while the knowledge taught stays (Bezrukova et al. 2016). Read together: **an
+explanation that persuades is the smaller half of behaviour change.** The other half is planning, practice, feedback
+and the environment.
+
+### 5. "Why" works only next to "how" and "you can"
+
+Risk information works much better when response efficacy and self-efficacy are raised at the same time (behaviour
+d .45 vs .23; Sheeran et al. 2014). Threat has an effect only when efficacy is high (Peters et al. 2013), and the
+authors call threat-only messages potentially counter-productive. In professional training this applies to every
+"cost of getting it wrong" slide or scenario.
+
+### 6. If-then plans are the best-evidenced hand-over from explanation to action, with a small effect
+
+Across 642 tests, forming implementation intentions improved outcomes (d = .36; behaviour .27; affect regulation .66),
+robust to bias but small after correction (Sheeran et al. 2024). The design details are usable by a generator:
+contingent if-then format, a cue at a task juncture or a specific event, inner-speech responses for emotional moments,
+one rehearsal, in-person induction better than online. Workplace communication is named by the authors as
+under-studied.
+
+### 7. Self-efficacy is a separate target from skill, with four sources that an explanation reaches unequally
+
+Bandura distinguishes believing an action works (outcome expectation) from believing one can do it (efficacy
+expectation), and names four sources: mastery, vicarious experience, verbal persuasion, physiological state; mastery
+is the most dependable, persuasion the weakest, and **coping models** who struggle and recover beat polished experts
+(Bandura 1977). A page or deck can deliver vicarious experience, reinterpretation of arousal and (weak) persuasion;
+it can deliver mastery only through small successes in interactive practice.
+
+### 8. Habits are built by cued repetition over weeks to months
+
+Automaticity rises steeply at first and then plateaus; time to plateau varied from 18 to 254 days, one missed
+repetition did not matter, and consistency in the same context mattered (Lally et al. 2010). The BCT taxonomy lists
+*habit formation*, *prompts/cues* and *restructuring the environment* as separate techniques (Michie et al. 2013).
+No page builds a habit; a page can specify the cue, the small behaviour and the repetition plan.
+
+### 9. A shared vocabulary exists for what an intervention contains
+
+BCTTv1 gives 93 named techniques in 16 groups with reliable coding for the frequent ones (Michie et al. 2013). The
+explanation-like ones (*instruction on how to perform the behaviour*, *demonstration of the behaviour*, *information
+about consequences*) are a small share of the list. This is useful as a checklist and as a tagging scheme for
+generated training kits, but it does not rank techniques by effect.
+
+## What is contested (recorded, not resolved)
+
+1. **External focus of attention.** Chua et al. (2021; Wulf as author) conclude that EF is superior and robust to
+   publication bias (learning g = 0.58). McKay et al. (2024), re-analysing the same data with robust Bayesian
+   meta-analysis, find strong evidence of publication bias and negligible corrected effects (performance g = 0.01,
+   retention 0.15), while explicitly saying uncertainty remains and moderators may exist. Neither side disputes that
+   the instruction costs nothing. Working position for the wiki: use effect-focused wording as a default, cite no
+   effect size for it.
+2. **Implementation intentions: d = .65 (2006, k = 94) vs d = .36 (2024, k = 642) vs .15 (RoBMA).** The 2006 number
+   is already in the wiki's [decision strand](strand-decision-and-tacit-knowledge.md) (section 8). The 2024 paper by
+   two of the same authors supersedes it; the decision strand's number should be read with this correction.
+3. **Writing the plan down.** Sheeran et al. 2024 found that recording one's plan was associated with *smaller*
+   effects (d = .31 vs .44). Course material commonly ends with a written action plan (assumption about common
+   practice). This is a moderator analysis, not an experiment; it does not show that writing harms, but it means
+   "the learner typed a plan into a form" is not evidence that the plan will work. Rehearsal (saying or repeating
+   the plan) was associated with larger effects.
+4. **Which self-efficacy source is strongest.** Bandura (1977) ranks mastery first and persuasion last. Ashford,
+   Edmunds & French (2010) agree on persuasion (associated with lower self-efficacy) but found *graded mastery* also
+   associated with lower self-efficacy, and feedback on own or others' performance with the highest. Kelleher &
+   Pausch's guided-success condition produced slightly lower confidence. Possible reconciliation (assumption):
+   mastery only builds efficacy when the learner can attribute the success to themselves, which heavy scaffolding
+   and pre-planned grading may undermine.
+5. **Video vs static for tool and procedural-motor skills.** ToolClips beat function-oriented help hugely but not
+   operative static help (n.s.); van der Meij reports video beating a paper tutorial (their own studies, not read).
+   The [procedural strand](strand-procedural-instructions.md) records the same tension at meta-analytic level
+   (Höffler & Leutner d = 1.06 for procedural-motor vs Berney & Bétrancourt n.s. for procedural). The safe reading:
+   human hand and body movement favours video or animation; screen procedures can be carried by operative text with
+   annotated screenshots, with video as an option.
+6. **Mandatory training.** Bezrukova et al. found mandatory diversity training had larger behavioural effects but
+   worse reactions than voluntary training. This cuts against the rule that learner choice always helps, and against
+   using reaction scores as a quality signal (consistent with
+   [perceived versus actual learning](../concepts/perceived-versus-actual-learning.md)).
+7. **"21 days to a habit"** is a popular claim; a UCL research group's summary calls it a myth, and the measured range is
+   18-254 days (Lally et al.).
+
+## Where an explanation has to hand over to practice
+
+| Kind of action knowledge | What a page, static visual or deck can do | What it cannot do; hand over to | Evidence |
+|---|---|---|---|
+| **Motor skill** (handling equipment, body technique, demonstration on a flipchart) | Show the form: key frames or short clip from the operator's viewpoint, segmented at subgoals; one cue per step phrased as the effect on the world | The outcome and the feel: practice with feedback on the result; coach observation | Ashford 2006; Fiorella 2017; Chua/McKay |
+| **Tool or software skill** (Jira board, OKR tool, Miro) | Operative step list with annotated screenshots, one control per step, signals on the real interface; short clips per subtask; practice file with start and goal state | Fluency and recall without the aid: unguided attempt on a practice file, then the real task; the aid stays available as a job aid | van der Meij 2013; Kelleher & Pausch; Grossman & Fitzmaurice |
+| **Habit** (weekly 1:1, writing the sprint goal first, asking before advising) | Name the cue, the minimal behaviour and why; let the learner write and rehearse an if-then plan; show a coping model's first weeks | The repetition itself, over weeks: reminders, self-monitoring, a peer or manager who asks, a changed calendar or template | Lally 2010; Sheeran 2024; Michie 2013 |
+| **Self-efficacy** ("I can hold this conversation") | Coping model similar to the learner; normalise arousal; feedback on others' attempts; a first task small enough to succeed at | Mastery: real attempts with feedback, attributed to the learner's own effort | Bandura 1977; Ashford 2010 |
+| **Attitude or value** (psychological safety, outcome orientation, transparency) | Explain the reasons and consequences honestly, alongside how to act and why the learner can; contrasting cases of the value in action | Lasting attitude change: repeated behaviour in an organisation that reinforces it; integration with other initiatives | Bezrukova 2016; Webb & Sheeran 2006; Sheeran 2014; Peters 2013 |
+
+### The boundary between explanation and persuasion
+
+The sources in this strand give a practical line, not a philosophical one (our synthesis, assumption where not
+cited):
+
+- An **explanation** of a behaviour states what to do, why it works and under which conditions, with sources, and
+  leaves the decision to the learner. It is honest about uncertainty ("the effect is small"; "the evidence is from
+  health behaviour").
+- **Persuasion** adds techniques aimed at the decision itself: threat, social proof, identity appeals, commitment
+  devices. BCTTv1 lists many of these (*credible source*, *framing/reframing*, *identity associated with changed
+  behaviour*, *anticipated regret*). They are legitimate in training the learner has chosen, but should be visible
+  as such. Threat without efficacy can backfire (Peters 2013); persuasion about capability is the weakest efficacy
+  source (Bandura 1977) and was associated with lower self-efficacy in one meta-analysis (Ashford 2010).
+- For the owner's context (DACH trainers, works councils), material that tries to change attitudes or values of
+  employees is likely to be scrutinised (assumption). A generator should label persuasive elements and should never
+  invent consequences, statistics or testimonials to make the case stronger (the wiki's general fact-binding rule).
+
+## What it means for generating explanations of action knowledge from text
+
+### What to extract from the input text
+
+An extension of the step object proposed in the [procedural strand](strand-procedural-instructions.md) and the
+step-as-data idea ([steps as data](../concepts/steps-as-data.md)) (assumption: not tested):
+
+- `knowledge_kind`: motor | tool | habit | attitude (in addition to the procedure / decision / interpersonal kinds
+  of the neighbouring strands).
+- For motor and tool steps: `actor_viewpoint` (what the operator sees), `control` (the one thing touched),
+  `effect_cue` (the visible effect to attend to, not the body movement), `subgoal` (segment boundary),
+  `start_state` and `goal_state` for the practice task.
+- For habits: `cue` (situation in the learner's work, ideally a task juncture or a specific event), `response`
+  (smallest observable behaviour, or an inner-speech line for emotional moments), `frequency`, `reminder` (what in the
+  environment prompts it).
+- For attitudes and values: `claim` and its `source`, `consequence` (only if sourced), `how_to_act` (at least one
+  concrete behaviour), `efficacy_support` (model, small first task), `persuasive_elements` (flagged list).
+- `bct_tags`: the BCTTv1 labels each element implements, so the kit shows what is explanation and what is a
+  hand-over (assumption; proposed, not tested).
+- `handover`: what practice, feedback and environmental support must follow, and who provides it (trainer, manager,
+  peer, tool).
+
+### What to render
+
+- **Motor:** key-frame panels from the operator's viewpoint ([key-frame panels](../patterns/key-frame-panels.md)), or
+  a short clip per subgoal if video is available; each frame captioned with one effect cue. Avoid mirrored
+  third-person views for complex steps (Fiorella 2017).
+- **Tool:** an operative step list with one annotated screenshot per step (signal on the control, zoomed), grouped
+  under subgoal headings; optionally 10-60 second clips per subgoal; end with a practice task with stated start and
+  goal; then an unguided variant (Kelleher & Pausch; van der Meij). In interactive HTML, an in-context overlay is a
+  job-aid mode, not the learning mode.
+- **Habit:** a one-screen "cue -> behaviour -> reminder" card, a coping model's story over several weeks (with
+  setbacks), and an if-then plan builder that asks the learner to **say or rehearse** the plan, not only type it
+  (Sheeran 2024; the rehearsal design is our inference). A realistic time line ("weeks to months") replaces "21 days"
+  (Lally 2010).
+- **Attitude or value:** a "why - how - you can" triplet as the minimum unit: never a consequence slide without a
+  concrete behaviour and an efficacy element next to it (Sheeran 2014; Peters 2013). Contrasting cases of the value
+  in action ([contrasting cases](../patterns/contrasting-cases.md)) rather than declarations of the value.
+- **Every action-knowledge kit ends in a hand-over block:** the first real task, when, with whom, how feedback comes,
+  and what in the environment will cue it (assumption: derived from points 4, 6 and 8 above).
+
+### Checks before shipping
+
+- Does every demonstration have practice after it? (Ashford 2006; van der Meij guideline 8.)
+- Is each motor or tool cue phrased as an effect, not a body movement? (cheap default; contested effect size.)
+- Is every consequence or risk element paired with how-to and efficacy elements, and is every consequence sourced?
+- Are persuasive elements labelled, and are no testimonials, numbers or outcomes invented?
+- Does the kit claim habit or attitude change it cannot deliver (e.g. "after this module you will...")? Rephrase as
+  "you will have a plan and a first step".
+- Are reaction or confidence ratings the only success measure? They are not evidence of behaviour change
+  (Bezrukova 2016; [perceived versus actual learning](../concepts/perceived-versus-actual-learning.md)).
+
+## Exemplars with URLs
+
+- **Stencils** in Alice (in-application overlay tutorial with a hole over the next control):
+  https://www.cs.cmu.edu/~caitlin/kelleherCHI05.pdf ([note](../../raw/motor-tool-and-behaviour/kelleher-pausch-2005-stencils-based-tutorials.md)).
+- **ToolClips** (tooltips with 10-25 s narrated clips, Paint.NET and AutoCAD):
+  https://research.autodesk.com/app/uploads/2023/03/toolclips-an-investigation-of.pdf_recbnW20cbxDanglq.pdf
+  ([note](../../raw/motor-tool-and-behaviour/grossman-fitzmaurice-2010-toolclips.md)).
+- **TechSmith Camtasia "Getting Started" videos** and the authors' Word formatting videos, as analysed by van der
+  Meij & van der Meij (2013); the TechSmith URL given in the paper (http://www.techsmith.com/tutorial-camtasia-7.html)
+  was not checked and probably refers to an outdated product version
+  ([note](../../raw/motor-tool-and-behaviour/van-der-meij-2013-eight-guidelines-software-video.md)).
+- **First-person circuit assembly video** (figures in Fiorella et al. 2017, https://dspace.library.uu.nl/handle/1874/356693).
+- **BCT Taxonomy online and training**: https://www.bct-taxonomy.com/ (site loads; content not reviewed) - a
+  searchable list of techniques with definitions, a model for a tagged "what this element does" layer.
+- **NCSCT** (UK National Centre for Smoking Cessation and Training), named by Michie et al. as a national training
+  programme built on BCTs: https://www.ncsct.co.uk/ (site loads; content not reviewed).
+- **WOOP** (Wish, Outcome, Obstacle, Plan): https://woopmylife.org/ - describes itself as "a science-based mental
+  strategy" to fulfil wishes and change habits; it is an exemplar of an explanation that ends in an
+  obstacle-based if-then plan. Its research basis (mental contrasting with implementation intentions) was not read
+  in this strand (unverified).
+
+## How this strand relates to existing pages
+
+- [Key-frame panels](../patterns/key-frame-panels.md) and [one step list, many renders](../patterns/one-step-list-many-renders.md):
+  the motor and tool rules (operator viewpoint, one control per frame, effect cue in the caption) are refinements.
+- [Worked example, then faded twin](../patterns/worked-example-then-faded-twin.md) and
+  [guided path, then sandbox](../patterns/guided-path-then-sandbox.md): the Stencils result is the tool-skill case
+  for fading in-context guidance.
+- [Segmenting and pre-training](../concepts/segmenting-and-pre-training.md),
+  [signaling and contiguity](../concepts/signaling-and-contiguity.md),
+  [animation versus static graphics](../concepts/animation-versus-static-graphics.md): software-video guidelines
+  apply these to screencasts.
+- [Scenario-based learning](../concepts/scenario-based-learning.md) and
+  [branching scenario](../patterns/branching-scenario.md): a branching scenario can deliver vicarious experience and
+  a safe first "mastery" for interpersonal skills; Bandura's coping-model finding argues for showing a protagonist who
+  recovers from a weak move.
+- [Refutation text and conceptual change](../concepts/refutation-text-and-conceptual-change.md): attitudes are not
+  misconceptions; the refutation pattern changes beliefs about facts, but the attitude evidence here suggests that
+  stating the better view does little lasting work without behaviour and environment (inference).
+- [Motivation, macro and micro](../concepts/motivation-macro-and-micro.md): "why care" in an explanation is the
+  outcome-expectation half; self-efficacy is a second, separate motivational target.
+- Neighbouring strands: behaviour modelling, error management and transfer
+  ([skill learning science](strand-skill-learning-science.md)); checklists and job aids
+  ([procedural instructions](strand-procedural-instructions.md)); if-then rules for judgement
+  ([decisions](strand-decision-and-tacit-knowledge.md)); feedback interventions and observation forms
+  ([interpersonal skills](strand-interpersonal-skills.md)).
+
+## Open questions
+
+1. Does effect-focused wording ("watch the other person's reaction" instead of "watch your tone") help in
+   conversation skills at all? No source tests it; the motor evidence itself is contested.
+2. Do implementation intentions work for **workplace communication** behaviours (e.g. "If an employee says 'that is
+   not my job', then I ask what they see as their job")? The 2024 meta-analysis names this as a gap. A cheap test in
+   the owner's trainings would be valuable.
+3. Should the generated if-then plan be typed, spoken, rehearsed with a peer, or all three? The moderator result on
+   recording vs rehearsal needs an experimental test.
+4. What is the "first-person view" of an interpersonal demonstration - camera at the listener's eye line, or the
+   leader's? Untested.
+5. Does a branching scenario produce **mastery** experience in Bandura's sense, or only vicarious experience? If
+   learners attribute success to the scenario's design, the efficacy gain may be small (assumption).
+6. How should generated material handle the explanation/persuasion line for **works councils** and DACH
+   co-determination? A labelling convention for persuasive elements is proposed above but not designed or tested.
+7. Can BCT tagging of generated kits be done reliably by an LLM? Human coders reached kappa >= .60 on 23 of 26
+   frequent techniques after training; LLM coding was not checked.
+8. What follow-up after a workshop is the minimum that turns a plan into a habit (reminder frequency, manager
+   involvement)? Habit-formation evidence is from health behaviours; the transfer strand's finding that supervisor
+   support matters (skill learning science strand) points in the same direction.
+
+## Pages proposed from this strand (not yet created)
+
+Concepts: self-efficacy and its four sources; the intention-behaviour gap and explanation vs persuasion;
+implementation intentions (update of the 2006 figure); habit formation; behaviour change technique taxonomy;
+attentional focus of instructions (with the contested status); demonstration and video modelling for motor and tool
+skills; attitude change in professional training. Patterns: operator-view demonstration; in-context tool overlay
+(job-aid mode, faded for learning); why-how-you-can triplet; if-then plan builder; coping model; hand-over block.
+See the strand's structured output for details and the existing page each would extend.
