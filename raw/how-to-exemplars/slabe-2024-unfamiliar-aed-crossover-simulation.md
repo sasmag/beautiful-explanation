@@ -29,6 +29,10 @@ buttons) works for lay users; ERC/AHA documents on the design of CPR instruction
 - Background cited by the authors (not read): visibility of the power-on mechanism, ease of finding the pads,
   clear pad-placement instructions and step-by-step CPR instructions shorten time and improve pad position
   (Mosesso et al.; Lei et al.); courses often train on one model and skip unpacking and switching on.
+- Nuance (verified 2026-12-03): the authors report that more than half of participants followed the voice instructions with an
+  unfamiliar AED but did not listen to them with the familiar one, and note that adherence to voice instructions could itself
+  lengthen time to shock. Audio prompts therefore both helped users and may cost time; the study did not test prompts against
+  no prompts, and all counts are interview mentions, not experimental contrasts.
 - Recommendation: train with several AED models; manufacturers should use research when designing devices.
 - Limits: simulation immediately after training; small device set; self-reported emotions.
 

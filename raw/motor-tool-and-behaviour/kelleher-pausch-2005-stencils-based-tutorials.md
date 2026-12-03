@@ -17,12 +17,19 @@ on the overlay carries the step's text. Evaluated in Alice (a 3D programming env
 - Problems addressed (from the authors' user testing): learners cannot find the component pictured in the
   instructions, lose their place when switching between instructions and application, skip steps, and make
   unintended changes that put the application into a state the tutorial did not foresee.
-- Study: 22 Girl Scouts (middle-school age) from three troops, 11 per condition, same tutorial on paper vs Stencils.
-- Stencils users finished the tutorial **26% faster**, skipped fewer steps (p = .012), made fewer erroneous changes to
-  the worlds (p = .023) and to the interface (p = .069), and asked for human help less often.
-- **Learning was statistically similar** in both conditions (quiz after the tutorial).
+- Study: 22 Cadette Girl Scouts aged 12 to 16 (18 of 22 aged 12-13) from three troops, 11 per condition, same
+  tutorial on paper vs Stencils.
+- Stencils users finished the tutorial **26% faster (mean 47 min 22 s vs 59 min 22 s; p = .057, not significant at
+  .05, although the abstract states the 26% without a p value)**, skipped fewer steps (p = .012) and made fewer
+  erroneous changes to the worlds (p = .023). Fewer erroneous changes to the interface (p = .069) and less need for
+  human help (p = .08) were **not significant at .05**. Mean skipped steps 1.27 vs 3.82; world errors 1.00 vs 5.09;
+  interface errors 1.36 vs 4.55 (Stencils vs paper). So errors were reduced, not eliminated.
+- **Learning was statistically similar** in both conditions (quiz after the tutorial: 4.82 vs 5.00 of 6 correct,
+  p = .746; quiz time p = .721). Quiz timing data came from only 8 Stencils and 6 paper users who performed all steps.
+- Stencils users were *more* confident that they had completed the tutorial steps correctly (4.55 vs 3.64, p = .029).
 - Stencils users rated their confidence in building a world on their own slightly lower (3.55 vs 4.18 on a 5-point
-  scale, p = .051).
+  scale, p = .051; borderline, not significant at .05; the authors call it "unexpected" and say it needs more
+  research).
 - The authors expect the technique to help most in highly spatial, mainly point-and-click interfaces. Implementation
   lessons: the tutorial must verify that objects needed later were created and not deleted, and the application must
   report layout changes to the tutorial.

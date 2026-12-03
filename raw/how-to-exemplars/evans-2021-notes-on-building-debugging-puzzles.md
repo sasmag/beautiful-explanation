@@ -40,7 +40,7 @@ that I don't".
 Twine (SugarCube story format), authored as text in .twee files with tweego and version control; output is one
 self-contained HTML file of about 800 KB with base64-inlined images.
 
-**Feedback after release**: about 180 replies of the kind "I love this, I learned something"; people valued
+**Feedback after release**: "maybe 180" replies (her estimate) of the kind "I love this, I learned something"; people valued
 learning to read tcpdump output and the "what you know" list. The most common critique: "In this situation I
 would have done X but you didn't include X as an option" (ping the host, check the log, run netstat); some
 found it too linear. Her fix: playtest and ask for the option people wished they had; because the bug is

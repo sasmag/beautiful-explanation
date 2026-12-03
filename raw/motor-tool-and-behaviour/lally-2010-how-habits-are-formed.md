@@ -21,9 +21,12 @@ https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/
   shrink to a plateau. The model fitted for 62 individuals, 39 with a good fit; more consistent performance went with
   better fit.
 - Time to reach 95% of the individual's automaticity plateau ranged **from 18 to 254 days** (254 extrapolated
-  beyond the 84 days).
-- Both secondary summaries give **66 days** as the average time to peak automaticity (unverified against the paper;
-  whether this is a mean or a median was not checked).
+  beyond the 84 days; abstract re-checked 2026-12-03). The curve fitted for only 62 of 82 analysed participants and
+  fitted well for 39, so the range and the 66-day figure describe a subset (which subset: unverified).
+- Both secondary summaries give **66 days** as the average time to peak automaticity (re-read 2026-12-03: the UCL
+  blog says "on average", the BPS digest "the average time to reach maximum automaticity was 66 days"; still
+  unverified against the paper, and which participants it is based on, all 82 or the 62 or 39 with fitted curves,
+  and whether mean or median, is not stated in either summary).
 - Missing a single opportunity did not materially affect habit formation (abstract); the BPS summary adds that many
   missed repetitions may lower the plateau.
 - The UCL summary reports that simpler behaviours (a glass of water) plateaued faster than more complex ones

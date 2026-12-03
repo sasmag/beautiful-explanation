@@ -38,3 +38,8 @@ beside the dialogue). A generator can render it in both directions: as a worked 
 its hidden column, then a rewritten version that surfaces and inquires) and as a template for learners to fill
 with their own case, which also matches the behaviour modelling finding that trainee-generated scenarios aid
 transfer (assumption that the two combine well).
+
+## Verification (2026-12-03)
+Handout re-read (2 pages). Confirmed: procedure steps, the 5-minute sketch, the right-hand then left-hand order,
+the coach questions, the rewrite instruction, the role swap and the sharing step; the quote is verbatim apart from
+the leading "Now". No evidence of effect in the handout. No changes needed.

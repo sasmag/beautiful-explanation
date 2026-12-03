@@ -23,6 +23,10 @@ from the learner's own viewpoint (**first-person**, camera over the model's shou
 - Experiment 2: 121 Dutch students, complex task only; perspective x explaining (explaining how to build the circuit
   during the test). First-person again improved accuracy (F(1,116) = 10.64, eta = .08); the time difference was not
   significant (p = .080). Explaining did not moderate the effect.
+- Re-checked 2026-12-03 against the publisher PDF: sample sizes, F values (6.38, 10.64), partial eta squared values
+  (.06, .08, .05), p = .080 for time in Experiment 2 and the stated limitations are correct. Both circuits in
+  Experiment 1 had eight components; "complexity" differed in the number of unique components (6 vs 5) and the
+  constraints on placement.
 - The authors propose a "perspective principle" for instructional video and explain it with embodied cognition: a
   third-person view requires a mental spatial transformation (mirror reversal of left and right) that loads working
   memory.

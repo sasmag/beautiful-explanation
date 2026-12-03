@@ -14,12 +14,13 @@ pre-peer-review version; the PDF link returned an HTML page. Meta-analysis of ph
 explicitly targeted self-efficacy in healthy adults, relating the techniques used to the change in self-efficacy.
 
 ## Key points
-- 27 intervention studies, 5,501 participants.
+- 27 intervention studies, 5,501 participants (re-checked 2026-12-03 against the abstract; numbers correct).
 - Overall relationship between interventions and change in self-efficacy: **small, mean d = 0.16** (p < .001), with
   significant heterogeneity.
 - Techniques associated with the **highest** self-efficacy: **feedback on past performance or on others'
   performance**; **vicarious experience** was also associated with higher self-efficacy.
-- Techniques associated with **lower** self-efficacy: **persuasion, graded mastery and barrier identification.**
+- Techniques associated with **lower** self-efficacy: **persuasion, graded mastery and barrier identification.** The
+  abstract says "associated with"; it gives no effect sizes per technique (unverified beyond direction).
 - The authors present the results as recommendations for intervention developers (details not read).
 - Not visible in the abstract: how techniques were coded, effect sizes per technique, whether studies measured
   behaviour as well as self-efficacy (unverified).

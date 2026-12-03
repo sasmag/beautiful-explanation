@@ -21,6 +21,10 @@ people learning a movement watched a demonstration (observational modelling) com
 - The authors read this through a visual-perception account: demonstrations mainly convey the **relative motions**
   needed to approximate the modelled movement.
 - Number of studies, moderators beyond task type and bias analyses were not visible in the abstract (unverified).
+- Re-checked 2026-12-03 against the abstract (OpenAlex record): all numbers above are correct. The effects are the
+  authors' unbiased effect size (delta_uBi), not Hedges' g; confidence intervals are not in the abstract. MD and MO
+  come from different dependent measures in different studies, so "about four times as much" compares two averages,
+  not a within-study ratio (our reading).
 
 ## Why it matters for this wiki
 A demonstration (video, animation, key frames) is a strong carrier of the *shape* of an action, especially a sequence

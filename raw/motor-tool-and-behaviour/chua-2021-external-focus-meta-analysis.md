@@ -17,7 +17,8 @@ attention on body movements) induced by instructions or feedback. Gabriele Wulf,
 ## Key points
 - Inclusion: peer-reviewed English-language experiments published February 1998 - April 2019 that compared EF with
   IF (or two kinds of EF) on a motor skill; within-participant designs for performance, between-participants designs
-  for learning (retention and transfer).
+  for learning (retention and transfer) (unverified on re-check 2026-12-03: full text not reachable again; the
+  abstract and McKay et al. 2024 were re-read and agree on the numbers below).
 - **Performance** (73 studies, 1,824 participants): Hedges' g = 0.264 (95% CI 0.217-0.310) in favour of EF.
 - **Learning, retention** (40 studies, 1,274 participants): g = 0.583 (0.425-0.741); **transfer** g = 0.584
   (0.325-0.842).
@@ -31,11 +32,16 @@ attention on body movements) induced by instructions or feedback. Gabriele Wulf,
   only non-affirmative results; trim-and-fill and p-curve were reported in supplementary material (not read). The
   authors concluded that the effect was robust to bias; this conclusion is disputed by McKay et al. 2024
   (see [mckay-2024-reporting-bias-not-external-focus.md](mckay-2024-reporting-bias-not-external-focus.md)).
+  Re-check 2026-12-03, via McKay et al.'s description of Chua et al.: Chua et al. themselves **reported evidence of
+  funnel-plot asymmetry** (consistent with selective reporting), ran a fail-safe-style worst-case analysis, and
+  concluded that no amount of reporting bias could reduce the effect to null; their **primary estimates assume no
+  bias** (as in all seven earlier meta-analyses). McKay et al. argue the worst-case analysis holds only under one
+  assumed censoring model.
 - Theory named: the constrained action hypothesis (an internal focus makes the performer constrain an otherwise
   automatic movement) and the OPTIMAL theory of Wulf & Lewthwaite (2016) (not read here).
 
 ## Short quotes (optional, each < 40 words)
-- "a small (i.e., one or two-word) difference in the wording of instructions can lead to distinct differences in
+- (quote not re-checked 2026-12-03, full text unavailable: unverified) "a small (i.e., one or two-word) difference in the wording of instructions can lead to distinct differences in
   performance or learning outcomes" (introduction, citing Wulf 2013)
 
 ## Why it matters for this wiki

@@ -13,7 +13,9 @@ evidence that intentions cause behaviour is correlational; this meta-analysis us
 intervention significantly changed intention relative to a control, and then compares later behaviour.
 
 ## Key points
-- 47 experimental tests met the criteria.
+- 47 experimental tests met the criteria (re-checked 2026-12-03 against the abstract; numbers and quote correct).
+- "About half" is our ratio of the two averages (0.36 / 0.66); the two d values come from the experiments that
+  significantly raised intention, so they do not describe interventions that fail to change intention.
 - **A medium-to-large change in intention (d = 0.66) produced a small-to-medium change in behaviour (d = 0.36).**
 - Conceptual factors, methodological features and intervention characteristics moderated intention-behaviour
   consistency (which ones was not visible in the abstract; unverified).

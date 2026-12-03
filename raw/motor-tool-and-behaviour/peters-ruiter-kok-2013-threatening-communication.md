@@ -17,7 +17,12 @@ threat and efficacy orthogonally or did not measure behaviour.
 - Inclusion: full factorial, orthogonal manipulation of threat and efficacy, and behaviour as the outcome. Only **six
   studies** qualified.
 - Result: a significant threat x efficacy interaction. **Threat had an effect only under high efficacy (d = 0.31);
-  efficacy had an effect only under high threat (d = 0.71).**
+  efficacy had an effect only under high threat (d = 0.71).** Re-checked 2026-12-03 against the PMC full text (random
+  effects, one outlier study #43 excluded): interaction d = -0.34 (p = .004); threat at low efficacy d = -0.32
+  (p = .074, not significant, but pointing the wrong way, which is the basis of the "backfire" warning); threat at
+  high efficacy +0.31 (p = .036); efficacy at low threat 0.07 (n.s.); efficacy at high threat 0.71 (p < .0001);
+  threat main effect 0.11 (n.s.), efficacy main effect 0.52. The main-effect analysis had 8 studies, the interaction
+  analysis 6 after excluding #43; the authors say power may be a problem.
 - Earlier inconsistent findings are attributed to flawed methodology, including a "significant outcome bias" and
   the use of attitudes or intentions instead of behaviour.
 - The authors note that over 80% of mass-media threat communications lack an efficacy component (citing Cohen,

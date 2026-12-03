@@ -23,6 +23,8 @@ with no instruction format found; this strand is meant to fill it.
 
 Sixteen raw notes in `raw/motor-tool-and-behaviour/`, one per source, all accessed 2026-12-03.
 
+The numbers in this strand were re-checked against the sources on 2026-12-03 and several corrected; see "Verification (2026-12-03)" at the end of this page.
+
 - **Read in full (11):** Chua et al. 2021 and McKay et al. 2024 (external focus meta-analysis and its re-analysis);
   Fiorella et al. 2017 (first-person video); Kelleher & Pausch 2005 (Stencils); Grossman & Fitzmaurice 2010
   (ToolClips); van der Meij & van der Meij 2013 (software video guidelines); Michie et al. 2013 (BCT taxonomy);
@@ -38,15 +40,16 @@ Sixteen raw notes in `raw/motor-tool-and-behaviour/`, one per source, all access
 The populations matter even more here than in the neighbouring strands. Motor evidence is from lab tasks (balance
 platforms, golf putts, circuit boards). Tool evidence is from small HCI studies (10 to 22 participants per
 study) in one application each. Habit and planning evidence is mostly **health behaviour** (diet, exercise,
-screening). Attitude evidence is mostly **diversity training**. None of it tests leadership conversations, OKR or
-agile practice; every transfer to the owner's topics below is an assumption unless marked otherwise.
+screening). Attitude evidence is mostly **diversity training**, and in the one large meta-analysis about three
+quarters of the samples are students (198 of 260; verified 2026-12-03). None of it tests leadership conversations,
+OKR or agile practice; every transfer to the owner's topics below is an assumption unless marked otherwise.
 
 ## What this strand teaches, in one paragraph
 
 An explanation can carry the **form** of an action and the **reason** to do it, but not the **outcome**, the
 **automaticity** or the **belief that one can**. Demonstrations change how a movement is made far more than what it
-achieves (movement form 0.77 vs outcome 0.17; Ashford et al. 2006). In-context tool guidance makes the first run fast
-and error-free without making people learn more (Kelleher & Pausch). Changing what people intend changes behaviour by
+achieves (movement form 0.77 vs outcome 0.17; Ashford et al. 2006). In-context tool guidance makes the first run faster (26%, p = .057) and with fewer errors without making people learn
+more (Kelleher & Pausch). Changing what people intend changes behaviour by
 only about half as much (d 0.66 -> 0.36; Webb & Sheeran). Attitudes move least of all training outcomes and fade
 (g = .30, decaying; Bezrukova et al.), while knowledge stays. Habits take weeks to months of cued repetition (18 to
 254 days; Lally et al.). So for these kinds of action knowledge the useful output is a page that **shows the form,
@@ -63,17 +66,17 @@ once publication bias is modelled, so the generator should treat them as cheap d
 | Watching a demonstration vs practice only (motor) | movement form 0.77 vs outcome 0.17; serial tasks 1.62 / 0.61; discrete 0.56 / 0.10 | medium (abstract only) | [Ashford et al. 2006](../../raw/motor-tool-and-behaviour/ashford-bennett-davids-2006-observational-modeling-meta-analysis.md) |
 | First-person vs third-person demonstration video (assembly) | accuracy partial eta squared .06 and .08 in two experiments; larger for complex task | medium-low (one task, immediate test) | [Fiorella et al. 2017](../../raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md) |
 | Animation/video for procedural-motor knowledge | d = 1.06 (5 comparisons) vs procedural overall g = 0.39 n.s. (video excluded) | contested, see procedural strand | [Höffler & Leutner](../../raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md), [Berney & Bétrancourt](../../raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md) |
-| In-application overlay tutorial (Stencils) vs paper | 26% faster, fewer errors, less help; **same learning**; confidence 3.55 vs 4.18 (p = .051) | low (n = 22 children) | [Kelleher & Pausch](../../raw/motor-tool-and-behaviour/kelleher-pausch-2005-stencils-based-tutorials.md) |
-| Contextual short video help (ToolClips) vs function-oriented online help | task completion 70% vs 10%; vs operative static help 83.3% vs 56.7% (n.s.) | low-medium (about 10 users) | [Grossman & Fitzmaurice](../../raw/motor-tool-and-behaviour/grossman-fitzmaurice-2010-toolclips.md) |
-| If-then plans (implementation intentions) | 2006: d = .65 (k = 94). **2024: d = .36 (k = 642); behaviour .27, affect regulation .66; bias-adjusted .15-.35** | effect robust, size small; workplace untested | [Sheeran et al. 2024](../../raw/motor-tool-and-behaviour/sheeran-listrom-gollwitzer-2024-implementation-intentions-642-tests.md), [Gollwitzer & Sheeran 2006](../../raw/decision-and-tacit-knowledge/gollwitzer-sheeran-2006-implementation-intentions-meta-analysis.md) |
+| In-application overlay tutorial (Stencils) vs paper | 26% faster (p = .057, n.s. at .05); fewer skipped steps (p = .012) and world errors (p = .023); interface errors (p = .069) and help requests (p = .08) n.s.; **same learning** (4.82 vs 5.00 of 6, p = .746); confidence to build alone 3.55 vs 4.18 (p = .051) | low (n = 22 girls aged 12-16, one application) | [Kelleher & Pausch](../../raw/motor-tool-and-behaviour/kelleher-pausch-2005-stencils-based-tutorials.md) |
+| Contextual short video help (ToolClips) vs function-oriented online help | task completion 70% vs 10% (p < .001); a week later vs operative static help 83.3% vs 56.7% (p = .10, n.s.), time 166 s vs 242 s (p < .05) | low-medium (10 users, one application) | [Grossman & Fitzmaurice](../../raw/motor-tool-and-behaviour/grossman-fitzmaurice-2010-toolclips.md) |
+| If-then plans (implementation intentions) | 2006: d = .65 (k = 94). **2024: d = .36 (k = 642); behaviour .27, affect regulation .66; bias-adjusted .15-.35** | effect robust, size small; workplace samples k = 23, d = .26; workplace *communication* hardly tested | [Sheeran et al. 2024](../../raw/motor-tool-and-behaviour/sheeran-listrom-gollwitzer-2024-implementation-intentions-642-tests.md), [Gollwitzer & Sheeran 2006](../../raw/decision-and-tacit-knowledge/gollwitzer-sheeran-2006-implementation-intentions-meta-analysis.md) |
 | Plan features | if-then .43 vs schedule .29; rehearsed .45 vs .33; **written down .31 vs .44**; in person > online | medium (moderator analyses) | Sheeran et al. 2024 |
 | Changing intention -> changing behaviour | intention d = 0.66 produced behaviour d = 0.36 (47 experiments) | medium-high (abstract only) | [Webb & Sheeran 2006](../../raw/motor-tool-and-behaviour/webb-sheeran-2006-intention-behaviour-meta-analysis.md) |
 | Explaining risks and consequences | intention d = .31, behaviour .23; with response efficacy and self-efficacy also raised: .98 and .45 | medium (abstract only) | [Sheeran, Harris & Epton 2014](../../raw/motor-tool-and-behaviour/sheeran-harris-epton-2014-risk-appraisals-meta-analysis.md) |
-| Threat messages | threat works only under high efficacy (d = 0.31); efficacy works only under high threat (0.71); 6 studies | medium-low | [Peters et al. 2013](../../raw/motor-tool-and-behaviour/peters-ruiter-kok-2013-threatening-communication.md) |
+| Threat messages | threat works only under high efficacy (d = 0.31; at low efficacy d = -0.32, n.s.); efficacy works only under high threat (0.71); 6 studies | medium-low | [Peters et al. 2013](../../raw/motor-tool-and-behaviour/peters-ruiter-kok-2013-threatening-communication.md) |
 | Interventions targeting self-efficacy (physical activity) | mean d = 0.16; feedback and vicarious experience associated with higher, persuasion and graded mastery with lower self-efficacy | low-medium (abstract only, moderator correlations) | [Ashford, Edmunds & French 2010](../../raw/motor-tool-and-behaviour/ashford-edmunds-french-2010-changing-self-efficacy.md) |
-| Professional training aimed at attitudes (diversity) | reactions .61, knowledge .57, behaviour .48, **attitudes .30**; attitudes and reactions decay, knowledge stable; integrated > standalone (behaviour .86 vs .42); awareness-only weakest | medium-high (260 samples, full text) | [Bezrukova et al. 2016](../../raw/motor-tool-and-behaviour/bezrukova-2016-diversity-training-meta-analysis.md) |
-| Habit formation by daily cued repetition | 18 to 254 days to 95% of plateau; reported average 66 days; one missed day harmless | medium (abstract plus summaries) | [Lally et al. 2010](../../raw/motor-tool-and-behaviour/lally-2010-how-habits-are-formed.md) |
-| Behaviour change techniques | 93 techniques in 16 groups; 23 of 26 frequent ones coded reliably (kappa >= .60) | high as a vocabulary; says nothing about effects | [Michie et al. 2013](../../raw/motor-tool-and-behaviour/michie-2013-bct-taxonomy-v1.md) |
+| Training aimed at attitudes (diversity; mostly student samples, 198 of 260) | reactions .61, knowledge .57, behaviour .48, **attitudes .30**; attitudes and reactions decay, knowledge stable; integrated > standalone (behaviour .86 vs .42, integrated programmes rare); awareness-only weakest | medium-high for the numbers (260 samples, full text); low for transfer to workplace training | [Bezrukova et al. 2016](../../raw/motor-tool-and-behaviour/bezrukova-2016-diversity-training-meta-analysis.md) |
+| Habit formation by daily cued repetition | 18 to 254 days to 95% of plateau (curve fitted for 62 of 82, well for 39; 254 extrapolated); reported average 66 days (second-hand); one missed day harmless | medium (abstract plus summaries; self-reported automaticity) | [Lally et al. 2010](../../raw/motor-tool-and-behaviour/lally-2010-how-habits-are-formed.md) |
+| Behaviour change techniques | 93 techniques in 16 groups; 23 of 26 frequent ones coded reliably (kappa >= .60); reliability not assessable for 62 rare ones; *instruction on how to perform the behaviour* had kappa .38 | high as a vocabulary; says nothing about effects | [Michie et al. 2013](../../raw/motor-tool-and-behaviour/michie-2013-bct-taxonomy-v1.md) |
 
 ## What is established
 
@@ -107,8 +110,9 @@ form: in-context, operator viewpoint, one control at a time.
 
 ### 3. Guidance that prevents errors speeds the first run but does not by itself produce learning
 
-Stencils users were 26% faster with fewer errors and needed less help, but learned the same as paper users and felt
-slightly less able to build a world alone (p = .051) (Kelleher & Pausch; small sample). This is the
+Stencils users were 26% faster (p = .057, short of significance at .05), skipped fewer steps and made fewer errors in
+the worlds (both significant; interface errors and help requests were not), but learned the same as paper users and
+felt slightly less able to build a world alone (p = .051) (Kelleher & Pausch; 22 girls, one application). This is the
 [guided path, then sandbox](../patterns/guided-path-then-sandbox.md) logic and the
 [expertise reversal effect](../concepts/expertise-reversal-effect.md) applied to tools: in-context constraint is a
 good **job aid** and a good **first exposure**; for learning it has to be faded into unguided attempts.
@@ -133,28 +137,34 @@ authors call threat-only messages potentially counter-productive. In professiona
 Across 642 tests, forming implementation intentions improved outcomes (d = .36; behaviour .27; affect regulation .66),
 robust to bias but small after correction (Sheeran et al. 2024). The design details are usable by a generator:
 contingent if-then format, a cue at a task juncture or a specific event, inner-speech responses for emotional moments,
-one rehearsal, in-person induction better than online. Workplace communication is named by the authors as
-under-studied.
+one rehearsal, in-person induction better than online (d = .53 vs .31 online). Workplace communication is named by
+the authors as under-studied: the paper has 23 workplace-sample tests (d = .26) and 10 communication-behaviour tests
+(d = .49, examples are parent-teacher and family conversations), none of them about leadership conversations. Lab
+tests had d = .49 against .27 in the field.
 
 ### 7. Self-efficacy is a separate target from skill, with four sources that an explanation reaches unequally
 
 Bandura distinguishes believing an action works (outcome expectation) from believing one can do it (efficacy
 expectation), and names four sources: mastery, vicarious experience, verbal persuasion, physiological state; mastery
-is the most dependable, persuasion the weakest, and **coping models** who struggle and recover beat polished experts
+is the most dependable, vicarious experience and persuasion are called weaker and more fragile (Bandura gives no full
+ordering of the weaker ones; "persuasion the weakest" is our reading, unverified), and **coping models** who struggle and recover beat polished experts
 (Bandura 1977). A page or deck can deliver vicarious experience, reinterpretation of arousal and (weak) persuasion;
 it can deliver mastery only through small successes in interactive practice.
 
 ### 8. Habits are built by cued repetition over weeks to months
 
-Automaticity rises steeply at first and then plateaus; time to plateau varied from 18 to 254 days, one missed
-repetition did not matter, and consistency in the same context mattered (Lally et al. 2010). The BCT taxonomy lists
+Automaticity rises steeply at first and then plateaus; time to plateau varied from 18 to 254 days (curve fitted for 62
+of 82 participants, 254 days extrapolated beyond the 84-day study), one missed repetition did not matter, and
+consistency in the same context mattered (Lally et al. 2010; automaticity was self-reported; the average of 66 days
+is quoted second-hand). The BCT taxonomy lists
 *habit formation*, *prompts/cues* and *restructuring the environment* as separate techniques (Michie et al. 2013).
 No page builds a habit; a page can specify the cue, the small behaviour and the repetition plan.
 
 ### 9. A shared vocabulary exists for what an intervention contains
 
-BCTTv1 gives 93 named techniques in 16 groups with reliable coding for the frequent ones (Michie et al. 2013). The
-explanation-like ones (*instruction on how to perform the behaviour*, *demonstration of the behaviour*, *information
+BCTTv1 gives 93 named techniques in 16 groups with reliable coding for the frequent ones (Michie et al. 2013);
+reliability could not be assessed for 62 rare ones, and *instruction on how to perform the behaviour* itself was coded
+unreliably (kappa .38, confused with *demonstration*). The explanation-like ones (*instruction on how to perform the behaviour*, *demonstration of the behaviour*, *information
 about consequences*) are a small share of the list. This is useful as a checklist and as a tagging scheme for
 generated training kits, but it does not rank techniques by effect.
 
@@ -174,7 +184,8 @@ generated training kits, but it does not rank techniques by effect.
    practice). This is a moderator analysis, not an experiment; it does not show that writing harms, but it means
    "the learner typed a plan into a form" is not evidence that the plan will work. Rehearsal (saying or repeating
    the plan) was associated with larger effects.
-4. **Which self-efficacy source is strongest.** Bandura (1977) ranks mastery first and persuasion last. Ashford,
+4. **Which self-efficacy source is strongest.** Bandura (1977) names mastery the most dependable source and calls
+   vicarious experience and persuasion weaker (a strict ranking with persuasion last is our reading). Ashford,
    Edmunds & French (2010) agree on persuasion (associated with lower self-efficacy) but found *graded mastery* also
    associated with lower self-efficacy, and feedback on own or others' performance with the highest. Kelleher &
    Pausch's guided-success condition produced slightly lower confidence. Possible reconciliation (assumption):
@@ -186,8 +197,8 @@ generated training kits, but it does not rank techniques by effect.
    (Höffler & Leutner d = 1.06 for procedural-motor vs Berney & Bétrancourt n.s. for procedural). The safe reading:
    human hand and body movement favours video or animation; screen procedures can be carried by operative text with
    annotated screenshots, with video as an option.
-6. **Mandatory training.** Bezrukova et al. found mandatory diversity training had larger behavioural effects but
-   worse reactions than voluntary training. This cuts against the rule that learner choice always helps, and against
+6. **Mandatory training.** Bezrukova et al. found mandatory diversity training had larger behavioural effects (.63 vs .42) but
+   worse reactions (.37 vs .71) than voluntary training; the overall difference (.42 vs .37) was not significant. This cuts against the rule that learner choice always helps, and against
    using reaction scores as a quality signal (consistent with
    [perceived versus actual learning](../concepts/perceived-versus-actual-learning.md)).
 7. **"21 days to a habit"** is a popular claim; a UCL research group's summary calls it a myth, and the measured range is
@@ -214,8 +225,8 @@ cited):
 - **Persuasion** adds techniques aimed at the decision itself: threat, social proof, identity appeals, commitment
   devices. BCTTv1 lists many of these (*credible source*, *framing/reframing*, *identity associated with changed
   behaviour*, *anticipated regret*). They are legitimate in training the learner has chosen, but should be visible
-  as such. Threat without efficacy can backfire (Peters 2013); persuasion about capability is the weakest efficacy
-  source (Bandura 1977) and was associated with lower self-efficacy in one meta-analysis (Ashford 2010).
+  as such. Threat without efficacy can backfire (Peters 2013); persuasion about capability is a weaker efficacy
+  source than personal accomplishment (Bandura 1977) and was associated with lower self-efficacy in one meta-analysis (Ashford 2010).
 - For the owner's context (DACH trainers, works councils), material that tries to change attitudes or values of
   employees is likely to be scrutinised (assumption). A generator should label persuasive elements and should never
   invent consequences, statistics or testimonials to make the case stronger (the wiki's general fact-binding rule).
@@ -335,7 +346,8 @@ step-as-data idea ([steps as data](../concepts/steps-as-data.md)) (assumption: n
 6. How should generated material handle the explanation/persuasion line for **works councils** and DACH
    co-determination? A labelling convention for persuasive elements is proposed above but not designed or tested.
 7. Can BCT tagging of generated kits be done reliably by an LLM? Human coders reached kappa >= .60 on 23 of 26
-   frequent techniques after training; LLM coding was not checked.
+   frequent techniques after training, but only .38 on *instruction on how to perform the behaviour*, the technique
+   closest to an explanation; LLM coding was not checked.
 8. What follow-up after a workshop is the minimum that turns a plan into a habit (reminder frequency, manager
    involvement)? Habit-formation evidence is from health behaviours; the transfer strand's finding that supervisor
    support matters (skill learning science strand) points in the same direction.
@@ -348,3 +360,84 @@ attentional focus of instructions (with the contested status); demonstration and
 skills; attitude change in professional training. Patterns: operator-view demonstration; in-context tool overlay
 (job-aid mode, faded for learning); why-how-you-can triplet; if-then plan builder; coping model; hand-over block.
 See the strand's structured output for details and the existing page each would extend.
+
+## Verification (2026-12-03)
+
+Sources were re-fetched on 2026-12-03 (publisher or repository PDFs via curl, PMC full text through Europe PMC, abstracts
+via OpenAlex) and the load-bearing numbers, quotes and conclusions checked against them. Corrections were made in place
+in this page and in the raw notes.
+
+**Checked and confirmed**
+
+1. Chua et al. 2021: performance g = 0.264 (73 studies, 1,824 participants), retention 0.583 (40 studies, 1,274),
+   transfer 0.584, EMG 0.833, distance effect 0.224, no moderation by age, health or skill (abstract; the full text
+   could not be re-fetched, see below).
+2. McKay et al. 2024: bias-corrected g = 0.01 / 0.15 / 0.09 / 0.06 / -0.01, BF01 from 1.3 to 5.75, "moderate to
+   strong evidence of publication bias", "uncertainty remains", and the quoted sentence (PDF).
+3. Ashford, Bennett & Davids 2006: MD 0.77 vs MO 0.17; serial 1.62 / 0.61; continuous 1.01 / 0.51; discrete 0.56 /
+   0.10 (abstract; full text still paywalled).
+4. Fiorella et al. 2017: n = 105 and 121, F(1,96) = 6.38, F(1,116) = 10.64, partial eta squared .06 / .08 / .05, time
+   p = .080 in Experiment 2, stated limitations (PDF).
+5. Grossman & Fitzmaurice 2010: 10% vs 70% (F(1,9) = 25.1, p < .001), 3 of 30 tasks, clips of 10-25 s, 83.3% vs 56.7%
+   (p = .10), 16 and 10 participants (PDF).
+6. Sheeran, Listrom & Gollwitzer 2024: d = .36 (642 tests), trim-and-fill .35, RoBMA .15 (CI .08-.22, BF10 = 319.3),
+   behaviour .27, affect regulation .66, if-then .43 vs schedule .29, rehearsal .45 vs .33, recording .31 vs .44,
+   3-5 plans smaller, in-person > online, no decline with follow-up, cue ranges .31-.44 and .49-.64 (PDF).
+7. Webb & Sheeran 2006 (d = 0.66 -> 0.36, 47 tests), Sheeran, Harris & Epton 2014 (.31, .23, .98, .45), Ashford,
+   Edmunds & French 2010 (27 studies, 5,501 participants, d = 0.16, direction of technique associations), Lally et
+   al. 2010 (18 to 254 days, 95% of asymptote, 12 weeks, 96/82/62/39 participants, one missed day) - all against the
+   abstracts.
+8. Bezrukova et al. 2016: g = .38, outcome means .61 / .57 / .48 / .30, decay pattern, integrated vs standalone
+   (.47 vs .27; .86 vs .42), awareness-only .22 / .35, mandatory vs voluntary (.63 vs .42; reactions .37 vs .71),
+   published vs unpublished (.36 vs .41), follow-up mean 7.23 months (manuscript PDF).
+9. Also confirmed: Peters et al. 2013 (six studies, d = 0.31 and 0.71, quote, "over 80%" figure), Michie et al. 2013
+   (93 BCTs, 16 groups, 23 of 26 kappa >= .60, 14 + 18 experts, 55 experts, seven of 16 clusters above 95%),
+   Bandura 1977 (definition of efficacy expectation, four sources, coping models, abstract sentence), van der Meij &
+   van der Meij 2013 (eight guidelines, 90% vs 63%, 2-second pauses, 15-60 s).
+
+**Corrected**
+
+- **Stencils (Kelleher & Pausch):** the "26% faster" result has p = .057 and the reduction in help requests p = .08;
+  interface errors p = .069. Only skipped steps (p = .012) and world errors (p = .023) were significant. Participants
+  were Cadette Girl Scouts aged 12-16, not "middle-school age". "Error-free" in the strand paragraph was wrong (mean
+  errors fell, e.g. skipped steps 1.27 vs 3.82). Table, paragraph and section 3 and the raw note were corrected.
+- **ToolClips:** the one-week result is about time (ToolClips 306 s in session 1 to 166 s in session 2; 166 s vs 242 s
+  against the new operative static help, p < .05), not "faster on tasks learned with ToolClips"; Study 1 was a
+  Help vs ToolClips comparison (8 pairs). Raw note corrected.
+- **Bezrukova:** the strand called this "professional training". 198 of 260 samples (23,429 of 29,407 participants)
+  are students in educational settings; managers and non-managers are 12 studies. The note also said longer training
+  was "strongly" associated with larger effects; the paper reports b = .002 per hour (p = .002). The "decay" is a
+  between-study regression, significant only at .10 for behavioural learning. Integrated programmes are rare, so the
+  behaviour g = .86 rests on few studies. Page and note corrected.
+- **Sheeran et al. 2024:** the table said "workplace untested"; the paper contains workplace samples (k = 23, d = .26)
+  and 10 communication-behaviour tests (d = .49; parent-teacher and family examples). Workplace *leadership
+  conversations* remain untested. Added lab vs field (.49 vs .27) and the non-monotonic follow-up pattern.
+- **Peters et al. 2013:** added that the low-efficacy threat estimate is d = -0.32 (p = .074, not significant), the basis
+  for the "backfire" language, and that the interaction rests on six studies after excluding one outlier.
+- **Bandura 1977:** the strand said persuasion is the weakest source and that Bandura ranks it last. The paper calls
+  vicarious experience and persuasion both weaker than performance accomplishments and gives no ordering between them.
+  Reworded in sections 7 and "contested" 4 and in the explanation/persuasion boundary.
+- **Michie et al. 2013:** added that reliability could not be assessed for 62 of 93 techniques and that *instruction on
+  how to perform the behaviour* (the most explanation-like one) had kappa .38.
+- **Chua et al. 2021 / McKay et al. 2024:** added McKay's account that Chua et al. themselves found funnel-plot
+  asymmetry and ran a worst-case analysis, but reported primary estimates that assume no bias; and that "favoured the
+  null" means BF01 of 1.3 to 5.75, i.e. weak to moderate evidence for no effect.
+- **Lally et al. 2010:** the 18 to 254 day range and the 66-day average describe the subset with fitted curves (62 of
+  82; 39 good fits) and 254 is extrapolated beyond the 84-day study; which participants the 66 days refers to is not
+  stated in the summaries.
+- **van der Meij & van der Meij 2013:** the "just over one minute" figure is for the authors' own Word videos; the
+  TechSmith exemplar videos run 2-4 minutes (about 3 on average).
+
+**Could not be verified (marked (unverified) where they stand)**
+
+- Chua et al. 2021 full text (inclusion window, trim-and-fill and p-curve results, the quoted sentence): paywalled, no
+  open copy found; only the abstract, the Semantic Scholar author list and McKay's description were re-checked.
+- Ashford, Bennett & Davids 2006 beyond the abstract (number of studies, moderators, bias analyses).
+- Ashford, Edmunds & French 2010 per-technique effect sizes and coding; Webb & Sheeran 2006 moderators; Sheeran, Harris
+  & Epton 2014 k for the combined condition.
+- Lally et al. 2010 full text: the 66-day average (confirmed only in two secondary summaries, UCL blog and BPS digest),
+  mean vs median, and the subset it describes.
+- The van der Meij & van der Meij 2013 video-vs-paper results (90% vs 63%, flow, self-efficacy) are cited by the paper
+  as unpublished work "in review"; they remain unverified as evidence.
+- Bandura 1977 claims about the paper's cited comparative studies were not re-read in detail.
+

@@ -16,7 +16,8 @@ Procedures included CPR, laryngeal mask insertion, spinal mobilisation, ultrasou
 
 ## Key points
 - **The four steps** (Walker & Peyton 1998, as described by the authors): (1) **demonstration** of the whole
-  procedure in real time, without comment; (2) **deconstruction**: the teacher repeats it and describes every
+  procedure in real time (the paper does not say "without comment"; that detail comes from the usual
+  descriptions of Peyton's original and was not checked against Walker & Peyton 1998 (unverified)); (2) **deconstruction**: the teacher repeats it and describes every
   sub-step; (3) **comprehension**: the *learner talks the teacher through* the procedure while the teacher
   performs it; (4) **performance**: the learner does it. The traditional comparison is Halsted's "see one,
   do one" (demonstrate and describe, then practise).
@@ -33,6 +34,11 @@ Procedures included CPR, laryngeal mask insertion, spinal mobilisation, ultrasou
     section -2.13 to 0.53; both include zero) and -2.65 at retention (CI -7.77 to 2.47).
 - **Moderator**: each additional student per teacher reduced the effect by 0.08 SMD (b = -0.08, CI -0.14 to
   -0.02; p = 0.01); the ratio explained 57% of between-study variance. The method was designed for 1:1.
+- Verification 2026-12-03 (Europe PMC full text re-read): all numbers above match, including the two printed intervals for
+  time-to-perform. Added detail: five of the 14 studies used modified rather than standard versions of the 4-step
+  approach; a sensitivity analysis with an adjusted standard error left the peer result at -0.15 with CI -0.22 to
+  -0.08; the step-3 "active ingredient" argument is attributed in the paper to Gradl-Dietsch et al. 2016 and Rossettini et al.
+  2017 (mental practice), and is not tested.
 - Teaching time was equal or similar between arms in the four studies that measured it.
 - Search excerpts (not read) report a 2023 Bern systematic review finding very-low-certainty evidence that
   the approach is *not* more effective for resuscitation skills (unverified).

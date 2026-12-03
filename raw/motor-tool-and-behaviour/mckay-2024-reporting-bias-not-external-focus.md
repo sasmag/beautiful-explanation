@@ -17,7 +17,11 @@ models with and without publication bias, instead of assuming bias is absent.
 - Notes that seven earlier meta-analyses all reported primary random-effects estimates that assume no reporting bias,
   and that each concluded that an external focus beats an internal focus. Chua et al. (2021) had reported g = 0.58 for
   learning and g = 0.26 for performance.
-- Found moderate to strong evidence of publication bias in every analysis.
+- Found moderate to strong evidence of publication bias in every analysis (re-checked 2026-12-03 against the PDF:
+  all effect sizes, the BF01 range 1.3-5.75, the "seven meta-studies" count and the quoted sentence are correct).
+  Bayes factors for publication bias (all studies included): performance 162,651.73, retention 5.92, transfer 6.45,
+  EMG 26.40, distance effect 31.18. The Bayes factors for the null are modest (BF01 1.3 to 5.75), so "favoured the
+  null" means weak to moderate evidence, not strong evidence of no effect.
 - **Bias-corrected mean effects were negligible:** performance g = 0.01, retention g = 0.15, transfer g = 0.09,
   EMG g = 0.06, distance effect g = -0.01. Bayes factors favoured the null in each analysis, from BF01 = 1.3
   (retention) to 5.75 (performance).
@@ -25,6 +29,8 @@ models with and without publication bias, instead of assuming bias is absent.
 - The authors do **not** claim a nil effect: "uncertainty remains"; the posteriors include interesting effects, there
   may be moderators, and the correction may over-correct. They call for preregistration, Registered Reports and
   multisite, well-powered studies, and for caution in applied settings until then.
+- They report that of the seven earlier meta-analyses only two (Chua et al. 2021; Kim et al. 2017) found funnel-plot
+  asymmetry, two found none and three did not test for reporting bias; none corrected the primary estimate.
 - Limitation they name: inherited Chua et al.'s search (English-language, published studies only). No validated
   manipulation checks exist for whether participants actually adopted the instructed focus.
 

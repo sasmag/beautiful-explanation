@@ -26,7 +26,7 @@ included here.
 - **Template instead of recipe**: the host singles out the section on creamy vegetable soups, which gives a
   template for any vegetable rather than an exact recipe ("the theory of the recipe"); López-Alt says many
   readers do not get that out of the book.
-- **Maximal recipe as a variable inventory**: the 40-ingredient chili that takes days was not meant to be
+- **Maximal recipe as a variable inventory**: the 40-ingredient chili that takes days (in the transcript: "seven-and-a-half days to make, something ridiculous") was not meant to be
   followed; its point was to show "all the different things that can affect the way your chili come out" so
   the reader can choose. The book also has a quick weeknight chili.
 - **Unintended effect - explanation hardens into rules**: because he explains why he does each thing, part of

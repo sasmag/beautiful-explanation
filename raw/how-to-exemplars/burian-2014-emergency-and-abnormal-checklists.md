@@ -45,6 +45,9 @@ reference card. It complements Degani & Wiener's analysis of *normal* checklists
 - QRHs hold 162 to 383 checklists; 35 to 76 (13% to 36%) are **un-alerted** (no cockpit alert leads to them),
   so the pilot must remember that they exist. Some QRHs have no dividers, no grouping by system or no section
   tables of contents.
+- Verification 2026-12-03 (PDF re-read): the 162-383 range counts the checklists a QRH holds; for two QRHs (378 and 383
+  checklists) about 20 each sit in an "Additional procedures" section that is not strictly emergency or abnormal. The 13%-36%
+  un-alerted range excludes the A320 QRH whose ECAM-only checklists are not printed (footnote in Table 4).
 - Memory items: 1 to 87 per QRH; of 239 coded memory items, 79% were challenge-response action items, 8%
   sentence-form action items, and 12% were not actions at all but conditional items, timer items ("After 30
   seconds..."), critical notes or explanatory text; 24 of 190 challenge-response items require both pilots to

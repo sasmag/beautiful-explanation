@@ -47,3 +47,10 @@ Names the trade-off a generator faces: an **annotated real transcript** (CARM st
 detail but no practice under time pressure; a simulation gives practice but may teach exaggerated, assessable
 behaviour. A generated dialogue is neither real nor live, so it inherits the authenticity risk of role play
 (assumption): invented dialogue may show what a rubric rewards rather than what people actually say.
+
+## Verification (2026-12-03)
+Re-read against the full text (Europe PMC). Confirmed: scoping review; the 70-participant randomised comparison of
+peer role play and simulated patients in behaviour change counselling (same competence in both groups); simulated
+patients "strange and unrecognizable", more dominant, initiating closings, less preparation; the exaggerated
+rapport example in role-played police interviews; the one-day neurology training with the neutral opening question;
+the self-repair study; Better Conversations with Aphasia; the quote verbatim. No changes needed.

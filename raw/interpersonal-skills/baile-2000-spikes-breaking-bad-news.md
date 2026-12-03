@@ -14,8 +14,8 @@ returns a model-written digest of the first ~100,000 of ~135,000 characters, plu
 detailed numbers below as read through that digest (one further check of exact wording would be prudent).
 The paper proposes **SPIKES**, a six-step protocol for disclosing unfavourable medical information, with four
 objectives: gather information from the patient, give intelligible information matched to their wishes, support
-the patient emotionally, and agree a strategy with them. Author list as given on PubMed; the order was not
-re-checked against the PDF (unverified).
+the patient emotionally, and agree a strategy with them. Author list and order confirmed against the PubMed record
+on 2026-12-03 (Baile, Buckman, Lenzi, Glober, Beale, Kudelka).
 
 ## Key points
 - The steps: **S**etting up the interview (rehearse mentally, privacy, sit down, involve significant others,
@@ -50,3 +50,10 @@ four-move empathic response) with phrase banks. It is widely taught and its own 
 not behaviour; it shows that the form spreads on face validity. For a leadership-conversation generator it is a
 template for the "phase map with sample lines" artefact (rule codes per phase, not a script), and a caution that
 the authors themselves warn against using it as a rigid script.
+
+## Verification (2026-12-03)
+The PubMed abstract was re-read: the six-step description, the four objectives, the confidence claim and the
+quoted sentence are confirmed verbatim, and the author order is confirmed. The article body could not be
+re-fetched (publisher bot check), so every figure in the digest-based bullets above (4.8% formal teaching, 42%,
+58%, 51.9%, 52.4%, about 95% / 99% / 95.4%, the sample statements) remains (unverified) and should be checked
+against the PDF before being cited.

@@ -30,9 +30,11 @@ for an FI, and this is the evidence base such models are usually justified by.
   .33; **praise** .09 vs .34; **verbal** feedback .23 vs .37; computer-delivered .41 vs .23; high **threat to
   self-esteem** (top quartile) .08 vs bottom quartile .47; with goal setting .51 vs .30; most complex tasks (top
   quartile) .03 vs least complex .55; physical tasks -.11 vs .36.
-- Normative feedback (comparison with others) and person-mediated feedback are predicted to divert attention to the
-  self (Proposition 1). The authors set alpha at .01 and treat near-significant results (complexity, goal setting,
-  computer delivery) with caution; some moderators were significant only before exclusions.
+- Normative feedback (comparison with others) and person-mediated feedback are predicted by the theory to divert
+  attention to the self (Proposition 1), but **the meta-analysis found no effect for normative feedback** (the
+  authors suggest measurement error as one possible reason). The authors set alpha at .01 and treat near-significant
+  results (complexity, goal setting, computer delivery; each only p < .05) with extra caution; some moderators were
+  significant only before exclusions.
 - Feedback may raise performance through motivation without producing learning; the authors cite cases where
   adding feedback to computer-aided instruction impaired learning.
 
@@ -43,8 +45,17 @@ for an FI, and this is the evidence base such models are usually justified by.
 
 ## Why it matters for this wiki
 Gives the evidence-based core of advice usually packaged as feedback models: keep the message on the task and
-the observable behaviour, include what the better behaviour would have been, compare with the person's own
-earlier performance rather than with others, avoid praise and anything that threatens self-esteem, couple
-feedback with a goal. It also warns that feedback on complex tasks shows small effects. None of the studies was
+the observable behaviour, include what the better behaviour would have been, show change since the person's own
+earlier performance (velocity feedback, significant), avoid praise and anything that threatens self-esteem, couple
+feedback with a goal (the last only marginally significant). The common advice to avoid comparison with others
+rests on theory here, not on a significant moderator. It also warns that feedback on complex tasks shows small effects. None of the studies was
 about feedback conversations between managers and employees about interpersonal behaviour; carrying the
 moderators over to that setting is an inference (assumption).
+
+## Verification (2026-12-03)
+Re-read against the full text (same PDF copy). Confirmed: 131 papers (5% of about 3,000), 607 effect sizes, 12,652
+participants, 23,663 observations; weighted mean d = .41; over 38% negative (33% after excluding Mikulincer's 91
+effects, 32% after all exclusions); variance .97 vs sampling error .09; all Table 2 values listed above; the Latham
+& Locke epigraph and the abstract sentence. Corrected: normative feedback was not a significant moderator, and the
+marginal status of complexity, goal setting and computer delivery is now stated for each. "Negative" refers to the
+sign of the effect size, not to a significant harm in every study.

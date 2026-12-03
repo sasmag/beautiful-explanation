@@ -29,6 +29,9 @@ recipe testers); no data beyond the figures quoted below.
 - **Step 5, refine and publish**: feedback drives edits to the *instructions*, not only the food - "Home
   testers thought the dinner roll shaping instructions were unclear? Time to tweak the language or add a
   video."
+- Verification 2026-12-03 (page re-read): the brisket figures, the five steps, the clafoutis example, randomised tasting and the
+  garbled 80% sentence match the page word for word ("if fewer than 80% of testers wouldn't make the recipe again, it goes
+  back"). Read literally the sentence implies the opposite threshold, so the 80% bar stays an interpretation.
 - Stated purpose: "So that you only have to make it once to get it right."
 
 ## Short quotes (optional, each < 40 words)

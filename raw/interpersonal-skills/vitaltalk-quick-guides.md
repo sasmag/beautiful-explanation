@@ -41,3 +41,11 @@ not scripts. Two observations for generation: protocols for the same conversatio
 SPIKES), so a generator should not present one protocol as the canonical order; and one sample line here ("Is
 there anything I could do...") uses the "anything" form that conversation analysis found to invite "no" in a
 different question type (Heritage et al. 2007) - sample lines deserve the same scrutiny as rules (assumption).
+
+## Verification (2026-12-03)
+Both pages re-fetched and compared line by line. Confirmed: GUIDE steps and sample lines, the one-sentence headline
+instruction and quote, "STOP!", the NURSE table (examples and notes, including the praise note under Respecting),
+the three fundamental skills, the "Is there anything I could do to make this a little easier?" line, and the 2023
+copyright footer. No changes needed. One detail: the guide's note says ask-tell-ask is "related to
+Assess-Knowledge-Respond in SPIKES"; SPIKES as described in Baile et al. has no step of that name (the guide's
+wording, not checked further).

@@ -18,7 +18,12 @@ version of the taxonomy with definitions is at https://www.bct-taxonomy.com/ (si
   experts; open-sort grouping by another 18 experts, followed by hierarchical cluster analysis; inter-rater
   reliability of 6 coders on 85 intervention descriptions; 55 experts from seven countries in total.
 - Result: **93 distinct behaviour change techniques (BCTs) in 16 groups.** Of the 26 BCTs that occurred at least five
-  times in the coded descriptions, 23 reached adjusted kappa >= 0.60.
+  times in the coded descriptions, 23 reached adjusted kappa >= 0.60 (re-checked 2026-12-03 against the manuscript
+  and abstract). Reliability could not be assessed for the other **62 BCTs**, which occurred too rarely in the 85
+  coded descriptions. The three below 0.60 were *instruction on how to perform the behavior* (kappa 0.38),
+  *tailored personal message* (later judged a mode of delivery, not a BCT) and *goal setting (behavior)*; users
+  confused *instruction* with *demonstration of the behavior*. So the most explanation-like BCT was one of the
+  least reliably coded.
 - Group labels in the taxonomy include goals and planning, feedback and monitoring, social support, shaping knowledge,
   natural consequences, comparison of behaviour, associations, repetition and substitution, comparison of outcomes,
   reward and threat, regulation, antecedents, identity, scheduled consequences, self-belief and covert learning.
@@ -27,7 +32,8 @@ version of the taxonomy with definitions is at https://www.bct-taxonomy.com/ (si
   rehearsal/practice*; *habit formation*; *graded tasks*; *feedback on behaviour*; *self-monitoring of behaviour*;
   *prompts/cues*; *restructuring the physical / social environment*; *information about health consequences*;
   *pros and cons*; *credible source*; *framing/reframing*; *identity associated with changed behaviour*; *verbal
-  persuasion about capability*; *mental rehearsal of successful performance*; *focus on past success*.
+  persuasion about capability* (listed as "verbal persuasion to boost self-efficacy" in the text, "about capability"
+  in the supplementary table); *mental rehearsal of successful performance*; *focus on past success*.
 - Cluster support varied: seven of the 16 clusters had approximately unbiased p-values above 95%, four below 90%.
 - The authors present v1 as a foundation expected to change through further international consensus. They mention
   uses for specifying professional competences and a national training programme (www.ncsct.co.uk) and guidance for

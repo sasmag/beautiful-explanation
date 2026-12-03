@@ -48,7 +48,8 @@ Licensed CC BY 4.0.
 
 ## Why it matters for this wiki
 The most precise public grammar for a single step found in this strand: **where -> why (goal) -> what (action)
--> what you should see (result) -> why it matters (justification)**. It can be written as a template for an
+-> what you should see (result) and why it matters (justification)**. (Verified 2026-12-03: the page orders location, goal,
+action explicitly; result and justification both come after the action, but the page does not rank them against each other.) It can be written as a template for an
 LLM and linted mechanically. It sits in tension with López-Alt's "route plus map" and with wikiHow's
 "Methods" (alternatives as sections): Google's rule is for a reader performing now; teaching for transfer
 deliberately shows variants. Recorded as a contradiction to resolve by mode (perform-now vs learn-for-later).

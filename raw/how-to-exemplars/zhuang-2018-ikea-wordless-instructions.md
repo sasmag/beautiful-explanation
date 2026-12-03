@@ -30,6 +30,10 @@ recorded as a discrepancy in IKEA's own wording).
 - **Ordered for an early success**: "if you assemble a chest of drawers, you start with the frame, which gives
   you a greater sense of gratification" (IKEA interviewees); seeing large parts completed early makes people
   want to finish.
+- Verification 2026-12-03 (page re-read via fetch tool): the figures 13 staff, ~400 new and ~900 edited instructions a year, the
+  1999 study, the chest-of-drawers and test-person quotes, "cannot be saved by an assembly instruction" and the 35
+  language versions all match the page. The Robin Armchair caption is also reused under another image on the page (likely a
+  copy error), so the "1960s exploded view = Robin armchair" attribution rests on one caption.
 - Parts and tools have global numbers (e.g. hexagon key 100001 on screw 100214 in the IVAR cabinet manual
   AA-54679-2, 13 steps).
 

@@ -25,14 +25,18 @@ preparation / in review at the time) and were not read here.
 - Pacing: deliberate pauses of a few seconds at event boundaries; even pauses of about 2 seconds are reported to help
   (citing Spanjers et al. 2010). Segment boundaries should follow goal or subgoal completion, not an arbitrary time
   limit.
-- Length: the authors' own videos averaged just over one minute (table of 0:47-1:42 per segment); they cite
-  recommendations from 15-60 seconds (Plaisant & Shneiderman 2005) to about 3 minutes.
+- Length: the authors' own videos averaged "just over one minute" (their Figure 18 lists durations from 0.47 to 1.42,
+  apparently minutes.seconds); they cite 15-60 seconds as optimal (Plaisant & Shneiderman 2005) and a 3-minute
+  average as usual for medical-consultation clips in problem-based learning (Chan et al. 2010). The TechSmith videos
+  they analyse run 2 to 4 minutes (average about 3), i.e. the "one minute" figure describes the authors' own series,
+  not the industry exemplar.
 - Signals: a red circle or arrow, big enough not to be mistaken for part of the interface, combined with zoom.
 - Practice after the video: exercises with a stated start state and end goal, practice files structurally identical
   to the demonstration files; access to the video during practice is recommended.
-- Reported results (second-hand from their own unpublished studies at the time): 90% vs 63% task success during
-  training for video vs paper, with similar differences on post-test and one-week retention, plus higher flow and
-  self-efficacy (unverified here).
+- Reported results (second-hand from their own unpublished studies at the time; re-checked 2026-12-03 against the
+  PDF): 90% vs 63% task success during training for video vs paper, with similar differences on post-test and
+  retention, plus stronger flow and a higher increase in self-efficacy. The paper cites these as "in review" /
+  "in preparation" and gives no sample sizes or tests here, so they remain (unverified) as evidence.
 - Scope limit stated: tutorials, not reference videos; reference videos are job aids and may need conceptual
   information.
 

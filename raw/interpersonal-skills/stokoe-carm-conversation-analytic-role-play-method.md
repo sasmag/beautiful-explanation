@@ -11,7 +11,8 @@ fetched: partial
 Two articles in The Psychologist (British Psychological Society) about Elizabeth Stokoe's conversation-analytic
 research and her Conversation Analytic Role-play Method (CARM): a 2016 conference report by Jon Sutton (with a
 section in Stokoe's voice) and a 2013 interview by Ian Florance (https://www.bps.org.uk/psychologist/talk-slow-motion).
-Both read through a fetch tool that returns a model-written digest; quotes below are as returned by that tool.
+Both were first read through a fetch tool that returns a model-written digest and were re-read directly on
+2026-12-03 (page text of both articles); quotes and numbers below were checked against that direct reading.
 The primary paper (Stokoe 2014, "The Conversation Analytic Role-play Method (CARM): a method for training
 communication skills as an alternative to simulated role-play", Research on Language and Social Interaction
 47(3), 255-265, doi 10.1080/08351813.2014.925663) was found in the Loughborough repository but refused automated
@@ -46,3 +47,14 @@ its consequence - predict-then-reveal applied to dialogue. It also argues that t
 should come from recordings of what works, which a text-to-explanation generator usually lacks; generated dialogue
 should therefore be flagged as constructed (assumption). The method's effectiveness as training is asserted, not
 measured, in the sources read.
+
+## Verification (2026-12-03)
+Both articles re-read from the BPS pages. Confirmed: author and dates (Sutton, 4 May 2016; Florance, 13 March 2013);
+about 120 hours of neighbour-dispute data (2013); about 600 mediation calls with a third ending in agreement to
+free mediation; "willing" vs "interested" (only "willing" turns "no" into "yes"); process vs ethos; cold-caller
+advice to stop building rapport; the workshop sequence; participants picking up the transcription vocabulary
+quickly; the "theory-driven" and "actor playing a suspect" statements; the 2016 report is a conference talk, so
+the numbers are second-hand and the effect of the wording is not quantified in either article. Still unread: the
+2014 method paper, so `fetched` stays partial. The quote "a lot of communication training is based on someone's
+theory-driven idea of what might work" is verbatim (the interview continues "rather than on how people in
+different settings actually interact").

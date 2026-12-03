@@ -21,15 +21,17 @@ learning (van Gog & Rummel 2010). Those are cited here, not repeated.
 
 Fifteen new raw notes under `raw/interpersonal-skills/`, all accessed 2026-12-03.
 
-- **Read in full:** Fukkink et al. 2011 (video feedback meta-analysis); Kron et al. 2017 (virtual-human RCT);
+- **Read in full:** Fukkink et al. 2011 (video feedback meta-analysis; the publisher PDF is now behind a bot check, the
+  repository copy at the University of Amsterdam was used for the re-check); Kron et al. 2017 (virtual-human RCT);
   Loewenstein, Thompson & Gentner 1999 (negotiation, comparing cases); Kluger & DeNisi 1996 (feedback
   meta-analysis); Pilnick et al. 2018 (scoping review, role play and conversation analysis); Iversen et al. 2020
   (Calgary-Cambridge codebook); the VitalTalk quick guides and the MIT left-hand column handout (exemplars).
-- **Partial:** Baile et al. 2000 (SPIKES; through a fetch tool's digest); Heritage et al. 2007 (abstract plus a
-  digest of the full text); Gilligan et al. 2021 (Cochrane, full abstract); Barth & Lannen 2011 (abstract);
-  Lacerenza et al. 2017 (abstract plus a practitioner summary without moderator effect sizes); Stokoe's CARM
-  (two magazine articles; the 2014 method paper was found but refused download).
-- **Snippets only:** Baldwin 1992 (abstract snippets; consistent with van Gog & Rummel's secondary account).
+- **Partial:** Baile et al. 2000 (SPIKES; abstract re-checked, body figures through a fetch tool's digest and
+  unverified); Heritage et al. 2007 (abstract re-checked; the figures on training and fidelity come from a digest
+  of the full text and are unverified); Gilligan et al. 2021 (Cochrane, full abstract); Barth & Lannen 2011
+  (abstract); Lacerenza et al. 2017 (abstract plus a practitioner summary without moderator effect sizes);
+  Stokoe's CARM (two magazine articles, re-read directly; the 2014 method paper was found but refused download);
+  Baldwin 1992 (complete abstract only; upgraded from snippets on re-check, see the verification section).
 - **Not obtained:** the Calgary-Cambridge guide itself (Kurtz & Silverman 1996; Kurtz et al. 2003); Stokoe 2013
   and 2014; any primary source on the SBI feedback model (the Center for Creative Leadership page blocked
   automated access); negotiation training meta-analyses; Back et al.'s Oncotalk trials; studies of motivational
@@ -45,10 +47,11 @@ printed page (two cases plus a comparison question) changed later conversational
 Conversation skills are taught well when the learner gets **a precise picture of the target behaviour** (named,
 observable micro-skills or moves, ideally with sample lines and good and weak versions), **practises** it, and
 gets **specific feedback against that picture**. The single most transferable finding for a page is the
-observation form: video feedback worked more than twice as well when reviewers used a list of target behaviours
-(0.55 vs 0.21; Fukkink et al.), and personalised specific feedback beat generic feedback in medical students
-(SMD 0.58; Gilligan et al.). Pages can carry more than rules: comparing two cases that share a principle
-tripled its use in a real negotiation a week later (Loewenstein et al.), and conversation analysis shows that
+observation form: in video feedback studies that used a list of target behaviours the effect was more than twice as
+large as in studies without one (0.55 vs 0.21; Fukkink et al.; a comparison between studies, not an experiment on
+the form), and personalised specific feedback beat generic or no feedback in medical students (SMD 0.58; the
+Cochrane authors call this "a small degree"; Gilligan et al.). Pages can carry more than rules: comparing two cases that share a principle
+tripled its use in a face-to-face negotiation exercise a week later (Loewenstein et al.), and conversation analysis shows that
 single words change what the other person does next (Heritage et al.; Stokoe). Effects on real-world outcomes
 are small, self-administered training is weaker than instructor-led training (Lacerenza et al.), and the field's
 effect sizes vary by a factor of four depending on design and outcome level.
@@ -57,18 +60,18 @@ effect sizes vary by a factor of four depending on design and outcome level.
 
 | Finding | Best available number | Confidence | Source note |
 |---|---|---|---|
-| Video feedback on own interaction, professionals | ES 0.40 (33 studies, 217 comparisons); **with observation form 0.55, without 0.21**; relational 0.35, non-verbal 0.35; positive behaviours 0.41 vs reducing negative 0.28; micro 0.32 vs molar 0.52 | medium (half of controlled studies randomised; no follow-up) | [Fukkink et al.](../../raw/interpersonal-skills/fukkink-trienekens-kramer-2011-video-feedback-meta-analysis.md) |
+| Video feedback on own interaction, professionals | ES 0.40 (33 studies, 217 comparisons); **with observation form 0.55, without 0.21**; relational 0.35, non-verbal 0.35; positive behaviours 0.41 vs reducing negative 0.28 (only 1% of variance); micro 0.32 vs molar 0.52 | medium (half of controlled studies randomised; no follow-up; the form effect is a between-study moderator, 19 of 33 studies used a form) | [Fukkink et al.](../../raw/interpersonal-skills/fukkink-trienekens-kramer-2011-video-feedback-meta-analysis.md) |
 | Communication training, medical students, vs usual curriculum | overall skill SMD 0.92, empathy 0.64, information gathering 1.07 (expert-rated); rapport 0.18 n.s.; not when simulated patients rate | low (I² up to 90%) | [Gilligan et al.](../../raw/interpersonal-skills/gilligan-2021-cochrane-medical-student-communication.md) |
-| Method comparisons, medical students | specific feedback vs generic/none **SMD 0.58** (moderate quality); experiential vs didactic 0.08 (uncertain); e-learning vs face-to-face about 0; simulated patient vs peer role play 0.17 (uncertain) | low to moderate | [Gilligan et al.](../../raw/interpersonal-skills/gilligan-2021-cochrane-medical-student-communication.md) |
+| Method comparisons, medical students | specific feedback vs generic/none **SMD 0.58** (moderate quality; authors: "small degree"); experiential vs didactic 0.08 (uncertain); e-learning vs face-to-face about 0; simulated patient vs peer role play 0.17 (uncertain) | low to moderate | [Gilligan et al.](../../raw/interpersonal-skills/gilligan-2021-cochrane-medical-student-communication.md) |
 | Oncology communication courses | behaviour ES 0.54; extra training +0.37; attitudes 0.35; patient outcomes 0.13 (trend) | medium (13 trials, 3 non-randomised) | [Barth & Lannen](../../raw/interpersonal-skills/barth-lannen-2011-oncology-cst-meta-analysis.md) |
 | Oncology communication, RCTs only (existing) | open questions 0.25, empathy 0.18, facts-only -0.26; no patient effect | moderate to very low | [Cochrane 2018](../../raw/skill-learning-science/moore-2018-cochrane-communication-skills-training.md) |
-| Leadership training, employees | reactions 0.63, learning 0.73, **transfer 0.82**, results 0.72 (335 samples); practice best single method; self-administered much smaller | medium (designs pooled not verified) | [Lacerenza et al.](../../raw/interpersonal-skills/lacerenza-2017-leadership-training-meta-analysis.md) |
+| Leadership training, employees | reactions 0.63, learning 0.73, **transfer 0.82**, results 0.72 (335 samples); practice recommended if only one method (secondary summary); self-administered much smaller (secondary summary) | medium (designs pooled not verified; the summary calls the effects "moderate") | [Lacerenza et al.](../../raw/interpersonal-skills/lacerenza-2017-leadership-training-meta-analysis.md) |
 | Behaviour modelling (existing) | learning > job behaviour > results; mixed positive and negative models aid transfer | direction high, sizes unverified | [Taylor et al.](../../raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md) |
-| Positive plus negative models (assertiveness) | generalisation up, immediate reproduction down; more scenarios no effect | direction only, one study, snippets | [Baldwin](../../raw/interpersonal-skills/baldwin-1992-positive-and-negative-models.md) |
-| Comparing two negotiation cases on one page vs separately | **48% vs 16%** of dyads used the principle in a live negotiation a week later; naming the strategy alone: no effect | medium (one lab, 58 dyads) | [Loewenstein et al.](../../raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md) |
+| Positive plus negative models (assertiveness) | generalisation up, reproduction down (timing unverified); more scenarios negligible | direction only, one study, abstract only (N = 72) | [Baldwin](../../raw/interpersonal-skills/baldwin-1992-positive-and-negative-models.md) |
+| Comparing two negotiation cases on one page vs separately | **48% vs 16%** of dyads used the principle in a face-to-face negotiation exercise a week later (13/27 vs 5/31); naming the strategy alone: no effect | medium (one lab, 58 dyads, students in a negotiation course) | [Loewenstein et al.](../../raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md) |
 | Branching virtual-human dialogue + after-action review vs e-learning module with video examples | blind transfer test days later: composite eta squared 0.0145 (post hoc); non-verbal scale 0.032 | low-medium (authors with a financial interest) | [Kron et al.](../../raw/interpersonal-skills/kron-2017-mpathic-vr-virtual-human-rct.md) |
-| One word in a question ("something else" vs "anything else") | 78% fewer unmet patient concerns (OR 0.154); "anything" no different from control; taught by a 5-minute video | medium (20 physicians) | [Heritage et al.](../../raw/interpersonal-skills/heritage-2007-some-vs-any-unmet-concerns.md) |
-| Feedback interventions in general | d = 0.41, **over 38% of effects negative**; correct solution .43 vs .25; praise .09 vs .34; discouraging -.14; self-threat high .08 vs low .47; complex tasks .03 | high for the variability, medium for moderators | [Kluger & DeNisi](../../raw/interpersonal-skills/kluger-denisi-1996-feedback-intervention-meta-analysis.md) |
+| One word in a question ("something else" vs "anything else") | 78% fewer unmet patient concerns (OR 0.154); "anything" not significantly different from control; taught by a 5-minute video (digest, unverified) | medium (20 volunteer physicians; abstract verified, body figures not) | [Heritage et al.](../../raw/interpersonal-skills/heritage-2007-some-vs-any-unmet-concerns.md) |
+| Feedback interventions in general | d = 0.41, **over 38% of effect sizes negative**; correct solution .43 vs .25; praise .09 vs .34; discouraging -.14; self-threat high .08 vs low .47; complex tasks .03 (marginal, p < .05 only); normative feedback: no effect found | high for the variability, medium for moderators | [Kluger & DeNisi](../../raw/interpersonal-skills/kluger-denisi-1996-feedback-intervention-meta-analysis.md) |
 | SPIKES protocol | evaluated by confidence ratings only; about 95% of clinicians found it sensible and practical | low (no behaviour measured) | [Baile et al.](../../raw/interpersonal-skills/baile-2000-spikes-breaking-bad-news.md) |
 | Calgary-Cambridge-based observation scheme | 12 items, micro-skill counts; inter-rater ICC 0.74 | medium (reliability only) | [Iversen et al.](../../raw/interpersonal-skills/iversen-2020-calgary-cambridge-observation-codebook.md) |
 
@@ -87,21 +90,22 @@ Cochrane).
    modelling works best with rule codes. This is the core content of an explanation of a conversational skill.
 2. **Feedback must be specific and about the task, not the person.** Specific personalised feedback beats generic
    (Gilligan); feedback with the correct solution and with change over time works better; praise, discouragement
-   and threats to self-esteem weaken or reverse it (Kluger & DeNisi). A third of feedback interventions make
-   performance worse.
+   and threats to self-esteem weaken or reverse it (Kluger & DeNisi). Over a third of the effect sizes in that
+   meta-analysis were negative (38% in all effects, 32% after exclusions).
 3. **Practice matters and pages alone are weaker.** Practice is the best single method for leadership training
    and self-administered training shows much smaller effects (Lacerenza); behaviour modelling's ingredients
    include practice and feedback (Taylor). Experiential vs didactic, however, was not separable in Gilligan's
    pooled comparison (see contested).
-4. **Positive and negative models serve different goals.** Positive-only models help immediate reproduction; adding
-   negative models helps generalisation (Baldwin; Taylor). Video feedback improved positive behaviours more than
+4. **Positive and negative models serve different goals.** Positive-only models gave better reproduction (whether "immediate" is unverified); adding
+   negative models helped generalisation (Baldwin, abstract only; Taylor). Video feedback improved positive behaviours more than
    it reduced negative ones (Fukkink), so unlearning needs explicit attention.
-5. **Comparison must be prompted.** Two analogous cases in sequence were rarely connected (17%); on one page with
-   "what are the key parallels?" they were (87%) and the principle transferred (Loewenstein). A label alone did
+5. **Comparison must be prompted.** Two analogous cases in sequence were rarely referred to together (17% of written answers mentioned the first case when
+   discussing the second); on one page with "what are the key parallels?" they were (87%) and the principle
+   transferred (Loewenstein). A label alone did
    nothing.
 6. **Wording is a measurable lever.** Conversation analysis finds specific words and question designs with
-   different consequences ("something" vs "anything"; "willing" vs "interested"); such findings can be taught in
-   minutes (Heritage; Stokoe, second-hand).
+   different consequences ("something" vs "anything"; "willing" vs "interested"); such findings may be taught in
+   minutes (Heritage: a 5-minute video, per a digest that could not be re-checked; Stokoe, second-hand).
 7. **Role play and simulation are valued but inauthentic.** Learners value real-time pressure, feedback and seeing
    others; role plays exaggerate assessable behaviour and simulated patients behave unlike real ones (Pilnick;
    Stokoe). Actors are not clearly better than peers (Gilligan; one RCT in Pilnick).
@@ -139,7 +143,9 @@ Cochrane).
    simulation gives practice but invites exaggeration; Pilnick proposes CA-informed simulation. A generated
    dialogue is neither real nor live.
 10. **Secondary-source inconsistency.** The QIC-WD summary of Lacerenza says results are better on-site in the body
-    and off-site in its takeaways; the abstract supports on-site.
+    and off-site in its takeaways (confirmed on re-reading); the abstract supports on-site. The same summary
+    describes the effects as "moderate", the abstract reports deltas of .63 to .82 and "substantially more effective
+    than previously thought".
 
 ## Which explanation forms carry a conversational skill on a page or slide
 
@@ -220,7 +226,7 @@ talk (each a transfer claim, so an assumption unless noted):
 
 ## How this strand relates to existing pages
 
-- **Extends** [branching scenario](../patterns/branching-scenario.md): first controlled evidence for a branching
+- **Extends** [branching scenario](../patterns/branching-scenario.md): first controlled evidence in this wiki for a branching
   dialogue (Kron), plus design details: near-miss options differing in one principle, after-action review naming
   principles without marking answers, replay. The pattern's "no measured outcome" statement can now be qualified.
 - **Extends** [contrasting cases](../patterns/contrasting-cases.md) and the
@@ -261,7 +267,8 @@ talk (each a transfer claim, so an assumption unless noted):
    question.
 7. Effect-size reconciliation: obtain Lacerenza 2017 full text (designs pooled, moderator values) and Taylor 2005
    full text.
-8. Sources still to obtain: Kurtz & Silverman 1996 and Kurtz et al. 2003; Stokoe 2013 and 2014; Baldwin 1992 full
+8. Sources still to obtain: Heritage et al. 2007 and Baile et al. 2000 full texts (to verify the digest-based figures);
+   Kurtz & Silverman 1996 (Medical Education 30(2), 83-89, per Iversen et al.) and Kurtz et al. 2003; Stokoe 2013 and 2014; Baldwin 1992 full
    text; Back et al. 2007 (Oncotalk); a negotiation-training meta-analysis; motivational interviewing training
    studies (feedback and coaching after workshops); Lane & Rollnick 2007 on simulated patients and role play.
 
@@ -272,3 +279,74 @@ design rules); role play, simulation and authenticity (including CARM); analogic
 share a principle). Patterns: phase map with sample lines; move bank; good and weak dialogue pair; minimal pair of
 wordings; stop-before-the-turn transcript; two-track dialogue (said vs thought); checklist-driven self-review.
 See the strand's structured output for details and the existing page each would extend.
+
+## Verification (2026-12-03)
+
+The sources were re-fetched and the load-bearing claims checked against them. Eight claims were chosen for their
+numbers or strong conclusions; seven further notes were re-checked more lightly. Corrections were made in the raw
+notes and in this page. Each raw note carries its own "Verification (2026-12-03)" section.
+
+**Checked and confirmed (eight main claims)**
+
+1. Fukkink et al.: ES 0.40 (33 studies, 217 comparisons, 1,058 people); form 0.55 vs 0.21 (43% of study-level
+   variance); molar 0.52 vs micro 0.32; positive 0.41 vs negative 0.28; combined model 0.68; modelling in 21% of
+   programmes; both quotes. Source: full text (repository copy).
+2. Loewenstein et al.: 48% (13/27) vs 16% (5/31) of dyads; naming the strategy 30% vs 32%; 94% compromises and 19%
+   tradeoffs at baseline; 38% and 69% after intensive analogy training; 17% vs 87% reference to the first case;
+   both quotes. Source: full text.
+3. Kluger & DeNisi: 131 papers, 607 effect sizes, 12,652 participants; d = .41; over 38% negative; variance .97 vs
+   sampling .09; every Table 2 value cited; the epigraph and the abstract sentence. Source: full text.
+4. Gilligan et al.: every SMD, interval, I², study count and quality rating cited (0.92, 0.64, 1.07, 0.18, 0.08,
+   -0.13, 0.02, 0.58, 0.17). Source: the PubMed abstract (full text not read).
+5. Kron et al.: N = 210 vs 211; 11.67 to 5.89 and 7.59 to 4.62; non-verbal scale eta squared .032; composite .806 vs
+   .752, eta squared .0145 (post hoc); conflict-of-interest statement; the quote. Source: full text (PMC manuscript).
+6. Lacerenza et al.: 335 samples, deltas .63 / .73 / .82 / .72, 15 moderators, the abstract quote; the secondary
+   summary's moderator directions, the 25/28/20/8/25% figures and its on-site/off-site inconsistency. Source:
+   PubMed abstract and the QIC-WD summary; the article was not read.
+7. Heritage et al.: 20 physicians, 224 patients, 78%, OR .154, p = .001, ANY p = .122, no effect on visit length.
+   Source: the abstract only.
+8. Barth & Lannen: 13 trials (three non-randomised), ES 0.54 / 0.37 / 0.35 / 0.13. Source: the PubMed abstract.
+
+**Also re-checked:** Baldwin (complete abstract found; N = 72, design and result confirmed), Baile (abstract and author
+order), Iversen (full text: ICC 0.74 / 0.86, 12 items, micro-skills), Pilnick (full text), Stokoe's two articles
+(direct reading), VitalTalk (both pages), MIT handout (full text).
+
+**Corrected**
+
+- Fukkink: the observation-form effect is a comparison between studies (a coded moderator), not an experiment; the
+  synthesis had phrased it as if reviewers using a form caused a doubling. Wording changed in the intro and table.
+- Loewenstein: "a real negotiation" was a negotiation exercise inside a course; the raw note's "+$5,000" was the
+  compare vs no-compare difference, not the effect of contracts (contract dyads grossed $64,000, 6%, more, p < .001);
+  17% / 87% measure explicit reference to the first case, not noticing; schema percentages are dyads (N = 45).
+- Kluger & DeNisi: normative feedback was not a significant moderator, so "compare with your own earlier performance,
+  not with others" rests on theory plus the significant velocity moderator; complexity (.03), goal setting and
+  computer delivery were only marginal (p < .05 against the authors' .01); "a third of interventions make
+  performance worse" is now "over a third of effect sizes were negative".
+- Gilligan: the 0.58 feedback contrast is one of two moderate-quality method contrasts, not uniquely the best, and
+  the authors call the size "small".
+- Kron: time on task was 23:46 vs 22:25 (not 23-24 in both arms).
+- Lacerenza (secondary source): "practice is the best single method" is the summary's recommendation, not a tested
+  contrast read here; the summary's "moderate" overall effect contradicts the abstract's .63-.82.
+- Barth & Lannen: "not significant" for patient outcomes (0.13) was an inference; the abstract says "trend".
+- Baldwin: random assignment and "immediate" reproduction are not in the abstract (unverified); `fetched` upgraded
+  from search-snippets-only to partial.
+- Iversen: the 51 professionals belong to the parent study; reliability came from 83 recordings of 30 professionals;
+  two items (timekeeping, checking understanding) stayed below ICC 0.5.
+- Heritage: "anything" was not significantly different from control (absence of evidence, not proof of no effect);
+  OR .154 is an 85% reduction in odds, the authors' "78%" presumably refers to proportions.
+- Baile: the author order is confirmed (the former unverified flag was removed).
+- Stokoe: quotes and numbers now checked directly rather than through a digest.
+
+**Unverifiable with what could be obtained (marked unverified in the notes)**
+
+- Heritage body figures: 5-minute training video, 75% correct use, 37% to 9% unmet concerns, 90.3% vs 53.1%
+  affirmative answers (PMC and the publisher blocked automated access).
+- Baile body figures: 4.8%, 42%, 58%, 51.9%, 52.4%, about 95% (99% vs 95.4%), the sample sentences (publisher bot
+  check).
+- Baldwin: random assignment, the four-week timing and "immediate" reproduction (abstract is silent).
+- Lacerenza: how designs were pooled and all moderator effect sizes (article closed; only abstract and a secondary
+  summary read).
+- Barth & Lannen: which ingredients drove the effect (abstract only).
+- Gilligan: anything beyond the abstract (risk of bias, moderator detail).
+- Stokoe: Stokoe 2014 (method paper) not read; the effect of CARM on trainees is not measured in either article.
+- Taylor et al. 2005 (d about 0.27 for job behaviour) is cited from another strand and was not re-checked here.

@@ -20,6 +20,8 @@ contents), and builds a taxonomy of plan cues and responses.
   showed "substantial" publication bias; trim-and-fill gave d = .35. **Robust Bayesian meta-analysis gave a
   model-averaged d = .15** (95% CI .08-.22), with extreme evidence for an effect (BF10 = 319.3), for publication bias
   and for heterogeneity (tau = 0.27). The authors: a robust but, by conventional guidelines, small effect.
+- Re-checked 2026-12-03 against the open-access PDF: d = .36 (CI .33-.40), Egger b = 1.06, trim-and-fill d = .35,
+  RoBMA d = .15 (CI .08-.22), BF10 = 319.3, tau = 0.27, and the moderator values below are all correct.
 - By outcome: **behaviour change d = .27**, cognitive performance d = .47, **affect regulation d = .66**, social
   judgements d = .52.
 - Format: contingent **if-then** plans beat plain schedules (d = .43 vs .29).
@@ -36,7 +38,12 @@ contents), and builds a taxonomy of plan cues and responses.
   the moment of responding: .49 <= d <= .64). Response taxonomy: behavioural responses, cognitive procedures, ignore
   responses, **inner speech** (e.g. "I will keep calm"), ignore plus inner speech, goal reminders.
 - Gap named by the authors: few studies in industrial and organisational psychology (productivity, communication in
-  the workplace).
+  the workplace). Closest numbers in the paper: workplace samples k = 23, d = .26 (CI .14-.38); communication
+  behaviours k = 10, d = .49 (CI .20-.77), examples given are parent-teacher communication and discussing health with
+  family, not workplace conversations. Health behaviour was 86% of behaviour tests; physical activity d = .14
+  (k = 64). Lab d = .49 (k = 325) vs field d = .27 (k = 317); in-person d = .53 vs online .31 vs pencil-and-paper .35.
+- Follow-up: the authors report no decline with longer intervals (under 1 week d = .48, 1-4 weeks d = .30,
+  6+ months d = .51; the pattern is not monotonic), so the paper does not support "plans fade within weeks".
 
 ## Short quotes (optional, each < 40 words)
 - "implementation intentions appear to have a robust impact on outcomes though the effect size is small according to

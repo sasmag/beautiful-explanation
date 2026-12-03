@@ -26,9 +26,13 @@ strength of a person's expectation that they can execute the behaviour.
   performance); **vicarious experience** (live modelling, symbolic modelling); **verbal persuasion** (suggestion,
   exhortation, self-instruction, interpretive treatments); **emotional arousal / physiological states**
   (attribution, relaxation and biofeedback, symbolic desensitisation, symbolic exposure).
-- Dependability ranking: performance accomplishments are the most dependable source. Vicarious experience relies on
-  social comparison and gives weaker, more fragile expectations. Expectations induced by persuasion are also weaker
-  because they "do not provide an authentic experiential base" and are readily extinguished by failure.
+- Dependability: performance accomplishments are the most dependable source (re-checked 2026-12-03 against the PDF).
+  Vicarious experience relies on social comparison and is "a less dependable source" than personal accomplishment;
+  its expectations are "weaker and more vulnerable to change". Expectations induced by persuasion are "also likely to
+  be weaker" because they "do not provide an authentic experiential base" and are readily extinguished by
+  disconfirming experience. Bandura does **not** rank vicarious experience against persuasion, or either against
+  arousal, in the passages re-read; a full ordering "mastery > vicarious > persuasion" is our reading, not his
+  statement (unverified).
 - Modelling variables: observers benefit more from **coping models** who overcome difficulty by effort than from
   facile performances by adept models; similarity to the model and clear outcomes increase effectiveness.
 - Successes raise efficacy expectations; repeated failures lower them, especially early. Occasional failures later
