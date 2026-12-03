@@ -2,7 +2,7 @@
 title: Hans Rosling
 type: entity
 tags: [person, presentation, data-storytelling, animation, narration]
-sources: [raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/ft-visual-vocabulary.md]
+sources: [raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/ft-visual-vocabulary.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md]
 updated: 2026-12-03
 ---
 # Hans Rosling
@@ -68,3 +68,6 @@ steps above are the safer rendering (assumption).
 ## To do
 
 Watch the 2006 talk and verify each step against it; read Gapminder's own material on presenting.
+
+## Dollar Street (Gapminder): the photographic counterpart (strand: other traditions)
+Gapminder's Dollar Street ([page](https://www.gapminder.org/dollar-street), read as a landing page only) replaces the abstract average with photographs of homes, sorted along a poor-to-rich income scale ("by income per month" on the page). On the access day it states 468 families in 67 countries, 46,070 photos and 8,586 videos, and its tagline is that photos are data to "kill country stereotypes". Mechanism, as far as the page shows: hold the *object type* constant (a kitchen, a bed) and vary income, so the viewer compares by income instead of by country label. This is [small multiples](../concepts/small-multiples.md) built from photographs and a form of [misconceptions first](../concepts/misconceptions-first.md) for stereotypes. Methodology (how homes are chosen, how income is estimated, sampling bias) was not read and is the first thing to check before reusing the claim that it counters stereotypes.

@@ -2,8 +2,8 @@
 title: Conceptual metaphor (highlighting and hiding)
 type: concept
 tags: [explanation-structure, metaphor, lakoff, framing, visual-metaphor]
-sources: [raw/explanation-structure/lakoff-johnson-1980-metaphors-we-live-by.md, raw/explanation-structure/gentner-1983-structure-mapping.md]
-updated: 2026-12-02
+sources: [raw/explanation-structure/lakoff-johnson-1980-metaphors-we-live-by.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/other-traditions-and-critiques/localisation-w3c-i18n-text-expansion-and-quicktips.md]
+updated: 2026-12-03
 ---
 # Conceptual metaphor
 
@@ -69,3 +69,6 @@ does not. For the deliberate, drawn kind see
 Extract the metaphorical verbs and prepositions of the input; cluster them by source domain; pick
 the dominant one as the layout metaphor; list its entailments and mark each true / false for the
 target; false entailments on something important trigger either a caveat or a different form.
+
+## Localisation caveat (strand: other traditions and critiques)
+Metaphors and icons are conventional and local: W3C's internationalisation tips advise testing images, colour, humour and body language with in-country users, and give the check mark (right in many places, possibly "wrong" in Japan) as an example. Rules for generated output are on [localising generated explanations](localising-generated-explanations.md).

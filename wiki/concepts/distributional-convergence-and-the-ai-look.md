@@ -2,8 +2,8 @@
 title: Distributional convergence and the "AI look"
 type: concept
 tags: [ai-look, prompting, design-defaults, skills]
-sources: [raw/aesthetics/explanation-site-css-survey.md, raw/llm-generated-explanations/anthropic-frontend-design-blog.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/anthropic-artifact-and-canvas-skills.md, raw/llm-generated-explanations/napkin-and-gamma-tools.md]
-updated: 2026-12-02
+sources: [raw/aesthetics/explanation-site-css-survey.md, raw/llm-generated-explanations/anthropic-frontend-design-blog.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/anthropic-artifact-and-canvas-skills.md, raw/llm-generated-explanations/napkin-and-gamma-tools.md, raw/other-traditions-and-critiques/doshi-hauser-2024-ai-homogenisation.md, raw/other-traditions-and-critiques/bastani-2025-guardrails.md]
+updated: 2026-12-03
 ---
 # Distributional convergence and the "AI look"
 
@@ -25,3 +25,6 @@ updated: 2026-12-02
 
 ## Observed counter-examples (aesthetics strand)
 The admired sites each make one non-default typographic choice and keep a small flat palette with named roles; see [teardowns](../syntheses/explanation-site-design-teardowns.md) and the token approach in [explanation design tokens](explanation-design-tokens.md).
+
+## Evidence from outside design: homogenisation and deskilling (strand: other traditions and critiques)
+The only controlled evidence found on convergence is not about visual design: Doshi and Hauser (2024) report that short stories written with GPT-4 ideas were rated more novel and useful but more similar to one another than human-only stories (293 writers, one model, one prompt). A second experiment (Bastani et al. 2025, via a write-up) found that unguarded chat help improved practice scores and lowered later exam scores in maths, while a hint-based tutor did not. Neither studied explanations or figures; transfer is an assumption. Implication for the "AI look": convergence across *documents* is a collective cost not visible in a single output, so rotate or seed choices per document and review outputs side by side. See [critiques of the explainer canon](critiques-of-the-explainer-canon.md) section 6.

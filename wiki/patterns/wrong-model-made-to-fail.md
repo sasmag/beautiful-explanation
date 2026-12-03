@@ -1,0 +1,78 @@
+---
+title: Wrong model made to fail
+type: pattern
+tags: [strategy, misconceptions, refutation, conceptual-change, all-formats]
+sources: [raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/visual-math-craft/sanderson-2022-some2-results.md]
+updated: 2026-12-02
+---
+# Wrong model made to fail
+
+Merges "Wrong model made to fail", "Familiar story and its gap", "Expectation, then data", "Wrong model
+drawn beside the right one", "Did-you-notice contrast" and the refutation half of "Predict, reveal,
+refute".
+
+## Intent
+Where readers already hold a plausible but wrong or insufficient model, voice that model fairly, show a
+concrete case in which it predicts wrongly, say explicitly that it is wrong (and why it is tempting), and
+then give the correct model tied to that point of failure.
+
+## When to use / when not
+- Use when a documented or very likely misconception exists: everyday physics, statistics, stereotypes
+  about countries, folk explanations of technology, "the usual explanation".
+- A gentler form for insufficient rather than wrong pictures: "the familiar story is not wrong, but it
+  cannot explain X".
+- Do not invent a strawman for topics where readers have no prior model (much abstract mathematics);
+  it wastes attention (assumption from [misconceptions first](../concepts/misconceptions-first.md)).
+- Do not use a fabricated misconception; mark generated ones as hypotheses unless sourced.
+
+## How it works
+1. State the wrong model as the reader would: a quote, a character in a dialogue, or the reader's own
+   prediction ([predict, then reveal](predict-then-reveal.md)).
+2. Grant what it gets right.
+3. Show a case, measurement or picture where it predicts the wrong thing. Draw the wrong model in the
+   same visual language as the right one, in aligned panels "what people expect / what happens", clearly
+   marked as wrong.
+4. Say plainly that the common idea is wrong, and why it is tempting.
+5. Give the right model, anchored on the failure case; the explanation is the repair.
+
+Variants: **familiar story and its gap** (Distill momentum: the heavy-ball picture "isn't wrong" but
+cannot explain what follows); **naive model beside real data** (Setosa: independent coin flips fail to
+look like real weather; ask the reader to spot the difference before naming the Markov chain);
+**expectation, then data** (Rosling asks the audience what they believe before showing the data);
+**dialogue** (one voice holds the misconception, the other works through it).
+
+## Exemplars
+- https://distill.pub/2017/momentum/ (familiar story and its gap).
+- https://setosa.io/ev/ (Markov chains: coin flips vs weather).
+- Gapminder Dollar Street replaces national stereotypes with photos of the same object across incomes
+  (https://www.gapminder.org/dollar-street).
+- Sanderson's hook: the falling pitch of an approaching plane is commonly attributed to the Doppler
+  effect, which cannot be right ([motivation](../concepts/motivation-macro-and-micro.md)).
+
+## Evidence
+- Muller (2008, 364 students; abstract-level): refutation and dialogue videos produced the largest gains,
+  effect sizes 0.79 and 0.83 against plain exposition; the clear exposition raised confidence but barely
+  moved answers, and the misconception videos were rated more confusing
+  ([misconceptions first](../concepts/misconceptions-first.md)).
+- Refutation-text meta-analyses: g = 0.41 over 44 comparisons; a pre-registered analysis of 76 studies
+  with a consistent advantage ([refutation text and conceptual change](../concepts/refutation-text-and-conceptual-change.md);
+  learning-science notes are search-snippet level).
+- Chi: misconceptions differ in kind; only false beliefs yield to simple refutation; flawed mental models
+  and category mistakes need more (same page).
+- Felt clarity is not learning ([critiques of the explainer canon](../concepts/critiques-of-the-explainer-canon.md)).
+- Open: whether stating a misconception can entrench it for some readers was not addressed in the sources.
+
+## Generating it from text
+The input rarely contains the misconception. Generate candidate wrong beliefs for the stated audience,
+keep only documented ones (concept inventories, FAQs, the source itself) or label them "(assumption)";
+for each, find or construct a case where it fails and verify the failure is real (compute it). Emit: wrong
+model sentence, why-tempting sentence, failure case spec, correct model sentence, and a two-panel figure
+spec with identical encodings.
+
+## Fits
+All. Interactive: let the reader run the wrong model and see it fail. Static: aligned two-panel figure.
+Slides: "what most people think" slide, "what happens" slide, "why" slide.
+
+## Related patterns
+[Predict, then reveal](predict-then-reveal.md) · [Contrasting cases](contrasting-cases.md) ·
+[Flaw-and-fix path](flaw-and-fix-path.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md)

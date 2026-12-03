@@ -2,7 +2,7 @@
 title: Rediscovery path (invented-it-yourself framing, discovery fiction)
 type: concept
 tags: [visual-math-craft, narrative, derivation, discovery-fiction, sanderson, nielsen]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/nielsen-discovery-fiction.md]
+sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/nielsen-discovery-fiction.md, raw/other-traditions-and-critiques/wagenschein-labudde-2021-constructivism-slides.md, raw/other-traditions-and-critiques/wagenschein-theilmann-2021-genetic-slides.md]
 updated: 2026-12-03
 ---
 # Rediscovery path
@@ -78,3 +78,6 @@ no path (assumption).
 ## Fits
 Slides (one stage per slide) and scrolling pages suit it best. As a static single image: a
 left-to-right strip of stages with the failure case under each.
+
+## Classroom tradition: Wagenschein's genetic method (strand: other traditions)
+The German didactic tradition of [Martin Wagenschein](../entities/martin-wagenschein.md) is the classroom ancestor of this pattern. Differences from the written forms above: it starts from an *observed phenomenon* rather than a posed problem; learners' own ideas are collected first and the teacher mostly stays silent; formal language and mathematics are deferred and their need is shown; and "can you say it simply?" is the test of understanding. A critique (Theilmann 2021 slide outline) asks whether a re-enacted discovery with a known endpoint is exploration at all, which parallels the "it is fiction" property above. Details and the step sequence: [genetic, Socratic, exemplary teaching](../concepts/genetic-socratic-exemplary-teaching.md). No learning outcome data were found in the sources read.

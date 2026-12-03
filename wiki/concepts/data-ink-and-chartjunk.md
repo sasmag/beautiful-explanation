@@ -2,8 +2,8 @@
 title: Data-ink and chartjunk (and the limits of minimalism)
 type: concept
 tags: [information-design, tufte, minimalism, decoration, memorability, disagreement]
-sources: [raw/information-design/tufte-principles-secondary.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/bateman-2010-useful-junk-and-few-2011.md, raw/information-design/few-graph-selection-matrix.md, raw/information-design/holtz-from-data-to-viz.md]
-updated: 2026-12-02
+sources: [raw/information-design/tufte-principles-secondary.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/bateman-2010-useful-junk-and-few-2011.md, raw/information-design/few-graph-selection-matrix.md, raw/information-design/holtz-from-data-to-viz.md, raw/other-traditions-and-critiques/inbar-2007-bateman-2010-few-2011-chartjunk-debate.md]
+updated: 2026-12-03
 ---
 # Data-ink and chartjunk
 
@@ -78,3 +78,6 @@ explanation; ornament that depicts nothing is.
 - [Layering and separation](layering-and-separation.md): what to do with the non-data ink that stays
 - [Graphical integrity and proportional ink](graphical-integrity-and-proportional-ink.md)
 - [Stephen Few](../entities/stephen-few.md), [Claus Wilke](../entities/claus-wilke.md)
+
+## Added evidence: Inbar et al. 2007 and Few's methodological reply (strand: other traditions and critiques)
+A third study belongs beside Bateman: Inbar, Tractinsky and Meyer (ECCE 2007) had 87 students rate a standard and a minimalist bar graph of the same data (both from Tufte 1983); the standard graph was clearly preferred, with the authors noting unfamiliarity with the minimalist version. It measures preference, not accuracy or memory. Few's 2011 reply to Bateman lists specific objections (one-sentence message charts, a talented illustrator, poorly designed plain charts, 20 participants). Details and the qualified rule: [critiques of the explainer canon](critiques-of-the-explainer-canon.md) section 3.

@@ -2,7 +2,7 @@
 title: Scroller vs stepper
 type: concept
 tags: [data-storytelling, navigation, scrollytelling, stepper, slides, evidence]
-sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md, raw/data-storytelling/zhi-2019-linking-and-layout.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md]
+sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md, raw/data-storytelling/zhi-2019-linking-and-layout.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/other-traditions-and-critiques/kosara-2016-scrollytelling-scourge.md]
 updated: 2026-12-03
 ---
 # Scroller vs stepper
@@ -89,3 +89,6 @@ gets 2 and 3 for free and fails 1 unless the steps are also laid out in the page
 - [Scrollytelling](scrollytelling.md), [Static first](static-first-visual-storytelling.md)
 - [Narrative visualisation design space](narrative-visualization-design-space.md) (interactive slideshow)
 - [Progressive construction](progressive-construction.md)
+
+## Note on evidence type (strand: other traditions and critiques)
+Kosara's post names eight examples and gives no user testing; the counter-claims in the comments (including "no-one interacts with steppers") are also unsupported in the text seen. The whole verdict on both sides is therefore *opinion*; see [critiques of the explainer canon](critiques-of-the-explainer-canon.md) section 4.

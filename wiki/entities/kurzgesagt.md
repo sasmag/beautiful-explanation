@@ -2,7 +2,7 @@
 title: Kurzgesagt - In a Nutshell
 type: entity
 tags: [studio, visual-math-craft, video, research-process, sourcing, illustration]
-sources: [raw/visual-math-craft/kurzgesagt-process.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/kurzgesagt-1200-hours-video.md]
+sources: [raw/visual-math-craft/kurzgesagt-process.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/kurzgesagt-1200-hours-video.md, raw/other-traditions-and-critiques/kurzgesagt-can-you-trust-video.md]
 updated: 2026-12-03
 ---
 # Kurzgesagt - In a Nutshell
@@ -56,3 +56,6 @@ sourcing note above says no page could be opened; the following supersedes it wh
 - Concepts: [script-first-pipeline](../concepts/script-first-pipeline.md),
   [where-effort-goes](../concepts/where-effort-goes.md),
   [source-sheets-and-method-sections](../concepts/source-sheets-and-method-sections.md).
+
+## Self-critique video (strand: other traditions and critiques)
+The studio's own video "Can You Trust Kurzgesagt Videos?" (read via a third-party summary page; date uncertain) says two successful videos fell short: a refugee-crisis video that was biased and made in one afternoon, and an addiction video that leaned on one source and presented a contested view as settled. Stated remedy: expert fact-checks, a second round with different experts, opinions labelled as opinions, sources in descriptions. See [critiques of the explainer canon](../concepts/critiques-of-the-explainer-canon.md) section 5.
