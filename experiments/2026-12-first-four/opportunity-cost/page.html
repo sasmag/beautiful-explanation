@@ -614,7 +614,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   table.sort-table th.c2 { color: var(--c2-text); }
 
   .wf-controls { max-width: var(--measure); margin: 0 auto 0.4em; }
-  .wf-controls .control-row { grid-template-columns: 17em minmax(0, 1fr) 5.6em; gap: 0.3em 0.9em; }
+  .wf-controls .control-row { grid-template-columns: 19.5em minmax(0, 1fr) 5.6em; gap: 0.3em 0.9em; }
   .wf-controls label { color: var(--ink-head); }
   #sal { --knob-color: var(--c2-mark); }
   #ind { --knob-color: var(--c1-mark); }
@@ -1912,14 +1912,16 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     sal.setAttribute("aria-valuetext", nf.format(s) + " dollars");
     ind.setAttribute("aria-valuetext", nf.format(iv) + " dollars");
     KEYS.forEach(function (k) { text("tb-" + k, vals[k]); });
+    var own = rev !== MIRA.rev || exp !== MIRA.exp;
+    var who = own ? "you" : "Mira", she = own ? "you’d" : "she’d", her = own ? "you" : "her";
     var main, react = "";
-    if (eco < 0) main = money(eco) + ": the job would leave Mira " + money(-eco) + " better off.";
-    else if (eco > 0) main = money(eco, true) + ": keeping the studio leaves Mira " + money(eco) + " better off than the job.";
+    if (eco < 0) main = money(eco) + ": the job would leave " + who + " " + money(-eco) + " better off.";
+    else if (eco > 0) main = money(eco, true) + ": keeping the studio leaves " + who + " " + money(eco) + " better off than the job.";
     else {
       main = "$0: it’s a tie, either road.";
       react = iv === 0
-        ? "That’s the accounting profit: the books show what she’d need to earn elsewhere to break even."
-        : "With independence worth " + money(iv) + " to her, the break-even salary is the accounting profit plus " + money(iv) + ".";
+        ? "That’s the accounting profit: the books show what " + she + " need to earn elsewhere to break even."
+        : "With independence worth " + money(iv) + " to " + her + ", the break-even salary is the accounting profit plus " + money(iv) + ".";
     }
     text("verdict-main", main); text("verdict-reaction", react);
     return { eco: eco, main: main + (react ? " " + react : "") };
