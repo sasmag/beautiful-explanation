@@ -568,7 +568,7 @@ const RENDER = {
 
   after() {
     const A = S.answers.end;
-    const parts = [el("h1", { text: "Two questions about how you read" }),
+    const parts = [el("h1", { text: "A few questions about how you read" }),
       el("p", null, "The questions are done. Answer these from memory; you do not need the page yet.")];
     if (DATA.prediction) parts.push(el("fieldset", null, el("legend", { class: "q", text: DATA.prediction.q }),
       ...radioGroup("pred", DATA.prediction.options, A.prediction_pick)));

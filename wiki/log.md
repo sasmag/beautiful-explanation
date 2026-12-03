@@ -101,3 +101,18 @@ Recorded in [owner decisions](syntheses/owner-decisions.md). Next: exemplar tear
   actual learning, aesthetics and load scales, simulated readers, minimal protocol.
 - First experiment planned in `experiments/2026-12-first-four/` (heat pump, German federal legislation, opportunity
   cost, Kanban WIP limits): inputs, plans awaiting owner review, protocol README, German review sheet.
+
+## [2026-12-03] synthesis | First experiment built: four pages, critique, machine round, pilot package
+
+Workflow first-four-build (28 agents). RB1 misconception research per topic, RB2 (prompts and interaction) and
+RB3 (measurement gaps) written to raw/experiment-research/, raw/measuring-explanations/ and
+wiki/syntheses/strand-measuring-explanations.md. Shared page system (Literata, OFL, embedded) in
+experiments/2026-12-first-four/shared/. Plans finalized, added claims sourced, items frozen (items.md).
+Four single-file pages rendered, independently reviewed in the browser and revised once (critique.md per text;
+no console errors). Simulated machine round per text (results/machine-round.md): careful readers at ceiling,
+hurried readers miss one transfer item each, misconception holders 2-4/4. No-text screen answered nearly all
+items, but it was not blind (keys visible in items.md): items are likely too easy for a frontier model and the
+screen must be repeated with a stripped, shuffled item sheet and a weaker model. RB2: predicting helps mainly on
+items close to the prompt; interaction without a question shows no comprehension gain. RB3: no validated clarity
+scale for written explanations; Leppink load items stay as a proxy. Pilot package: four questionnaire.html files
+and a German pilot-guide.md.
