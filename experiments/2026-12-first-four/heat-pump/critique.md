@@ -362,3 +362,40 @@ Headless Chromium at 1280x900, 390x844 and 320x800 (deviceScaleFactor 1), per-fi
   lines of the same label.
 - **Page height:** desktop 17,810 → 18,416 px; phone 21,679 → 22,436 px (equal-height phone panels, the Fig 3 bar,
   the scene 6 and 7 pressure sentences).
+
+## 5. E4 fix (2026-12-03)
+
+The second review's one fail, E4 "Generative activity", is now addressed. Owner decision for this fix: the page keeps
+**no prediction prompt** (exemplar style, G11), but may carry a generative activity that is not predict-then-reveal.
+Pattern: [self-explanation and recall prompts](../../../wiki/patterns/self-explanation-and-recall-prompts.md), kept
+light (two prompts, structured, answer collapsed). `items.md` and `results/` were not read; the prompts were chosen
+from the plan's key points and the reviewer's H1/E2 notes, not from any test item. No new claim: every statement in
+the answers is already on the page and in the ledger (C24, C6, C30, the scene 8 sum).
+
+| Where | What was added |
+|---|---|
+| Scene 10, after the "Notice the blue arrows ... That is the whole trick." paragraph, before the cooling-mode details box | **Explain it to yourself** (visible, small-caps run-in label): "Without looking back at Figure 10, finish both sentences in your own words. Heat flows from the −3 °C air into the refrigerant because ... And heat flows from the refrigerant into the 7 °C house because ..." A closed box "Compare: One way to say it" holds the intended reasons: colder than the air outdoors; squeezed by the compressor hotter than the house; heat flows downhill both times, what climbs is the refrigerant's temperature, and the work ends up in the house as heat too. Fill-in-the-reason form, as the pattern prefers over an open "explain this". |
+| Scene 11, after the "Notice that COP is not a number printed on the box ..." paragraph, before the formula details box | **Explain it to yourself**: "The slider changed the warm end of the step; a colder day changes the cold end. Thinking of the ladder, why does the dashed curve for a −15 °C day lie below the solid one at every house temperature?" Closed answer: the refrigerant must be colder than the outdoor air to take heat in; on a −15 °C day it must be made colder still, so the compressor must lift it further to get it hotter than the house (C24 mark); a bigger lift costs more work per joule of heat, so COP is lower. This asks the reader to apply the scene 11 mechanism (stated for the warm end) to the other end, which the page only states as "steepens the step from the other end"; it also answers the reviewer's E2 note (Fig 11 shows that COP falls, not why). It explains a curve already on screen, so it is not a prediction. |
+
+Markup and style: `<div class="self-explain" role="group" aria-labelledby="se-1|se-2">` with the question paragraph
+and the page's existing `details.more` box (kind label "Compare"); four lines of page-rule CSS (`.self-explain`,
+`.se-kind`), tokens only, no new hue. Native `<details>`, so it works without JavaScript and from the keyboard.
+
+**Conflict with the plan, for the owner.** [plan.md](plan.md) still says "No reader prompts ... including disclosures
+that ask a question (owner answer G11)" (section 6 rules), lists E4 as "fail by design", and its section 8 row 2 notes
+that restoring the scene-10 prompt would make item Q2 overlap a prompt again (that note is the plan's; `items.md` was
+not read to check it). The plan was not edited here. If the owner keeps this fix, plan.md (G11 interpretation, section
+8 row 2, the E4 rubric row) should be updated, and the experiment's "prompt-far" premise for this page re-checked.
+
+**Re-check** (headless Chromium, 1280x900, 390x844 and 320x800, deviceScaleFactor 1; captures in the session
+scratchpad, not in the repository): no console errors, no network requests; no horizontal overflow (scrollWidth 1280,
+390, 320) with both answers closed and open; no duplicate IDs; every in-page link has its target (the new C24 mark
+included, aria-label "added" matches the ledger). Keyboard: from the paragraph before the first prompt, one Tab reaches
+its summary (focus ring visible) and Enter opens it; the Fig 11 slider still works (End gives 35 °C, COP 8.1).
+Without JavaScript both prompts and their closed answers render and open. Inspected by eye at desktop and phone,
+closed and open: the label, question and box align with the column; no collisions. Page height: desktop 18,416 →
+18,820 px, phone 22,436 → 22,907 px (answers closed). Print: the answers stay closed, like the other details boxes.
+
+Rubric effect (reviser's reading, not a new independent review): E4 fail → pass (a self-explanation prompt at the two
+load-bearing points, answers hidden until asked). E2 doubt is helped by the scene 11 prompt. D6 cost: about 200 words,
+a little over half of them inside the closed boxes.

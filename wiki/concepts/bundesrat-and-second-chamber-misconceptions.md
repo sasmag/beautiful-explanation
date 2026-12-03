@@ -2,7 +2,7 @@
 title: Bundesrat and second-chamber misconceptions (what is documented, for whom)
 type: concept
 tags: [misconceptions, civics, legislation, federalism, bundesrat, evidence, comprehension-items, experiment]
-sources: [raw/experiment-research/second-chamber-misconceptions-search-2026-12-03.md, raw/experiment-research/bundesrat-35-questions-faq.md, raw/experiment-research/bundesrat-de-votes-and-voting-pages-2026.md, raw/experiment-research/bverfg-2002-immigration-act-split-vote.md, raw/experiment-research/lehmbruch-2009-der-bundesrat.md, raw/experiment-research/wikipedia-en-german-bundesrat-outside-input.md, raw/experiment-research/basic-law-english-translation-2025.md, raw/experiment-research/wikipedia-de-vermittlungsausschuss.md, raw/experiment-research/vermittlungsausschuss-joint-rules-of-procedure-1951.md]
+sources: [raw/experiment-research/second-chamber-misconceptions-search-2026-12-03.md, raw/experiment-research/bundesrat-35-questions-faq.md, raw/experiment-research/bundesrat-de-votes-and-voting-pages-2026.md, raw/experiment-research/bverfg-2002-immigration-act-split-vote.md, raw/experiment-research/lehmbruch-2009-der-bundesrat.md, raw/experiment-research/wikipedia-en-german-bundesrat-outside-input.md, raw/experiment-research/basic-law-english-translation-2025.md, raw/experiment-research/wikipedia-de-vermittlungsausschuss.md, raw/experiment-research/vermittlungsausschuss-joint-rules-of-procedure-1951.md, raw/experiment-research/basic-law-english-translation-2025-articles-38-42-62.md, raw/experiment-research/bundesrat-de-composition-and-state-pages-2026.md, raw/experiment-research/bundesrat-de-legislative-procedure-pages-en.md]
 updated: 2026-12-03
 ---
 # Bundesrat and second-chamber misconceptions
@@ -66,6 +66,15 @@ A plan that cites one of these must say which kind it rests on.
   on government drafts first and shapes the text through the mediation committee, whose result must stay within
   disagreements already raised (German Wikipedia's summary of the case law,
   [note](../../raw/experiment-research/wikipedia-de-vermittlungsausschuss.md)).
+
+## Fact sources for the legislation page
+
+These notes bind the facts of the experiment's legislation text (definitions, vote weights, procedure steps); they
+hold no misconception evidence, which is above.
+
+- Articles 38, 42 and 62 of the Basic Law (official English translation): [note](../../raw/experiment-research/basic-law-english-translation-2025-articles-38-42-62.md), a supplement to the earlier [Articles 50-53, 76-79, 82, 121 note](../../raw/experiment-research/basic-law-english-translation-2025.md).
+- The vote weight of each state, in text form: [Bundesrat, composition and state pages (German)](../../raw/experiment-research/bundesrat-de-composition-and-state-pages-2026.md).
+- Procedure steps and the two kinds of bill: [Bundesrat, legislative procedure pages (English)](../../raw/experiment-research/bundesrat-de-legislative-procedure-pages-en.md).
 
 Related: [refutation text and conceptual change](refutation-text-and-conceptual-change.md),
 [two-tier and multi-tier items](two-tier-and-multi-tier-items.md), [prompt-item overlap](prompt-item-overlap.md).

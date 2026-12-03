@@ -173,6 +173,25 @@ and colour-binding classes; run lints (measure in range, contrast, category coun
 ## Fits
 Interactive and static HTML: native. Slides: the same tokens as a deck theme. Print: same measure rules.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). One page system built from the default token set ([shared README](../../experiments/2026-12-first-four/shared/README.md): Literata embedded at
+about 99 KB, tokens, template, an inliner that refuses network loads) served all four pages.
+
+- **What held:** the reading system (G4) and "not the default look" (G5) passed in all eight reviews; text contrast
+  passed everywhere; all four first renders opened offline without console errors. The system was built once and
+  reused unchanged, which made the pages comparable.
+- **What it lacked, found on several pages:** a rule for 320 px (three pages each wrote their own scaling to keep figure
+  text at 12 px or more); an intermediate width (between about 577 and 900 px the desktop figures shrink, to 8.8 px text
+  at 640 px on Kanban, because the switch to phone twins sits at 36em); a slider knob of 28 px against the plans'
+  40 px hit area (two pages); a boxed flag style that reviewers called clutter on all four pages.
+- **System-level findings stall at page level.** A reviser declined to change the flag style on one page because the
+  style "is part of the shared page-system.css used by all four experiment pages"; the Kanban reviser left the 640 px
+  shrink for "a decision for all four pages" ([legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), section 4; [Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), 5.4). A page system needs
+  a version number and a place where such findings are collected and fixed once (assumption).
+- Its colour-vision analysis predicted two of the later colour findings (c2/c5 close for deuteranopes; a hue's text
+  shade on its own tint below 4.5:1); see [colour-coded vocabulary](colour-coded-vocabulary.md).
+
 ## Related patterns
 [Colour-coded vocabulary](colour-coded-vocabulary.md) · [Main line plus details](main-line-plus-details.md) ·
 [Key-frame panels](key-frame-panels.md) · [Render, look, fix loop](render-look-fix-loop.md)

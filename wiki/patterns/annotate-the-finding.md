@@ -100,6 +100,26 @@ check label collisions at narrow width and drop or move labels rather than shrin
 All. Slides: one annotation per build; the headline is the slide title
 ([assertion-evidence slide](assertion-evidence-slide.md)).
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). Finding headlines were used on every figure of all four pages. The simulated hurried readers read headings,
+figure titles, captions and first sentences only, and each lost one transfer item because a headline or label was a
+slogan true only with a qualifier stated elsewhere: "Abstaining counts like voting no" (true for consent, false for an
+objection; [legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), section 3), "The extra heat is moved, not made" without "+ the work" ([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md)),
+"A full column is a signal, not a failure" read as "the full column is the problem" ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md)), "The cost of a
+road is the best road you don't take" without "net value" ([opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md)). The polish pass applied three
+rules, now in the [pipeline](../processes/text-to-explanation-pipeline.md#the-skim-rule) and the
+[quality rubric](../processes/quality-rubric.md) (C9):
+
+- the headline is true as it stands ("An abstention is not a vote for the motion: 31 for is short of the 35 needed");
+- the caption carries the qualifier ("The motion here is consent, so ...") and describes the encoding, instead of
+  repeating the headline, which reviewers flagged on two pages;
+- a finding that answers an interactive goal is shown only once the goal is reached.
+
+Costs: headings and titles grew (legislation figure titles 90 to 123 words, headings 77 to 122) and wrapped to two
+lines, which one reviewer counted against the page's calm. Whether point-stating titles help human skimmers is
+untested; the simulated skimmers of the polished pages kept the lost items, but no-text models scored the same.
+
 ## Related patterns
 [Accent on grey](accent-on-grey.md) · [Colour-coded vocabulary](colour-coded-vocabulary.md) ·
 [Form from the question](form-from-the-question.md) · [Layered figure description](layered-figure-description.md)

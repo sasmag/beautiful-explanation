@@ -63,6 +63,28 @@ pre-check as a prompt over the data spec. Output the ledger as the sources block
 All. Static: footnotes or end block. Interactive: collapsible "Sources and method". Slides: final sources slide
 plus notes.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). All four pages carried a claims ledger with every "added" claim flagged inline and linked to its row (owner
+decision 3, [owner decisions](../syntheses/owner-decisions.md)). The traceability worked: reviewers could check every
+number against the ledger. The inline flags were the most consistent complaint:
+
+- **Clutter on 4 of 4 pages.** The first renders had 28, 39, 13 and 22 boxed small-caps chips, up to three in one
+  sentence; the legislation reviewer listed them among what kept that page "tidy rather than beautiful". Two pages
+  switched to quiet raised marks in the first revision ([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md), [Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md)); the other two kept the boxes (legislation because the
+  style is shared by all pages), and their second reviewers still counted 23 and 18 boxed flags ([legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), [opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md)).
+- **Placement.** Flags sat on the input clause instead of the added claim (Kanban scene 6), mid-sentence (legislation),
+  or after the wrong phrase (opportunity cost); some marked arithmetic ("the pile grows by 2"). One flag per claim, at
+  the end of the clause that carries it.
+- **Flags for devices.** An "illustrative" flag on an invented example was removed because decision 3 asks for flags on
+  added facts, not on explanatory devices ([opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md), section 5).
+- **Navigation.** Clicking a flag jumped about 17,000 px to the ledger with no way back; a back link per row fixed it
+  ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), fix 13). Flag links also came before the first slider in the tab order (8 tab stops on heat pump,
+  about 30 on Kanban).
+- **Overreach in paraphrase** was found on all four pages despite the ledger ("adverts" for a factcheck's framing,
+  "four in five" for 78.4 %, a guide sentence read as advice it does not give), so the ledger checks numbers better than
+  wording (assumption).
+
 ## Related patterns
 [Main line plus details](main-line-plus-details.md) · [Plan before render](plan-before-render.md) ·
 [Editorial lint pass](editorial-lint-pass.md) · [Simulation as argument](simulation-as-argument.md)

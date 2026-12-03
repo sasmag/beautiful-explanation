@@ -2,7 +2,7 @@
 title: Kanban, WIP-limit and Little's-law misconceptions (what is documented, for whom)
 type: concept
 tags: [misconceptions, kanban, wip-limits, littles-law, queueing, stock-and-flow, evidence, comprehension-items, experiment]
-sources: [raw/experiment-research/booth-sweeney-sterman-2000-bathtub-dynamics.md, raw/experiment-research/cronin-gonzalez-sterman-2009-stock-flow-failure.md, raw/experiment-research/stock-flow-failure-follow-ups-2013-2017.md, raw/experiment-research/vacanti-2018-littles-law-for-professional-scrum-with-kanban.md, raw/experiment-research/little-graves-2008-littles-law-chapter.md, raw/experiment-research/sjoberg-2012-kanban-vs-scrum-and-2018-wip-study.md, raw/experiment-research/ahmad-2014-kanban-usage-survey-finnish-companies.md, raw/experiment-research/dora-wip-limits-capability-page.md, raw/experiment-research/heikkila-2016-kanban-board-game.md]
+sources: [raw/experiment-research/booth-sweeney-sterman-2000-bathtub-dynamics.md, raw/experiment-research/cronin-gonzalez-sterman-2009-stock-flow-failure.md, raw/experiment-research/stock-flow-failure-follow-ups-2013-2017.md, raw/experiment-research/vacanti-2018-littles-law-for-professional-scrum-with-kanban.md, raw/experiment-research/little-graves-2008-littles-law-chapter.md, raw/experiment-research/sjoberg-2012-kanban-vs-scrum-and-2018-wip-study.md, raw/experiment-research/ahmad-2014-kanban-usage-survey-finnish-companies.md, raw/experiment-research/dora-wip-limits-capability-page.md, raw/experiment-research/heikkila-2016-kanban-board-game.md, raw/experiment-research/gallego-ieor4000-throughput-wip-cycle-time-notes.md, raw/experiment-research/kanban-guide-2025.md, raw/experiment-research/pound-bell-spearman-2014-factory-physics-for-managers-excerpt.md, raw/experiment-research/wikipedia-en-bottleneck-production.md, raw/experiment-research/wikipedia-en-littles-law-outside-input.md]
 updated: 2026-12-03
 ---
 # Kanban, WIP-limit and Little's-law misconceptions
@@ -73,6 +73,16 @@ irregular arrivals.
 - **Use Little's own words for the limits.** "After the fact" and "measuring, not forecasting" are sourced and make
   scene 9's point without overclaiming.
 - **Do not cite Sjøberg 2012 as evidence that limits halve lead times.**
+
+## Fact sources for the Kanban page
+
+These notes bind the facts of the experiment's Kanban text (definitions, the throughput-WIP-cycle-time relations,
+bottlenecks); they hold no misconception evidence, which is above.
+
+- Definition of Kanban and the flow metrics: [The Kanban Guide (May 2025)](../../raw/experiment-research/kanban-guide-2025.md).
+- Throughput, WIP and cycle time on a line: [IEOR 4000 lecture notes](../../raw/experiment-research/gallego-ieor4000-throughput-wip-cycle-time-notes.md) and the [Factory Physics for Managers excerpt (partial)](../../raw/experiment-research/pound-bell-spearman-2014-factory-physics-for-managers-excerpt.md).
+- Little's law beyond the experiment's input excerpt: [Wikipedia, Little's law, outside sections](../../raw/experiment-research/wikipedia-en-littles-law-outside-input.md).
+- Bottlenecks: [Wikipedia, Bottleneck (production)](../../raw/experiment-research/wikipedia-en-bottleneck-production.md); the article carries a "more citations needed" banner.
 
 Related: [stock-flow failure](stock-flow-failure.md),
 [teaching flow and accumulation with simulations](teaching-flow-and-accumulation-with-simulations.md),

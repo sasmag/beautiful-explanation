@@ -28,7 +28,7 @@ compares them with an equally good static explanation.
 
 Around these, the general simulation evidence: guidance in inquiry learning d = 0.50 on learning outcomes
 (Lazonder and Harmsen 2016) and simulation-based learning of complex skills g = 0.85 (Chernikova et al. 2020)
-([note](../../raw/experiment-research/poe-simulations-and-inquiry-guidance-search.md)). Both compare against
+([note](../../raw/experiment-research/poe-simulations-and-inquiry-guidance-search.md); search-snippet level, so both figures are unverified). Both compare against
 unguided or non-simulation teaching, not against a matched explanation.
 
 ## What it suggests

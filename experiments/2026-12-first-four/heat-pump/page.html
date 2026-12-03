@@ -552,6 +552,11 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
 </style>
 <style>
   /* Page rules for the heat-pump page: tokens only. */
+  /* Self-explanation prompts (rubric E4): a visible question, the answer in a closed details box. */
+  .self-explain { margin: 0 0 var(--space-para); }
+  .self-explain > p { margin-bottom: 0.6em; }
+  .self-explain > details.more { margin-bottom: 0; }
+  .se-kind { font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft); margin-right: 0.35em; }
   #out-slider   { --knob-color: var(--c1-mark); }
   #house-slider { --knob-color: var(--c2-mark); }
   svg tspan.c1-t { fill: var(--c1-text); } svg tspan.c2-t { fill: var(--c2-text); }
@@ -968,6 +973,19 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
     <p>Notice the <span class="c1">blue arrows</span> at the outdoor coil: they point down, from the −3 °C air into a
       refrigerant that is colder still. That is the whole trick.</p>
 
+    <div class="self-explain" role="group" aria-labelledby="se-1">
+      <p><span class="se-kind" id="se-1">Explain it to yourself</span> Without looking back at Figure 10, finish
+        both sentences in your own words. Heat flows from the −3 °C air into the refrigerant because&nbsp;&hellip;
+        And heat flows from the refrigerant into the 7 °C house because&nbsp;&hellip;</p>
+      <details class="more">
+        <summary><span class="more-kind">Compare</span> One way to say it</summary>
+        <p>&hellip; because outdoors the refrigerant is colder than the air. &hellip; because the
+          <span class="c4">compressor</span> has squeezed it hotter than the house. Both times the heat flows
+          downhill; what climbs is the refrigerant&rsquo;s temperature, and the <span class="c4">work</span> that
+          lifts it ends up in the house as heat too.</p>
+      </details>
+    </div>
+
     <details class="more">
       <summary><span class="more-kind">Details</span> Cooling mode, and the fridge</summary>
       <p>A reversing valve can send the refrigerant round the loop the other way. Then the indoor coil becomes the
@@ -1015,6 +1033,19 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
       to 10, and one joule of work now moves only 9 joules, yet the machine has not changed between 7 °C and 27 °C,
       only the temperatures. A colder day steepens the step from the other end; the dashed curve is a −15 °C
       <span class="nobr">day<a class="flag" href="#claim-C30" aria-label="claim C30 in the sources, added">C30</a>.</span></p>
+
+    <div class="self-explain" role="group" aria-labelledby="se-2">
+      <p><span class="se-kind" id="se-2">Explain it to yourself</span> The slider changed the warm end of the
+        step; a colder day changes the cold end. Thinking of the ladder, why does the dashed curve for a −15 °C day
+        lie below the solid one at every house temperature?</p>
+      <details class="more">
+        <summary><span class="more-kind">Compare</span> One way to say it</summary>
+        <p>To take heat in, the refrigerant must be colder than the outdoor air. On a −15 °C day it has to be made
+          colder still, so the <span class="c4">compressor</span> must lift it further to get it hotter than the
+          <span class="nobr">house<a class="flag" href="#claim-C24" aria-label="claim C24 in the sources, added">C24</a>.</span>
+          A bigger lift costs more <span class="c4">work</span> for each joule of heat, so the COP is lower.</p>
+      </details>
+    </div>
 
     <details class="more">
       <summary><span class="more-kind">Details</span> The formula behind the curve</summary>

@@ -90,6 +90,27 @@ Choose the strength by medium: chips with icons where words alone are ambiguous,
 ## Fits
 All; slides and static benefit most because colour is their only linking channel.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). All four pages bound hues from the shared page system's Okabe-Ito set, and every page had a colour-binding
+finding (C8 doubt or fail) in at least one of its two reviews, so the lint above is necessary but was not enough.
+The failures were of four kinds:
+
+- **One hue, two roles**: vermillion for the house and for the heat-pump bar ([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md), review 1); vermillion
+  for the job, a negative profit, a gap and the prompt borders ([opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md), a fail in review 1).
+- **A state colour where the state does not hold**: Kanban drew purple "at limit" badges on columns below their limit,
+  and in another figure on every column, so nothing stood out ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), reviews 1 and 2).
+- **Whole or remainder**: blue meant "what a road gives you", but where a cost is cut from the bar the visible blue is
+  the net remainder, while another panel used blue for the gross amount ([opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md), review 2). Bind a
+  hue to one quantity and say in the text which.
+- **Rendered hue differs from the token**: a vermillion route drawn as a band at 0.3 opacity turned peach, close to the
+  orange government lane and under 3:1, which is the c2/c5 pair the page system had already flagged for deuteranopes
+  ([legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), review 2; [shared README](../../experiments/2026-12-first-four/shared/README.md)). A hue's own text shade on its own tint fell to
+  3.8:1 on a Kanban badge, also predicted by the page system; ink on the tint fixed it.
+
+The lint should therefore check hues at their rendered opacity, check that a state colour appears only where the
+state holds, and record per hue whether it marks a whole or a remainder (assumption, from four pages).
+
 ## Related patterns
 [Accent on grey](accent-on-grey.md) · [Linked dual view](linked-dual-view.md) ·
 [Page system from tokens](page-system-from-tokens.md) · [Concreteness fade](concreteness-fade.md)

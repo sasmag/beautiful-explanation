@@ -1,12 +1,13 @@
 # Index
 
-Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02.
+Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02; concepts, syntheses and raw-note table extended in the lint of 2026-12-03 (experiment).
 
 ## Start here
 
 - [Pattern catalogue](patterns/README.md) - the reusable explanation patterns this wiki exists for, with a selection guide.
 - [Text-to-explanation pipeline](processes/text-to-explanation-pipeline.md) - the derived playbook from plain text to a checked explanation.
 - [Quality rubric](processes/quality-rubric.md) - how to judge one generated explanation.
+- [Testing explanations with simulated readers](processes/testing-explanations-with-simulated-readers.md) - what model readers can and cannot show before human readers see a page.
 - [Open questions](syntheses/open-questions.md) - contradictions, gaps and decisions for the owner.
 - [Owner decisions](syntheses/owner-decisions.md) - decisions taken by the owner on 2026-12-03: success measure, first format, fact binding, plan review, next step.
 
@@ -59,7 +60,7 @@ Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02
 - [Worked example, then faded twin](patterns/worked-example-then-faded-twin.md) - Teach a procedure or a kind of reasoning by a fully worked case with a reason per step, then an isomorphic case with the last step left to the reader, then ...
 - [Wrong model made to fail](patterns/wrong-model-made-to-fail.md) - Where readers already hold a plausible but wrong or insufficient model, voice that model fairly, show a concrete case in which it predicts wrongly, say ...
 
-## Processes (12)
+## Processes (13)
 
 - [3Blue1Brown video process (Grant Sanderson)](processes/3blue1brown-video-process.md) - How Grant Sanderson makes a 3Blue1Brown lesson.
 - [Assertion-evidence slide making (Michael Alley)](processes/assertion-evidence-slide-making.md) - The working order recommended by Michael Alley's assertion-evidence approach for technical talks.
@@ -71,11 +72,13 @@ Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02
 - [Nicky Case's explorable explanation process](processes/nicky-case-explorable-process.md) - How Nicky Case makes explorables such as Parable of the Polygons and The Evolution of Trust.
 - [Quality rubric for explanations (traceable criteria)](processes/quality-rubric.md) - A rubric for judging one explanation (an HTML page, a static figure set or a deck), assembled from the sourced criteria elsewhere in this wiki.
 - [Red Blob Games interactive tutorial process (Amit Patel)](processes/red-blob-games-interactive-tutorial-process.md) - How Amit Patel (Red Blob Games) turns an algorithm into an interactive explanation.
-- [Text-to-explanation pipeline (DRAFT proposal)](processes/text-to-explanation-pipeline.md) - Derived playbook: from a plain text (and optional reader and format) to a rendered, checked explanation.
+- [Testing explanations with simulated readers (DRAFT)](processes/testing-explanations-with-simulated-readers.md) - What model answerers, no-text screens and simulated skimmers showed in the first experiment: contamination and delivery failures, ceiling on well-known topics, use as a skim and defect finder rather than a learning measure.
+- [Text-to-explanation pipeline (DRAFT proposal)](processes/text-to-explanation-pipeline.md) - Derived playbook: from a plain text (and optional reader and format) to a rendered, checked explanation; with the lessons of the first four-page build (2026-12).
 - [The Pudding visual essay process](processes/the-pudding-visual-essay-process.md) - How The Pudding gets from an idea to a published data-driven visual essay.
 
-## Syntheses (18)
+## Syntheses (20)
 
+- [Exemplar teardowns in a real browser - measured comparison](syntheses/exemplar-teardowns.md) - Browser measurements of Ciechanowski, Red Blob Games, Distill, data-journalism pages and explainer blogs, with a proposed default token set.
 - [Design teardowns of admired explanation sites](syntheses/explanation-site-design-teardowns.md) - Teardown of admired explanation sites' served CSS: declared type, measure, colour and layout values.
 - [Open questions, contradictions and decisions for the owner](syntheses/open-questions.md) - Open questions, contradictions and decisions for the owner, prioritised by what blocks the pipeline.
 
@@ -89,6 +92,7 @@ Strand overviews:
 - [Strand overview: interactive long-form articles](syntheses/strand-interactive-articles.md) - Scope: articles in which a column of prose carries the argument and embedded figures, many of them live, carry the evidence.
 - [Strand overview: learning science](syntheses/strand-learning-science.md) - What controlled research on learning says about making explanations, and what an explanation generator should take from it.
 - [Strand overview: LLM-generated visual and interactive explanations](syntheses/strand-llm-generated-explanations.md) - How LLM systems generate visual explanations today: pipelines, critics, evaluation; many primary hosts could not be fetched.
+- [Strand overview: measuring explanations (comprehension and liking)](syntheses/strand-measuring-explanations.md) - Comprehension items, perceived versus actual learning, aesthetics and load scales, simulated readers and a minimal protocol.
 - [Strand overview: non-STEM and professional explanation](syntheses/strand-non-stem-and-professional-explanation.md) - How explanations work for content with no data and no simulatable model (law, policy, process, history), and rules an LLM can apply.
 - [Strand overview: other traditions and critiques](syntheses/strand-other-traditions-and-critiques.md) - Two parts: explanation traditions outside the Anglo-American online canon (German, Japanese, French), and published critiques of the canon the wiki already holds.
 - [Strand overview: production processes of the best explainers](syntheses/strand-production-processes.md) - Documented end-to-end production processes of studios, newsrooms and independent makers.
@@ -98,7 +102,7 @@ Strand overviews:
 - [Strand overview: visual math craft](syntheses/strand-visual-math-craft.md) - What the best mathematics and science explainers say about how to explain, read for principles that survive outside video.
 - [Strand: accessible and inclusive explanations](syntheses/strand-accessible-and-inclusive-explanations.md) - 15 raw notes on describing figures, accessible interactives, motion, plain language, slides and curb-cut evidence.
 
-## Concepts (135)
+## Concepts (153)
 
 - [Accessibility checks for generated explanations (a render-validate-repair checklist)](concepts/accessibility-checks-for-generated-explanations.md) - Checklist with thresholds for the render-look-fix loop: automated contrast, name, keyboard, reduced-motion and zoom checks, then judged checks on descriptions.
 - [Accessible interactive figures (sliders, drag handles, live results, navigable charts, scrollytelling)](concepts/accessible-interactive-figures.md) - Every interaction an explanation offers must work with keyboard and single pointer, announce its result as text, and degrade to a static reading of the same content.
@@ -115,15 +119,19 @@ Strand overviews:
 - [Assertion-evidence slide](concepts/assertion-evidence-slide.md) - Replace the topic-title plus bullet-list slide with: (1) a headline written as a full sentence stating the slide's claim, flush left, at most two lines.
 - [Audience-specific explanation (no generally good explainer; content is king)](concepts/audience-specific-explanation.md) - Two linked claims from Grant Sanderson's contest judging: an explanation is good for someone, and most of its value is decided before any rendering starts.
 - [Bullets and the cost of the list](concepts/bullets-and-the-cost-of-the-list.md) - Edward Tufte argues bullets are "faux analytical": a list can state only sequence, priority or set membership, so causal, comparative and conditional relations vanish.
+- [Bundesrat and second-chamber misconceptions (what is documented, for whom)](concepts/bundesrat-and-second-chamber-misconceptions.md) - No study of lay misconceptions of the German Bundesrat was found; four kinds of evidence (FAQ, official wording, case law, comparison) kept apart for the legislation experiment.
 - [Causal loop diagram - explaining feedback](concepts/causal-loop-diagram.md) - A causal loop diagram (CLD) shows variables connected by signed arrows that close into loops.
 - [Chart choice by relationship (the FT Visual Vocabulary method)](concepts/chart-choice-by-relationship.md) - Choose a chart from the relationship the data is meant to show (the FT Visual Vocabulary method), not from the data shape or habit.
+- [Cheap reader studies (pilot rounds, crowd platforms, attention checks, minimal credible tests)](concepts/cheap-reader-studies.md) - How to get real-reader evidence quickly and cheaply, and the smallest study whose result means something.
 - [Cognitive accessibility for explanations (COGA, dyslexia, density, curb-cut evidence)](concepts/cognitive-accessibility.md) - W3C's COGA note (2021) organises the field in eight objectives.
 - [Cognitive flexibility theory and ill-structured domains](concepts/cognitive-flexibility-and-ill-structured-domains.md) - Cognitive flexibility theory: why worked examples and single procedures fail in ill-structured domains, and what to do instead.
+- [Cognitive load ratings (Paas single item, Leppink, Klepsch, NASA-TLX)](concepts/cognitive-load-ratings.md) - Self-report load scales as a cheap check on why an explanation worked or failed; not a measure of learning.
 - [Cognitive load theory (working memory as the budget of an explanation)](concepts/cognitive-load-theory.md) - John Sweller's theory, developed from the late 1980s: learning is hampered when a task demands more working memory than the learner has, so instruction should ...
 - [Cognitive Theory of Multimedia Learning (Mayer's principles, with effect sizes)](concepts/cognitive-theory-of-multimedia-learning.md) - Richard Mayer's theory of how people learn from words and pictures together, and the list of design principles he derived from roughly three decades of ...
 - [Coherence principle and the seductive details effect](concepts/coherence-and-seductive-details.md) - People learn more when interesting but irrelevant material is left out; seductive details hurt.
 - [Colour for explanation (palettes, accessibility, contrast)](concepts/colour-for-explanation.md) - In an explanation colour is a signal channel with a small budget, not decoration.
 - [Comics grammar - panels, closure and transitions](concepts/comics-grammar-closure-and-transitions.md) - Comics are the static medium's answer to time: a sequence of still frames that the reader animates in their head.
+- [Comprehension test design (items that separate understanding from recall)](concepts/comprehension-test-design.md) - How to write the few discriminating questions that score understanding rather than recall of wording, prior knowledge or test-taking skill.
 - [Concept map (Novak) - propositions as a diagram](concepts/concept-map.md) - A concept map is a node-link diagram in which every link is labelled, so that node - label - node reads as a sentence.
 - [Conceptual metaphor (highlighting and hiding)](concepts/conceptual-metaphor.md) - Lakoff and Johnson's claim in Metaphors We Live By (1980): metaphor is a property of concepts, not of decoration.
 - [Concrete before abstract (one layer down first)](concepts/concrete-before-abstract.md) - Before stating a general idea, give the reader several instances from one layer of abstraction below it, chosen so that they share the pattern the general idea names.
@@ -160,16 +168,19 @@ Strand overviews:
 - [Graphical integrity and proportional ink](concepts/graphical-integrity-and-proportional-ink.md) - A graphic is honest when what the eye measures matches what the numbers say.
 - [Graphical perception ranking (Cleveland and McGill)](concepts/graphical-perception-ranking.md) - People decode some visual encodings of quantity more accurately than others.
 - [Hand-drawn style as a signal](concepts/hand-drawn-style.md) - Rough.js (hachure, cross-hatch, zigzag fills; roughness, bowing) and D2's sketch mode (which uses a Go port of Rough.js, per D2's README) give any shape a ...
+- [Heat and heat-pump misconceptions (what is documented, for whom)](concepts/heat-and-heat-pump-misconceptions.md) - What is documented about wrong models of heat, refrigeration cycles and heat-pump performance, kept apart from untested predictions.
 - [ICAP framework (interactive > constructive > active > passive)](concepts/icap-framework.md) - Michelene Chi and Ruth Wylie's (2014) classification of what a learner overtly does with learning material, with a prediction attached.
 - [Illusion of explanatory depth](concepts/illusion-of-explanatory-depth.md) - People think they understand how things work in much more detail than they do, and find out only when asked to explain.
 - [Instructional design models for course sequencing (Gagné, Merrill, 4C/ID, backward design)](concepts/instructional-design-models-for-course-sequencing.md) - Gagne, Merrill, 4C/ID and backward design as orders for sequencing course material (snippet-level sources).
 - [Interaction as a cost](concepts/interaction-as-a-cost.md) - Victor, Case and Hohman on interaction as a cost to the reader, with a decision checklist for when to make something interactive.
 - [Interaction vocabulary of interactive articles](concepts/interaction-vocabulary.md) - The exemplars in this strand use a small, repeating set of interaction types.
 - [Interactivity and learner control - what the evidence supports](concepts/learner-control-and-interactivity-evidence.md) - "Interactive" covers at least four different things, and the evidence for them differs sharply.
+- [Kanban, WIP-limit and Little's-law misconceptions (what is documented, for whom)](concepts/kanban-and-flow-misconceptions.md) - The accumulation error is well measured in the lab; practitioner beliefs about WIP limits and Little's law are mostly predictions.
 - [Ladder of abstraction](concepts/ladder-of-abstraction.md) - A method for understanding and explaining a system: begin with one concrete, running instance.
 - [Layering and separation (visual hierarchy inside a graphic)](concepts/layering-and-separation.md) - A graphic holds several kinds of things at once: the data, the labels, the scaffolding (axes, grid, frames), and often context data that is there only for comparison.
 - [Learnable Programming principles (explaining a process)](concepts/learnable-programming-principles.md) - Bret Victor's Learnable Programming (2012) lists what an environment must provide for a learner to understand a program.
 - [Learner feedback loops (beta readers, think-aloud, categorised comments)](concepts/learner-feedback-loops.md) - How the documented explainers test whether an explanation works with someone who does not already understand it.
+- [Learning gain and study design (pre/post, gain scores, delay, power, counterbalancing)](concepts/learning-gain-and-study-design.md) - What design turns reader answers into a credible statement that one explanation teaches better than another.
 - [Legal and policy design (visual contracts, legal design, procedure pages)](concepts/legal-and-policy-design.md) - Explain a norm: what a rule says, whom it binds, what follows if.
 - [Levels of explanation (one concept, several audiences)](concepts/levels-of-explanation.md) - The same concept can be explained correctly at several depths.
 - [Limited analogy and visual metaphor](concepts/limited-analogy-and-visual-metaphor.md) - A visual metaphor draws the subject as something else: a funnel, an iceberg, a metro map, a river.
@@ -177,6 +188,7 @@ Strand overviews:
 - [LLM output format spectrum](concepts/llm-output-format-spectrum.md) - Choose the output format by how much the model must decide about geometry.
 - [Localising generated explanations (German and other languages)](concepts/localising-generated-explanations.md) - A generated page that works in English can break in German or Japanese without any content change.
 - [Martini glass structure](concepts/martini-glass-structure.md) - A two-phase structure named by Segel and Heer (2010): the piece starts with a tightly guided, author-driven narrative (the narrow stem) and, once the author's ...
+- [Measuring liking and aesthetics (perceived beauty, clarity and engagement scales)](concepts/measuring-liking-and-aesthetics.md) - Validated short scales for beauty, engagement and the nearest items for clarity, so scores are comparable across rounds.
 - [Misconceptions first (state and refute the wrong idea)](concepts/misconceptions-first.md) - Where the audience is likely to hold a wrong model of the topic, a clear statement of the right model is not enough.
 - [Mnemonic medium](concepts/mnemonic-medium.md) - A text with spaced-repetition review prompts embedded in it, so that readers "can easily remember all the key details" (Orbit readme).
 - [Motion and transition design for explanations](concepts/motion-and-transition-design.md) - Well-designed animated transitions between chart states improve estimation of change versus hard cuts; rules for staging and easing.
@@ -185,8 +197,11 @@ Strand overviews:
 - [Nested model of visualization design (and What / Why / How)](concepts/nested-model-of-visualization-design.md) - Tamara Munzner's model (2009) says a visualization is the result of four decisions, each nested inside the previous one, and that each can fail in its own way.
 - [One diagram per concept (designing explanatory diagrams)](concepts/one-diagram-per-concept.md) - A working rule taken from Amit Patel's making-of pages (Red Blob Games).
 - [One-page explainer formats (single comic, curated list, cheat sheet, zine page, sketchnote)](concepts/one-page-explainer-formats.md) - A family of static formats shares one hard constraint: everything must fit on a single page or screen.
+- [Opportunity-cost misconceptions (what is documented, for whom)](concepts/opportunity-cost-misconceptions.md) - Documented wrong models of opportunity cost and sunk cost, framing effects, and the open dispute over the textbook convention.
 - [Page layout - text column, margin column and the figure-width ladder](concepts/page-layout-and-figure-width-ladder.md) - Fix one reading column, then let each figure take the smallest width its content needs, from column-width up to full-bleed.
 - [Pedagogical clarity checklist (a "done" test for explanations)](concepts/pedagogical-clarity-checklist.md) - Grant Sanderson's proposal: give explanation quality the same kind of binary completion test that rigour has, so that a piece is not called finished merely ...
+- [Perceived clarity scales (how readers rate the clarity of an explanation)](concepts/perceived-clarity-scales.md) - Validated clarity scales exist for teachers and lectures, not for a written explanation read on its own; what to use instead.
+- [Perceived versus actual learning (why ratings mislead, and how to use them anyway)](concepts/perceived-versus-actual-learning.md) - Evidence that felt understanding is an unreliable guide to learning, turned into rules for the questionnaire.
 - [Personification and staged scenes (give the system a cast, then show a scene)](concepts/personification-and-staged-scenes.md) - A technique used by the most widely read illustrated explainers.
 - [Plain language and easy read (Plain language, Einfache and Leichte Sprache)](concepts/plain-language-and-easy-read.md) - Three tiers (see standards): plain language for the general public (digital.gov, ISO 24495-1), Einfache Sprache (DIN 8581-1, reported), and Leichte Sprache for ...
 - [Plan then render](concepts/plan-then-render.md) - Do not ask the model to go from text to final pixels or code in one step.
@@ -196,10 +211,12 @@ Strand overviews:
 - [Process and procedure diagrams (swimlanes, journey maps, service blueprints, step lists)](concepts/process-and-procedure-diagrams.md) - Most professional text is about what happens in what order, and who does it.
 - [Progressive construction (build it up, or zoom in)](concepts/progressive-construction.md) - The sequencing principle shared by nearly every exemplar in the interactive-articles strand: the reader never sees the full system cold.
 - [Progressive disclosure](concepts/progressive-disclosure.md) - Show the little that most readers need first; keep the rest one deliberate step away.
+- [Prompt-item overlap (a prediction prompt that is also a prequestion)](concepts/prompt-item-overlap.md) - A prediction prompt prepares the reader for test items of the same kind, so a score difference partly measures the overlap.
 - [Proving it to yourself (simulation as argument)](concepts/proving-it-to-yourself.md) - Instead of asserting a counter-intuitive claim, give the reader the rules that produce it and let them run the rules.
 - [Question-driven and contrastive explanation](concepts/contrastive-question-driven-explanation.md) - An explanation is an answer to a question, usually a contrastive one (why this rather than that); build the explanation around it.
 - [Question-first planning and the "so what" gate](concepts/question-first-story-planning.md) - Pudding and explorable-explanation practitioners settle a question and a conclusion before form: the "so what" gate.
 - [Reactive document](concepts/reactive-document.md) - Prose in which some values are inputs the reader can change and others are outputs that recompute immediately.
+- [Reading-time exclusion (minimum reading time and speeding thresholds)](concepts/reading-time-exclusion.md) - How crowd studies fix a minimum reading time in advance, and what a percentage-of-median rule implies.
 - [Rediscovery path (invented-it-yourself framing, discovery fiction)](concepts/rediscovery-path.md) - Present a result along a route the reader could plausibly have walked, so that each step feels anticipated and the conclusion "validating", instead of asking ...
 - [Refutation text and conceptual change (prior knowledge that is wrong)](concepts/refutation-text-and-conceptual-change.md) - Most of the principles in this strand treat the reader as lacking knowledge.
 - [Reify hidden representations](concepts/reify-hidden-representations.md) - Two heuristics from Michael Nielsen's "Thought as a Technology" (2016) for choosing what an explanation should show.
@@ -215,6 +232,7 @@ Strand overviews:
 - [Self-explanatory diagram rules (title, key, typed boxes, labelled arrows, one level)](concepts/self-explanatory-diagram-rules.md) - Box-and-arrow diagrams are the default static form for systems, architectures and processes, and the form that fails most quietly.
 - [Semantic colour binding between text and figure](concepts/semantic-colour-binding.md) - One concept, one colour, everywhere: the same hue marks the term in a sentence, the mark in the figure, the symbol in the equation and the control that changes it.
 - [Signaling and contiguity (direct the eye, keep words on the picture)](concepts/signaling-and-contiguity.md) - Two of the best-supported and most mechanisable results in the multimedia learning literature.
+- [Simulated readers and LLM judges (what they can and cannot measure)](concepts/simulated-readers-and-llm-judges.md) - LLMs as stand-in readers or judges in a generation loop: what the evidence supports and where they fail.
 - [Single-file portability of visualization tools](concepts/single-file-portability.md) - A generated explanation is easiest to share, archive and verify as one .html file.
 - [Sketch before build (cheap, ugly, uncommitted drafts of the clear thought)](concepts/sketch-before-build.md) - Documented graphics desks and explainer studios put a cheap visual draft between the idea and the expensive build.
 - [Slidedocs and deck audience types (projected vs read vs facilitated)](concepts/slidedocs-and-deck-audience-types.md) - Duarte defines a slidedoc as a document made in presentation software where visuals and words together make one clear point per page, to be read and referenced ...
@@ -223,14 +241,18 @@ Strand overviews:
 - [Sparkline structure (what is / what could be)](concepts/sparkline-structure.md) - Nancy Duarte's description of the macro-shape of persuasive talks.
 - [Static first: the newsroom rules for when to make something interactive](concepts/static-first-visual-storytelling.md) - Around 2016 the graphics desks that had made interactive news graphics famous changed their default.
 - [Steps as data (the text-to-graphic interface newsrooms already use)](concepts/steps-as-data.md) - Three newsrooms whose tooling could be read (NYT, Reuters, The Pudding) separate a visual story into two artefacts.
+- [Stock-flow failure and the correlation heuristic](concepts/stock-flow-failure.md) - The documented inability of many educated adults to infer a stock's behaviour from inflow and outflow, and what does and does not change it.
 - [Structure-mapping and explanatory analogy](concepts/structure-mapping-and-analogy.md) - Dedre Gentner's structure-mapping theory says what an analogy is, precisely enough to build and test one.
 - [SUCCESs (sticky ideas checklist)](concepts/success-sticky-ideas.md) - Chip and Dan Heath's six properties of ideas that survive being passed on: Simple, Unexpected, Concrete, Credible, Emotional, Stories (note; book seen through summaries).
+- [Teaching flow, queues and accumulation with simulations and games](concepts/teaching-flow-and-accumulation-with-simulations.md) - What research found about simulations and games for teaching queues, flow and accumulation, and what it suggests for a generator.
 - [Text-figure integration (sidenotes, margin figures, word-sized graphics)](concepts/text-figure-integration.md) - Tufte's books are designed so that words, numbers and pictures about the same thing sit together.
 - [Timelines and chronographics](concepts/timelines-and-chronographics.md) - Make the temporal structure of events visible: order, duration, overlap, gaps.
+- [Two-tier and multi-tier items (answer, reason, confidence)](concepts/two-tier-and-multi-tier-items.md) - Items that ask for an answer and a reason written from held conceptions, separating a right answer from a right model.
 - [Typography for long-form reading (measure, size, leading, scale)](concepts/typography-for-long-form-reading.md) - Four numbers decide most of whether an explanation page is pleasant to read: font size, line spacing, line length (measure) and the typeface.
 - [Visual encoding channels (marks, channels and what each can express)](concepts/visual-encoding-channels.md) - Every chart, and most diagrams, can be described as marks (points, lines, bars, areas, text) whose visual attributes, the channels, carry data.
 - [Visual form decision rules (given this content, which form)](concepts/visual-form-decision-rules.md) - This page merges the chooser frameworks of the information-design strand into one procedure.
 - [Visual information-seeking mantra (overview first, zoom and filter, details on demand)](concepts/visual-information-seeking-mantra.md) - "Overview first, zoom and filter, then details-on-demand." Ben Shneiderman offered this in 1996 as a starting point for designing interfaces to large ...
+- [Visualization evaluation methods (seven scenarios, memorability, think-aloud, insight-based)](concepts/visualization-evaluation-methods.md) - The visualization community's catalogue of evaluation methods, mapped onto testing generated explanations.
 - [Where the effort goes in explainer production](concepts/where-effort-goes.md) - Self-reported (not independently verified) figures for where top explainers invest production effort.
 - [Which human production steps an LLM pipeline can mirror](concepts/llm-mirror-of-human-production.md) - This wiki's mapping (assumption) of documented human production steps onto an LLM pipeline.
 - [Worked examples and fading](concepts/worked-examples-and-fading.md) - Worked example effect and fading: study solved examples first, then complete progressively less-worked ones.
@@ -348,12 +370,15 @@ Strand overviews:
 | `raw/accessible-and-inclusive-explanations/` | 15 | 4 | 9 | 2 |
 | `raw/aesthetics/` | 13 | 1 | 12 | 0 |
 | `raw/data-storytelling/` | 21 | 8 | 12 | 1 |
+| `raw/exemplar-teardowns/` | 16 | 16 | 0 | 0 |
+| `raw/experiment-research/` | 60 | 36 | 22 | 2 |
 | `raw/explanation-structure/` | 21 | 3 | 5 | 13 |
 | `raw/explorable-explanations/` | 19 | 11 | 8 | 0 |
 | `raw/information-design/` | 16 | 1 | 6 | 9 |
 | `raw/interactive-articles/` | 18 | 9 | 9 | 0 |
 | `raw/learning-science/` | 26 | 8 | 6 | 12 |
 | `raw/llm-generated-explanations/` | 14 | 2 | 4 | 8 |
+| `raw/measuring-explanations/` | 44 | 15 | 25 | 4 |
 | `raw/non-stem-and-professional-explanation/` | 22 | 12 | 9 | 1 |
 | `raw/other-traditions-and-critiques/` | 23 | 8 | 12 | 3 |
 | `raw/process-layer/` | 1 | 0 | 1 | 0 |
@@ -362,6 +387,6 @@ Strand overviews:
 | `raw/static-visual-formats/` | 19 | 7 | 12 | 0 |
 | `raw/tooling/` | 15 | 2 | 12 | 1 |
 | `raw/visual-math-craft/` | 16 | 5 | 10 | 1 |
-| **Total** | **293** | **101** | **139** | **53** |
+| **Total** | **413** | **168** | **186** | **59** |
 
 The pattern catalogue page (patterns/README.md, type synthesis) is listed under Start here and not counted above.

@@ -80,6 +80,24 @@ spec with identical encodings.
 All. Interactive: let the reader run the wrong model and see it fail. Static: aligned two-panel figure.
 Slides: "what most people think" slide, "what happens" slide, "why" slide.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). Every page made at least one documented or planned misconception fail, and the reviewers passed B6
+("misconception confronted") on all four pages in at least one review. Two observations concern order:
+
+- **Skim-first rewriting can break a refutation.** A polish pass moved each paragraph's key sentence to the front, which
+  put the correct rule before the belief in legislation s3 and Kanban scene 3; both second reviewers said this weakened
+  the refutation, and both were reverted, with the heading stating the rule so a skimmer still gets it
+  ([legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), fix 9; [Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), fix 9).
+- **A first sentence that voices the belief reads as the page's claim to a skimmer.** On the heat-pump page the sentence
+  after the first figure said a heat pump "makes heat from electricity" (M1), so a skim would keep it; it now follows the
+  correct statement ([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md), section 3). Voicing the belief as a belief ("It feels as if ...") is the
+  cheaper fix (assumption).
+- **Simulated misconception holders** accepted the correction where the page met their belief and kept it elsewhere
+  (heat pump M1 at the compressor; Kanban M1 as "pace sets time"), and on legislation the M2 holder gave right answers
+  on every objection-side item, so the items could not see whether M2 survived
+  ([testing explanations with simulated readers](../processes/testing-explanations-with-simulated-readers.md)).
+
 ## Related patterns
 [Predict, then reveal](predict-then-reveal.md) · [Contrasting cases](contrasting-cases.md) ·
 [Flaw-and-fix path](flaw-and-fix-path.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md)

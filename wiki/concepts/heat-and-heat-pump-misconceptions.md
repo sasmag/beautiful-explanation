@@ -2,7 +2,7 @@
 title: Heat and heat-pump misconceptions (what is documented, for whom)
 type: concept
 tags: [misconceptions, thermodynamics, heat-pump, evidence, comprehension-items, experiment]
-sources: [raw/experiment-research/smith-2015-entropy-heat-engines-carnot.md, raw/experiment-research/cochran-heron-2006-and-bucher-2007-heat-engine-tutorials.md, raw/experiment-research/yeo-zadnik-2001-thermal-concept-evaluation.md, raw/experiment-research/carbon-brief-2023-heat-pump-myths-factcheck.md, raw/experiment-research/second-law-efficiency-limits-concept-inventory-findings.md, raw/experiment-research/lay-adult-home-heating-mental-models-abstracts.md]
+sources: [raw/experiment-research/smith-2015-entropy-heat-engines-carnot.md, raw/experiment-research/cochran-heron-2006-and-bucher-2007-heat-engine-tutorials.md, raw/experiment-research/yeo-zadnik-2001-thermal-concept-evaluation.md, raw/experiment-research/carbon-brief-2023-heat-pump-myths-factcheck.md, raw/experiment-research/second-law-efficiency-limits-concept-inventory-findings.md, raw/experiment-research/lay-adult-home-heating-mental-models-abstracts.md, raw/experiment-research/illinois-physics-van-cooling-sprays.md, raw/experiment-research/openstax-chemistry-2e-10-3-phase-transitions.md, raw/experiment-research/openstax-college-physics-2e-15-5-heat-pumps-and-refrigerators.md, raw/experiment-research/openstax-university-physics-2-3-6-adiabatic-processes.md, raw/experiment-research/umd-lecdem-i5-21-heating-air-by-compression.md, raw/experiment-research/wikipedia-en-absolute-zero.md, raw/experiment-research/wikipedia-en-coefficient-of-performance.md, raw/experiment-research/wikipedia-en-kelvin.md]
 updated: 2026-12-03
 ---
 # Heat and heat-pump misconceptions
@@ -67,6 +67,17 @@ A plan that cites a misconception should say which kind it rests on and for whic
   ([misconceptions first](misconceptions-first.md), [refutation text](refutation-text-and-conceptual-change.md)).
 - **Expect the "better technology" reply to an ideal limit.** Readers may accept the ideal number as a target that
   engineering will reach; say what makes it a limit, not only that real machines fall short.
+
+## Fact sources for the heat-pump page
+
+These notes bind the facts of the experiment's heat-pump text (what a heat pump moves, COP, the temperature scale,
+why compressed gas heats and sprayed liquid cools); they hold no misconception evidence, which is above.
+
+- Heat pumps and refrigerators as heat engines run backward: [OpenStax College Physics 2e, 15.5](../../raw/experiment-research/openstax-college-physics-2e-15-5-heat-pumps-and-refrigerators.md).
+- Coefficient of performance and its theoretical limit: [Wikipedia, Coefficient of performance](../../raw/experiment-research/wikipedia-en-coefficient-of-performance.md).
+- Temperature scale: [Wikipedia, Kelvin](../../raw/experiment-research/wikipedia-en-kelvin.md) and [Wikipedia, Absolute zero](../../raw/experiment-research/wikipedia-en-absolute-zero.md).
+- Compression heats a gas: [OpenStax University Physics 2, 3.6 (partial)](../../raw/experiment-research/openstax-university-physics-2-3-6-adiabatic-processes.md) and the [UMD lecture demonstration](../../raw/experiment-research/umd-lecdem-i5-21-heating-air-by-compression.md).
+- Evaporation cools, condensation warms: [OpenStax Chemistry 2e, 10.3](../../raw/experiment-research/openstax-chemistry-2e-10-3-phase-transitions.md) and [Illinois Physics Van, cooling sprays](../../raw/experiment-research/illinois-physics-van-cooling-sprays.md).
 
 Related: [prompt-item overlap](prompt-item-overlap.md), [perceived versus actual learning](perceived-versus-actual-learning.md),
 [opportunity-cost misconceptions](opportunity-cost-misconceptions.md).

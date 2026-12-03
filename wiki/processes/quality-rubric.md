@@ -37,7 +37,15 @@ as a whole. It is meant both for human review and as a set of separate critic pr
   H = human reviewer; R = reader test. Judges align only moderately with humans
   ([render, look, fix loops](../concepts/render-look-fix-loops.md)); treat J as triage.
 - **Evidence column**: *research* = controlled studies (strength varies, see page); *practice* = documented
-  practitioner rule; *assumption* = this wiki's inference.
+  practitioner rule; *assumption* = this wiki's inference; *project* = observed in this project's own first
+  experiment (four pages, model reviewers and simulated readers, no human readers yet;
+  [experiment notes](#experiment-notes-2026-12) below).
+- **Review protocol** (project, assumption beyond it): two independent reviews, the second after the revision and
+  blind to the first critique, and the whole rubric re-run after every fix pass. In the first experiment the second
+  review still found real defects on all four pages, and on all four at least one of them was caused by an earlier
+  fix ([text-to-explanation pipeline](text-to-explanation-pipeline.md#recurring-defect-classes)).
+- **Tag system-level findings**: when a finding is about the shared page system (flag style, breakpoints, control
+  sizes), say so; it is fixed once in the system, not per page.
 
 ## A. Point and reader
 | ID | Criterion | Check question | Method | Evidence | Pages |
@@ -55,9 +63,10 @@ as a whole. It is meant both for human review and as a set of separate critic pr
 | B3 | Causal spine | Are steps joined by "but"/"therefore", not "and then"? | J | practice | [but/therefore spine](../patterns/but-therefore-spine.md), [and-but-therefore](../concepts/and-but-therefore.md) |
 | B4 | Concrete before abstract | Is every definition, rule or formula preceded by an example or picture? | J | research + practice | [concrete before abstract](../concepts/concrete-before-abstract.md), [instances before the rule](../patterns/instances-before-the-rule.md), checklist #2-3, Evans pattern 9 |
 | B5 | One new thing per step | How many new concepts per step for this reader? Are key terms pre-trained? | J | research (segmenting, pre-training) | [segmenting and pre-training](../concepts/segmenting-and-pre-training.md), [one new thing per step](../patterns/one-new-thing-per-step.md) |
-| B6 | Misconception confronted | If the reader likely holds a wrong model, is it stated fairly and shown to fail? | J, R | research | [misconceptions first](../concepts/misconceptions-first.md), [refutation text](../concepts/refutation-text-and-conceptual-change.md), [wrong model made to fail](../patterns/wrong-model-made-to-fail.md) |
+| B6 | Misconception confronted | If the reader likely holds a wrong model, is it stated fairly and shown to fail? In a refutation paragraph, does the belief come first and the correction second, with the heading stating the correct rule? Is a first sentence that voices the belief marked as a belief? | J, R | research; project (order) | [misconceptions first](../concepts/misconceptions-first.md), [refutation text](../concepts/refutation-text-and-conceptual-change.md), [wrong model made to fail](../patterns/wrong-model-made-to-fail.md) |
 | B7 | Focused structure | Organised and focused, no rambling (Distill "article structure") | J, H | practice | [explanation quality rubrics](../concepts/explanation-quality-rubrics.md) |
-| B8 | Rediscoverable steps | Do derivations or mechanisms feel like moves the reader could have made? | H | practice | [rediscovery path](../concepts/rediscovery-path.md), checklist #5 |
+| B8 | Rediscoverable steps | Do derivations or mechanisms feel like moves the reader could have made? Is every condition a step relies on introduced before it (heat pump: pressure never introduced, so the stations "feel stipulated")? | H, J | practice | [rediscovery path](../concepts/rediscovery-path.md), checklist #5 |
+| B9 | Skim test | Read only the headings, figure titles, captions, bold annotations and the first sentence of each paragraph: does each scene's point survive, and does nothing in this layer state a misconception as the page's claim? | J (a simulated hurried reader listing what it kept and lost), R | practice (headline test, inverted pyramid); project | [assertion-evidence slide](../patterns/assertion-evidence-slide.md) (headlines alone tell the argument), [main line plus details](../patterns/main-line-plus-details.md), [text-to-explanation pipeline, skim rule](text-to-explanation-pipeline.md#the-skim-rule) |
 
 ## C. Visual form
 | ID | Criterion | Check question | Method | Evidence | Pages |
@@ -69,17 +78,18 @@ as a whole. It is meant both for human review and as a set of separate critic pr
 | C5 | Words at the parts | Direct labels and annotations next to the marks they describe; finding stated in the title? | A (label distance), J | research (spatial contiguity) | [annotate the finding](../patterns/annotate-the-finding.md), [text-figure integration](../concepts/text-figure-integration.md) |
 | C6 (G) | Graphical integrity | Proportional ink, honest baselines, uncertainty shown, causal language only where causal | J, H | practice | [graphical integrity and proportional ink](../concepts/graphical-integrity-and-proportional-ink.md) |
 | C7 | Diagram stands alone | Typed title, legend for every visual variable, labelled one-directional arrows, one abstraction level | J | practice | [self-explanatory diagram rules](../concepts/self-explanatory-diagram-rules.md) |
-| C8 | Consistent colour vocabulary | One entity, one colour across prose, figure, formula and control; colour never the only cue | A, J | practice | [colour-coded vocabulary](../patterns/colour-coded-vocabulary.md), [semantic colour binding](../concepts/semantic-colour-binding.md), [colour for explanation](../concepts/colour-for-explanation.md) |
+| C8 | Consistent colour vocabulary | One entity, one colour across prose, figure, formula and control; colour never the only cue. Also: does a hue mean one quantity (the whole bar or the remainder, not both)? Is a state colour ("at limit") used only where the state holds? Are hues checked at the opacity they are rendered (a translucent band shifts hue)? | A, J | practice; project (the extra checks) | [colour-coded vocabulary](../patterns/colour-coded-vocabulary.md), [semantic colour binding](../concepts/semantic-colour-binding.md), [colour for explanation](../concepts/colour-for-explanation.md) |
+| C9 | Titles true on their own | Is every heading, figure title and annotation true as it stands, without a qualifier stated elsewhere? Does the caption carry the qualifier (conditions, scope) and describe the encoding, instead of repeating the title? | J | project; practice (finding headlines) | [annotate the finding](../patterns/annotate-the-finding.md), [text-to-explanation pipeline, skim rule](text-to-explanation-pipeline.md#the-skim-rule) |
 
 ## D. Coherence and language
 | ID | Criterion | Check question | Method | Evidence | Pages |
 |---|---|---|---|---|---|
 | D1 | No seductive details | Is there anything interesting but irrelevant, especially at the top or beside the core figure (ornament, fun facts, music, gratuitous motion)? | J | research (coherence; size contested) | [coherence and seductive details](../concepts/coherence-and-seductive-details.md), SoME "clarity" |
-| D2 | Jargon handled | Every term defined at first use or avoided; same word for the same thing | J | practice | Distill "writing style"; [cognitive accessibility](../concepts/cognitive-accessibility.md), [plain language and easy read](../concepts/plain-language-and-easy-read.md) |
+| D2 | Jargon handled | Every term defined at first use or avoided; same word for the same thing ("knee" or "bend", not both); no pipeline vocabulary on the page ("the input", "the source text") | J | practice; project (pipeline vocabulary on 3 of 4 pages) | Distill "writing style"; [cognitive accessibility](../concepts/cognitive-accessibility.md), [plain language and easy read](../concepts/plain-language-and-easy-read.md) |
 | D3 | Bounded analogy | Is each analogy limited to one property with its breaking point stated? | J | research (structure mapping) + practice | [bounded analogy](../patterns/bounded-analogy.md), [structure mapping and analogy](../concepts/structure-mapping-and-analogy.md), Evans pattern 3 |
 | D4 | Realistic examples, why with what | Are examples from real use; does each feature come with why it matters? | J | practice | Evans patterns 5, 13 ([Julia Evans process](julia-evans-zine-process.md)) |
 | D5 | Personal voice | Conversational, a person speaking | J | research (personalization) + practice | [cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md), checklist #6 |
-| D6 | Concise | Could 10% be cut without loss? "more clarity =/= more exposition" (Case) | J | practice | [Nicky Case process](nicky-case-explorable-process.md), [editorial lint pass](../patterns/editorial-lint-pass.md) |
+| D6 | Concise | Could 10% be cut without loss? "more clarity =/= more exposition" (Case). Is any claim stated more than twice (title, caption, "Notice" paragraph, description)? Name the cut, with a word count from one shared script | J, A (count) | practice; project (requested on 4 of 4 pages, reached on none) | [Nicky Case process](nicky-case-explorable-process.md), [editorial lint pass](../patterns/editorial-lint-pass.md) |
 
 ## E. Interaction, motion, active processing (when present)
 | ID | Criterion | Check question | Method | Evidence | Pages |
@@ -87,21 +97,23 @@ as a whole. It is meant both for human review and as a set of separate critic pr
 | E1 | Interaction buys thinking | Does each control serve a prediction, a goal, a personal look-up or a simulation? Does the untouched default state show the point? No click-to-continue without a choice | J, A (default-state screenshot) | practice; research equivocal on learner control | [input-output figure](../patterns/input-output-figure.md), [interaction as a cost](../concepts/interaction-as-a-cost.md), [learner control and interactivity evidence](../concepts/learner-control-and-interactivity-evidence.md) |
 | E2 | Explanation, not just output | Does the live figure show why, or only the algorithm's result? | J | practice | [Red Blob Games process](red-blob-games-interactive-tutorial-process.md) |
 | E3 | Motion only for change | Is motion used only where change is the content; is there a static twin and a reduced-motion path? | A, J | research (mixed for animation) | [animation versus static graphics](../concepts/animation-versus-static-graphics.md), [motion and transition design](../concepts/motion-and-transition-design.md), [key-frame panels](../patterns/key-frame-panels.md) |
-| E4 | Generative activity | Is there at least one prediction, self-explanation or recall prompt at a key point? | J | research | [predict, then reveal](../patterns/predict-then-reveal.md), [self-explanation and recall prompts](../patterns/self-explanation-and-recall-prompts.md), [ICAP framework](../concepts/icap-framework.md) |
+| E4 | Generative activity | Is there at least one prediction, self-explanation or recall prompt at a key point? Does a step the page needs live only inside a prompt's collapsed answer (a skimmer passes over it)? | J | research; project (Kanban scene 7) | [predict, then reveal](../patterns/predict-then-reveal.md), [self-explanation and recall prompts](../patterns/self-explanation-and-recall-prompts.md), [ICAP framework](../concepts/icap-framework.md) |
+| E5 | Prompt not given away | Does anything the reader sees before committing (title, standfirst, scope line, headings, visible annotations, text under the buttons) state the answer? Is a goal's finding (label, headline) hidden until the goal is reached, with a no-JS path that shows it? Does the reveal land in view, with the reader's pick drawn against the truth? | J, A (DOM text above the prompt) | project (spoiled on 2 of 2 prompted pages); research on drawn gaps | [predict, then reveal](../patterns/predict-then-reveal.md), [prompt-item overlap](../concepts/prompt-item-overlap.md) |
 
 ## F. Integrity
 | ID | Criterion | Check question | Method | Evidence | Pages |
 |---|---|---|---|---|---|
-| F1 (G) | Claims traceable | Is every factual claim tied to a source passage (claims ledger); are numbers in figures equal to numbers in the source? | A (number match), J | practice | [source sheets and method sections](../concepts/source-sheets-and-method-sections.md), [flagged simplifications and sources](../patterns/flagged-simplifications-and-sources.md), Distill integrity block |
+| F1 (G) | Claims traceable | Is every factual claim tied to a source passage (claims ledger); are numbers in figures equal to numbers in the source? Are paraphrases no stronger than the source ("four in five" for 78.4 %)? Is arithmetic in rendered sentences recomputed (limits 4 + 2 + 5 do not hold 8)? | A (number match), J | practice; project (overreach or contradiction on 4 of 4 pages) | [source sheets and method sections](../concepts/source-sheets-and-method-sections.md), [flagged simplifications and sources](../patterns/flagged-simplifications-and-sources.md), Distill integrity block |
 | F2 | Simplifications flagged | Are simplifications and conjecture labelled where they occur; are "obviously"/"clearly" absent? | J | practice | [flagged simplification](../concepts/flagged-simplification.md), checklist #8 |
 | F3 | Limits stated | Are limitations of the explanation or evidence stated? | J | practice | Distill "limitations critically evaluated" |
+| F4 | Flags readable | One flag per claim, at the end of the clause that carries the added claim, not mid-sentence; flags for added facts and simplifications, not for explanatory devices (owner decision 3); a back link from each ledger row; how many flag tab stops come before the first control? | J, A (count, position) | project (flag clutter on 4 of 4 pages) | [flagged simplifications and sources](../patterns/flagged-simplifications-and-sources.md), [owner decisions](../syntheses/owner-decisions.md) |
 
 ## G. Craft and accessibility
 | ID | Criterion | Check question | Method | Evidence | Pages |
 |---|---|---|---|---|---|
-| G1 (G) | It works | Renders without console errors; no overlap or clipping at phone and desktop widths; controls do something | A, J | practice | [render, look, fix loop](../patterns/render-look-fix-loop.md), [generated explanation failure modes](../concepts/generated-explanation-failure-modes.md) |
+| G1 (G) | It works | Renders without console errors; no overlap or clipping at 1280, 640, 390 and 320 px; controls do something, including reset and keyboard paths, and leave the page in a consistent state | A, J | practice; project (640 px and state bugs) | [render, look, fix loop](../patterns/render-look-fix-loop.md), [generated explanation failure modes](../concepts/generated-explanation-failure-modes.md) |
 | G2 (G) | Accessibility floor | Contrast 4.5:1 text / 3:1 marks; keyboard operable; figures named; reduced motion respected; reflow at 200% | A | standards | [accessibility checks for generated explanations](../concepts/accessibility-checks-for-generated-explanations.md) |
-| G3 | Figure description | Short alt, visible long description in fixed order, data table for charts, claim separate | A, J | practice + user studies | [layered figure description](../patterns/layered-figure-description.md), [describing explanatory figures](../concepts/describing-explanatory-figures.md) |
+| G3 | Figure description | Short alt, visible long description in fixed order, data table for charts, claim separate. Does the description match the rendered figure (ranges, widths, labels), checked against the DOM after the last change? | A, J | practice + user studies; project (mismatch on 3 of 4 pages) | [layered figure description](../patterns/layered-figure-description.md), [describing explanatory figures](../concepts/describing-explanatory-figures.md) |
 | G4 | Reading system | Measure, leading, figure-width ladder, a few tokens applied consistently | A, J | practice | [page system from tokens](../patterns/page-system-from-tokens.md), [typography for long-form reading](../concepts/typography-for-long-form-reading.md) |
 | G5 | Not the default look | One register, one deliberate variation axis; no banned convergent defaults | J, H | practice | [distributional convergence and the AI look](../concepts/distributional-convergence-and-the-ai-look.md) |
 
@@ -124,6 +136,35 @@ as a whole. It is meant both for human review and as a set of separate critic pr
   system-paced, Noetel et al. 2022) and larger for complex material (0.70 vs 0.20); expect C4, C5, D1 to prevent
   damage more than to produce gains ([cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)).
 - **Rubric fit**: Distill's worksheet is for research articles; its fit to slides and school material is an (assumption).
+- **Skim-first vs refutation order** (B9 vs B6): putting the key sentence first can put the correction before the
+  belief, which weakens a refutation. Resolved in the first experiment by letting the heading carry the rule and the
+  paragraph keep belief first (project, two pages).
+- **Skim headings vs length and calm** (B9, C9 vs D6, G5): point-stating headings and titles added about 3-5 % text
+  and two-line headings, which one second reviewer counted against beauty (project, opportunity cost).
+
+## Experiment notes (2026-12)
+
+This project's observations from applying the rubric eight times (a first and a second independent review on each
+of four pages) in the [first experiment](../../experiments/2026-12-first-four/README.md); critiques in each folder's `critique.md`
+([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md), [legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md),
+[opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md), [Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md)). Model reviewers,
+no human check of which findings matter to readers.
+
+- **Criteria that kept producing findings** on all four pages: B5, C2, C8, D6 and F1 (doubt or fail in at least one
+  review per page). The criteria added or sharpened above (B9, C9, D2, D6, E5, F1, F4, G1, G3) are the checks those
+  findings needed and the rubric did not name.
+- **The skim test was not in the rubric** and was found by the simulated hurried reader of the machine round, which
+  lost one transfer item on each page ([heat-pump machine round](../../experiments/2026-12-first-four/heat-pump/results/machine-round.md)). Reviewers
+  had flagged its symptoms (repeated slogans, buried points) under D6 and B1 without naming the cause.
+- **A pass in one review was not a pass in the next.** Opportunity cost B1 and heat pump B8 passed the first review
+  and were doubts in the second; heat pump C8 went the other way after its fixes. The pages changed in between, so
+  this does not measure reviewer agreement; it does show that a single review misses conceptual defects.
+- **H1-H3 could not be judged by reviewers** ("not checkable before the pilot" in all eight); their notes named
+  likely confusion hotspots, which the pilot can test.
+- **Fails were few and fixable**: the first reviews failed E1 (a spoiled prompt), C8, D2 and the prose's
+  desktop-only directions on a phone, all fixed in one revision; the second reviews failed nothing except heat pump
+  E4, which has no prompt by owner decision G11. No gating criterion failed in either review; the gates C6 and F1
+  were doubts on most pages.
 
 ## Format-specific additions
 - **Slides**: headlines alone tell the argument; one claim per slide; titles unique

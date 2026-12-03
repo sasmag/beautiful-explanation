@@ -93,6 +93,29 @@ load-bearing points; the true answer must be computed or quoted, never estimated
 Interactive HTML: input then reveal, native. Static page: question, then the answer after a visual break
 or behind a fold. Slides: question slide, pause, reveal slide.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). Two of the four pages carried a prediction prompt by owner decision (opportunity cost, Kanban; heat pump and
+legislation had none, in the admired pages' style). Observations:
+
+- **Both prompts were given away by the page around them.** Kanban's title and standfirst ("Start less, finish
+  sooner") answered the question before it was asked ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), review 1). On opportunity cost the connective
+  under the buttons named "$10" (a fail in review 1), and the title and standfirst, which the first review had praised
+  as the page's finding (A1), stated the rule the prediction asks for (review 2) ([opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md)). Neutral titles and a check of all text above the buttons
+  fixed both. A title that states the finding (A1) and a prompt that asks for it (E5) pull against each other. The quality rubric now has a criterion for this (E5, [quality rubric](../processes/quality-rubric.md)).
+- **The reveal must land in view.** After a pick, Kanban scrolled its figure to the top and pushed the "You picked ...
+  why" line below the fold; the fix scrolls the least distance that shows both the bracket and the reason
+  ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), 5.3). The pick is drawn on the figure, as RB2 advised, since a text-only gap showed no benefit in the
+  one study read in full ([strand RB2](../syntheses/strand-measuring-explanations.md#research-block-rb2-2026-12-03-prompts-and-interaction)).
+- **Readers who will not commit** got a quiet "Skip and show the answers" button that logs a skip and locks the
+  choices ([opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md), section 5).
+- **A goal's finding hidden until reached.** Kanban's slider asked for "the smallest limit that still finishes 4",
+  but the label "the knee: limit 6" was always visible; it is now shown when the reader reaches 6, with everything
+  shown in the no-JS state ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), fix 6).
+- **No effect can be read from this experiment.** Prompt and text are confounded, and a prompt effect of the size RB2
+  suggests needs hundreds of readers per arm; simulated readers were at ceiling on both prompted pages
+  ([testing explanations with simulated readers](../processes/testing-explanations-with-simulated-readers.md)).
+
 ## Related patterns
 [Wrong model made to fail](wrong-model-made-to-fail.md) · [Concrete hook](concrete-hook.md) ·
 [Self-explanation and recall prompts](self-explanation-and-recall-prompts.md) ·

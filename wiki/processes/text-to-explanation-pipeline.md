@@ -1,17 +1,21 @@
 ---
 title: "Text-to-explanation pipeline (DRAFT proposal)"
 type: process
-tags: [process, pipeline, llm, generation, proposal, draft]
+tags: [process, pipeline, llm, generation, proposal, draft, experiment]
 sources: [raw/llm-generated-explanations/diagrammergpt.md, raw/llm-generated-explanations/genui-salt-nlp-generative-interfaces.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/screenshot-feedback-loops-web-coding.md, raw/llm-generated-explanations/anthropic-frontend-design-skill.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/tooling/text2vis-2025.md, raw/tooling/vegachat-2026.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/corum-see-think-design-produce-3.md, raw/production-processes/storybench-nyt-graphics-ebola.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Text-to-explanation pipeline (DRAFT proposal)
 
 > **Status: proposal, not a documented practice.** No source describes this pipeline. It is this wiki's
 > construction (assumption) from the documented human processes ([common shape](common-shape.md)) and the
 > generation systems read in the LLM strand ([strand: LLM-generated explanations](../syntheses/strand-llm-generated-explanations.md)).
-> Nothing here has been built or tested. Each step names the pages it rests on and marks what is assumed.
-> The decisions it needs from the owner are listed in [open questions](../syntheses/open-questions.md).
+> It has been run once, on four texts, in the first build-and-test experiment (2026-12-03,
+> [experiment README](../../experiments/2026-12-first-four/README.md)); what that run showed is in
+> [What the first build showed](#what-the-first-build-showed-2026-12-n--4-pages-simulated-readers-only) below. No
+> human reader has seen a generated page yet, so nothing here is validated on readers. Each step names the pages it
+> rests on and marks what is assumed. The decisions it needs from the owner are listed in
+> [open questions](../syntheses/open-questions.md) and taken ones in [owner decisions](../syntheses/owner-decisions.md).
 
 **Input**: a plain text (article, notes, lecture transcript, policy, paper section) and optionally a stated
 reader and output format. **Output**: an interactive HTML page, a static figure set, or a slide deck, plus the
@@ -162,6 +166,12 @@ for the same prompt was found. Whether a distinctive look improves learning, not
 **Assumptions.** VLM judges align only moderately with human design judgement (reported Pearson about 0.65-0.71 in
 one tooling paper); screenshots miss interaction sequences; a model quiz is a proxy for learning, not a measure.
 
+**First build (this project, n = 4).** One review was not enough: a second independent review after the revision
+still found real defects on every page, some of them introduced by the first round of fixes. A skim pass (step 6b
+below) found problems neither reviewer had named. The model quiz sat at ceiling and could not tell pages apart
+([below](#what-the-first-build-showed-2026-12-n--4-pages-simulated-readers-only);
+[testing explanations with simulated readers](testing-explanations-with-simulated-readers.md)).
+
 ## Step 7. Revise
 **Do.**
 - **Route each failure to the level where it arose**: a wrong finding or wrong strategy goes back to steps 1-2, a
@@ -176,7 +186,163 @@ one tooling paper); screenshots miss interaction sequences; a model quiz is a pr
 **Rests on.** [Nested model of visualization design](../concepts/nested-model-of-visualization-design.md),
 [render, look, fix loop](../patterns/render-look-fix-loop.md), [Kurzgesagt process](kurzgesagt-video-process.md) (expert loop on simplifications).
 
-**Assumptions.** Iteration cap and stopping rule unknown; latency and cost per explanation unmeasured.
+**Assumptions.** Iteration cap and stopping rule unknown. Cost and time were measured once, for four pages
+(below); per-step cost was not logged.
+
+**First build (this project, n = 4).** The experiment allowed one revision without plan changes. Reviewer fixes that
+contradicted the plan were declined and came back in the second review (heat pump: Fig 1's empty 0-30 axis; Kanban:
+the bank-branch inset; opportunity cost: Figure 5's extra things). The route back to steps 1-4 has to be cheap, or
+plan-level findings recur.
+
+## What the first build showed (2026-12, n = 4 pages, simulated readers only)
+
+> **Status: this project's own observations, DRAFT.** One run of steps 1-7 on four texts of different content types
+> (heat pump, German federal legislation, opportunity cost, Kanban WIP limits;
+> [experiment README](../../experiments/2026-12-first-four/README.md)), with model reviewers and simulated readers.
+> No human has read a page. A count such as "4 of 4 pages" is a count, not a rate, and the defect classes are this
+> page's grouping of the reviewers' notes (assumption). Sources: each folder's `critique.md` (first review, revision,
+> polish pass, second review, second revision: [heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md),
+> [legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), [opportunity cost](../../experiments/2026-12-first-four/opportunity-cost/critique.md),
+> [Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md)) and its `results/machine-round.md` and `results/blind-round.md`.
+
+### What happened at each step
+
+- **Steps 1-4 (plan).** One plan per text with claims ledger, misconception list, storyboard and medium. The owner
+  reviewed every plan before rendering ([owner decisions](../syntheses/owner-decisions.md#first-experiment-plan-review-2026-12-03)),
+  and three research blocks fed the misconceptions and the measurement (RB1-RB3,
+  [strand: measuring explanations](../syntheses/strand-measuring-explanations.md#research-block-rb2-2026-12-03-prompts-and-interaction)).
+  RB2 narrowed the case for prediction prompts: a small effect at most, concentrated on items close to the prompt.
+- **Step 4 (page system).** A shared page system (tokens, embedded Literata, template, inliner) was built once
+  before any page ([shared README](../../experiments/2026-12-first-four/shared/README.md)); all four pages were rendered
+  from it (see "The page system as an asset" below).
+- **Step 5 (render).** All four first renders opened without console errors or network requests. The first renders
+  were not kept as files, and the build scripts lived outside the repository (stated for heat pump, opportunity cost
+  and Kanban). After the second round the Kanban scripts "no longer reproduce the page"
+  ([Kanban critique 5.3](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md)). Later passes edited
+  `page.html` directly with scripted string replacements.
+- **Step 6 (first independent review).** It produced 14-18 numbered fixes per page (heat pump 14, legislation 18,
+  opportunity cost 18, Kanban 15). Fails: legislation 1 (desktop-only "left/right" directions in the prose),
+  opportunity cost 3 (colour binding, pipeline jargon, a prediction spoiled by text under its buttons), heat pump 1
+  by design (no prompt, owner decision G11), Kanban none. Most effort in the revision went into figures: layouts
+  redrawn at two to three widths, phone twins, collision fixes, then a headless re-check at each width.
+- **Step 6b (polish for skimmers, added during the run).** The simulated hurried reader of the machine round lost
+  one transfer item on each page (T3 each time), because the deciding sentence was second or later in its paragraph,
+  or a heading or figure title carried a slogan that was true only with a qualifier left elsewhere
+  ([heat-pump machine round, section 4](../../experiments/2026-12-first-four/heat-pump/results/machine-round.md)).
+  A pass on every page moved each paragraph's key sentence to the front and made headings, figure titles and
+  annotations state the full point. It added no facts and no ledger rows; visible text grew by about 3-5 % per page
+  (heat pump about +4 %, legislation +5 %, opportunity cost about +3 %, Kanban prose about +4 %), mostly in headings
+  and figure titles.
+- **Step 6c (second independent review).** A second, independent reviewer (no items, no results) produced 10-14 fixes
+  per page (heat pump 14, legislation 10, opportunity cost 12, Kanban 13) and no fail except heat pump E4 by design.
+  It found conceptual defects the first review had passed: heat pump never introduced pressure, so the boiling and
+  condensing stations "feel stipulated" (B8 pass in review 1, doubt in review 2); the Kanban page named two different
+  columns as the bottleneck; the legislation vote bars did not draw the abstentions the page is about; the
+  opportunity-cost title and standfirst stated the rule before the prediction asked for it (B1 pass, then doubt).
+- **Step 7 (revise).** Two of the four logs route each fix by level (render, wording, plan). Plan-level fixes were mostly
+  declined under the one-revision rule; where a reviewer's request was not sourced, the reviser narrowed the claim
+  instead of adding a fact (legislation fig 9: "not sourced, possibly wrong").
+- **Measurement (machine round, blind round).** Useful as a skim and defect finder, not as a learning measure: the
+  item keys were visible to the first answerer, the first blind run never delivered the questions, and the rerun put
+  no-text models at or near the same ceiling as page readers. Details in
+  [testing explanations with simulated readers](testing-explanations-with-simulated-readers.md).
+
+### Recurring defect classes
+
+Pages (of four) on which at least one review, the polish pass or the machine round raised the class. Examples are
+from the critique files; the grouping is this page's.
+
+| Defect class | Pages | Examples |
+|---|---|---|
+| Key point lost in a skim: deciding sentence second or later; heading or figure title a slogan | 4 of 4 | heat pump "moved, not made" without "+ work"; legislation "Abstaining counts like voting no" applied to an objection; opportunity cost savings only in a second sentence; Kanban "A full column is a signal" read as "the full column is the bottleneck" |
+| Heading, figure title or annotation true only with a qualifier stated elsewhere | 4 of 4 | heat pump "Heat only ever flows downhill"; legislation "only way to change the text"; opportunity cost "The cost of a road is the best road you don't take" (net value missing); Kanban "the SLE is your promise" |
+| Same claim stated three or more times (headline, caption, Notice paragraph, description); about 10 % cut requested | 4 of 4 | every first review asked for about 10 %; no revision reached it (legislation -7.5 %, opportunity cost about -4 % net); fixes added text |
+| Flags crowd the prose: boxed chips, several per sentence, on the wrong clause, many tab stops | 4 of 4 | 28, 39, 13 and 22 chips in the first renders; a flag on the input clause instead of the added claim (Kanban scene 6); mid-sentence flags (legislation) |
+| Colour binding broken in at least one figure (C8 doubt or fail) | 4 of 4 | one hue for two roles (heat pump vermillion for house and machine; opportunity cost vermillion for job, loss, gap and prompt borders); a translucent trace turned peach next to the orange lane (legislation); purple "at limit" on columns below their limit (Kanban) |
+| A figure that does not carry its scene's idea, repeats a neighbour or carries two ideas (C2) | 4 of 4 | heat pump Fig 10 "nothing new"; legislation figs 5/6 duplicate tile grid; opportunity cost Fig 5 table; Kanban Fig 3 bottleneck not drawn |
+| More than one new thing in a scene (B5 doubt) | 4 of 4 | heat pump scene 9; legislation scene 5; opportunity cost sections 5-6; Kanban scenes 3, 6, 9 |
+| Wording that overreaches the source or contradicts the page's own numbers (F1 or C6 doubt) | 4 of 4 | heat pump "adverts" for a factcheck's framing; legislation "which is stricter"; opportunity cost "Four in five" for 78.4 %; Kanban "5 leave per week" against 4 finished, limits 4 + 2 + 5 = 11 presented as 8 |
+| Interaction logic or state flaw | 4 of 4 | heat pump reference point hidden in the JS state; legislation click cycle passes through "opposes"; opportunity cost reset did not reset the sliders; Kanban finding label answered the slider goal in advance, PageUp not logged |
+| Label collision, clipping or crossing leader lines at some width | 4 of 4 | heat pump Figs 10-11; legislation fig 9 clipped; opportunity cost Fig 1 and phone Fig 7; Kanban Fig 6 |
+| A fix from one pass caused a defect found by the next review | 4 of 4 | heat pump Fig 10 accent on grey drained the work term; legislation translucent trace below 3:1; opportunity cost "Four in five" came from an F1 fix; Kanban Fig 10 limits from fix 8, and the polish reversed two refutation orders (also legislation) |
+| Figure text under 12 px at 320 px or an intermediate width | 3 of 4 | heat pump, opportunity cost, Kanban at 320 px (legislation not checked there); Kanban 8.8 px at 640 px from the shared breakpoint |
+| Long description contradicts the rendered figure | 3 of 4 | heat pump Fig 2 axis range; legislation fig 8 "lower step"; Kanban Fig 3 "narrowest column" |
+| Pipeline vocabulary on the page ("the input", "the source text") | 3 of 4 | heat pump, legislation, opportunity cost |
+| Prediction spoiled by title, standfirst or text near the buttons | 2 of 2 pages with prompts | Kanban title (review 1); opportunity cost "$10" under the buttons (review 1) and the title (review 2) |
+| Desktop-only directions in prose ("on the left") | 1 of 4 | legislation (its only fail) |
+
+Novelty (A4) was a doubt in every review that rated it (7 of 8) and was never fixable on the page: it is set by the plan.
+
+### The skim rule
+
+The polish pass worked to one rule:
+
+1. **Key sentence first.** The first sentence of each paragraph states its point; the example, the source's wording
+   and the misconception follow.
+2. **Titles that are true without their qualifier.** Every heading, figure title and bold annotation is true as it
+   stands, because a skimmer reads it alone ("Heat flows downhill at both coils; the compressor lifts the
+   refrigerant", not "Heat only ever flows downhill").
+3. **Captions carry the qualifier.** Conditions ("on a mild day", "for this toy team without variability", "the
+   motion here is consent") go into the caption or the sentence right after the figure, not into a later paragraph.
+4. **Exception, refutations.** Where a paragraph refutes a belief, the heading states the rule and the paragraph keeps
+   belief first, correction second. The polish pass had put the rule first in legislation s3 and Kanban scene 3; both
+   second reviewers said this weakened the refutation (B6), and both were reverted
+   ([legislation critique, section 4](../../experiments/2026-12-first-four/german-federal-legislation/critique.md);
+   [wrong model made to fail](../patterns/wrong-model-made-to-fail.md)). A first sentence that voices a misconception
+   must mark it as a belief ("It feels as if ..."), or a skimmer takes it as the page's claim (heat pump scene 1).
+
+This is the same property as Alley's headline test for slides and the inverted pyramid for web text
+([assertion-evidence slide](../patterns/assertion-evidence-slide.md);
+[main line plus details](../patterns/main-line-plus-details.md)). That it helps human readers here is an
+(assumption): the only evidence is that simulated hurried readers of the polished pages no longer lost the T3 items,
+in runs where no-text models also scored at ceiling, so the change cannot be attributed to the polish.
+
+### The page system as an asset
+
+The shared system ([shared README](../../experiments/2026-12-first-four/shared/README.md);
+[page system from tokens](../patterns/page-system-from-tokens.md)) paid off: the reading system (G4) passed in all
+eight reviews, text contrast passed in every review, no first review found figure text under 12 px at 390 px, and
+no reviewer found the default AI look (G5 passed eight times). Its weak points were also shared: the boxed flag style, the 28 px slider knob (below the plans'
+40 px), the 36em switch to phone twins (desktop SVG text at 8.8 px at 640 px), and no rule for 320 px, which three
+pages solved separately. Revisers declined page-level fixes to these because a change on one page "would break that
+system" (legislation, second revision). Consequence (assumption): fixes of this kind belong in the system, once,
+with a version number, and a reviewer should be told which findings are system-level.
+
+### Cost of one run
+
+This project's own measurement, from the workflow runs (not stored in the repository; per-step cost not logged):
+
+- **Four pages with plans, research blocks, render, first review, one revision and the machine round:** about
+  7 million subagent tokens and about 3 hours of wall-clock time.
+- **The polish pass:** about 3.9 million tokens and about 55 minutes.
+
+Together about 11 million tokens and about 4 hours for four pages (c), roughly 2.7 million tokens per page. Whether
+the second review and the blind round fall inside these figures is not recorded here; no human reader time is in
+them. The README's per-run log
+(`runs.jsonl`) was not started, so no per-step split exists.
+
+### What it changes in the pipeline (proposals, assumption)
+
+- Run **two independent reviews**, the second after the revision and blind to the first critique, and re-run the full
+  rubric after every fix pass: fixes introduced defects on 4 of 4 pages.
+- Make the **skim pass a named step** between review and second review, with the rule above and a simulated hurried
+  reader as its check (quality-rubric criterion B9).
+- **Keep build sources and every version** in the repository (v1, v2, screenshots); without them no before-after
+  comparison is possible and later edits drift from the generator.
+- **Lint descriptions, flags and numbers against the rendered page**, not the plan: three descriptions contradicted
+  their figures, and the arithmetic errors were in rendered sentences.
+- **Fix system-level findings in the page system**, and test at 1280, 640, 390 and 320 px.
+- **Give plan-level findings a route**: either a plan change inside the revision, or an owner decision logged with the
+  finding; otherwise the same finding returns.
+- **Measure prose with one shared script**: the four critiques counted words three different ways.
+
+### What rests on n = 4 and simulated readers only
+
+Everything in this section. In particular: the defect counts (four pages, one generator family, two model reviewers
+per page who saw different page versions, so their agreement is unknown); the claim that the skim rule helps readers (only simulated skimmers, at
+ceiling); the claim that a second review is worth its cost (no human check of which findings matter to readers); and
+the cost figures (one run). The pilot with five human readers ([pilot guide](../../experiments/2026-12-first-four/pilot-guide.md))
+is the first test of any of it.
 
 ## Outside the loop: real readers
 For any pattern or template that will be reused, run small reader tests: discriminating questions after a delay, and
@@ -190,5 +356,7 @@ location-tied feedback categories; store results per pattern so the catalogue's 
   sketched, not how it is done ([find the representation](../patterns/find-the-representation.md)).
 
 ## Related
-[Common shape](common-shape.md) · [Quality rubric](quality-rubric.md) · [Open questions](../syntheses/open-questions.md) ·
+[Common shape](common-shape.md) · [Quality rubric](quality-rubric.md) ·
+[Testing explanations with simulated readers](testing-explanations-with-simulated-readers.md) ·
+[Open questions](../syntheses/open-questions.md) ·
 [Plan then render](../concepts/plan-then-render.md)

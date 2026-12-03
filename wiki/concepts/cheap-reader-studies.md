@@ -22,7 +22,7 @@ page.
 | Must not | report effect sizes (pilot effect sizes are unreliable, [note](../../raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md)) | compare variants with 20 readers |
 
 The chance that a problem affecting a share p of readers shows up at least once among n readers is 1 - (1 - p)^n.
-For a problem that hits 30% of readers, that is about 84% with 5 readers and 97% with 10. For one that hits 10%, it
+For a problem that hits 30% of readers, that is about 83% with 5 readers and 97% with 10. For one that hits 10%, it
 is 41% with 5 and 65% with 10 (computed). Five readers catch the common problems; rarer ones need more rounds.
 
 ## Crowd platform and data quality

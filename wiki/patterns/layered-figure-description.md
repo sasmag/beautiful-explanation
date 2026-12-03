@@ -58,6 +58,27 @@ step in the steps document ([one step list, many renders](one-step-list-many-ren
 All. HTML: `figure > img/svg + figcaption` with headings, prose and table. Slides: alt on the image, long
 description in notes. Static/print: caption plus appendix table.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). Every figure on the four pages had the layered "Figure n in words" description (type, frame, facts, pattern,
+claim, data table), collapsed behind a visible summary (a deviation from "visible" above, chosen so the main line
+stayed comparable; [shared README](../../experiments/2026-12-first-four/shared/README.md), rule 7). Observations:
+
+- **Descriptions drifted from their figures.** On three pages a description contradicted the rendered figure: an axis
+  range ([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md), Fig 2), "the narrowest column" for a column that was not narrowest ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), Fig 3),
+  "lower step" ([legislation](../../experiments/2026-12-first-four/german-federal-legislation/critique.md), fig 8). Each later pass that changed a headline also had to change the Claim
+  line by hand. Generate the description from the same data as the figure and lint it against the rendered DOM after
+  the last change (assumption).
+- **Repeated figures repeated their descriptions.** Five near-identical ladder figures carried near-identical frames
+  and tables; the revision kept the full frame once and wrote "The same ladder as Figure 6" for the others, with the
+  data table only on the whole-lap figure ([heat pump](../../experiments/2026-12-first-four/heat-pump/critique.md), section 2.2).
+- **Skimmers skip them.** The simulated hurried readers skipped all descriptions, and no scored item depended on them
+  ([opportunity-cost machine round](../../experiments/2026-12-first-four/opportunity-cost/results/machine-round.md), section 4); the claim has to live in
+  the title or caption as well (see [annotate the finding](annotate-the-finding.md)).
+- Reviewers passed G3 in all eight reviews, even where their own notes recorded a description that contradicted its
+  figure: as worded, the criterion checked that the layers exist, not that they are true. The rubric's G3 now asks
+  for the second ([quality rubric](../processes/quality-rubric.md)).
+
 ## Related patterns
 [Annotate the finding](annotate-the-finding.md) · [One step list, many renders](one-step-list-many-renders.md) ·
 [Render, look, fix loop](render-look-fix-loop.md)

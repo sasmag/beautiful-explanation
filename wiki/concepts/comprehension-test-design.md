@@ -126,5 +126,8 @@ minutes.
 [Learning gain and study design](learning-gain-and-study-design.md) ·
 [Perceived versus actual learning](perceived-versus-actual-learning.md) ·
 [Simulated readers and LLM judges](simulated-readers-and-llm-judges.md) ·
+[Prompt-item overlap](prompt-item-overlap.md) ·
+[Two-tier and multi-tier items](two-tier-and-multi-tier-items.md) ·
+[Cheap reader studies](cheap-reader-studies.md) ·
 [Backward-designed lesson](../patterns/backward-designed-lesson.md) (questions written before the explanation) ·
 [Strand: measuring explanations](../syntheses/strand-measuring-explanations.md)

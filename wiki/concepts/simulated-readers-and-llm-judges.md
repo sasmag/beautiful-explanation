@@ -74,8 +74,16 @@ rules for them:
 
 Report the judge-human correlation alongside every judge score.
 
+## In this project (2026-12)
+
+The first experiment's machine screens matched the ceiling consequence above: frontier and weaker models answered
+nearly all items of four well-known topics without the page, and the most useful role was a simulated skimmer that
+located lost points to single sentences. This project's observations, no human data yet:
+[testing explanations with simulated readers](../processes/testing-explanations-with-simulated-readers.md).
+
 ## Related
 
+[Testing explanations with simulated readers](../processes/testing-explanations-with-simulated-readers.md) ·
 [Evaluating generated explanations](evaluating-generated-explanations.md) ·
 [Comprehension test design](comprehension-test-design.md) ·
 [Failure modes of generated explanations](generated-explanation-failure-modes.md) ·

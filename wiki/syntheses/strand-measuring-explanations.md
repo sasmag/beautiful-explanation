@@ -63,6 +63,10 @@ not as the score.
 It supplies the measurement layer for [test with questions, not ratings](../patterns/test-with-questions-not-ratings.md),
 [evaluating generated explanations](../concepts/evaluating-generated-explanations.md),
 [learner feedback loops](../concepts/learner-feedback-loops.md) and the [quality rubric](../processes/quality-rubric.md).
+Documented misconceptions for the first experiment's four topics are in [heat and heat-pump](../concepts/heat-and-heat-pump-misconceptions.md),
+[Bundesrat](../concepts/bundesrat-and-second-chamber-misconceptions.md), [opportunity-cost](../concepts/opportunity-cost-misconceptions.md)
+and [Kanban and flow](../concepts/kanban-and-flow-misconceptions.md) misconceptions (the last builds on
+[stock-flow failure](../concepts/stock-flow-failure.md)).
 The effect sizes it plans for come from the [learning-science strand](strand-learning-science.md). The beauty side
 connects to the [aesthetics strand](strand-aesthetics.md), and the LLM side to the
 [LLM-generated explanations strand](strand-llm-generated-explanations.md).

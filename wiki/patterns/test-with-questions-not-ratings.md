@@ -68,6 +68,22 @@ catalogue can be updated with evidence.
 ## Fits
 Format-independent.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). Four item sets (four transfer items, one two-tier, two retention items and an open "why" per page) were
+written before rendering and kept away from the renderer and reviewers. Before any human reader:
+
+- **Models answered nearly everything without the page.** With a stripped, shuffled sheet and no page, Haiku and Sonnet
+  scored 4/4 transfer and 2/2 retention on three texts and 3-4/4 on the fourth, the same as a model that skimmed the
+  page ([testing explanations with simulated readers](../processes/testing-explanations-with-simulated-readers.md)).
+  On well-known topics, model answerers cannot measure a page effect; the human no-text group is the baseline that
+  matters (now part of the pilot, [pilot guide](../../experiments/2026-12-first-four/pilot-guide.md), section 10).
+- **Keys must never sit next to stems** in any file an answerer may read: all four first machine rounds saw them.
+- **The open "why" answer** was the only place where page readers and no-text answerers differed at all, one answer
+  each, and the two-tier pair was the only scored item that separated the two no-text models (legislation).
+- Reserve swaps were proposed for ceiling items on three of the four texts and not yet applied (each folder's
+  `results/blind-round.md`).
+
 ## Related patterns
 [Self-explanation and recall prompts](self-explanation-and-recall-prompts.md) · [Editorial lint pass](editorial-lint-pass.md) ·
 [Wrong model made to fail](wrong-model-made-to-fail.md) · [Backward-designed lesson](backward-designed-lesson.md)

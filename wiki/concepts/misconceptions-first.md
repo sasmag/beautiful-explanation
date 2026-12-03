@@ -99,3 +99,7 @@ author confirms, and build the refuting case. Mark generated misconceptions as h
 they are not sourced.
 
 Related: [Problem before instruction](problem-before-instruction.md).
+Documented misconceptions (and where the evidence is only a hypothesis) for four topics: [heat and heat pumps](heat-and-heat-pump-misconceptions.md),
+[the Bundesrat](bundesrat-and-second-chamber-misconceptions.md), [opportunity cost](opportunity-cost-misconceptions.md),
+[Kanban, WIP limits and Little's law](kanban-and-flow-misconceptions.md) (with [stock-flow failure](stock-flow-failure.md)).
+How to write items against such misconceptions: [two-tier and multi-tier items](two-tier-and-multi-tier-items.md).

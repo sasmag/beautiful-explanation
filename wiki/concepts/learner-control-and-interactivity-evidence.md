@@ -74,7 +74,7 @@ comprehension and can lower it; the gains that appear come with questions, feedb
 confound Tversky et al. warned about. Engagement and perceived clarity rise more reliably than measured
 comprehension. This is consistent with rule 2 below (response with feedback is where interactivity pays) and with
 guidance being what makes simulations work (Lazonder and Harmsen 2016: guidance d = 0.50 on learning outcomes;
-[note](../../raw/experiment-research/poe-simulations-and-inquiry-guidance-search.md)). For flow topics specifically
+[note](../../raw/experiment-research/poe-simulations-and-inquiry-guidance-search.md), search-snippet level, unverified). For flow topics specifically
 see [teaching flow and accumulation with simulations](teaching-flow-and-accumulation-with-simulations.md).
 
 ## Evidence gaps

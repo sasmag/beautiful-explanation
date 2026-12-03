@@ -60,6 +60,14 @@ piece and not from the figure caption alone. These questions double as the evalu
 Interactive: inline prompts with reveal; optional spaced review. Static: "check yourself" boxes with answers
 upside down or at the end. Slides: recall slide per section; practice slide at the end.
 
+## Experiment notes (2026-12)
+
+This project's own observations from four generated pages, two model reviews each and simulated readers; no human reader yet ([experiment README](../../experiments/2026-12-first-four/README.md)). The Kanban page put the step a later item needed ("the work is held up one step earlier") inside a
+self-explanation prompt's collapsed answer; the simulated hurried reader passed over the box and lost the item
+([Kanban machine round](../../experiments/2026-12-first-four/kanban-wip-limits/results/machine-round.md), section 4). The polish pass added the rule to
+the prose and the figure title as well ([Kanban](../../experiments/2026-12-first-four/kanban-wip-limits/critique.md), section 4). A prompt can ask for a step, but the page should
+also state it outside the prompt for readers who skip it (assumption, one page).
+
 ## Related patterns
 [Predict, then reveal](predict-then-reveal.md) · [Worked example, then faded twin](worked-example-then-faded-twin.md) ·
 [Backward-designed lesson](backward-designed-lesson.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md)
