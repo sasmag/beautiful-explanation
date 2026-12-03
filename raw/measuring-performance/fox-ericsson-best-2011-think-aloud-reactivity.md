@@ -31,3 +31,7 @@ hesitate). Plain think-aloud ("say what you are thinking") does not change accur
 still score the task; asking readers to *explain* while doing changes performance (upward) and is an intervention,
 not a measurement - consistent with the self-explanation effect already in the wiki. Timings collected during
 think-aloud are inflated and should not be used as fluency measures.
+
+## Verification (2026-12-03)
+Abstract re-read via Europe PMC. Confirmed: 94 studies, nearly 3,500 participants, think-aloud r = -.03, explaining or
+describing leads to higher performance, all verbal reporting tends to lengthen task time. No change needed.

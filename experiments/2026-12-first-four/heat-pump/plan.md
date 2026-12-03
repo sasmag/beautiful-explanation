@@ -1,6 +1,7 @@
 Status: approved by owner with changes (2026-12-03) - ready to render
 
 **Change log**
+- 2026-12-03 (later), owner decision: **keep the two self-explanation prompts** added to scenes 10 and 11 (E4 fix, [critique.md](critique.md), section 5). The page still has **no prediction prompt**. So it is now the self-explanation variant, not the no-prompt variant: G11 reads "two pages with prediction prompts (opportunity cost, Kanban), heat pump with self-explanation prompts but no prediction, legislation without reader prompts". Updated below: section 2 intro, pattern table (rows 'Predict, then reveal' and 'Self-explanation'), section 6 rule 'Reader prompts', E4 rubric row, section 8 rows 1-2. Earlier text is kept as "was:" notes or strike-through. Items: prompt proximity re-tagged in [items.md](items.md) (T1, T2, T4 now prompt-near).
 - 2026-12-03, owner review applied (details and reasons in section 8). Variant: **no prediction prompt**, in the
   exemplars' style (owner answer G11): the opening prediction, the self-explanation prompt, the faded prompt and the
   recall prompts are gone; scenes 6, 7 and 9 open with the failure that the next station fixes; two figures with one
@@ -184,7 +185,7 @@ adapted to the exemplars' style that the owner chose for this page (G11;
 [exemplar teardowns](../../../wiki/syntheses/exemplar-teardowns.md), sections 3 and 6): black-box zoom, a minimal
 running example, folk models and naive loops made to fail visibly, key-frame panels on one expert-style
 representation, two figures with one slider each, and one hue per part in prose, figure and control. No prediction,
-self-explanation or recall prompt: none of the 16 measured exemplar pages has one (teardowns, section 3 item 10).
+self-explanation or recall prompt: none of the 16 measured exemplar pages has one (teardowns, section 3 item 10). (Update 2026-12-03, owner: two light self-explanation prompts were kept in scenes 10 and 11, a deliberate departure from the exemplars' style; still no prediction prompt.)
 
 ### 2.1 Chosen patterns
 
@@ -212,8 +213,8 @@ self-explanation or recall prompt: none of the 16 measured exemplar pages has on
 
 | Pattern | Reason for rejection |
 |---|---|
-| [Predict, then reveal](../../../wiki/patterns/predict-then-reveal.md) | Owner answer G11: this page is one of the two without a prediction prompt, in the exemplars' style. The surprising number is stated in scene 1 instead. (It was interaction 1 before the review.) |
-| [Self-explanation and recall prompts](../../../wiki/patterns/self-explanation-and-recall-prompts.md) | Owner answer G11 read as "the exemplars' style": no reader prompts of any kind, so that this page differs cleanly from the prompted pages (interpretation; section 8 row 2 says how to revert). Replaced by "Notice ..." sentences that state what the prompt would have asked for. |
+| [Predict, then reveal](../../../wiki/patterns/predict-then-reveal.md) | Owner answer G11: this page has no prediction prompt (one of the two pages without; the other is legislation). The surprising number is stated in scene 1 instead. (It was interaction 1 before the review.) Unchanged by the 2026-12-03 decision to keep the self-explanation prompts. |
+| [Self-explanation and recall prompts](../../../wiki/patterns/self-explanation-and-recall-prompts.md) | ~~Owner answer G11 read as "the exemplars' style": no reader prompts of any kind, so that this page differs cleanly from the prompted pages (interpretation; section 8 row 2 says how to revert). Replaced by "Notice ..." sentences that state what the prompt would have asked for.~~ **Now (owner decision 2026-12-03): used, lightly.** Two fill-in-the-reason prompts with a collapsed "Compare: One way to say it" answer: scene 10 (why heat flows from the air into the refrigerant and from the refrigerant into the house) and scene 11 (why the -15 °C curve lies below the solid one). They sit after the "Notice ..." sentences, which stay. The faded prompt (scene 11) and the recall prompts (scene 12) stay removed. Added to fix rubric E4; see [critique.md](critique.md) section 5. |
 | [Simulation as argument](../../../wiki/patterns/simulation-as-argument.md) | A refrigerant simulation needs property data the input does not contain; inventing it would breach the fact binding. Only the ideal formula and the kelvin conversion are computed. |
 | [Cast and scene](../../../wiki/patterns/cast-and-scene.md) | No agents with goals; personified components would be charm without mechanism (rubric D1). |
 | [Reactive sentence](../../../wiki/patterns/reactive-sentence.md) | Draggable numbers in prose are harder to operate by keyboard and touch than native sliders, and both sliders need a figure anyway. |
@@ -239,8 +240,9 @@ receive this plan **with section 3 removed** and never see `items.md`.
 Summary of what was frozen (details, keys and evidence per option in `items.md`): 4 transfer items (T1 predict:
 delivery temperature; T2 troubleshoot: expansion valve; T3 apply: open fridge in a closed kitchen; T4 two-tier: "no
 heat at -10 °C"), 2 retention items (R1 compressor, R2 indoor coil), 1 open "why" answer W (coded for M1-M6
-including M2b and M5b), 3 reserves (Q1 energy books, Q2 why colder than the air, Q6 M5b). All items are prompt-far
-(the page has no prompts). The RB1 proposals of the previous section 3.7 were applied at the freeze; the changes are
+including M2b and M5b), 3 reserves (Q1 energy books, Q2 why colder than the air, Q6 M5b). ~~All items are prompt-far
+(the page has no prompts).~~ Update 2026-12-03: the page has two self-explanation prompts, so T1, T2 and T4 are now
+prompt-near, T3, R1, R2 far (see items.md, RB2 note). The RB1 proposals of the previous section 3.7 were applied at the freeze; the changes are
 listed in the change log of `items.md`.
 
 Constraints the freeze puts on the page (the renderer only needs these, not the items):
@@ -575,8 +577,11 @@ claims can be re-sourced (open item, section 8).
   temperature is horizontal, an exception stated in its caption).
 - **Banned defaults:** no hero gradient, no card grid, no drop shadows, no emoji, no animated counters, no flowing
   dashes on the refrigerant line, no cream-and-terracotta palette, no Inter.
-- **No reader prompts:** no prediction, quiz, self-explanation, recall or "check yourself" element anywhere, including
-  disclosures that ask a question (owner answer G11). Disclosures are used only for details and figure descriptions.
+- **Reader prompts:** ~~no prediction, quiz, self-explanation, recall or "check yourself" element anywhere, including
+  disclosures that ask a question (owner answer G11). Disclosures are used only for details and figure descriptions.~~
+  Now (owner decision 2026-12-03): **no prediction prompt, no quiz, no recall or faded prompt, no "check yourself"**.
+  Exactly two self-explanation prompts are allowed and kept: scene 10 and scene 11, fill-in-the-reason, answer in a
+  closed "Compare" disclosure. Other disclosures are used only for details and figure descriptions.
 - **Motion:** none required. Panel states are static. If any transition is added in rendering, it is under
   `prefers-reduced-motion: no-preference` only.
 - **Accessibility:**
@@ -633,7 +638,7 @@ claims can be re-sourced (open item, section 8).
 | E1 | Interaction buys thinking | pass | scene 3 own case (coldest remembered day), scene 11 goal (find 9 J); both defaults and no-JS states carry the point |
 | E2 | Explanation, not just output | pass | sliders show the gap and the energy split, not just a number |
 | E3 | Motion only for change | pass | no motion |
-| E4 | Generative activity | fail by design | no prompts (owner answer G11); this page is the no-prompt variant the experiment compares, so the rubric's default is overridden on purpose |
+| E4 | Generative activity | ~~fail by design~~ addressed 2026-12-03 (re-score pending) | ~~no prompts (owner answer G11); this page is the no-prompt variant the experiment compares, so the rubric's default is overridden on purpose~~ two self-explanation prompts (scenes 10, 11) kept by owner decision 2026-12-03; they are generative, not predictive; no prediction prompt remains by design (G11). See critique.md section 5 |
 | F1 (G) | Claims traceable | pass | ledger C1-C33; every added claim sourced with a `raw/` note; one instance dropped; number match checked automatically in step 6 |
 | F2 | Simplifications flagged | pass | scope line, "ideal", "illustrative" tags |
 | F3 | Limits stated | pass | heating mode only; ideal vs real; refrigerant temperatures illustrative |
@@ -662,8 +667,8 @@ summary in [owner decisions](../../../wiki/syntheses/owner-decisions.md#first-ex
 
 | # | Change | Owner answer | Category | Reason |
 |---|---|---|---|---|
-| 1 | Prediction prompt (former interaction 1) removed; scene 1 states the puzzle with the COP axis | G11 | pattern choice | the page is one of the two no-prompt pages, in the exemplars' style |
-| 2 | Self-explanation prompt (scene 10), faded prompt (scene 11) and recall prompts (scene 12) removed; replaced by "Notice ..." sentences | G11 (interpretation) | pattern choice | the measured exemplars have no prompts of any kind (teardowns 3.10); keeping them would mix the two variants. To revert: restore the three prompts from the 2026-12-03 version of this plan; items are unaffected because all items are prompt-far either way except that Q2 would again overlap the scene-10 prompt |
+| 1 | Prediction prompt (former interaction 1) removed; scene 1 states the puzzle with the COP axis | G11 | pattern choice | the page has no prediction prompt, like legislation (was: "one of the two no-prompt pages"; since 2026-12-03 it still carries self-explanation prompts) |
+| 2 | Self-explanation prompt (scene 10), faded prompt (scene 11) and recall prompts (scene 12) removed; replaced by "Notice ..." sentences. **Partly reversed 2026-12-03 (owner):** two new self-explanation prompts in scenes 10 and 11 (not the original wording; fill-in-the-reason form) were kept to fix E4; faded and recall prompts stay removed | G11 (interpretation), then owner decision 2026-12-03 | pattern choice | was: the measured exemplars have no prompts of any kind (teardowns 3.10); keeping them would mix the two variants. Now: the page is the self-explanation variant, so the prediction comparison is prediction vs self-explanation vs none, still confounded with text. To undo the reversal: delete the two `.self-explain` blocks in `page.html`. Consequence for items (written when the prompts were absent): T1, T2, T4 are now prompt-near, and reserve Q2 repeats the scene-10 prompt again (see items.md note) |
 | 3 | Scenes 6, 7, 9 open with the failing loop (grey ghost line) before the station that fixes it; flaw-and-fix moved from rejected to chosen in a physics-only form | G11 | pattern choice | exemplar trait "sequence driven by failure"; the failures follow from P1, so no history is invented (the reason for the former rejection) |
 | 4 | One slider per figure: new outdoor-temperature slider on the kelvin ruler (scene 3); scene 11 reduced from two sliders to one (house), with a static computed curve for -15 °C | G11; decision 2 (at most two interactive elements) | pattern choice | exemplar style; the freed interactive slot goes to M2/M2b, the best-documented misconception family |
 | 5 | Colour binding extended to parts and controls; the expansion valve gets `--c3`; stations and failing versions grey until discussed | G11 | pattern choice | exemplar trait: same hue for a part in prose, figure and control, unrelated parts grey |

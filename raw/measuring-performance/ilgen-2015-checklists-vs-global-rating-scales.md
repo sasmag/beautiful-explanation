@@ -30,3 +30,11 @@ Settles a practical choice for scoring a learner's attempt (a written reply, a r
 a short task-specific checklist of observable behaviours and a few global ratings agree closely and are about equally
 reliable between raters; the global ratings carry better across tasks. Generating both from the same lesson text is
 cheap (assumption). Evidence is from procedural medicine; transfer to leadership conversations is untested.
+
+## Verification (2026-12-03)
+Abstract re-read via Europe PMC. Confirmed: 45 studies; topics 22 / 8 / 7 / 4; GRS-checklist r 0.76 (0.69-0.81, n = 16);
+inter-rater GRS 0.78 (0.71-0.83, n = 23), checklist 0.81 (0.75-0.85, n = 21); inter-item GRS 0.92 (n = 6) vs checklist 0.66
+(CI 0 to 0.84, n = 4 - very imprecise); inter-station GRS 0.80 (0.73-0.85, n = 10) vs checklist 0.69 (0.56-0.77, n = 10);
+"each task requires a separate checklist". One detail added to the record: all studies used physicians or physicians in
+training (one also nurse anaesthetists). No change needed otherwise. The abstract also says checklists and GRSs "usually
+had similar evidence for relations to other variables" (not in the note before).

@@ -29,7 +29,10 @@ as stated in the paper) and is used both in trials and in clinical supervision.
 - **Reliability (ICC):** with all four coders, all items good to excellent (e.g. Questions .970, Empathy .886,
   Partnership .868). With the best pair of coders, most items good to excellent, but Emphasize Autonomy .577 and percent
   complex reflections .534. With the best pair on a **random 10 of the 50 tapes**, several items dropped (Emphasize
-  Autonomy .062, Persuade with Permission .216); **rare behaviours are coded least reliably on small samples**.
+  Autonomy .062, Persuade with Permission .216; several others fell to the "fair" range, .51-.59); the authors suggest
+  (hedged: "may have been due to") that **rare behaviours are coded least reliably on small samples**, naming Persuade
+  with Permission and Seek Collaboration, although Seek Collaboration stayed at .640 and Emphasize Autonomy is not
+  named by them.
 - **Validity:** global ratings correlated with the amount of client change talk coded independently with the more
   detailed MISC 2.5 (Spearman rho about .51 to .56 for session change talk), not with sustain talk.
 - The paper notes MITI scores elsewhere correlated with client outcomes in the expected direction (cited, not read).
@@ -44,3 +47,10 @@ global ratings for qualities that resist counting, code a fixed-length segment, 
 examples, and drop codes that non-experts cannot apply. That is also the shape of an observation form a generated
 lesson can hand to a learner or peer (see the Calgary-Cambridge codebook in the interpersonal strand), and of a
 rubric an automated scorer would need (assumption).
+
+## Verification (2026-12-03)
+Re-read against the PMC author manuscript (PMC5539964), Table 2 and methods. Confirmed: 4 undergraduate coders, 20 hours of
+formal training plus 20 hours of practice, 50 tapes, random 20-minute segment, ICC with four coders .816-.970 for counts
+and .868-.910 for globals (summary scores .655-.930), best pair .577 (Emphasize Autonomy) and .534 (%Complex Reflection)
+lowest, 10-tape subsample .062 and .216 lowest; Spearman .510-.560 for global ratings with session and segment change talk.
+Corrected: the explanation of the low 10-tape values is the authors' hedged suggestion, and other codes fell to .51-.59.

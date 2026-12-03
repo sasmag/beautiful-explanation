@@ -20,8 +20,9 @@ state science assessment (CAP), and hands-on job performance tests of Navy machi
 - **Tasks are:** with one rater and one task, relative G coefficients were 0.15 (science), 0.21 (math), 0.32 (CAP),
   0.19 (Navy), 0.12 (Marines). **To reach about .80: about 23 tasks (science), 15 (math), 8 (CAP), 17 (Navy),
   35 (Marine Corps).**
-- In one science study the person x task x occasion interaction was 59% of total variability: students did one task
-  better on one occasion and another task better on another occasion.
+- In one small science study (26 students, two tasks, two occasions, notebook scores, two raters) the person x task x
+  occasion interaction was 59% of total variability: students did one task better on one occasion and another task
+  better on another occasion.
 - **Methods do not converge:** the same two tasks measured by direct observation, lab notebook, computer simulation
   and short-answer questions gave an average convergent coefficient of .42 between randomly paired methods. Observation
   and notebook correlated .84 and .71; short answers and simulations correlated less with them. "Only notebooks present
@@ -45,3 +46,11 @@ performance on the next. Reliable individual scores need many short tasks. Group
 people, as the school-level result shows; for comparing two versions of an explanation this suggests few tasks per
 reader but several tasks in total (inference from the school-level design, assumption). And a short-answer or written proxy is a different
 measurement than doing the task - it does not stand in for observed performance.
+
+## Verification (2026-12-03)
+Re-read against the CRESST PDF. Confirmed: relative G with one rater and one task 0.15 / 0.21 / 0.32 (science, math, CAP),
+.19 (Navy), .12 (Marines); tasks for about .80: 23 / 15 / 8 / 17 / 35; rater components zero or negligible ("one well-trained
+rater may be sufficient"); average convergent coefficient .42 across observation, notebook, computer simulation and
+short answer (Table 5, n = 186; observation-notebook .84 Electric Mysteries, .71 Bugs); school-level figures; the two quotes
+and the 2.5-hour remark. Corrected: the 59% p x t x o figure comes from a 26-student, two-task, two-occasion notebook study,
+not from the main data sets. The paper's "relative G" values are also for one rater only.

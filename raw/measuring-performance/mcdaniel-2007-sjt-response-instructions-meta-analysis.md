@@ -46,3 +46,11 @@ found knowledge instructions predicted performance better; the primary abstract 
 for both instruction types, and that the instruction changed what was measured (cognitive vs personality). For a
 generated check of judgement, "what should you do" items measure knowledge of effective action and correlate with
 general ability; they are a cheap proxy for the knowledge that precedes skilled action, not a measure of doing.
+
+## Verification (2026-12-03)
+Re-read against the 10-page excerpt (Tables 2-4). Confirmed: job performance rho .26, mean r .20, k = 118, N = 24,756, 80% CI
+.13-.39; knowledge k = 96 and behavioural tendency k = 22 both .26; cognitive ability .32 overall, .35 vs .19; Agreeableness
+.37 vs .19, Conscientiousness .34 vs .24 (the text prints "24" without a decimal point; Table 3 gives .24), Emotional Stability .35 vs .12; .34 of McDaniel et al. 2001 attributed to newly added, mostly unpublished
+studies; paper-and-pencil only; supervisor ratings preferred; criterion-reliability correction only; "downwardly biased"
+statement; no alpha correction, "no published factor analyses"; 11-type taxonomy (4 behavioural tendency, 7 knowledge).
+No change needed.

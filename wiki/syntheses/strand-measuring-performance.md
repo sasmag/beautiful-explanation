@@ -70,13 +70,13 @@ reliability about .8).
 | Finding | Best available number | Confidence | Source note |
 |---|---|---|---|
 | SJT criterion validity, personnel selection | rho = .26 (k = 118, N = 24,756), same for "should do" and "would do" instructions; "should do" correlates more with cognitive ability (.35 vs .19), "would do" more with personality | medium-high | [McDaniel et al. 2007](../../raw/measuring-performance/mcdaniel-2007-sjt-response-instructions-meta-analysis.md) |
-| SJT validity, medical selection (interpersonal outcomes) | r = 0.32 [0.26, 0.39], I² = 96.5%; **video vs text no difference** | medium (moderate risk of bias) | [Webster et al. 2020](../../raw/measuring-performance/webster-2020-sjt-validity-medical-selection-meta-analysis.md) |
+| SJT validity, medical selection (interpersonal outcomes) | r = 0.32 [0.26, 0.39], I² = 96.5%; video vs text: no significant difference, but only 6 video studies (low power) | medium (moderate risk of bias) | [Webster et al. 2020](../../raw/measuring-performance/webster-2020-sjt-validity-medical-selection-meta-analysis.md) |
 | Work sample validity | r = .26 observed, .33 corrected (not .54 as classically cited); r = .32 with cognitive ability | medium (abstract) | [Roth et al. 2005](../../raw/measuring-performance/roth-bobko-mcfarland-2005-work-sample-validity.md) |
 | Performance assessment, one task, one rater | G = .12-.32 across five data sets; **8-35 tasks** for G about .80; rater variance negligible | high for the pattern | [Shavelson et al. 1993](../../raw/measuring-performance/shavelson-gao-baxter-1993-sampling-variability-performance-assessments.md) |
 | Different methods for the same task (observe, notebook, simulation, short answer) | average convergence .42; observation-notebook .84 and .71 | medium (one study, 186 pupils) | [Shavelson et al. 1993](../../raw/measuring-performance/shavelson-gao-baxter-1993-sampling-variability-performance-assessments.md) |
 | OSCE reliability | alpha across stations 0.66; within station 0.78; communication less reliable across stations than clinical skills | medium (abstract) | [Brannick et al. 2011](../../raw/measuring-performance/brannick-2011-osce-reliability-systematic-review.md) |
 | Checklist vs global rating scale (simulation, procedural medicine) | correlation 0.76; inter-rater 0.81 vs 0.78; inter-station 0.69 vs 0.80 | medium (abstract) | [Ilgen et al. 2015](../../raw/measuring-performance/ilgen-2015-checklists-vs-global-rating-scales.md) |
-| Coding a real conversation (MITI 4) | ICC .82-.97 for globals and counts with 4 trained student coders (summary scores .66-.93); best pair mostly .64-.92, two codes .53-.58; rare codes collapse on 10 tapes (.06-.22) | medium (one sample of 50 tapes) | [Moyers et al. 2016](../../raw/measuring-performance/moyers-2016-miti-4-coding-conversations.md) |
+| Coding a real conversation (MITI 4) | ICC .82-.97 for globals and counts with 4 trained student coders (summary scores .66-.93); best pair mostly .64-.92, two codes .53-.58; on a random 10 of the 50 tapes two codes collapse (.06, .22) and several others fall to .51-.59 | medium (one sample of 50 tapes) | [Moyers et al. 2016](../../raw/measuring-performance/moyers-2016-miti-4-coding-conversations.md) |
 | Training effect by Kirkpatrick level (controlled designs only) | d = 0.60 reaction, 0.63 learning, 0.62 behaviour, 0.62 results; within study learning 0.66 -> behaviour 0.44 | medium | [Arthur et al. 2003](../../raw/measuring-performance/arthur-2003-training-effectiveness-meta-analysis.md) |
 | Reactions vs other criteria | utility reactions relate to learning and transfer more than affective (liking) reactions | medium (abstract, no values) | [Alliger et al. 1997](../../raw/measuring-performance/alliger-1997-relations-among-training-criteria.md) |
 | Self-assessment vs observed competence, physicians | 13 of 20 comparisons little, none or inverse; worst in least skilled and most confident | medium (17 studies, quality low) | [Davis et al. 2006](../../raw/measuring-performance/davis-2006-physician-self-assessment-accuracy.md) |
@@ -113,7 +113,7 @@ owner's categories from the [skill-learning strand](strand-skill-learning-scienc
    behaviour; across controlled training studies effects are similar in size at each level on average (d about 0.6),
    but within the same programmes they shrink from learning (0.66) to behaviour (0.44) (Arthur et al.). Utility
    reactions ("useful for my job") relate to transfer better than liking (Alliger et al.). In practice most
-   organisations measure only reactions (78% vs 9% behaviour, ASTD 2002 as cited by Arthur et al.).
+   organisations measure only reactions (78% vs 9% behaviour, ASTD 2002 as cited by Arthur et al.; their discussion gives 19% for behaviour, so 9% or 19% (unverified)).
 2. **Self-assessment of a complex skill is not a measure of it.** Physicians' self-assessments mostly fail to track
    observed competence, worst among the least skilled (Davis et al.); counsellors' self-ratings of MI skill barely
    correlate with coded sessions, and a year of objective feedback did not fix this (Beckman et al.); within a person,
@@ -128,8 +128,9 @@ owner's categories from the [skill-learning strand](strand-skill-learning-scienc
    judgement test is not a substitute for a performance test, and vice versa (consistent with Singh et al.'s reading of
    Miller: the observable act may not reveal the judgement behind it).
 5. **Judgement items are a cheap, valid proxy for knowing what to do.** SJTs predict job performance at about .26
-   (McDaniel et al.) and interpersonal outcomes in medicine at .32 (Webster et al.); text works as well as video in
-   medical selection; the "should do" form measures knowledge and is less fakeable in principle (McDaniel et al.,
+   (McDaniel et al.) and interpersonal outcomes in medicine at .32 (Webster et al.); no significant difference
+   between text and video scenarios in medical selection (only six video studies, so low power; an earlier meta-analysis
+   found video higher, per Webster et al.); the "should do" form measures knowledge and is less fakeable in principle (McDaniel et al.,
    argument). They are built from critical incidents and keyed by expert consensus (AMEE guide).
 6. **A short behavioural checklist and a few global ratings agree.** Checklist and global rating scores correlate
    .76 with similar inter-rater reliability; global ratings travel across tasks, checklists must be written per task
@@ -164,7 +165,10 @@ owner's categories from the [skill-learning strand](strand-skill-learning-scienc
    communication, RCTs): about 0.2 on single micro-behaviours. Differences in outcome type, rater and design probably
    explain much (see the [interpersonal strand](strand-interpersonal-skills.md)).
 7. **Internal inconsistency in Arthur et al.** The text gives an average learning-to-behaviour decrease of 0.77; the
-   table's within-study means differ by 0.22. Unresolved (unverified which is meant).
+   table's within-study means differ by 0.22. Unresolved (unverified which is meant). A second one, found in the
+   2026-12-03 verification: the ASTD 2002 share of organisations measuring behaviour is 9% in the introduction and 19% in
+   the discussion (the ASTD report was not checked). The within-study pattern is also uneven: in two small sets
+   (k = 3 and k = 5) results-level effects exceed learning or behaviour effects.
 8. **Work sample validity .54 or .33?** The classic Hunter & Hunter figure (.54) vs Roth et al.'s re-analysis (.33
    corrected). The newer estimate rests on more data and is used here.
 9. **Do rubrics improve learning?** Every study in Brookhart's 2018 review reported positive outcomes and none of the
@@ -268,3 +272,36 @@ and [cheap reader studies](../concepts/cheap-reader-studies.md). Every element n
   measures programmes with practice; self-administered training shows smaller effects (Lacerenza et al.).
 - Which existing Kirkpatrick critiques (Holton 1996; Bates 2004; Reio et al. 2017) add evidence beyond Alliger and
   Arthur? Not read.
+
+## Verification (2026-12-03)
+
+Re-fetched with curl and checked the eight most load-bearing claims of this strand against the sources; three more
+(Davis, Fox, Moyers) were checked on the way. Full texts: Shavelson et al. (CRESST PDF), McDaniel et al. (10-page excerpt),
+Webster et al. (open-access PDF), Arthur et al. (PDF), Moyers et al. (PMC manuscript). Abstracts only: Brannick (Europe PMC),
+Ilgen (Europe PMC), Roth et al. (Crossref), Sitzmann & Yeo (Crossref, OpenAlex), Davis (Europe PMC), Fox et al. (Europe PMC).
+
+| # | Claim | Source | Outcome |
+|---|---|---|---|
+| 1 | SJT validity rho .26 (k = 118, N = 24,756), same for should-do and would-do; cognitive ability .35 vs .19 | McDaniel et al. 2007 | confirmed (Table 3); the .34 of the 2001 study is attributed by the authors to unpublished studies added since |
+| 2 | Medical SJT r = 0.32 [0.26, 0.39], I2 = 96.5%; video vs text no difference | Webster et al. 2020 | numbers confirmed; **video-vs-text wording corrected**: not significant, but only six video studies, authors say a trend may be obscured, and an earlier meta-analysis found video higher |
+| 3 | One task, one rater G = .12-.32; 8-35 tasks for .80; rater variance negligible; methods converge .42 (observation-notebook .84, .71) | Shavelson et al. 1993 | confirmed (full text); the 59% interaction figure comes from a 26-student, two-task study (detail added to the raw note) |
+| 4 | OSCE alpha across stations 0.66, within 0.78; communication less reliable across stations | Brannick et al. 2011 | confirmed (abstract) |
+| 5 | Checklist vs global rating: r .76; inter-rater .81 vs .78; inter-station .69 vs .80 | Ilgen et al. 2015 | confirmed (abstract); checklist inter-item value (.66, CI 0-.84, n = 4) is very imprecise |
+| 6 | Training d = 0.60 / 0.63 / 0.62 / 0.62 by level; within study learning .66 to behaviour .44; 78% vs 9% | Arthur et al. 2003 | d values and within-study means confirmed; **ASTD behaviour share corrected to 9% or 19% (paper is inconsistent)**; 0.77 vs 0.22 inconsistency confirmed and still open; uneven pattern in small within-study sets added |
+| 7 | Work sample validity .26 observed, .33 corrected, .32 with cognitive ability | Roth et al. 2005 | confirmed (abstract) |
+| 8 | Self-efficacy to performance .23, .06 n.s. controlling trend; past performance to self-efficacy .40 (.30) | Sitzmann & Yeo 2013 | confirmed (abstract) |
+| 9 | 13 of 20 comparisons little, none or inverse; worst in least skilled and most confident | Davis et al. 2006 | confirmed (abstract); "a number of studies", not a pooled result |
+| 10 | Plain think-aloud r = -.03; explaining raises performance | Fox et al. 2011 | confirmed (abstract) |
+| 11 | MITI 4: ICC .82-.97 four coders; best pair .53-.58 for two codes; 10-tape collapse (.06-.22); 40 hours of training | Moyers et al. 2016 | confirmed from Table 2; **wording sharpened**: only two codes collapse, others fall to .51-.59, and the rare-behaviour explanation is the authors' hedged suggestion |
+
+Unverifiable or still unresolved:
+- Arthur et al.: why the text says 0.77 while the table means differ by 0.22 (unverified); whether ASTD's behaviour share is
+  9% or 19% (ASTD report not obtained, unverified).
+- Not re-checked this round: Alliger et al. 1997 (no open copy; abstract-level claims only), Beckman et al. 2022, Lund-Kordahl et
+  al. 2019, Singh et al. 2026, Brookhart 2018, and the claims taken from other strands (Lacerenza, Taylor et al., Fukkink et
+  al., the AMEE coaching figure of 0.5 SD, Cochrane figures).
+- Brannick, Ilgen, Roth, Sitzmann & Yeo, Davis and Fox et al. remain abstract-only: body-level claims (moderator results,
+  study quality) are not verified.
+
+Net effect on the strand's conclusions: none of the headline numbers changed. Two statements were weakened (text equals video;
+rare codes "collapse"), and one open inconsistency was added (ASTD 9% vs 19%).

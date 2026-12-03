@@ -42,3 +42,15 @@ simulated readers, crowd round decided afterwards; research blocks RB1-RB3 as pl
 (predict-then-reveal on opportunity cost and Kanban only; heat pump and legislation in the exemplars' style, which
 the [teardowns](exemplar-teardowns.md) show without prediction prompts); legislation drawn per Art. 77 Basic Law with
 the deviation from the input flagged; added factual claims sourced before rendering.
+
+**2026-12-03 (later), heat-pump self-explanation prompts kept.** Owner decision: on the heat-pump page the two
+"Explain it to yourself" prompts added in scenes 10 and 11 (E4 fix, `experiments/2026-12-first-four/heat-pump/critique.md`
+section 5) **stay**. The page still has no prediction prompt. G11 now reads: two pages with prediction prompts
+(opportunity cost, Kanban); heat pump with self-explanation prompts but no prediction; legislation without reader
+prompts. This replaces the reading of G11 as "heat pump in the exemplars' style, no prompts of any kind" (an
+interpretation, not the owner's wording). Consequences:
+- The prompt comparison is prediction vs self-explanation vs none, and each arm is a different text, so it stays
+  confounded with text and is descriptive only (RB2: [prompt-item overlap](../concepts/prompt-item-overlap.md)).
+- Heat-pump items re-tagged (`heat-pump/items.md`, section 0): T1, T2 and T4 prompt-near; T3, R1, R2 prompt-far; reserve
+  Q2 near again. Stems, options and keys unchanged. Prompt-near and prompt-far scores are reported separately.
+- Plan, README and pilot guide updated; rubric E4 is no longer "fail by design" (re-score pending).

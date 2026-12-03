@@ -27,10 +27,28 @@ status are those of [plan section 1.5](plan.md#15-likely-misconceptions-of-this-
   (replacing the least chosen distractor) before the crowd round, and logged below.
 - **Crowd round only (RB3):** after T4, one confidence rating, "How sure are you of your two answers?" (5-point,
   "not at all sure" to "completely sure"), so that wrong pairs can be split into confident and unconfident.
-- **Prompt proximity (RB2):** this page has no prediction prompt and no self-explanation or recall prompts (owner
-  decision G11; plan change log). Every item is therefore **prompt-far**. The two sliders are vary-and-watch figures,
+- **Prompt proximity (RB2):** ~~this page has no prediction prompt and no self-explanation or recall prompts (owner
+  decision G11; plan change log). Every item is therefore prompt-far.~~ Re-tagged 2026-12-03, see the dated note
+  below the list. The page has no prediction prompt but two self-explanation prompts (scenes 10, 11). Tags: **T1
+  prompt-near, T2 prompt-near, T4 prompt-near; T3, R1, R2 prompt-far.** The two sliders are vary-and-watch figures,
   not prompts; T1 and T4 are the items closest to them (slider-near), logged for the interaction analysis
   (README 5.8).
+  - *Note 2026-12-03 (owner kept the prompts, plan change log; items, stems, options and keys unchanged).* Rule used,
+    as in [prompt-item overlap](../../../wiki/concepts/prompt-item-overlap.md): near = the item asks the same
+    question type about the same structure as a prompt on the page. Prompt 1 (scene 10): why heat flows from the air
+    into the refrigerant (refrigerant colder than the air) and from the refrigerant into the house (compressor makes it
+    hotter than the house). Prompt 2 (scene 11): why the -15 °C curve lies below the solid one (colder outdoors, bigger
+    lift, more work per joule, lower COP).
+    - T1 near (prompt 2: a bigger step costs more work per unit of heat; T1 applies it to the hot side, with new
+      numbers). T2 near (prompt 1: the refrigerant must be colder than the outdoor air). T4 near (prompt 2: colder
+      outdoors raises only the work per unit of heat; reason a is that answer).
+    - T3 far: asks what a fridge does to a closed kitchen; prompt 1's answer mentions that work ends up as heat only as
+      a side clause (borderline, kept far). R1 far (which station takes the electricity; recall, not why). R2 far (what
+      happens in the indoor coil; prompt 1 touches the heat flowing into the house but asks for a reason, not the
+      station's job; borderline).
+    - Reserves: Q2 near (same question as prompt 1, the reason it was dropped from the scored set); Q1, Q6 far.
+    - Consequence: report near and far separately on this page too (README 5.6). Prompt-near items are 3 of 6
+      scored items; the page minus baseline difference on them mixes self-explanation with the text.
 
 ## 1. Transfer items (scored, 0-4)
 
@@ -239,3 +257,6 @@ scored item).
   new numbers (was 28 at -3 °C, the page's own example); reserve Q2 written out as multiple choice, since the page no
   longer has the scene-10 prompt it overlapped with; W codes extended by M2b, M5b, M6; pilot free-text tier and crowd
   confidence rating added (RB3); all items tagged prompt-far (RB2).
+- 2026-12-03, after the freeze (owner kept the two self-explanation prompts on the page): RB2 prompt-proximity tags
+  changed from all prompt-far to T1, T2, T4 prompt-near and T3, R1, R2 prompt-far (note in section 0). Stems, options and
+  keys unchanged.

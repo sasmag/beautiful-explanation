@@ -32,3 +32,8 @@ skill training (SPIKES was evaluated this way; see the interpersonal strand). Wi
 tracks how they have just been doing, and predicts little beyond it. A rise in self-efficacy after reading an
 explanation, without practice, is therefore not evidence of a skill change (inference). Contrasts with Bandura's
 (1977) causal account held in the motor-tool-behaviour strand; between-person correlations are a different question.
+
+## Verification (2026-12-03)
+Abstract re-read via Crossref and OpenAlex. Confirmed: .23 and .06 (n.s.) controlling the linear trajectory; .40 and .30;
+ranges -.02 to .33 and .18 to .52; the quoted conclusion. Reading note: the abstract calls .23 a "corrected correlation" and
+.06 a rho. No change needed. Still abstract-only.

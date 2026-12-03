@@ -31,3 +31,9 @@ performance.
 Extends the wiki's self-assessment evidence (Sitzmann et al. 2010, knowledge) from knowledge to professional
 performance: asking learners whether they can now do the thing is a weak measure, and weakest for those who most
 need the lesson. Contrast: Lund-Kordahl et al. (2019) found self-rated CPR skill tracked manikin performance well.
+
+## Verification (2026-12-03)
+Abstract re-read via Europe PMC. Confirmed: 725 articles, 17 studies, 20 comparisons, 13 with little, no or inverse
+relationship and 7 positive; worst accuracy among least skilled and most confident; "suboptimal in quality"; quoted
+conclusion. Note: the abstract says "a number of studies" found the worst accuracy in these groups, so it is not a
+pooled result. No change needed.

@@ -31,3 +31,9 @@ The standard format for scoring a role play against a checklist (an OSCE station
 *station* but not for the *person's skill in general*: communication performance varies from case to case. A
 credential or a test of a generated lesson built on one role play measures one case. The same pattern as Shavelson
 et al. (task sampling dominates) in a conversational domain.
+
+## Verification (2026-12-03)
+Abstract re-read via Europe PMC (PMID 21988659). Confirmed: 188 alpha values from 39 studies; across stations 0.66 (0.62-0.70);
+within stations 0.78 (0.73-0.82); more stations and more examiners per station associated with better reliability;
+interpersonal skills less reliable across stations and more reliable within stations; the quoted conclusion sentence. No
+change needed. Still abstract-only (`fetched: partial`).

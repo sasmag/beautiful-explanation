@@ -16,7 +16,7 @@ Pro Text liegen im Ordner zwei Dateien, die die Leser bekommen, und eine dritte 
 
 | Ordner | Seite | Fragebogen (Leser) | Fragebogen ohne Seite (nur Kontrollgruppe) | Vorhersage-Prompt auf der Seite |
 |---|---|---|---|---|
-| `heat-pump/` (H) | `page.html` | `questionnaire.html` | `questionnaire-notext.html` | nein (Regler) |
+| `heat-pump/` (H) | `page.html` | `questionnaire.html` | `questionnaire-notext.html` | kein Vorhersage-Prompt; zwei Selbsterklärungs-Prompts („Explain it to yourself“, Szenen 10 und 11) und ein Regler |
 | `german-federal-legislation/` (G) | `page.html` | `questionnaire.html` | `questionnaire-notext.html` | nein (Abstimmungs-Sandbox) |
 | `opportunity-cost/` (O) | `page.html` | `questionnaire.html` | `questionnaire-notext.html` | ja |
 | `kanban-wip-limits/` (K) | `page.html` | `questionnaire.html` | `questionnaire-notext.html` | ja |
@@ -71,7 +71,7 @@ P5 bekommt eine fünfte, eigene Reihenfolge.
 | P4 | K Kanban | H Wärmepumpe | O Opportunitätskosten | G Gesetzgebung |
 | P5 | O Opportunitätskosten | H Wärmepumpe | K Kanban | G Gesetzgebung |
 
-Die beiden Seiten mit Vorhersage-Prompt (O, K) stehen bei jedem Leser an anderen Positionen. Zwischen den Sitzungen
+Die beiden Seiten mit Vorhersage-Prompt (O, K) stehen bei jedem Leser an anderen Positionen. Die Wärmepumpenseite (H) hat keinen Vorhersage-Prompt, aber zwei Selbsterklärungs-Prompts; die Gesetzgebungsseite (G) hat keine Leser-Prompts. Zwischen den Sitzungen
 höchstens eine Woche (A).
 
 ## 4. Zeitbedarf

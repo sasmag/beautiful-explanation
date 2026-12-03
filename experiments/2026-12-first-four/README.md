@@ -8,6 +8,10 @@
   [owner decisions](../../wiki/syntheses/owner-decisions.md#first-experiment-plan-review-2026-12-03)): English pages,
   Literata embedded, pilot first with the crowd round decided afterwards, prediction prompts only on opportunity cost
   and Kanban (G11). Each plan carries an owner-review change log.
+- Later the same day (owner decision): heat pump **keeps** the two self-explanation prompts added in scenes 10 and 11
+  (E4 fix, [critique](heat-pump/critique.md)); it still has no prediction prompt. The G11 variation is therefore: two
+  pages with prediction prompts, heat pump with self-explanation prompts only, legislation without reader prompts.
+  Heat-pump plan, items (T1, T2, T4 now prompt-near), pilot guide and owner decisions updated.
 - Research blocks RB1-RB3 (section 4). Their item proposals are applied in the frozen item sets.
 - Item freeze: each folder's `items.md` (frozen 2026-12-03), kept out of the plan so that renderer and reviewer do
   not see it.
@@ -42,8 +46,8 @@ cited it: Kim, Reinecke and Hullman 2017 found a small recall benefit only when 
 and the closest replication found none. Predicting before a mechanism is revealed does help understanding, through
 surprise at a wrong guess, but no adult reading-page effect size exists. Interaction without a question did not raise
 comprehension in any comparison found. For this experiment that means: a prompt effect, if any, is small and
-concentrated on items near the prompt; the G11 variation (prompts on two texts, none on the other two) cannot measure
-it, because prompt and text are confounded and d = 0.2-0.3 between groups needs 176-394 readers per group; liking and
+concentrated on items near the prompt; the G11 variation (prediction prompts on two texts; self-explanation prompts but no prediction on heat pump; no reader
+prompts on legislation) cannot measure it, because prompt and text are confounded and d = 0.2-0.3 between groups needs 176-394 readers per group; liking and
 perceived clarity are more likely to move than transfer. Applied: items tagged prompt-near or prompt-far (5.1, 5.6),
 two items moved off the pages' numbers, the Kanban reveal draws the reader's pick, reading time reported with scores,
 add-on 5.7 kept out (5.7) ([strand, RB2](../../wiki/syntheses/strand-measuring-explanations.md#research-block-rb2-2026-12-03-prompts-and-interaction);
@@ -91,8 +95,8 @@ open question 2.10).
 
 | Folder | Content type | What it tests in the pipeline | Model behind the text | Scenes | Interactions |
 |---|---|---|---|---|---|
-| [heat-pump](heat-pump/plan.md) | **Mechanism** (a physical causal process) | The classic case for figures: a loop, a temperature ladder, a formula behind a slider; documented misconceptions exist only for students | simulatable (energy balance, ideal COP formula) | 12 | prediction (COP), two-slider input-output figure |
-| [german-federal-legislation](german-federal-legislation/plan.md) | **Procedure in an institution** (rules, actors, thresholds) | Swimlanes and rule systems without physics; an input that differs from the primary source (Basic Law), which tests fact binding ([decision 3](../../wiki/syntheses/owner-decisions.md)) | a small rule system (votes, thresholds) | 9 | prediction gate plus a 16-state vote sandbox |
+| [heat-pump](heat-pump/plan.md) | **Mechanism** (a physical causal process) | The classic case for figures: a loop, a temperature ladder, a formula behind a slider; documented misconceptions exist only for students | simulatable (energy balance, ideal COP formula) | 12 | no prediction prompt; two self-explanation prompts (scenes 10, 11); two-slider input-output figure |
+| [german-federal-legislation](german-federal-legislation/plan.md) | **Procedure in an institution** (rules, actors, thresholds) | Swimlanes and rule systems without physics; an input that differs from the primary source (Basic Law), which tests fact binding ([decision 3](../../wiki/syntheses/owner-decisions.md)) | a small rule system (votes, thresholds) | 9 | 16-state vote sandbox |
 | [opportunity-cost](opportunity-cost/plan.md) | **Abstract concept** | Finding a representation for something with no mechanism (the fork); documented misconceptions (Ferraro and Taylor 2005) | arithmetic only; no simulation | 8 | prediction (the economists' question), waterfall with two sliders |
 | [kanban-wip-limits](kanban-wip-limits/plan.md) | **Professional method** (a practice with a rationale) | Connecting two sources that the input places side by side but never links (Kanban and Little's law); judgement ("what do you do when the limit stops you?") | Little's law plus a toy flow model | 10 | prediction (two boards), WIP-limit slider |
 
@@ -183,8 +187,9 @@ rendering and revised on 2026-12-03 to the strand's recommendations
 - **Two-tier item, crowd round only (RB3):** one 5-point confidence rating after T4, so that wrong pairs split into
   confident (a held misconception) and unconfident (a guess).
 - **Prompt proximity (RB2):** every item is tagged prompt-near or prompt-far (and slider- or sandbox-near where an
-  interactive figure computes what it asks). On heat pump and legislation all items are prompt-far, since those pages
-  have no prompts (G11).
+  interactive figure computes what it asks). On legislation all items are prompt-far, since that page has no prompts (G11).
+  On heat pump, T1, T2 and T4 are prompt-near and T3, R1, R2 prompt-far, since the page keeps two self-explanation
+  prompts (scenes 10, 11; owner decision 2026-12-03, `heat-pump/items.md` section 0). ~~Was: all prompt-far on both pages.~~
 - **Specification grid (RB3):** each `items.md` maps item -> proposition -> scene -> misconception per option.
 
 What changed in each plan is listed in section 10 and in the revision note at the top of each section 3.
@@ -305,7 +310,8 @@ is acceptable here because the first test is part of the treatment being measure
 - **Prompt proximity (RB2):** report the page-minus-baseline difference separately for prompt-near and prompt-far
   items. On the two prompted pages, analyse prompt-near items by whether the logged prediction was right or wrong, and
   whether a wrong guess predicts the matching distractor (mappings in `items.md`; correlational, A). Do not report
-  differences between the prompted and unprompted texts as a prompt effect: prompt and text are confounded.
+  differences between the prompted and unprompted texts as a prompt effect: prompt and text are confounded. The
+  comparison is prediction (opportunity cost, Kanban) vs self-explanation (heat pump) vs none (legislation), each on a different text.
 - Report reading time per text and condition next to every score, since longer time is a competing explanation for a
   page's advantage (Edgcomb and Vahid 2014).
 - Per item: difficulty, item-rest correlation, no-text baseline. Per item set: reliability.

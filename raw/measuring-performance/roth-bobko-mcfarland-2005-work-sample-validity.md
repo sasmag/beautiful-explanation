@@ -28,3 +28,8 @@ Even doing a sample of the real task predicts later job performance only moderat
 to the medical SJT estimate (.32). High fidelity does not buy much predictive validity on its own; the next task and
 the work environment differ from the test task (consistent with Shavelson et al. on task sampling, inference). A
 cheaper written judgement check is not obviously worse as a predictor - but it measures a different thing.
+
+## Verification (2026-12-03)
+Abstract re-read via Crossref. Confirmed: observed mean r .26, .33 after correcting job performance measures (e.g. supervisory
+ratings) for attenuation, "approximately one third less than previously thought", r = .32 observed with general cognitive
+ability, Asher & Sciarrino 1974 critique, Hunter & Hunter 1984 r = .54. No change needed. Still abstract-only.
