@@ -96,25 +96,35 @@ invented persona; chosen because the input's later half speaks to a small busine
 
 ### 1.5 Likely misconceptions of this reader
 
+**RB1 update (2026-12-03).** The research block ingested the sources as `raw/experiment-research/` notes and a concept
+page, [opportunity-cost misconceptions](../../../wiki/concepts/opportunity-cost-misconceptions.md). The table now has
+an **evidence status** column with three values: *documented with source* (a measured answer share, choice or
+behaviour, with the source named), *plausible only* (an argument, anecdote or inference; no measurement found) and
+*not found* (looked for, nothing found). Status refers to the evidence, not to Mira: every documented share below is
+for economists, students or consumers, and transfer to Mira is (assumption).
+
 The first three are the documented wrong answers to a textbook opportunity-cost question put to 199 economists at the
 2005 ASSA meetings (Ferraro and Taylor 2005, C20-C22); their interpretation of why people chose each answer is from
-their conversations with respondents. Transfer from PhD economists and undergraduates to Mira is (assumption).
+their conversations with respondents.
 
-| ID | Wrong model (as Mira would say it) | Status | Where it fails | Scene |
-|---|---|---|---|---|
-| M1 | "It was free, so it cost me nothing." | documented: "many decided there must be no opportunity cost if the Clapton concert was free" (Ferraro and Taylor 2005, $0 chosen by 25.1 %) | going to the free concert means not going to the other one, which was worth $10 net to you | 1, 3 |
-| M2 | "What I give up is the price of the other option." | documented: respondents choosing $40 "seemed to conflate the cost of the ticket to see Dylan with the opportunity cost" (same source, 25.6 %) | by not going to Dylan you keep the $40; a price you do not pay is not something you lose | 4 |
-| M3 | "What I give up is the full enjoyment of the other option." | documented: respondents choosing $50 "erroneously believed that only the willingness to pay to see Dylan was relevant" (same source, 27.6 %); **contested**: some economists call $50 the "gross" opportunity cost (same source) and Potter and Sanders (2012) argue every answer is defensible under some accounting (C24). Textbook examples that show only a forgone benefit (e.g. forgone wages) may feed it: Ferraro and Taylor found that 7 of 9 introductory textbooks do not give enough to answer their question | counting Dylan's $50 but not his $40 ticket counts half the branch; the page's rule "count each piece once" makes either bookkeeping reach the same decision | 4 |
-| M4 | "A cost is money leaving my account; my own unpaid time and my savings cost nothing." | partly documented: consumers "often fail" to generate the alternatives a purchase displaces (Frederick et al. 2009, abstract, C26); for implicit business costs (unpaid owner salary) (assumption) | the $25 hour (P9); the unpaid salary turns an accounting profit into an economic loss (scene 6) | 5, 6 |
-| M5 | "I've already paid for it, so I should use it / keep going, or the money is wasted." | documented as the sunk cost effect (Arkes and Blumer 1985, questionnaire and field studies; details seen only as search snippets, (unverified), C28) | the money is gone on every branch; it cannot make one branch better than another (P10) | 7 |
-
-Reserve candidate, not built into the scenes: "the opportunity cost is the sum of all the alternatives I gave up"
-(assumption, undocumented); covered by the "only the best other branch" rule in scene 3 and by reserve check item Q5 and retention item R1 (section 3).
+| ID | Wrong model (as Mira would say it) | Evidence status | Evidence | Where it fails | Scene |
+|---|---|---|---|---|---|
+| M1 | "It was free, so it cost me nothing." | **documented with source** (economists) | $0 chosen by 25.1 %; "many decided there must be no opportunity cost if the Clapton concert was free" (Ferraro and Taylor 2005, p. 4; authors "less certain" here than for $40 and $50). Rationale offered by O'Donnell 2009 (argument) | going to the free concert means not going to the other one, which was worth $10 net to you | 1, 3 |
+| M2 | "What I give up is the price of the other option." | **documented with source** (economists); contested as a convention | $40 chosen by 25.6 %; respondents "seemed to conflate the cost of the ticket to see Dylan with the opportunity cost" (same source). Potter and Sanders 2012 (abstract only) call every answer defensible under some accounting (C24) | by not going to Dylan you keep the $40; a price you do not pay is not something you lose | 4 |
+| M3 | "What I give up is the full enjoyment of the other option." | **documented with source** (economists); **contested** as a convention | $50 chosen by 27.6 %, the most chosen; respondents "erroneously believed that only the willingness to pay to see Dylan was relevant" (same source). Some economists call $50 the "gross" opportunity cost (same source, p. 7); a referee suggested some treated the $40 as sunk (footnote 5, plausible only); one-dimensional textbook examples (forgone wages) in 7 of 9 textbooks may feed it (authors' inference) | counting Dylan's $50 but not his $40 ticket counts half the branch; the page's rule "count each piece once" makes either bookkeeping reach the same decision | 4 |
+| M4 | "A cost is money leaving my account; my own unpaid time and my savings cost nothing." | **documented with source** for consumers (cash vs forgone alternatives); **plausible only** for the business form (unpaid owner salary, capital tied up) | consumers "often fail" to generate the alternatives a purchase displaces (Frederick et al. 2009, abstract and press release, C26); out-of-pocket costs weigh more than forgone gains (Thaler 1980, via the 2017 Nobel background, C31; Mr. H mows his own lawn rather than pay $8); a standard test item offers "money cost" as an option (Shanahan, Foster and Meyer, no response shares). No study of owners ignoring their unpaid salary found | the $25 hour (P9); the unpaid salary turns an accounting profit into an economic loss (scene 6) | 5, 6 |
+| M5 | "I've already paid for it, so I should use it / keep going, or the money is wasted." | **documented with source** (students, theater-goers) | sunk cost effect: full-price season-ticket buyers attended more plays than discount buyers; "over half" chose the dearer, less enjoyable ski trip; motive "not to appear to be wasteful" (Arkes and Blumer 1985, as described in Arkes and Ayton 1999, read in full, C28). Original not fetched; "economics courses did not reduce it" (unverified) | the money is gone on every branch; it cannot make one branch better than another (P10) | 7 |
+| (reserve) | "The opportunity cost is the sum of all the alternatives I gave up." | **not found** | no study found; Frank's NYT definition "the total value of everything you must sacrifice" shows the phrasing in expert writing (assumption that it misleads) | covered by the "only the best other branch" rule in scene 3, reserve check item Q5 and retention item R1 (section 3) | 3 |
+| (reserve) | "I can't price the free concert without knowing what it is worth to me." | **plausible only** (anecdote) | "a couple" of two dozen pre-test colleagues (Ferraro and Taylor 2005, p. 6) | the cost is about the other branch; Clapton's own value only enters the decision, not the cost (scene 2 draws it as "?") | 2, 3 |
+| (not in plan) | "The half of the fee that pays for day two should decide." (distractor C of T2) | **not found** | no study found; a pro-rated variant of M5 (assumption) | see T2 | 7 |
 
 Related evidence on difficulty (not misconceptions as such): opportunity cost is treated as a "threshold concept"
 in economics education (Shanahan, Foster and Meyer, C29); O'Donnell (2009) argues it is "not a simple concept but a
 difficult one" (C25). Ferraro and Taylor report that undergraduates who had taken an economics course answered their
-question correctly less often (7.4 %) than those who had not (17.2 %) (C23).
+question correctly less often (7.4 %) than those who had not (17.2 %) (C23). **Framing:** asked for the minimum value
+of Clapton that makes his concert the better choice instead of "the opportunity cost", 15 of 34 economists (44 %)
+answered correctly, against 21.6 % (Ferraro and Taylor, pp. 7-8, C32). Consequences for the items: section 3,
+"RB1 consequences for the items".
 
 ### 1.6 Extracted model
 
@@ -341,6 +351,23 @@ Collected after reading and before the items, while the page is still visible: V
 "site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
 feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
 
+### 3.7 RB1 consequences for the items (2026-12-03; proposed, not yet applied)
+
+From the evidence status in 1.5 and the [concept page](../../../wiki/concepts/opportunity-cost-misconceptions.md).
+The owner decides; the items above are unchanged until then.
+
+| Item | Distractor | Status of its misconception | Proposal |
+|---|---|---|---|
+| T1 | A = M2, C = M1 | both documented | **Change C to M3**: "It stays the same, because the film is still worth $30 to you." M3 ($50, 27.6 %) is the most chosen documented error and has no option in T1, while M1 is caught twice in T4. **Reframe the stem as a decision** ("what happens to the least the museum evening must be worth to you for it to be the better choice?"): with the label "opportunity cost" the key B depends on the net convention, which Potter and Sanders contest; the decision answer (from $18 to $10) holds under every bookkeeping, and the decision framing raised economists' accuracy from 21.6 % to 44 % (C32), so the no-text screen must recheck difficulty |
+| T2 | A = M5, C = half-fee model | M5 documented; half-fee **not found** | **Replace C** with a documented model: "That going to day two costs nothing extra, since it is already paid for." (M1 transferred to a prepaid good: zero price taken as zero cost; the client job is ignored. Its reason differs from A, which is about waste, so the two stay distinguishable in the analysis.) Keep A. If the owner keeps the half-fee option, label it undocumented in the analysis |
+| T3 | A = M4, B = savings forgotten | M4 documented for consumers only; business form and "savings forgotten" **plausible only** | Keep; record in the analysis that this item tests the undocumented business form of M4, so a high error rate on A is new evidence, not a replication |
+| T4 part 1 | A $0 = M1, C $50 = M3 | documented; M3 contested | Keep the options. Consider the decision framing for the stem as in T1 ("the least the free concert must be worth to you for you to go"; key unchanged at $40, since selling the ticket and going to the other concert are compatible). Under a gross reading, $80 (resale plus full value) could be defended and is not offered (assumption about how Potter and Sanders' accountings extend to resale) |
+| T4 part 2 | a = M2, c = M1 | documented | Keep; the reason tier matches the authors' reported reasons for $40 and $0 |
+| R1 | A = cash model, C = sum | cash model documented (consumers; a TEL item uses "money cost"); sum **not found** | **Change C to M2**: "The price of the best option you give up." Documented (25.6 % among economists) and closer to the key than the sum option, so it discriminates retention of "value, not price" |
+| R2 | A = explicit, C = sunk | category confusions, not misconceptions | Keep |
+| Q5 (reserve) | $110 = sum | **not found** | Lower priority among reserves; swap in Q2 first |
+| W | coded for M1-M5 | - | Add two codes from 1.5: "needs Clapton's own value" (anecdotal) and "sum of alternatives" (not found), so the open answers can show whether they occur |
+
 ---
 
 ## 4. Storyboard
@@ -545,13 +572,15 @@ illustrative."
 | C21 | $10 is the net benefit forgone: $50 benefit minus $40 cost of the Dylan concert | same, p. 3 ("the net benefit forgone") | added, sourced |
 | C22 | Reasons per wrong answer: $50 "only the willingness to pay to see Dylan was relevant"; $40 "conflate the cost of the ticket to see Dylan with the opportunity cost"; $0 "no opportunity cost if the Clapton concert was free" | same, p. 4 | added, sourced; the authors' interpretation from conversations, said so on the page |
 | C23 | Undergraduates: 7.4 % correct with a prior economics course, 17.2 % without (358 students, first week of an introductory course); 7 of 9 introductory textbooks do not give enough to answer the question | same, pp. 9-10 | added, sourced (details box and analysis only) |
-| C24 | Some economists argue the question is ambiguous: Potter and Sanders show "every answer to the multiple-choice question is defensible" under alternative accounting methods | Potter and Sanders 2012, Southern Economic Journal, https://doi.org/10.4284/0038-4038-2011.218; **abstract only** (via OpenAlex); full text not read | added, sourced (abstract level); contradiction with C20-C21 recorded on the page, not resolved |
+| C24 | Some economists argue the question is ambiguous: Potter and Sanders show "every answer to the multiple-choice question is defensible" under alternative accounting methods | Potter and Sanders 2012, Southern Economic Journal 79(2), 248-256, https://doi.org/10.4284/0038-4038-2011.218; **abstract only** (via OpenAlex; no open copy found in RB1); context: Journal of Economic Education 47(1) 2016 symposium (Parkin and comments), read only via a secondary summary; [raw note](../../../raw/experiment-research/potter-sanders-2012-and-jee-2016-opportunity-cost-definition-dispute.md) | added, sourced (abstract level); contradiction with C20-C21 recorded on the page, not resolved |
 | C25 | The same optimal decision follows "either on the basis of explicit costs alone, or on the more standard procedure of combining explicit costs and implicit (or opportunity) costs"; OC "not a simple concept but a difficult one" | O'Donnell 2009, "The Concept of Opportunity Cost: Is It Simple, Fundamental or Necessary?", Australasian Journal of Economics Education 6(1), 21-37, https://opus.lib.uts.edu.au/bitstream/10453/17209/1/2010006302OK.pdf | added, sourced (full text read); supports the "count each piece once" rule |
-| C26 | Consumers often fail to generate the alternatives a purchase displaces; cues to consider OC reduce purchase rates | Frederick, Novemsky, Wang, Dhar and Nowlis 2009, "Opportunity Cost Neglect", Journal of Consumer Research 36(4), 553-561, https://doi.org/10.1086/599764; **abstract** (via OpenAlex) and press release (ScienceDaily, 12 May 2009, https://www.sciencedaily.com/releases/2009/05/090512102558.htm); full paper not read | added, sourced (analysis only; not shown on page unless R4 says so) |
+| C26 | Consumers often fail to generate the alternatives a purchase displaces; cues to consider OC reduce purchase rates | Frederick, Novemsky, Wang, Dhar and Nowlis 2009, "Opportunity Cost Neglect", Journal of Consumer Research 36(4), 553-561, https://doi.org/10.1086/599764; **abstract** (via OpenAlex) and press release (ScienceDaily, 12 May 2009, https://www.sciencedaily.com/releases/2009/05/090512102558.htm); full paper not read (repository copy blocked in RB1); [raw note](../../../raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md) | added, sourced (analysis only; not shown on page unless R4 says so) |
 | C27 | Stereo anecdote ($1,000 vs $700 and "$300 worth of CDs") | Yale SOM news post, 9 December 2009, https://som.yale.edu/news/2009/12/another-shopping-tip-consider-opportunity-costs (secondary) | not used on the page; recorded as a candidate hook |
-| C28 | Sunk cost effect: people continue or choose because of money already spent | Arkes and Blumer 1985, "The psychology of sunk cost", Organizational Behavior and Human Decision Processes 35, https://doi.org/10.1016/0749-5978(85)90049-4; **search snippets only**, paper not fetched (PDF host unavailable) | analysis only (M5 status), (unverified) details; not shown on page |
-| C29 | Opportunity cost treated as a threshold concept in economics education | Shanahan, Foster and Meyer, "Operationalising a Threshold Concept in Economics: A Pilot Study Using Multiple Choice Questions on Opportunity Cost", International Review of Economics Education 5(2), https://www.economicsnetwork.ac.uk/iree/v5n2/shanahan.pdf (full text read; year not captured) | analysis only |
+| C28 | Sunk cost effect: people continue or choose because of money already spent; motive: not wanting to appear wasteful | Arkes and Blumer 1985, "The psychology of sunk cost", Organizational Behavior and Human Decision Processes 35(1), 124-140, https://doi.org/10.1016/0749-5978(85)90049-4; original **not fetched** (host failed in RB1); theater and ski-trip studies read as described in Arkes and Ayton 1999, Psychological Bulletin 125(5), 591-600 (full text); [raw note](../../../raw/experiment-research/arkes-blumer-1985-sunk-cost-via-arkes-ayton-1999.md) | analysis only (M5 status); share and sample details of the 1985 studies (unverified); not shown on page |
+| C29 | Opportunity cost treated as a threshold concept in economics education; OC scores barely changed over a semester (3.58 to 3.68 of 5); a TEL item offers "money cost" as an option | Shanahan, Foster and Meyer, "Operationalising a Threshold Concept in Economics: A Pilot Study Using Multiple Choice Questions on Opportunity Cost", International Review of Economics Education 5(2), https://www.economicsnetwork.ac.uk/iree/v5n2/shanahan.pdf (full text read; year not printed in the PDF); [raw note](../../../raw/experiment-research/shanahan-foster-meyer-opportunity-cost-threshold-concept-mcq.md) | analysis only |
 | C30 | Reader persona, wrong-model voices, the fork metaphor, "receipt / no receipt" framing, faded-twin shop (4 hours, $150) | invented | explanatory devices |
+| C31 | Out-of-pocket costs are felt as losses and weigh more than opportunity costs, felt as forgone gains (Mr. H mows his own lawn rather than pay $8, would not mow a neighbour's for $20) | Thaler 1980, "Toward a positive theory of consumer choice", Journal of Economic Behavior & Organization 1(1), 39-60, **not read**; account and quotation in the Scientific Background on the 2017 Economics Nobel, https://www.kva.se/app/uploads/2017/10/scibackeken17.pdf; [raw note](../../../raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md) | analysis only (M4 status); candidate hook for M4 if the owner wants one |
+| C32 | Reworded as "what is the minimum amount (in dollars) you would have to value seeing Eric Clapton for you to choose his concert?", 15 of 34 economists (44 %) answered correctly, significantly more than 21.6 % | Ferraro and Taylor 2005, pp. 7-8 (full text); [raw note](../../../raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md) | analysis only (item framing, 3.7); candidate for the scene 4 details box |
 
 ---
 
@@ -646,6 +675,12 @@ illustrative."
   that it has some) and for studies that compare ways of teaching it (a first search found none that tests the
   net/gross confusion directly); (d) decide whether the Ferraro-Taylor question, rephrased with new numbers, can serve
   as a pre/post measure across the four experiments. Approve?
+  *RB1 status (2026-12-03):* (a) done: six notes under `raw/experiment-research/` and the concept page
+  [opportunity-cost misconceptions](../../../wiki/concepts/opportunity-cost-misconceptions.md); (b) not achieved:
+  Potter and Sanders still abstract only, Arkes and Blumer read only through Arkes and Ayton 1999, Frederick et al.
+  still abstract and press release; (c) partly: the Test of Economic Literacy has opportunity-cost items (Shanahan,
+  Foster and Meyer quote one, key withheld, no response shares); no teaching comparison on the net/gross confusion
+  found; (d) answered in the section 3 revision note (no pre/post on the same item). Item proposals in 3.7.
 - **R2 Reader.** A freelancer weighing her studio against a job, or a first-year student? The input's firm-side half
   suits the freelancer; a student would make the concert the main thread.
 - **R3 Convention.** The main line teaches the net convention ($10) and puts the dispute (every answer defensible,

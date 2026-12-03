@@ -20,7 +20,13 @@ Sources fetched for this plan in addition to the input (all on 2026-12-03, fetch
 | WP | Same Wikipedia article outside the input section (table "Current distribution of votes"; section on voting): https://en.wikipedia.org/wiki/German_Bundesrat | votes per state; en-bloc voting |
 | WPde | German Wikipedia, "Vermittlungsausschuss": https://de.wikipedia.org/wiki/Vermittlungsausschuss (the joint rules of procedure it cites could not be fetched: connection reset on gesetze-im-internet.de/vermag) | 16 + 16 members |
 
-No `raw/` notes were written for GG, BR, WP and WPde (this step writes only the plan); see the open issues.
+No `raw/` notes were written for GG, BR, WP and WPde when the plan was written. Research block RB1 (2026-12-03) added
+them under `raw/experiment-research/`: [GG](../../../raw/experiment-research/basic-law-english-translation-2025.md),
+[BR](../../../raw/experiment-research/bundesrat-de-votes-and-voting-pages-2026.md),
+[WP](../../../raw/experiment-research/wikipedia-en-german-bundesrat-outside-input.md),
+[WPde](../../../raw/experiment-research/wikipedia-de-vermittlungsausschuss.md), and the joint rules of procedure of
+the mediation committee, which RB1 could fetch ([GO-VA](../../../raw/experiment-research/vermittlungsausschuss-joint-rules-of-procedure-1951.md),
+https://www.gesetze-im-internet.de/btbrggo/BJNR301030951.html, § 1: 16 members from each chamber).
 
 ---
 
@@ -89,19 +95,31 @@ laws, it is sufficient if no majority is formed against them").
 | "abbreviated legislative procedure" | the amended version is voted on again without a full new procedure | details layer |
 | bicameral legislature / upper house | a second chamber that can shape bills (the reader's model) | scene 3, voiced as the reader's expectation |
 
-### 1.5 Likely misconceptions of this reader (hypotheses unless marked)
+### 1.5 Likely misconceptions of this reader
 
-1. **M1 "The Bundesrat is a senate."** It debates and amends bills and sends its version back. Partly supported by the
-   input, which contrasts the Bundesrat with "an upper house in a true bicameral legislature"; that readers hold it
-   is (assumption).
-2. **M2 "Abstaining is neutral."** In most votes the reader knows, abstentions do not count; so 31 yes, 0 no should
-   pass. The input explicitly refutes this ("has the same result as a no vote"); that readers hold it is (assumption).
-3. **M3 "The Bundesrat has one kind of power."** Either "it can veto any law" or "it is only advisory"; in fact it
-   depends on the bill type (assumption).
-4. **M4 "Majority means majority of those voting."** The override needs a majority of *all* Bundestag members, so
-   absentees count against it (assumption about readers; the rule is GG Art. 77(4), 121).
-5. **M5 "Delegates vote individually, by party."** In fact a state's votes are cast as one block by its government;
-   a split coalition abstains (assumption about readers; rule from GG Art. 51(3) and WP).
+Status column added on 2026-12-03 by research block RB1 (README section 4). Values: **documented** (with source and
+population), **plausible only** (no study of the belief found; related evidence named), **not found** (searched,
+nothing found). Evidence is summarised in
+[Bundesrat and second-chamber misconceptions](../../../wiki/concepts/bundesrat-and-second-chamber-misconceptions.md);
+the search is recorded in [this note](../../../raw/experiment-research/second-chamber-misconceptions-search-2026-12-03.md).
+**No misconception on this list is documented as a measured belief**: no study with belief data on the Bundesrat or
+on second chambers was found for any population. "FAQ Qn" refers to the Bundesrat's list of the 35 questions it is
+asked most ([note](../../../raw/experiment-research/bundesrat-35-questions-faq.md)), which shows what people ask, not
+what they believe. Row M6 was added by RB1 as a candidate for the open-answer codes, not as a new scene.
+
+| ID | Wrong model (as the reader would say it) | RB1 status | Evidence (RB1, 2026-12-03) | Where it fails | Scene |
+|---|---|---|---|---|---|
+| M1 | "The Bundesrat is a senate: it debates and amends bills and sends its version back." | **plausible only** | No belief data. Expert contrast: the Bundesrat is a deliberate alternative to the US "Senatsmodell", chosen again against it in 1949 ([Lehmbruch 2009](../../../raw/experiment-research/lehmbruch-2009-der-bundesrat.md)); English Wikipedia's lead calls it only a "distant resemblance to an upper house" and its unreferenced "Criticism" section reports "frequent suggestions" of a US-style elected senate ([WP note](../../../raw/experiment-research/wikipedia-en-german-bundesrat-outside-input.md)). The input itself contrasts it with "an upper house in a true bicameral legislature" | the Bundesrat votes only on the Bundestag's text (IN P5); the text changes only through the mediation committee (GG Art. 77(2); GO-VA § 10) | 3, 7 |
+| M2 | "Abstaining is neutral; 31 yes and 0 no should pass." | **plausible only** | No belief data. The Bundesrat pre-empts it: "it is not possible to adopt a 'neutral stance' by abstaining", and the effect "depends on the wording of a particular point put to the vote" ([BR note](../../../raw/experiment-research/bundesrat-de-votes-and-voting-pages-2026.md)); FAQ Q15 ("Gegenstimmen und Enthaltungen ... die gleiche Wirkung"). That the institution warns against it suggests it meets the error (assumption) | 35 of all 69 votes are needed (GG Art. 52(3); BR) | 1, 5, 6 |
+| M3 | "The Bundesrat has one kind of power": it can veto any law, or it is only advisory. | **plausible only** (asked frequently) | FAQ Q7 "Kann der Bundesrat Gesetze verhindern?" is among the 35 most frequent questions; the answer is "Das kommt darauf an". No belief data on which of the two wrong forms people hold | the bill type decides (IN P2; GG Art. 77, 78) | 4, 6 |
+| M4 | "Majority means majority of those voting." | **not found** | Nothing found on this rule for any population. US civics surveys (Annenberg) ask how a veto is overridden, i.e. the two-thirds threshold, not members versus present; seen as search snippets only, no figures used | GG Art. 77(4), 121: a majority of all Members | 8 |
+| M5 | "Delegates vote individually, by party; a split state's votes cancel out." | **plausible only** (asked frequently) | FAQ Q18 "Dürfen die Länder ihre Stimmen in Ja und Nein aufteilen?" and Q3 (is the state opposition represented?) are among the most frequent questions. A real split vote: Brandenburg 2002, after which the Constitutional Court held its votes were not consent ([note](../../../raw/experiment-research/bverfg-2002-immigration-act-split-vote.md)); that is conduct of politicians, not a lay belief | GG Art. 51(3): votes only as a unit; a split coalition abstains (WP; IN) | 5 |
+| M6 | "The Bundesrat is elected" or "its members are chosen like MPs." (added by RB1) | **plausible only** (asked frequently) | FAQ Q1 "Wer sitzt eigentlich im Bundesrat?" is the first of the 35; bundesrat.de: "'Elections to the Bundesrat' simply do not exist" | GG Art. 51(1): members of the state governments | 2, 9 |
+
+The transfer of any of this to the named reader (an English-speaking newcomer) remains (assumption): the FAQ comes
+from German-speaking enquirers, and no source speaks about readers with a US or UK model. The human no-text group
+and the open answer W (section 3.3) are the first test of these misconceptions for this reader. Distractor
+consequences are proposed in section 3.7.
 
 ### 1.6 Extracted model: simulatable (a small rule system)
 
@@ -333,6 +351,48 @@ need to overrule the objection?
 Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
 "site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
 feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
+
+### 3.7 RB1 implications for distractors (proposed 2026-12-03; apply at the item freeze)
+
+Research block RB1 (section 1.5) found no measured belief for any of M1-M5, so no distractor can yet be called
+"documented". The proposals below keep every distractor for the pilot, record what each rests on, and let the pilot's
+choice rates decide. Not yet applied to the items above.
+
+| Item | Option | RB1 finding | Proposal |
+|---|---|---|---|
+| T1 | A (33 for, 6 against is a majority) | M2 plausible only; the Bundesrat itself warns that abstaining is not neutral (BR voting page; FAQ Q15) | keep; note "M2, plausible only, pre-empted by the institution" |
+| T1 | C (Bundestag must confirm first) | no evidence either way | keep |
+| T2 | A (Bundesrat passes its own version), C (consent minus one clause) | M1 plausible only (expert contrast with the senate model; no belief data) | keep both for the pilot; replace the weaker one if fewer than one in five pilot readers choose it (threshold (assumption), as in the heat-pump plan) |
+| T3 | C (both bill types) | M3 asked frequently (FAQ Q7 "Kann der Bundesrat Gesetze verhindern?") | keep; the key's logic is confirmed independently by English Wikipedia, "Party vetoes" (a party with access to 35 votes "can block approval bills at any time") |
+| T3 | B (objection bills only) | rule reversed; no evidence | keep |
+| T4 | part 2 a (2 for, 2 against) | M5 asked frequently (FAQ Q18 asks exactly whether a state may split yes and no); a real split happened in 2002 (Brandenburg; Constitutional Court) | keep; now the best-grounded option of the item |
+| T4 | part 1 C, part 2 c | M2 / M5 plausible only | keep |
+| R1 | A (half of those present) | M4 not found | keep (retention item); if almost nobody chooses A in the pilot, swap in reserve Q3b |
+| R2 | key A (the states have to carry it out) | the Bundesrat's FAQ Q8 gives a wider list: constitutional amendments, laws touching state finances, laws interfering with state administration; "regelt das Grundgesetz abschließend" | keep the item; widen the scene 4 flag to name the other cases, sourced to FAQ Q8 |
+| Q1b (reserve) | the motion confusion | the Bundesrat's own wording ties the effect of an abstention to "the wording of a particular point put to the vote" | keep as reserve; the hotspot is now sourced, not only predicted |
+| W (open answer) | coding scheme | M6 (Bundesrat elected) and "the state opposition sits in the Bundesrat" (FAQ Q3) were not in the scheme | add both as codes |
+
+No item is added: M6 is not part of the core insight.
+
+**Other RB1 findings for this plan (proposed, not applied):**
+- **Ledger row 26 (16 + 16):** the primary source could now be fetched: joint rules of procedure, § 1
+  ([GO-VA note](../../../raw/experiment-research/vermittlungsausschuss-joint-rules-of-procedure-1951.md)); the
+  Bundesrat's FAQ Q14 says the same. Replace WPde as the source and keep the "added" flag.
+- **Scene 7, invented compromise ("adds federal money for the inspections"):** German Wikipedia, summarising the
+  Constitutional Court, says the committee has no right of initiative and its result must stay within disagreements
+  already visible in the procedure ([WPde note](../../../raw/experiment-research/wikipedia-de-vermittlungsausschuss.md);
+  judgments not read). Make the invented story consistent with that: let the Bundesrat's statement in scene 2 already
+  ask for federal money, or pick a compromise on a point the states raised.
+- **Scene 2, "a statement, not a vote":** the statement is itself a Bundesrat decision, so it needs 35 votes too (GG
+  Art. 52(3) covers all decisions; English Wikipedia: "every procedural or substantive motion") (inference). Say "a
+  non-binding comment" instead, so the page does not teach that the Bundesrat does not vote at that stage.
+- **Scene 3, "never edits the text":** true for the text the Bundestag adopted. The page should not imply the states
+  have no influence on content: they comment on government drafts first and work through the mediation committee
+  (FAQ Q9, Q14, Q24).
+- **Owner question 2 / rubric D4 (real cases):** a sourced real case exists for M5: Brandenburg's split vote on the
+  Immigration Act (2002) and the court's ruling
+  ([note](../../../raw/experiment-research/bverfg-2002-immigration-act-split-vote.md)). Candidate for a details box
+  in scene 5; not needed for the main line.
 
 ---
 

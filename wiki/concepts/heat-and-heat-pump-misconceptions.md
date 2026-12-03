@@ -68,4 +68,5 @@ A plan that cites a misconception should say which kind it rests on and for whic
 - **Expect the "better technology" reply to an ideal limit.** Readers may accept the ideal number as a target that
   engineering will reach; say what makes it a limit, not only that real machines fall short.
 
-Related: [prompt-item overlap](prompt-item-overlap.md), [perceived versus actual learning](perceived-versus-actual-learning.md).
+Related: [prompt-item overlap](prompt-item-overlap.md), [perceived versus actual learning](perceived-versus-actual-learning.md),
+[opportunity-cost misconceptions](opportunity-cost-misconceptions.md).
