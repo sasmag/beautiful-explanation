@@ -162,3 +162,51 @@ overlapping SVG labels, smallest figure text 12.5 px.
 | Reduced motion | verdict transition off |
 | Heading accessible names | without the section number |
 | Ledger links | every inline link resolves; every "added" row except the two definitions is linked |
+
+## 3. Polish pass (2026-12-03)
+
+Goal: the page's own key ideas survive a skim (headings, figure titles, captions, bold labels, first sentence of
+each paragraph). Input: `results/machine-round.md` section 4 ("What the hurried reader missed") and this critique.
+`items.md` and the blind files were not read; no change targets a test question. No fact, number or ledger row was
+added, removed or changed; every inline flag still points to the same row (two flags moved to the sentence that now
+carries their claim, see s3 and s7). JavaScript, figures and layout are unchanged except one on-figure label (fig 5).
+
+### Changes per scene
+
+| Scene | What a skim got before | Change |
+|---|---|---|
+| s2 | Heading "Three ways in, one place to decide" and caption "one place to adopt" can read as "the Bundestag alone decides". Second paragraph opened on the Bundesrat-start detour. | Heading: "Three ways in, and every bill is voted on in the Bundestag first". Paragraph 2 now opens "However a bill starts, it is adopted or rejected in the Bundestag first." Caption: "every bill reaches the Bundestag vote first, and the Bundesrat decides after it". |
+| s3 | Heading was a slogan ("Yes or no, never 'yes, but'"); paragraph 1 opened on the US/UK expectation, i.e. the wrong model came first; fig 3 title "never edits the text it receives" is true only with the committee qualifier. Paragraph 2 opened "Notice where the states' influence went." | Heading: "The Bundesrat can say yes or no to the whole bill, but cannot amend it". Paragraph 1 now opens with the rule (whole text, never part of it; flag C38 moved with it); the expectation follows and is named "the dashed picture to drop" (the old closing orientation sentence merged into it). Fig 3 title: "accepts or rejects the whole text; it cannot edit a line". Caption carries the qualifier: "only the mediation committee can propose a changed text (section 7)". Paragraph 2 opens "The states shape the content at other points". |
+| s4 | Heading "Two kinds of bill" named the topic, not the point. Paragraph 1 opened "Take two versions of our act."; paragraph 2 opened on "the source text sorts bills by a rule of thumb", with consent in the second sentence. | Heading: "Two kinds of bill: one needs consent, the other only risks an objection". Paragraph 1 opens "Two versions of our act differ only in who carries it out." Paragraph 2 opens with the rule and consent in one sentence; "rule of thumb" (flag C7) follows in the same sentence. Fig 4 title states the full rule ("If the states have to carry it out, the bill needs the Bundesrat's consent; if not, the Bundesrat can only object"); the qualifier moved to the caption ("the source's rule of thumb; the Basic Law lists the consent cases exactly"). |
+| s5 | The machine round's main finding: the unqualified fig 5 title "Abstaining counts like voting no" plus the label "35: needed" let a skimmer carry "abstain = no to the bill" into objection votes. Block voting and split-coalition abstention were the third and fourth sentences. Heading "How the Bundesrat counts" was a topic. | Heading: "A Bundesrat decision needs 35 votes for it, out of all 69". Paragraph 1 opens "Each state casts its 3 to 6 votes, set by its population, as one block [17 19], and when the parties in its government disagree, the state abstains." Fig 5 title: "An abstention is not a vote for the motion: 31 for is short of the 35 needed." Caption leads with the qualifier: "The motion here is consent, so abstaining works like voting no to the bill; when the motion is an objection, it works for the bill (section 6)." On-figure label "35: needed for any decision" now "35 for: needed for any decision" (phone: "35 for: needed"); fits at both widths. Paragraph 3 opens "abstaining has the same effect as voting against the motion, whatever the motion is" (was "as voting no", last sentence). Details summary now states its point: "A state that splits its vote casts no valid yes (Brandenburg, 2002)". |
+| s6 | The core asymmetry (an objection also needs 35 for it; the same abstentions let version B through) sat in the second and last sentences; heading "Same vote, other bill" and fig title "One vote, two verdicts" did not say what happens. Caption and the no-JS paragraph said "two rules", contradicting the section's own conclusion that the rule never changes. | Heading: "Same vote, other bill: the abstentions now let it through". Paragraph 1 opens "An objection, like every Bundesrat decision, needs 35 votes for it, so the abstentions that blocked version A let version B through." Fig 6 title: "One vote, two verdicts: abstentions sink consent and an objection alike." Caption opens with the 35-for sentence and ends "Same vote as Figure 5." "Two rules" became "the two kinds of bill" (no-JS paragraph) and was dropped from the caption. Closing paragraph opens "The counting rule never changed, only the bill" (was "Notice that ..."). |
+| s7 | Heading and fig 7 title "the only place / only way to change the text" overstate: the committee only proposes, and the chambers decide. The objection-bill order sat behind "the order is stricter than the source text says". | Heading: "Only the mediation committee can propose a changed text". Fig 7 title: "After the Bundestag vote, only the mediation committee can propose a changed text." Paragraph 1 opens with "which can propose changes but cannot make them". Paragraph 2 opens with the outcome ("In our example the committee's proposal wins consent."). Paragraph 3 opens with the rule itself (call within three weeks or the bill becomes law; flag C41 moved onto that claim); "stricter" moved into the closing parenthesis. Caption: "the Bundestag votes again, then the Bundesrat" instead of "both must vote again". |
+| s8 | Paragraph 1 opened on the example; the conclusion "an objection can delay a bill and raise the bar; it cannot stop it on its own" was the second sentence of the last paragraph. Caption ended on the slogan "staying away works like voting no". | Paragraph 1 opens with the override rule (majority of all members; the "usual majority of votes cast does not apply" clause merged into it); the 40-vote example follows. Last paragraph opens with the conclusion. Caption: "staying away works like voting against the override". |
+| s9 | Heading "one odd consequence" did not name it; the consequence was the last clause of its paragraph. | Heading: "The whole route, and why the Bundesrat can reject a bill it proposed". The paragraph opens with the consequence; the reason follows. |
+| s1 | Survives a skim (heading, fig 1 title and caption carry the puzzle). | No change. |
+
+### Remaining items from section 2
+
+- **Fix 13 (D6, was partly done): further cut.** Removed the duplicate orientation sentence in s3 ("The dashed panel
+  is the expectation; the other shows ..."), "Every actor keeps its colour" (s9), "and why absent members matter"
+  (s8), the repeated "consent" after "40 votes" (s7), and redundant caption clauses in figs 3, 4, 5 and 6. Measured
+  with the same visible-text script: main prose 1,308 to 1,292 words, captions 232 to 261, figure titles 90 to 123,
+  headings 77 to 122; together 1,707 to 1,798 (+5 %). The growth is in headings and figure titles, which now state
+  the point instead of a topic or slogan; body prose is slightly shorter.
+- **Fix 2 (one shared Law node and one shared Fails node in fig 9): not changed.** Not cheap; the layout reason in
+  section 2 still holds.
+- **A2 (why the reader cares): not changed.** It would need a claim the ledger does not hold; the plan keeps it as an
+  assumption.
+- Left as is: the fig 3 label "No pen. No return trip." (it describes the Bundesrat's own options, and the caption now
+  names the committee route).
+
+### Re-check (headless Chromium, 1280x900 and 390x844, deviceScaleFactor 1)
+
+| Check | Result |
+|---|---|
+| Console errors and warnings, page errors, network requests | none (desktop, phone) |
+| Horizontal overflow | none (scrollWidth 1280 / 390); no heading, figure title, caption or summary overflows its box |
+| Section screenshots s1-s9 at both widths | new headings wrap to two or three lines, figure titles to two; fig 5 label "35 for: needed for any decision" clear of the bar and of "4 short" |
+| Sandbox | default 31 / 0 (no consent: fails; no objection: becomes law); Brandenburg one tap 35, consent; two more taps back to 31; seven states to opposes 36, "Objection: fails unless overruled" with the majority-of-members override; reset restores 31 / 0; live region announces counts and verdicts |
+| No-JS | tiles not buttons, Reset hidden, answer paragraph shown (now "for the two kinds of bill") |
+| Heading accessible names | without the section number |

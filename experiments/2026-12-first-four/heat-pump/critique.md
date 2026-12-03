@@ -180,3 +180,45 @@ captures:
 The first render is not kept as a separate file in the repository. The README's naming (`page-v1.html`,
 `page-v2.html`, `critique-v1.md`) was not followed, because this task revised `page.html` in place. The previous
 state is recoverable from version control.
+
+## 3. Polish pass (2026-12-03)
+
+Goal: the page's own key ideas should survive a skim (headings, figure titles and captions, bold annotations, the
+first sentence of each paragraph). Input: the "what the hurried reader missed" observation in
+[results/machine-round.md](results/machine-round.md) section 4 (simulated, not evidence of human learning) and this
+critique. `items.md` and the blind sheets were not read, and no change targets a test item. No claim was added or
+removed; the ledger (C1-C33) and every mark are unchanged, except that marks moved with the sentences they back.
+
+| Scene | Skim problem | Change |
+|---|---|---|
+| 1 | The first sentence after Fig 1 voiced M1 ("makes heat from electricity"), so a skim kept the misconception. Fig 1's annotation "three to five times" was true only at the caption's mild conditions. | The "Notice that energy cannot come from nothing ..." sentence now opens the paragraph; M1 follows it. Annotation: "... for the same electricity, on a mild day."; caption: "on a mild day, 10 °C outside and 20 °C inside". Description claim line matches. |
+| 2 | The heat-vs-temperature sentence was second, behind "Start with the rule ...". | First sentence: "Temperature says which way heat flows; heat is the energy that flows, and by itself it flows from warmer to colder ...". Heading: "Heat runs downhill on its own" (the qualifier Fig 10 relies on). |
+| 3 | The Notice led with the number (243 K); "less thermal energy, not none" was second. | Notice now opens "Notice that cold air has less thermal energy, not none: even at −30 °C ..."; "What a frost changes is the size of the step." is its own sentence. |
+| 4 | Heading, first sentence and bold annotation all said "moved, not made"; "+ the work, which also ends up as heat" sat in second sentences and the bars. | Heading: "The energy books: heat from outdoors, plus the work". First sentence: "... need not make heat: it takes most of it from outdoors and adds the work on top." Annotation (desktop three lines, phone two lines, phone figure 20 px taller): "The extra heat is moved, not made; the work becomes heat as well." Caption now leads with the sum ("28 J arrive in the house: 27 J moved from outdoors plus the 1 J of work, which ends up as heat too") and carries the ideal-limit qualifier after it. Closing paragraph leads with "Nothing is created in either machine ...". Description claim line matches. |
+| 5 | First sentence was a bare "But heat only flows downhill."; the caption listed parts without saying what the loop does. | The question is now one sentence. Caption: "one closed loop of refrigerant picks heat up at the outdoor coil and drops it off at the indoor coil, every lap. A compressor and an expansion valve sit on the loop between them." |
+| 6 | Intro: "Therefore follow one lap." carried nothing; "only above or below matters" was in a later sentence. Station: "Start outside, where the heat has to get in." | Intro opens "Therefore follow one lap, watching one thing: whether the refrigerant is warmer or colder than the air it meets." Station opens with the rule (refrigerant colder than the outdoor air, C24) and then the failing version. After the figure: "As a fan blows ..., the cold liquid refrigerant takes heat from the air and boils into vapour" in one first sentence. |
+| 7 | "This is the only place work goes into the refrigerant" was the last sentence. | The paragraph after Fig 7 opens "The compressor is the only place work goes into the refrigerant: it squeezes the vapour ... and makes it hotter". |
+| 8 | The sum "heat from outdoors + work = heat into the house" was the second sentence. | The Notice sentence now comes first (also matches the plan's text-figure unit: the paragraph after a figure starts "Notice"). |
+| 9 | The boiling-point mechanism and the mountain town were third and fourth sentences. | The paragraph is split: the failure paragraph ends "... fixes this with a fact about boiling."; the next opens "Lower the pressure on a liquid and it boils at a lower temperature: in a mountain town ...". Caption: "drops the pressure, and at lower pressure the liquid boils at a lower temperature: part of it boils off ...". |
+| 10 | Heading "The whole lap" was a label. Annotation "Heat only ever flows downhill" was true only with a qualifier and, skimmed beside Fig 2's "To make it flow up, work has to be put in", read as a contradiction; "carrier" was never defined. | Heading: "The whole lap: heat flows downhill twice". Annotation (both layouts): "Heat flows downhill at both coils; the compressor lifts the refrigerant." Caption: "The compressor lifts the refrigerant's temperature". The paragraph after the figure opens "What climbs is not the heat but the refrigerant's temperature ...". Description claim line matches. |
+| 11 | First sentence "But the lift is not free ..." stopped before the point; "COP is not a number printed on the box" was the last sentence, and the caption opened with the "ideal limit" qualifier. | The first two sentences are joined: "... not always the same size: as the house warms, the step ... grows, and each joule of heat needs more work." Notice opens "Notice that COP is not a number printed on the box: ...". Caption opens "COP is not a fixed number of the machine: the bigger the step ..., the less heat one joule of work moves", then "The curves show the ideal limit, which depends only on the two temperatures." |
+| 12 | Heading "Ideal and real" was a label; "Two reasons for the gap come straight from the loop." named no reason; M5b ("the limit comes from heat flowing only downhill, not from today's technology") was buried mid-paragraph. Annotation "still three to five times a heater" was true only at 10 °C / 20 °C, beside a point at about 2. | Heading: "Ideal and real: far below the limit, well above a heater". First sentence: "But these are ideal numbers, and real machines stay far below them." Gap paragraph opens with both causes in one sentence (C24, C25). M5b now opens its own paragraph: "Better engineering can narrow these losses but cannot pass the ideal, because the ideal is a theoretical maximum set by heat flowing only downhill, not by today's technology." Annotation: "Far below the ideal, still well above a heater."; caption opens "Real heat pumps sit far below the ideal limit and still well above a heater." and keeps the 3 to 5 at 10 °C / 20 °C. Description claim line matches. "−20 °C" no longer breaks across lines. |
+
+Not changed: the title, the standfirst and scene 3's first paragraph (it voices M2 as a question that the heading
+answers); the failure-first openings of scenes 7 and 9 (the headings and captions already carry their point); the
+details boxes (collapsed by design).
+
+**Skipped items in section 2.3.** None was both cheap and right. Fix 9c's side effect (the plan's blue "outdoors" label
+in Fig 11) was tried, but a blue label on the grey ideal curve is exactly the C8 deviation the reviewer flagged, so it
+was reverted. E4, A4, the Fig 10 merge, the 0-6 axis, keyboard tab stops and the illustration register stay as
+section 2.3 explains.
+
+**Length.** Visible prose 1,834 → 1,861 words, captions 455 → 513, headings 57 → 78 (about +4 % overall). Page
+height desktop 17,564 → 17,810 px, phone 21,336 → 21,679 px (longer headings wrap to two lines, and one paragraph
+was split).
+
+**Re-check** (headless Chromium, 1280x900 and 390x844, deviceScaleFactor 1): no console errors, no network
+requests, no horizontal overflow (scrollWidth 1280 / 390), no duplicate IDs, every ledger link has its target. The
+Fig 3 slider was moved to −30 °C and the Fig 11 slider to 27 °C (the reacting sentence appears) and 35 °C, both from
+the keyboard. Without JavaScript the static −20 °C mark and the 27 °C pictogram are shown. Fig 4 (both layouts),
+Figs 1, 5, 10 and 12 and the changed headings were inspected for collisions; none found.
