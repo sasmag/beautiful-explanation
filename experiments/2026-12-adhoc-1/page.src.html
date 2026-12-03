@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a positive test result tells you</title>
+<meta name="description" content="Why the same test is usually right in one group and usually wrong in another: the base rate fallacy, counted in people.">
+<!-- Source of page.html. Build: python3 -I ../2026-12-first-four/shared/inline.py page.src.html page.html -->
+<link rel="stylesheet" href="../2026-12-first-four/shared/fonts.css" data-inline>
+<link rel="stylesheet" href="../2026-12-first-four/shared/page-system.css" data-inline>
+<style>
+  #share { --knob-color: var(--ink-head); }
+  .defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+  .predict figure { margin: 0.6em 0 0; }
+  .reveal p { margin-top: 0.5em; }
+  #reactive { min-height: 3.2em; }
+  svg .curve { stroke: var(--ink-head); stroke-width: var(--stroke); fill: none; }
+  svg .half { stroke: var(--ink-soft); stroke-width: var(--stroke-thin); stroke-dasharray: 5 4; }
+  svg .town { fill: var(--ink-head); }
+  svg .you { fill: var(--ground-raised); stroke: var(--ink-head); stroke-width: var(--stroke); }
+  svg .drop { stroke: var(--ink-soft); stroke-width: var(--stroke-thin); stroke-dasharray: 3 3; }
+</style>
+<script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+</head>
+<body>
+<!-- Dot patterns shared by Figures 1-3: one tile = one row of a 10 x 10 block plus a one-dot gap. -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="row-c1" width="121" height="11" patternUnits="userSpaceOnUse">
+      <g class="fill-c1"><circle cx="5.5" cy="5.5" r="4.2"/><circle cx="16.5" cy="5.5" r="4.2"/><circle cx="27.5" cy="5.5" r="4.2"/><circle cx="38.5" cy="5.5" r="4.2"/><circle cx="49.5" cy="5.5" r="4.2"/><circle cx="60.5" cy="5.5" r="4.2"/><circle cx="71.5" cy="5.5" r="4.2"/><circle cx="82.5" cy="5.5" r="4.2"/><circle cx="93.5" cy="5.5" r="4.2"/><circle cx="104.5" cy="5.5" r="4.2"/></g>
+    </pattern>
+    <pattern id="row-c2" width="121" height="11" patternUnits="userSpaceOnUse">
+      <g class="fill-c2"><circle cx="5.5" cy="5.5" r="4.2"/><circle cx="16.5" cy="5.5" r="4.2"/><circle cx="27.5" cy="5.5" r="4.2"/><circle cx="38.5" cy="5.5" r="4.2"/><circle cx="49.5" cy="5.5" r="4.2"/><circle cx="60.5" cy="5.5" r="4.2"/><circle cx="71.5" cy="5.5" r="4.2"/><circle cx="82.5" cy="5.5" r="4.2"/><circle cx="93.5" cy="5.5" r="4.2"/><circle cx="104.5" cy="5.5" r="4.2"/></g>
+    </pattern>
+    <pattern id="row-ctx" width="121" height="11" patternUnits="userSpaceOnUse">
+      <g class="fill-context" opacity="0.55"><circle cx="5.5" cy="5.5" r="4.2"/><circle cx="16.5" cy="5.5" r="4.2"/><circle cx="27.5" cy="5.5" r="4.2"/><circle cx="38.5" cy="5.5" r="4.2"/><circle cx="49.5" cy="5.5" r="4.2"/><circle cx="60.5" cy="5.5" r="4.2"/><circle cx="71.5" cy="5.5" r="4.2"/><circle cx="82.5" cy="5.5" r="4.2"/><circle cx="93.5" cy="5.5" r="4.2"/><circle cx="104.5" cy="5.5" r="4.2"/></g>
+    </pattern>
+    <pattern id="big-c1" width="22" height="22" patternUnits="userSpaceOnUse"><circle class="fill-c1" cx="11" cy="11" r="8.5"/></pattern>
+    <pattern id="big-c2" width="22" height="22" patternUnits="userSpaceOnUse"><circle class="fill-c2" cx="11" cy="11" r="8.5"/></pattern>
+  </defs>
+</svg>
+
+<main class="page">
+
+  <header>
+    <h1>What a positive test result tells you</h1>
+    <p class="standfirst">A test that catches every infection and wrongly flags only 5 in 100 healthy people says
+      you are positive. This page works out how likely it is that you are infected, by counting people.</p>
+    <p class="scope">A first look at the base rate fallacy for readers without statistics training, built on the
+      disease example in Wikipedia's article. The test is idealised (it never misses an infection), and the numbers
+      are expected counts per 1,000 people, not data from a real test.</p>
+  </header>
+
+  <section aria-labelledby="s1">
+    <h2 id="s1">Guess first: how likely is a positive result to be right?</h2>
+
+    <p>Commit to a number before you read on; the rest of the page checks it.</p>
+
+    <div class="predict js-only" id="predict-1">
+      <p><strong>In town B, 2 in every 100 people are infected.</strong> Everyone is tested with this test, and
+        your result is positive. How likely is it that you are infected?</p>
+      <ul class="choices" role="list">
+        <li><button class="choice" type="button" aria-pressed="false" data-choice="95">about 95 %</button></li>
+        <li><button class="choice" type="button" aria-pressed="false" data-choice="70">about 70 %</button></li>
+        <li><button class="choice" type="button" aria-pressed="false" data-choice="30">about 30 %</button></li>
+      </ul>
+      <p><button class="plain" type="button" id="predict-skip">Skip and show the answer</button></p>
+      <div class="reveal" hidden tabindex="-1" id="predict-1-result">
+        <p><strong>About 29 %: fewer than one in three positive results in town B is real.</strong>
+          <span id="pick-line"></span></p>
+        <figure class="w-column" id="fig-0">
+          <svg viewBox="0 0 630 92" role="img" aria-labelledby="fig-0-title">
+            <title id="fig-0-title">Your guess and the real answer, 29 %, on a scale from 0 to 100 %.</title>
+            <line class="stroke-scaffold" x1="20" y1="46" x2="610" y2="46"/>
+            <text class="axis small" x="20" y="88" text-anchor="start">0 %</text>
+            <text class="axis small" x="610" y="88" text-anchor="end">100 %</text>
+            <g id="guess-mark" visibility="hidden">
+              <line class="stroke-ink dashed" x1="0" y1="30" x2="0" y2="62" id="guess-line"/>
+              <text class="label-soft" x="0" y="22" text-anchor="middle" id="guess-text">your guess</text>
+            </g>
+            <line class="stroke-ink" x1="191" y1="30" x2="191" y2="62" style="stroke-width:3px"/>
+            <text class="anno-finding" x="203" y="70">real: 29 %</text>
+          </svg>
+        </figure>
+        <p>A test that is wrong for only 5 % of healthy people does not make a positive result 95 % right.
+          Taking one for the other is a natural error; the rest of the page shows where it goes wrong.</p>
+      </div>
+    </div>
+    <p class="no-js-only">In town B, 2 in every 100 people are infected. Everyone is tested, and your result is
+      positive. How likely is it that you are infected: about 95 %, about 70 % or about 30 %? Decide, then read on.
+      The answer is about 29 %.</p>
+  </section>
+
+  <section aria-labelledby="s2">
+    <h2 id="s2">Among 1,000 people in town B, 20 infected and 49 healthy people test positive</h2>
+
+    <p>Counting people instead of percentages makes the answer visible. Picture all 1,000 people of town B being
+      tested. 2 in 100 are infected: <span class="c1">20 infected people</span>, and the test catches all of them.
+      The other 980 are healthy, and the test wrongly flags 5 in 100 of them:
+      <span class="c2">49 healthy people who test positive</span>. In Figure 1 each dot is one person; everyone
+      who tests negative is grey:</p>
+
+    <figure class="w-column" id="fig-1">
+      <svg viewBox="0 0 630 350" role="img" aria-labelledby="fig-1-title" aria-describedby="fig-1-cap">
+        <title id="fig-1-title">1,000 people in town B: 20 infected, 49 healthy people with a positive result, 931 negative.</title>
+        <circle class="fill-c1" cx="9" cy="17" r="6"/>
+        <text class="c1" x="22" y="22">20 infected: all test positive</text>
+        <circle class="fill-c2" cx="9" cy="51" r="6"/>
+        <text class="c2" x="22" y="56">49 healthy but positive: false alarms</text>
+        <circle class="fill-context" opacity="0.55" cx="9" cy="85" r="6"/>
+        <text class="label-soft" x="22" y="90">931 healthy, negative</text>
+        <g transform="translate(12 112)">
+          <rect fill="url(#row-c1)" x="0" y="0" width="110" height="22"/>
+          <rect fill="url(#row-c2)" x="0" y="22" width="110" height="44"/>
+          <rect fill="url(#row-c2)" x="0" y="66" width="99" height="11"/>
+          <rect fill="url(#row-ctx)" x="99" y="66" width="11" height="11"/>
+          <rect fill="url(#row-ctx)" x="0" y="77" width="110" height="33"/>
+          <rect fill="url(#row-ctx)" x="121" y="0" width="484" height="110"/>
+          <rect fill="url(#row-ctx)" x="0" y="121" width="605" height="110"/>
+        </g>
+      </svg>
+      <figcaption id="fig-1-cap"><span class="fig-num">Figure 1.</span> Only 69 of 1,000 people in town B test
+        positive, and most of them are healthy. Expected counts for a town where 2 % are infected, with a test that
+        never misses and flags 5 % of healthy people; blocks of 100 dots, filled from the top left.</figcaption>
+      <details class="figure-description">
+        <summary>Figure 1 in words</summary>
+        <p><span class="desc-level">Type</span> Unit chart: 1,000 dots, one per person, in ten blocks of 100.</p>
+        <p><span class="desc-level">Frame</span> Two rows of five blocks; the first block is filled first, row by row.</p>
+        <p><span class="desc-level">Facts</span> The first two rows of the first block are the 20 infected people;
+          the next 49 dots are healthy people who test positive; the remaining 931 dots are people who test negative.</p>
+        <p><span class="desc-level">Pattern</span> Everyone who tests positive fits into less than one block, and
+          more than two thirds of that group is healthy.</p>
+        <table>
+          <caption>Data behind Figure 1 (town B, per 1,000 people)</caption>
+          <thead><tr><th scope="col">Group</th><th scope="col" class="num">People</th></tr></thead>
+          <tbody>
+            <tr><td>Infected, test positive</td><td class="num">20</td></tr>
+            <tr><td>Healthy, test positive</td><td class="num">49</td></tr>
+            <tr><td>Healthy, test negative</td><td class="num">931</td></tr>
+            <tr><td>Infected, test negative</td><td class="num">0</td></tr>
+          </tbody>
+        </table>
+        <p class="authors-claim"><span class="desc-level">Claim</span> The healthy majority produces more positive
+          results than the infected minority.</p>
+      </details>
+    </figure>
+
+    <p>Notice how small the coloured corner is: 69 positive results among 1,000 people, and most of the corner is
+      vermillion.</p>
+  </section>
+
+  <section aria-labelledby="s3">
+    <h2 id="s3">Only 20 of the 69 positive results in town B are real: 29 %</h2>
+
+    <p>A positive result puts you somewhere in the coloured corner, and your chance of being infected is the
+      blue share of it. Figure 2 takes out the 69 people who test positive:</p>
+
+    <figure class="w-narrow" id="fig-2">
+      <svg viewBox="0 0 400 214" role="img" aria-labelledby="fig-2-title" aria-describedby="fig-2-cap">
+        <title id="fig-2-title">The 69 positive results in town B: 20 infected, 49 healthy.</title>
+        <text class="anno-finding" x="0" y="20">20 of 69 are infected: 29 %</text>
+        <g transform="translate(0 44)">
+          <rect fill="url(#big-c1)" x="0" y="0" width="220" height="44"/>
+          <rect fill="url(#big-c2)" x="0" y="44" width="220" height="88"/>
+          <rect fill="url(#big-c2)" x="0" y="132" width="198" height="22"/>
+          <path class="leader" d="M230 3 H236 V41 H230"/>
+          <text class="c1" x="244" y="27">20 infected</text>
+          <path class="leader" d="M230 47 H236 V151 H230"/>
+          <text class="c2" x="244" y="94">49 healthy,</text>
+          <text class="c2" x="244" y="114">flagged by</text>
+          <text class="c2" x="244" y="134">mistake</text>
+        </g>
+      </svg>
+      <figcaption id="fig-2-cap"><span class="fig-num">Figure 2.</span> Everyone in town B who tests positive,
+        enlarged from the corner of Figure 1; one dot is one person.</figcaption>
+      <details class="figure-description">
+        <summary>Figure 2 in words</summary>
+        <p><span class="desc-level">Type</span> Unit chart of 69 dots in rows of ten.</p>
+        <p><span class="desc-level">Facts</span> The first two rows, 20 dots, are infected people; the next four
+          rows and nine dots, 49 in all, are healthy people with a positive result.</p>
+        <p><span class="desc-level">Pattern</span> Healthy people make up about seven in ten of the positives.</p>
+        <p class="authors-claim"><span class="desc-level">Claim</span> A positive result in town B is right about
+          29 % of the time (20 / 69).</p>
+      </details>
+    </figure>
+
+    <p>The healthy outnumber the infected among the positives because a small share of a big group is more
+      people than all of a small group: 5 % of 980 healthy people is 49, while all of the infected are only 20.</p>
+  </section>
+
+  <section aria-labelledby="s4">
+    <h2 id="s4">The same test is right for 93 % of positives in a town where 40 % are infected</h2>
+
+    <p>It feels as if a test carries one accuracy with it: 5 % false alarms, so 95 % right. Town A shows that it
+      does not. There, 400 of 1,000 people are infected, and the same test catches all of them. Of the 600 healthy,
+      it wrongly flags 5 %: 30 people. So 400 of 430 positive results are real, over 93 %. Figure 3 draws both
+      towns with the same dots in the same order, <span class="c1">infected</span> first, then
+      <span class="c2">healthy but positive</span>:</p>
+
+    <figure class="w-column" id="fig-3">
+      <svg viewBox="0 0 630 640" role="img" aria-labelledby="fig-3-title" aria-describedby="fig-3-cap">
+        <title id="fig-3-title">Town A, 40 % infected: 400 real and 30 false positives. Town B, 2 % infected: 20 real and 49 false positives.</title>
+        <text class="anno-finding" x="12" y="22">Town A, 40 % infected: 93 % right</text>
+        <text class="anno" x="12" y="54"><tspan class="c1">400 real</tspan>, <tspan class="c2">30 false</tspan> positives</text>
+        <g transform="translate(12 70)">
+          <rect fill="url(#row-c1)" x="0" y="0" width="484" height="110"/>
+          <rect fill="url(#row-c2)" x="484" y="0" width="110" height="33"/>
+          <rect fill="url(#row-ctx)" x="484" y="33" width="110" height="77"/>
+          <rect fill="url(#row-ctx)" x="0" y="121" width="605" height="110"/>
+        </g>
+        <text class="anno-finding" x="12" y="347">Town B, 2 % infected: 29 % right</text>
+        <text class="anno" x="12" y="379"><tspan class="c1">20 real</tspan>, <tspan class="c2">49 false</tspan> positives</text>
+        <g transform="translate(12 395)">
+          <rect fill="url(#row-c1)" x="0" y="0" width="110" height="22"/>
+          <rect fill="url(#row-c2)" x="0" y="22" width="110" height="44"/>
+          <rect fill="url(#row-c2)" x="0" y="66" width="99" height="11"/>
+          <rect fill="url(#row-ctx)" x="99" y="66" width="11" height="11"/>
+          <rect fill="url(#row-ctx)" x="0" y="77" width="110" height="33"/>
+          <rect fill="url(#row-ctx)" x="121" y="0" width="484" height="110"/>
+          <rect fill="url(#row-ctx)" x="0" y="121" width="605" height="110"/>
+        </g>
+      </svg>
+      <figcaption id="fig-3-cap"><span class="fig-num">Figure 3.</span> The same test gives mostly real positives
+        in town A and mostly false ones in town B. Both towns have 1,000 people, the test never misses and flags 5 %
+        of the healthy; only the share infected differs. Grey dots test negative.</figcaption>
+      <details class="figure-description">
+        <summary>Figure 3 in words</summary>
+        <p><span class="desc-level">Type</span> Two unit charts of 1,000 dots each, one above the other, same layout.</p>
+        <p><span class="desc-level">Facts</span> Town A: four blocks of infected people (400), then 30 healthy
+          people with a positive result, then 570 negatives. Town B: 20 infected, 49 healthy with a positive result,
+          931 negatives.</p>
+        <p><span class="desc-level">Pattern</span> In town A the infected dominate the positives; in town B the
+          healthy do.</p>
+        <table>
+          <caption>Data behind Figure 3 (per 1,000 people)</caption>
+          <thead><tr><th scope="col">Town</th><th scope="col" class="num">Infected</th><th scope="col" class="num">Healthy, positive</th><th scope="col" class="num">Negative</th><th scope="col" class="num">Positives that are real</th></tr></thead>
+          <tbody>
+            <tr><td>A (40 % infected)</td><td class="num">400</td><td class="num">30</td><td class="num">570</td><td class="num">93 %</td></tr>
+            <tr><td>B (2 % infected)</td><td class="num">20</td><td class="num">49</td><td class="num">931</td><td class="num">29 %</td></tr>
+          </tbody>
+        </table>
+        <p class="authors-claim"><span class="desc-level">Claim</span> How much a positive result means depends on
+          the share of the tested group that is infected.</p>
+      </details>
+    </figure>
+
+    <p>The test behaves the same way in both towns; what differs is how many infected people there are to find.
+      In town A the blue pile dwarfs the vermillion one, in town B it is the other way round.</p>
+
+    <p>Experience can therefore mislead. A tester who learnt the job in town A has seen that a positive result
+      almost always means infection. In town B the same lesson is wrong: most positives there are false alarms.</p>
+  </section>
+
+  <section aria-labelledby="s5">
+    <h2 id="s5">Where fewer than about 5 % are infected, most positive results are false</h2>
+
+    <p>Every town lies on one curve. Figure 4 plots, for this test, the chance that a positive result is real
+      against the share of people infected, with towns A and B marked. Move the slider to place a town of your
+      own on it:</p>
+
+    <div class="control-row js-only">
+      <label for="share">share infected</label>
+      <input id="share" type="range" min="0.5" max="50" step="0.5" value="2" aria-describedby="share-out">
+      <output id="share-out" for="share">2 %</output>
+    </div>
+
+    <figure class="w-column" id="fig-4">
+      <svg viewBox="0 0 630 304" role="img" aria-labelledby="fig-4-title" aria-describedby="fig-4-cap">
+        <title id="fig-4-title">Chance that a positive result is real, from 0 to 50 % infected: it passes 50 % at about 5 % infected.</title>
+        <g class="stroke-scaffold">
+          <line x1="60" y1="250" x2="600" y2="250"/>
+          <line x1="60" y1="20" x2="600" y2="20"/>
+        </g>
+        <line class="half" x1="60" y1="135" x2="600" y2="135"/>
+        <text class="axis small" x="52" y="254" text-anchor="end">0 %</text>
+        <text class="axis small" x="52" y="139" text-anchor="end">50 %</text>
+        <text class="axis small" x="52" y="24" text-anchor="end">100 %</text>
+        <text class="axis small" x="60" y="272" text-anchor="middle">0 %</text>
+        <text class="axis small" x="168" y="272" text-anchor="middle">10 %</text>
+        <text class="axis small" x="276" y="272" text-anchor="middle">20 %</text>
+        <text class="axis small" x="384" y="272" text-anchor="middle">30 %</text>
+        <text class="axis small" x="492" y="272" text-anchor="middle">40 %</text>
+        <text class="axis small" x="600" y="272" text-anchor="end">50 %</text>
+        <text class="axis" x="330" y="298" text-anchor="middle">share of people infected</text>
+        <text class="axis" x="596" y="128" text-anchor="end">half of positives real</text>
+        <path class="curve" d="M60.0 250.0 L61.1 245.5 L62.2 241.1 L63.2 236.9 L64.3 232.9 L65.4 229.0 L66.5 225.2 L67.6 221.6 L68.6 218.1 L69.7 214.6 L70.8 211.3 L71.9 208.1 L73.0 205.0 L74.0 202.0 L75.1 199.1 L76.2 196.3 L77.3 193.6 L78.4 190.9 L79.4 188.3 L80.5 185.8 L81.6 183.3 L87.0 172.0 L92.4 162.1 L97.8 153.3 L103.2 145.5 L108.6 138.4 L114.0 132.1 L119.4 126.3 L124.8 121.0 L130.2 116.2 L135.6 111.8 L141.0 107.7 L146.4 104.0 L151.8 100.5 L157.2 97.2 L162.6 94.2 L168.0 91.4 L173.4 88.7 L178.8 86.2 L184.2 83.9 L189.6 81.7 L195.0 79.6 L200.4 77.7 L205.8 75.8 L211.2 74.0 L216.6 72.4 L222.0 70.8 L227.4 69.3 L232.8 67.8 L238.2 66.4 L243.6 65.1 L249.0 63.9 L254.4 62.7 L259.8 61.5 L265.2 60.4 L270.6 59.4 L276.0 58.3 L281.4 57.4 L286.8 56.4 L292.2 55.5 L297.6 54.6 L303.0 53.8 L308.4 53.0 L313.8 52.2 L319.2 51.4 L324.6 50.7 L330.0 50.0 L335.4 49.3 L340.8 48.7 L346.2 48.0 L351.6 47.4 L357.0 46.8 L362.4 46.2 L367.8 45.6 L373.2 45.1 L378.6 44.5 L384.0 44.0 L389.4 43.5 L394.8 43.0 L400.2 42.6 L405.6 42.1 L411.0 41.6 L416.4 41.2 L421.8 40.8 L427.2 40.3 L432.6 39.9 L438.0 39.5 L443.4 39.2 L448.8 38.8 L454.2 38.4 L459.6 38.0 L465.0 37.7 L470.4 37.3 L475.8 37.0 L481.2 36.7 L486.6 36.4 L492.0 36.0 L497.4 35.7 L502.8 35.4 L508.2 35.1 L513.6 34.9 L519.0 34.6 L524.4 34.3 L529.8 34.0 L535.2 33.8 L540.6 33.5 L546.0 33.2 L551.4 33.0 L556.8 32.8 L562.2 32.5 L567.6 32.3 L573.0 32.0 L578.4 31.8 L583.8 31.6 L589.2 31.4 L594.6 31.2 L600.0 31.0"/>
+        <text class="anno-finding" x="70" y="44">chance a positive result is real</text>
+        <line class="leader" x1="111.4" y1="141" x2="128" y2="168"/>
+        <text class="anno" x="132" y="180">crosses 50 % at about 5 % infected</text>
+        <circle class="town" cx="492" cy="36" r="5"/>
+        <text class="anno" x="484" y="66" text-anchor="end">town A: 93 %</text>
+        <circle class="town" cx="81.6" cy="183.3" r="5"/>
+        <text class="anno" x="92" y="222">town B: 29 %</text>
+        <g class="js-only-svg" id="you" visibility="hidden">
+          <line class="drop" id="you-drop" x1="81.6" y1="183.3" x2="81.6" y2="250"/>
+          <circle class="you" id="you-dot" cx="81.6" cy="183.3" r="8"/>
+        </g>
+      </svg>
+      <figcaption id="fig-4-cap"><span class="fig-num">Figure 4.</span> Below about 5 % infected, fewer than half
+        of the positive results are real. Curve computed for a test that never misses and flags 5 % of the healthy;
+        the ring marks the share set with the slider.</figcaption>
+      <details class="figure-description">
+        <summary>Figure 4 in words</summary>
+        <p><span class="desc-level">Type</span> Line chart.</p>
+        <p><span class="desc-level">Frame</span> Horizontal axis: share of people infected, 0 to 50 %. Vertical
+          axis: chance that a positive result is real, 0 to 100 %, with a dashed line at 50 %.</p>
+        <p><span class="desc-level">Facts</span> The curve starts at 0, rises steeply, passes 50 % at about 4.8 %
+          infected, reaches 93 % at 40 % (town A) and about 95 % at 50 %. Town B sits at 2 % infected, 29 %.</p>
+        <p><span class="desc-level">Pattern</span> The rarer the infection, the less a positive result means, and
+          the change is fastest when infection is rare.</p>
+        <table>
+          <caption>Selected points on the curve</caption>
+          <thead><tr><th scope="col" class="num">Share infected</th><th scope="col" class="num">Positives that are real</th></tr></thead>
+          <tbody>
+            <tr><td class="num">1 %</td><td class="num">17 %</td></tr>
+            <tr><td class="num">2 % (town B)</td><td class="num">29 %</td></tr>
+            <tr><td class="num">4.8 %</td><td class="num">50 %</td></tr>
+            <tr><td class="num">10 %</td><td class="num">69 %</td></tr>
+            <tr><td class="num">40 % (town A)</td><td class="num">93 %</td></tr>
+            <tr><td class="num">50 %</td><td class="num">95 %</td></tr>
+          </tbody>
+        </table>
+        <p class="authors-claim"><span class="desc-level">Claim</span> When a condition is rarer than the test's
+          false alarm rate, most positive results are false.</p>
+      </details>
+    </figure>
+
+    <p id="reactive" role="status" aria-live="polite" aria-atomic="true">In a town where 2 % are infected, 1,000
+      tests find 20 infected people and 49 false alarms: a positive result is real 29 % of the time.</p>
+
+    <p>Notice where the curve crosses the dashed line: at about 5 % infected, close to the test's own false alarm
+      rate<a class="flag flag-simplified" href="#claim-C9">simplified</a>. Below it, false alarms outnumber real cases.</p>
+  </section>
+
+  <section aria-labelledby="s6">
+    <h2 id="s6">Before trusting a positive result, ask how common the condition is among those tested</h2>
+
+    <p>A test's error rate is only half of the answer; the other half is the share of the tested group that has
+      the condition. Ignoring that share and looking only at the test result is called the base rate fallacy.</p>
+
+    <details class="more">
+      <summary><span class="more-kind">Details</span> Names, the exact crossing point, and a camera</summary>
+      <p><strong>Names.</strong> The share of a group that has a condition is its prevalence, or base rate.
+        Ignoring it in favour of information about the single case is the base rate fallacy, also called base rate
+        neglect or base rate bias. Applied to statistical tests such as DNA tests in court, it is called the
+        prosecutor's fallacy or defense attorney's fallacy, terms introduced by William C. Thompson and Edward
+        Schumann in 1987.</p>
+      <p id="exact"><strong>Where exactly is "about 5 %"?</strong> Wikipedia's rule of thumb says false positives
+        outnumber true ones when the share infected is lower than the test's false positive rate. For this test the
+        exact crossing is 0.05 / 1.05, about 4.76 %: at 4.9 % infected, 1,000 tests still give 49 real against
+        about 47.6 false positives. The rule is close, not exact.</p>
+      <p><strong>The same arithmetic elsewhere.</strong> A face-recognition camera that identifies wanted criminals
+        with 99 % accuracy but scans 10,000 people a day, nearly all of them innocent, will produce a list of matches
+        with far more innocent people than criminals.</p>
+    </details>
+  </section>
+
+  <section class="ledger" id="claims" aria-labelledby="claims-h">
+    <h2 id="claims-h">Sources and claims</h2>
+    <p class="ledger-intro">Every factual claim on this page, where it comes from, and how it is marked.
+      <span class="status">input</span>: in the Wikipedia article "Base rate fallacy", revision 1389274478
+      (<a href="https://en.wikipedia.org/w/index.php?title=Base_rate_fallacy&amp;oldid=1389274478">link</a>,
+      CC BY-SA 4.0); P1-P10 are paragraphs of the excerpt.
+      <span class="status">added</span>: from outside the article, with its source.
+      <span class="status">invented</span>: an explanatory device, not a claim about the world.</p>
+    <table>
+      <thead><tr><th scope="col">#</th><th scope="col">Claim as it appears</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead>
+      <tbody>
+        <tr id="claim-C1"><td>C1</td><td>The base rate fallacy is ignoring the base rate (prevalence) in favour of information about the single case.</td><td class="status">input</td><td>P1</td></tr>
+        <tr id="claim-C2"><td>C2</td><td>Also called base rate neglect or bias; prosecutor's or defense attorney's fallacy for tests in court; terms from Thompson and Schumann, 1987.</td><td class="status">input</td><td>P1, P2</td></tr>
+        <tr id="claim-C3"><td>C3</td><td>The test flags 5 % of healthy people and never misses an infection.</td><td class="status">input</td><td>P6: <q>false positive rate of 5% (0.05) and a false negative rate of zero</q></td></tr>
+        <tr id="claim-C4"><td>C4</td><td>Town B, 2 % infected: 20 infected, 49 false positives, 931 negatives per 1,000.</td><td class="status">input</td><td>P8 and its table</td></tr>
+        <tr id="claim-C5"><td>C5</td><td>In town B, 20 of 69 positives are infected: 29 %.</td><td class="status">input</td><td>P9</td></tr>
+        <tr id="claim-C6"><td>C6</td><td>Town A, 40 % infected: 400 infected, 30 false positives, 570 negatives; over 93 % of positives real.</td><td class="status">input</td><td>P6, P7 and the table</td></tr>
+        <tr id="claim-C7"><td>C7</td><td>A test that appears "95 % accurate"; mistaking the false positive rate for the chance a positive is right is a natural error.</td><td class="status">input</td><td>P9, P10</td></tr>
+        <tr id="claim-C8"><td>C8</td><td>A tester experienced in a high-prevalence group misreads positives in a low-prevalence group.</td><td class="status">input</td><td>P5, P10</td></tr>
+        <tr id="claim-C9"><td>C9</td><td>False positives outnumber true ones below about 5 % infected, close to the false positive rate.</td><td class="status">input</td><td>P4 states the rule with the false positive rate as the threshold; with the test's own numbers the exact crossing is 4.76 % (C10), so the rule is approximate (<a href="#exact">details</a>).</td></tr>
+        <tr id="claim-C10"><td>C10</td><td>Curve values, the 4.76 % crossing and the slider sentence.</td><td class="status">input</td><td>Computed on this page with the article's own formula (P6, P8): infected = 1,000 × share; false positives = 1,000 × (1 − share) × 0.05.</td></tr>
+        <tr id="claim-C11"><td>C11</td><td>The face-recognition camera with 99 % accuracy scanning 10,000 mostly innocent people a day.</td><td class="status">input</td><td>P3</td></tr>
+        <tr id="claim-C12"><td>C12</td><td>The prompt's "about 70 %" option and the word "town" for the article's "population".</td><td class="status">invented</td><td>explanatory device</td></tr>
+        <tr id="claim-C13"><td>C13</td><td>This page is set in Literata, a typeface under the SIL Open Font License 1.1.</td><td class="status">added</td><td>Literata licence file, Google Fonts repository, ofl/literata/OFL.txt (<a href="https://github.com/google/fonts/tree/main/ofl/literata">github.com/google/fonts</a>), read 2026-12-03</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p class="byline">Adapted from the Wikipedia article
+      <a href="https://en.wikipedia.org/w/index.php?title=Base_rate_fallacy&amp;oldid=1389274478">"Base rate fallacy"</a>
+      (revision 1389274478) by Wikipedia contributors, CC BY-SA 4.0; this page is shared under the same licence.
+      Plan: plan.md, 2026-12-03. Set in Literata (TypeTogether), SIL Open Font License 1.1.</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var X = function (p) { return 60 + p / 0.5 * 540; };
+  var Y = function (v) { return 250 - v * 230; };
+  var real = function (p) { return p / (p + 0.05 * (1 - p)); };
+
+  /* 1. Prediction */
+  var gate = document.getElementById("predict-1");
+  var result = document.getElementById("predict-1-result");
+  function reveal(pick) {
+    gate.querySelectorAll("button.choice, #predict-skip").forEach(function (x) {
+      if (x.classList.contains("choice")) x.setAttribute("aria-pressed", String(x.dataset.choice === pick));
+      x.disabled = true;
+    });
+    var line = document.getElementById("pick-line");
+    if (pick) {
+      var gx = 20 + Number(pick) / 100 * 590;
+      var mark = document.getElementById("guess-mark");
+      document.getElementById("guess-line").setAttribute("x1", gx);
+      document.getElementById("guess-line").setAttribute("x2", gx);
+      var t = document.getElementById("guess-text");
+      t.setAttribute("x", Math.min(Math.max(gx, 70), 560));
+      t.textContent = "your guess: " + pick + " %";
+      mark.setAttribute("visibility", "visible");
+      line.textContent = pick === "30" ? "You picked about 30 %: close." :
+        "You picked about " + pick + " %; the gap is drawn below.";
+    }
+    result.hidden = false;
+    result.focus({ preventScroll: true });
+    var r = result.getBoundingClientRect();
+    if (r.bottom > window.innerHeight) window.scrollBy({ top: Math.min(r.bottom - window.innerHeight + 16, r.top - 16), behavior: "auto" });
+  }
+  gate.addEventListener("click", function (e) {
+    var b = e.target.closest("button.choice");
+    if (b && !b.disabled) reveal(b.dataset.choice);
+  });
+  document.getElementById("predict-skip").addEventListener("click", function () { reveal(null); });
+
+  /* 2. Slider: share infected -> ring on the curve and one sentence */
+  var s = document.getElementById("share"), out = document.getElementById("share-out");
+  var you = document.getElementById("you"), dot = document.getElementById("you-dot"), drop = document.getElementById("you-drop");
+  var sentence = document.getElementById("reactive");
+  function fmt(n) {
+    var r = Math.round(n);
+    return (Math.abs(n - r) > 0.01 ? "about " : "") + r.toLocaleString("en-US");
+  }
+  function update() {
+    var pct = Number(s.value), p = pct / 100;
+    var inf = 1000 * p, fp = 1000 * (1 - p) * 0.05, v = real(p);
+    var label = (pct % 1 ? pct.toFixed(1) : String(pct)) + " %";
+    out.textContent = label;
+    dot.setAttribute("cx", X(p)); dot.setAttribute("cy", Y(v));
+    drop.setAttribute("x1", X(p)); drop.setAttribute("x2", X(p)); drop.setAttribute("y1", Y(v));
+    you.setAttribute("visibility", "visible");
+    var verdict = v >= 0.5 ? "most positive results are real" : "most positive results are false alarms";
+    sentence.textContent = "In a town where " + label + " are infected, 1,000 tests find " + fmt(inf) +
+      " infected people and " + fmt(fp) + " false alarms: a positive result is real " +
+      Math.round(v * 100) + " % of the time, so " + verdict + ".";
+  }
+  s.addEventListener("input", update);
+  update();
+})();
+</script>
+</body>
+</html>
