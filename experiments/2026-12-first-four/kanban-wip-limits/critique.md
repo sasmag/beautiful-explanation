@@ -1,0 +1,195 @@
+---
+title: Kanban and WIP limits, rubric critique and revision
+page: page.html
+plan: plan.md
+rubric: ../../../wiki/processes/quality-rubric.md
+date: 2026-12-03
+---
+# Kanban and WIP limits: critique and the one revision
+
+Protocol steps 5 and 6 of the [experiment README](../README.md#3-protocol-per-text). An independent reviewer applied
+the [quality rubric](../../../wiki/processes/quality-rubric.md) to `page.html` (first version). It saw screenshots, the
+HTML, the plan and the claims ledger, but not the comprehension items (`items.md`). The generator then revised
+the page once, following the review below. The reviewer's text is reproduced as given, without corrections. Section 3
+records what was changed and what was skipped.
+
+Console errors found by the reviewer: none.
+
+## 1. Rubric
+
+| Criterion | Verdict | Reviewer's note |
+|---|---|---|
+| A1 (G) Finding worth showing | pass | The page's point (starting more does not finish more, and by Little's law the extra pile turns into waiting; a full or empty column shows where to help) is carried from the title to scene 10. The page links the two halves of the input, which the input itself never does. |
+| A2 Named reader | pass | Mara and her stakeholder's question open the page and come back in scene 10. The register (epics, stand-ups, 'your board') fits a software team lead. |
+| A3 Form matches need | pass | The reference lists (Definition of Workflow, the two traditions' practices) sit in one closing details box. Setting limits is excluded in the scope line. |
+| A4 Novelty | doubt | Little's law applied to a board is common practitioner material. What is new is the queue picture plus the starving side of the input's own example. Not checkable here. |
+| B1 Motivating opening | doubt | The opening is a concrete puzzle with a prediction, but the H1 'Start less, finish sooner' and the dek ('A team that starts less work gets each item done sooner without finishing fewer items') answer the scene-1 question before it is asked. So does the scope line ('shortens the wait'). This spoils predict-then-reveal and biases the logged picks. |
+| B2 Micro-motivation | pass | Every scene ends with a question that the next scene answers. |
+| B3 Causal spine | pass | But/therefore links throughout. They are formulaic in places: almost every scene ends with 'Therefore X. But Y?'. |
+| B4 Concrete before abstract | pass | Cards, then the server queue, then L = λW (Fig. 4). Key frames come before the trade-off chart. |
+| B5 One new thing per step | doubt | Scene 3 introduces both accumulation and the bottleneck. Scene 6 introduces push vs pull and the limit as a signal. Scene 9 introduces the law's conditions and the SLE. In Fig. 3 the bottleneck appears only as a text label (see C6). |
+| B6 Misconception confronted | pass | M1 is voiced fairly (scene 3, 'busy people produce'), M3 in scene 2 ('Surely waiting items don't count?'), M2 in scene 8 ('The objection is fair'), M4 in scene 9, M5 in scene 10. Each fails on the running board or on the input's numbers. |
+| B7 Focused | pass | One running board, ten scenes, about 1,900 words of main-line prose. Side material goes into details boxes. |
+| B8 Rediscoverable | pass | 'A new epic has the whole pile ahead of it, 24 at 4 a week' is a move the reader can make before the law is named. |
+| C1 Core ideas have figures | pass | Ten figures, one per scene. |
+| C2 One idea per figure | doubt | Figs 1, 2, 4, 6, 7, 8 and 9 each carry their scene's one new thing. Fig. 3 carries the growing pile but not the slowest step: feature acceptance looks half empty and is not drawn narrower. Fig. 5's bank-branch inset adds little to the prose and fails the removal test. Fig. 10 shows every column at its limit (3/3, 3/3, 2/2, all purple), so it does not show 'the board says where to help'. |
+| C3 Form fits relation | pass | Comparison uses aligned boards; accumulation uses small multiples; the mechanism uses a queue row plus numbers plus formula; process uses key frames; the trade-off uses two charts on a shared axis; distribution uses a dot strip. |
+| C4 Emphasis on the point | doubt | Good in Figs 2, 6, 7 and 9. In Fig. 3 nothing accents the growing pile, and the accent label sits on a column that looks empty. In Fig. 10 all three limit badges carry the same purple accent, so nothing stands out. |
+| C5 Words at the parts | pass | Direct labels throughout. However, the figure headline is repeated word for word as the first sentence of the caption in every figure, and three times in Fig. 5 (in-figure annotation, headline, caption). Headlines sit above some figures and below others (Figs 5 and 9). |
+| C6 (G) Graphical integrity | doubt | Card counts match the numbers exactly (checked: 8, 24, 8/16/24, 5/5, 2/5, 0/5, limit 8; the dot data averages 2 and has 17 of 20 at 3 weeks or less). Problems: (1) Time length is drawn at different scales in the same board frame: in Fig. 1 the board width is 6 weeks and 2 weeks spans a third of it; in Fig. 10 the same 2 weeks spans the whole board. (2) Figs 1-3 show two 'ready' epics waiting after feature acceptance while deployment holds 1 of 5. On the board, deployment looks like the slow step, which contradicts 'the slowest step is feature acceptance' and scene 6's rule that ready epics wait only when deployment is full. (3) The Fig. 3 long description says feature acceptance 'is the narrowest column'; in the rendered figure it is 168 px wide and deployment 148 px. (4) In Fig. 8 the slider (min 1) does not line up with the chart axis (from 0). The knob sits about 23 px left of the purple rule at limits 3 and 6 on desktop. |
+| C7 Diagram stands alone | pass | Typed headlines, 'started'/'finished' rules labelled on every board, units on chart axes, the 'illustrative' tag on the figures. |
+| C8 Consistent colour vocabulary | pass | Blue = in progress (cards, the term 'work in progress', L), vermillion = finished per week (arrows, 'throughput', λ, output curve), green = cycle time (brackets, W, cycle-time curve, dots), purple = limit (badges, stop bar, 'WIP limit', slider knob, current-setting dots). These hold across prose, figures, formula and control, and card status also uses filled vs outlined. Small lapses: Fig. 5 colours the system-boundary braces blue (the WIP colour), and Fig. 10 puts the accent on every column. |
+| D1 No seductive details | pass | No ornament. 'Kanban is Japanese for signboard' opens scene 10 as a small aside that ties back to 'a board that can say stop'; this is acceptable. |
+| D2 Jargon handled | pass | WIP, cycle time, throughput, push and pull, and SLE are all defined at first use. L, λ and W appear only after the numbers. |
+| D3 Bounded analogy | pass | No analogy; the input's real instances (server queue, bank branch) are used instead. |
+| D4 Realistic examples | doubt | Four epics a week is fast for epics. Scene 5 says '5 leave [deployment] per week', but deployment is the last step before 'finished' and the team finishes 4 a week. That contradicts the running example. |
+| D5 Personal voice | pass | Calm, second person, 'Notice that ...' paragraphs, in the style of a colleague at a whiteboard. |
+| D6 Concise | doubt | About 10% could be cut. Repeated headline/caption pairs; the bank inset; a formulaic closing connective in every scene; 22 inline flag chips. Some flags mark arithmetic ('the pile grows by 2 [ADDED]'). |
+| E1 Interaction buys thinking | doubt | The prediction has a real choice, marks the pick on the figure, and gives one 'why' line per pick (all four tested), and the no-JS fallback reveals the brackets through the disclosure. But the title spoils the prediction (B1). The slider's goal ('find the smallest limit that still finishes 4') is already answered by the always-visible annotation 'the knee: limit 6' and by the headline above it. |
+| E2 Explanation, not just output | pass | The board strip in Fig. 8 redraws with the limit, and below 6 it shows the slowest step's empty slot plus the line 'slowest step idle x % of the time'. |
+| E3 Motion only for change | pass | No animation. Smooth scroll on reveal honours prefers-reduced-motion. |
+| E4 Generative activity | pass | A prediction, an own-board prompt, a why-prompt and two recall prompts, each with a disclosure. |
+| F1 (G) Claims traceable | doubt | Every factual claim links to a row of the 32-row claims table, and the numbers match the ledger. However: (1) The 'added' flag in scene 6 sits after 'people start an item only on a clear signal that there is capacity', which is input K2 (C2). The added claim (C30, push vs pull) is in the previous sentence. (2) Scene 8's 'People stopped elsewhere cost nothing if they help there' overstates the sourced claim, which is only that it does not lower output. (3) Scene 4's 'nothing in the division depends on how hard anyone works' conflicts with the next connective ('the only two levers ... are the pile and the finishing rate'). (4) The scene-5 rate contradicts the running example (D4). (5) Clicking a flag jumps about 17,000 px to the closed table, and there is no link back. |
+| F2 Simplifications flagged | pass | The scope line, the 'illustrative', 'toy', 'assumption' and 'our reading' tags, and a 'What this page simplified' box. No 'obviously' or 'clearly'. |
+| F3 Limits stated | pass | Scene 9 gives Little and Graves' conditions and says the law measures but does not forecast. The toy flag says real teams need slack. |
+| G1 (G) It works | pass | No console errors or network requests at 1280 or 390. No horizontal overflow at 1280, 390 or 320. All four prediction picks, the slider (arrow keys, Page Up/Down, Home/End, mouse drag) and every details box work. The interaction log hook fires. |
+| G2 (G) Accessibility floor | doubt | Contrast passes: bound hues 4.5-4.9:1 on #F8F8F8, labels #666 at 5.4:1. Every SVG has role=img, aria-labelledby and aria-describedby. Native controls, an aria-live sentence and aria-valuetext. But the slider is 28 px tall (plan: hit area at least 40 px). At 320 px, SVG labels shrink to 9.9 px (116 of 183 below 11 px), where the plan required 12 px or more. |
+| G3 Figure description | pass | Excellent: each figure has a layered 'in words' description (type, frame, facts, pattern, claim) and data tables. One factual error: the Fig. 3 description says feature acceptance is the narrowest column. |
+| G4 Reading system | pass | Literata 19 px / 1.6, #444 on #F8F8F8, a 627 px measure (about 70 characters per line), wide figures at 1.4x and narrow ones at 0.64x. This matches the Ciechanowski-derived tokens. |
+| G5 Not the default look | pass | No gradients, shadows, emoji or sticky-note boards. One calm register, and the constant board frame is a deliberate variation axis. |
+| H1-H3 Outcome | doubt | Not checkable before readers. Watch the title spoiling the prediction and the scene-5 rate as likely confusion points. |
+
+No criterion failed. Gating criteria (G): A1, C6, F1, G1 and G2. A1 and G1 passed; C6, F1 and G2 were doubts.
+
+## 2. Fixes proposed by the reviewer (in its priority order)
+
+1. (render; prediction is spoiled) H1, dek and scope line at the top state the answer to the scene-1 question.
+   Retitle neutrally (e.g. "Two boards, one team: what a work-in-progress limit does"). Move "A team that starts less
+   work gets each item done sooner..." into the scene-1 reveal or after it. Reword the scope line to name the topic,
+   not the result.
+2. (plan/ledger C27; internal contradiction) Scene 5 says "If deployment holds 5 epics on average and 5 leave it per
+   week". Deployment is the last step and the team finishes 4 a week. Use 4 a week (5 / 4 = about 1.25 weeks), or
+   switch the example to development, or say "can deploy 5 a week" and explain why. Update the ledger to match.
+3. (render; Figs 1-3) Move the two outlined epics out of feature acceptance's "ready" sub-column. Put the waiting
+   epics in feature acceptance "doing" or in development, and draw feature acceptance as visibly saturated (narrower,
+   as the plan and the Fig. 3 description say), so the "slowest step" label has something to point at.
+4. (render; Fig. 3 long description) Either draw feature acceptance as the narrowest column or delete "is the
+   narrowest column".
+5. (render; Figs 1, 4, 10, time scale) Use one horizontal time scale for the green brackets in every board figure, or
+   detach the brackets from the board width.
+6. (render; Fig. 8 and E1) Hide "the knee: limit 6" and the headline "Below the knee output falls..." in the JS state
+   until the reader reaches 6; keep both in the no-JS fallback.
+7. (render; Fig. 8 slider) Align the slider with the chart axis so the knob sits under the purple rule. Raise the
+   control height to 40 px or more and lighten the full-width black focus box.
+8. (render; Fig. 10) Show one column full (badge accented) and the others below their limits (grey badges). Consider
+   keeping deployment's limit of 5 from the input, or say why the final board uses 2.
+9. (render; claims) Scene 6: move the "added" flag from the K2 clause to the push/pull sentence (C30). Scene 3: drop
+   the "added" flag after "the pile grows by 2", or move it to a sentence that states the conservation rule.
+10. (render; wording) Scene 8: "do not lower output" instead of "cost nothing if they help there". Scene 4: a
+    sentence consistent with "two levers".
+11. (render; recall answer 2) Do not apply "average time = pile ÷ output" to a growing board; say that the pile ahead
+    of each new item grows, so each new item waits longer.
+12. (render; conciseness) Remove the headline repeated as the first sentence of each caption; remove the third
+    repetition in Fig. 5; put all headlines above; consider cutting the Fig. 5 bank inset.
+13. (render; flags UX) Add a back link in each claims row, or a popover. Consider smaller superscript flags.
+14. (render; 320 px reflow) Keep SVG labels at 12 px or more at 320 px.
+15. (render; Fig. 3 minor) The Delivered column shows the same 3 grey tokens at weeks 0, 4 and 8. Show "n delivered"
+    or drop the tokens.
+
+Reviewer's note on beauty (summary): the reading system and the colour binding match the exemplar teardowns, and
+nothing looks like the default AI look. Where the page falls short of Ciechanowski or Distill is the figures: mostly
+empty board rectangles with small cards, so the pile has little visual weight; no accent on what changes in Fig. 3,
+an accent on every badge in Fig. 10; headlines repeated in captions and placed inconsistently; the slider slightly off
+its axis under a heavy focus box. "Making the pile visually heavy, the bottleneck visibly narrow and saturated, and
+the time scale one consistent measure would lift it from correct to beautiful."
+
+## 3. The revision (2026-12-03)
+
+Order of work: no criterion failed, so the doubts were worked through first, mostly via the fixes that address them,
+then the remaining fixes in the reviewer's order. The page was rebuilt from its generator scripts (`board.js`,
+`figs.js`, `build.js`, `page.js`, outside the repository), not patched by hand, and inlined with
+`shared/inline.py`. The rebuilt first version was checked to be byte-identical with the committed `page.html` before
+any change.
+
+### 3.1 Fixes applied
+
+| Fix | Level | What changed |
+|---|---|---|
+| 1 | render | Title "Two boards, one team: what a work-in-progress limit does" (also `<title>`). The dek now names the topic ("How much work a team has in progress, what that does to the time each item takes, and what the board is telling you on the day its limit stops someone"). Scope line: "What a limit on work in progress does to the wait, ...". The meta description was neutralised as well. "A team that starts less work gets each item done sooner, without finishing fewer items" now sits in the scene-1 reveal, after "Same output. Three times the wait.", both in the JS reveal and in the no-JS answer. |
+| 2 | plan + render | Scene 5: "Every epic the team finishes passes through deployment, so 4 a week leave it. If deployment holds 5 epics on average, each spends 5 ÷ 4, about a week and a quarter, there." Page ledger C27 and the plan (change log, scene-5 gist, item-freeze constraint line, ledger C27) updated to match. |
+| 3 | render | Figs 1-3 (and 2, which shows board A in detail): feature acceptance's "ready" part is now empty; the waiting epics sit in development, in front of feature acceptance. Feature acceptance has both of its places busy (two filled cards) and is drawn as the narrowest column on every board layout. Wide boards: 114 px, against 224 px for development and 186 px for deployment; the column header wraps to two lines. Scene 2's example of a waiting item changed with it, from "an epic in the ready part of feature acceptance" to "an epic that development has finished, and that waits for feature acceptance to take it". Fig. 2's leader labels, description and data table follow (development 1 worked on / 4 waiting; feature acceptance 2 / 0; deployment 1 / 0). Scene 6's rule (ready epics wait only when deployment is full) is no longer contradicted. |
+| 4 | render | Resolved by drawing: the Fig. 3 description "Feature acceptance, the slowest step, is the narrowest column" is now true (see fix 3). The Fig. 1 description says so too. |
+| 5 | render | One time scale for every green bracket: 92 px per week in the desktop figures (Figs 1, 4 and 10 are drawn at 1 unit = 1 px) and 50 units per week in the phone twins, with a small tick per week on each bracket. Fig. 10's 2 weeks now spans 184 px, not the whole board. In Fig. 4, the card row is spaced so that 4 cards (one week of output) span one tick. Fig. 1's caption names the scale. |
+| 6 | render | In the JS state, Fig. 8 starts with a neutral headline ("Output and wait for every limit, one toy team.") and a neutral caption that only states the encoding. The knee's rule, its "the knee: limit 6" label, the bold axis tick "6", the finding headline and the finding caption appear once the reader reaches 6 (class `goal`, set together with the existing `slider-goal` log event). The x axis is labelled 0, 5, 10 ... 30 (0, 10, 20, 30 on phones), so 6 is not marked in advance. The no-JS fallback shows everything at once. The curves stay drawn by default, as the plan requires. |
+| 7 | render | The slider track now runs from x(1) to x(30) of the chart axis (the slider keeps min 1, since a limit of 0 has no cycle time). Measured knob centre against the purple rule at limits 1, 3, 6, 24 and 30: offset 0.0-0.1 px at 1280, 390 and 320 px. The control is 44 px tall. The focus ring is a 2 px ink ring around the knob instead of a box around the whole track. |
+| 8 | render | Fig. 10: limits 4, 2 and 5, with deployment keeping the source's five. The board holds 8 epics: development 3 / 4 and deployment 3 / 5 in grey badges, feature acceptance 2 / 2 in the purple badge with a stop bar and the label "full: help here". The prose says that one column is at its limit and that this is where the board asks for help. The caption explains the grey badges and the source's five. |
+| 9 | render | Scene 6: the C30 flag now follows "With pull, it moves into a step only when that step has room". The K2 clause follows as "The source puts the pull rule this way: ...". Scene 3: the C16 flag moved to a new clause that states the conservation rule ("an epic that has started and not finished is still there next week"). "The pile grows by 2" is unflagged. |
+| 10 | render | Scene 8: "People stopped at the other steps do not lower output. But a limit so low that the slowest step runs dry, the way deployment ran dry in panel 3, does cost output." (This also fixes a small slip: panel 3 shows deployment running dry, and deployment is not the slowest step.) Scene 4: "Notice what the division leaves out. Once the slowest step sets the rate, working harder at the other steps does not change the wait; only the pile does." |
+| 11 | render | Recall answer 2: "Output stays where the slowest step holds it. The pile grows every week, so the pile ahead of each new item grows, and each new item waits longer than the one before." |
+| 12 | render | No caption repeats its figure's headline any more. Each caption now gives the encoding or what to look at (for example, Fig. 3: "Tinted: the epics added since week 0"). Every headline sits above its figure: Figs 5 and 9 moved theirs to the top, and Fig. 4 gained one, set in HTML above the figure because that figure mixes SVG and HTML rows. Fig. 5's third repetition (the bottom annotation) is gone. |
+| 13 | render | Every flag has an id. Each claims row ends with "↑ back" (one flag) or "↑ back to 1 2 3" (several flags), linking to the flags in reading order. This works without JS. Flags and rows scroll to 30 % of the viewport height and are tinted while targeted. Flags are now small raised words with no box. The kind stays readable in the word and in the underline style (solid added, dashed assumption, dotted invented, illustrative or toy). |
+| 14 | render | Under 360 px viewport width, figures use the full width (4 px margin) and the phone label sizes rise slightly. Measured at 320 px: smallest SVG text 12.1 px, none below 12 px, no horizontal overflow, no text outside its SVG. At 390 px the smallest is 12.4 px; at 1280 px, 12.9 px. |
+| 15 | render | Fig. 3: the identical Delivered tokens are gone. Weeks 4 and 8 show "16 delivered" and "32 delivered", and the description states them. |
+
+Doubts addressed beyond the numbered fixes:
+
+- **C4 / beauty note, the pile's weight**: cards are larger (20 x 14 px, from 18 x 12). In Fig. 3 the epics added
+  since week 0 sit on a blue tint, and the row titles read "16 in progress (+8 since week 0)" and "24 in progress
+  (+16 since week 0)".
+- **C8 lapse**: Fig. 5's system braces are now ink and grey, not the WIP blue. The caption binds L, λ and W in their
+  colours.
+- **B3 / D6, formulaic connectives**: scene 5's closing "Therefore ... But ...?" now reads "So each column can have
+  its own cap. What happens on the day a cap is reached?". The other connectives are as planned.
+- **Other small changes**: Fig. 2's server-queue inset uses the page's card size. Fig. 7 panel 3's "help here"
+  moved next to the helpers' arrow, because the narrower feature-acceptance column no longer had room for it. Fig.
+  6's phone label is shortened to "can't move: it's full" so that it fits at 320 px.
+
+Main-line prose: 1,573 words (was 1,513), counted as paragraphs directly in the sections. The increase comes from the
+scene-5 and scene-10 sentences. Flags in the text: 21 (unchanged; one moved to a new clause, one moved within its
+scene).
+
+### 3.2 Skipped or only partly applied, and why
+
+- **Fix 12, cutting Fig. 5's bank-branch inset: skipped.** The plan's scene-5 figure calls for it ("Beside it a tiny
+  grey schematic of L3's bank branch with the same two braces"), and it is the input's own instance of "systems
+  within systems" (L3). Only its repeated finding line was removed.
+- **Fix 6, scope of hiding**: the knee is hidden as asked. The two curves stay visible by default, because the plan
+  wants "the full curves drawn, so the knee and board B's position on it are visible without dragging". A reader can
+  still read the bend off the curve, so the slider's goal is now to find the exact value, not to discover that a
+  bend exists.
+- **Fix 8, plan detail overridden**: the plan's scene-10 figure said "purple limit badges on every column
+  (illustrative values summing to 8)". With 8 epics on the board, limits summing to 8 force every column to be full,
+  which is the problem the review names. The plan's own accent rule (scene 7: "The accent (purple) sits on the
+  stopping column") and its headline ("the board says where to help") take precedence. The plan was updated (change
+  log, scene-10 figure, C27).
+- **Fix 3, plan detail overridden**: the plan's scene-2 figure put "two of the outlined ones in the ready
+  sub-column". They now sit in development (see fix 3). The plan text for scene 2 was not rewritten; this note and
+  the change log record the deviation.
+- **D4, "four epics a week is fast for epics": not changed.** The rate is the plan's illustrative number (C27),
+  approved at the owner review. All other numbers and several comprehension-item constraints rest on it.
+- **B5, two new things in scenes 3, 6 and 9: not restructured.** The plan defines these scenes' "new thing" this way
+  (scene 3: stock and flow plus the cap by the slowest step). Fig. 3 now shows the bottleneck in the drawing (fix 3),
+  not only as a label.
+- **A4 and H1-H3**: not actionable before readers.
+
+### 3.3 Checks after the revision
+
+Headless Chromium (Playwright), deviceScaleFactor 1, on the inlined `page.html`:
+
+- Console and page errors: none at 1280 x 900, 390 x 844 and 320 x 700 with JS, none at 1280 and 390 without JS,
+  and none with reduced motion. No network requests.
+- Horizontal overflow: none at 1280, 390 and 320 px.
+- Smallest rendered SVG text: 12.9 px (1280), 12.4 px (390, with and without JS), 12.1 px (320). No text leaves its
+  SVG. Pairs of overlapping text boxes are only the lines of multi-line labels.
+- Prediction: all four picks reveal the brackets and the dashed guess. The neutral title no longer states the
+  answer. The no-JS disclosure reveals the brackets.
+- Slider: arrow keys, Page Up/Down and value changes update the board, the dots, the rule and the aria-live
+  sentence. The knob is under the rule (see fix 7). The knee annotation, headline and finding caption are hidden
+  before the reader reaches 6 and shown from then on. The interaction log records `prediction`, `slider-goal` and
+  `slider`.
+- Flags: clicking a flag opens the claims table at its row; the row's back link returns to the flag.
+- Screenshots (full page, viewport slices, every figure, every prediction state, slider at 3, 6 and 30, no-JS) are in
+  the scratchpad build folder, not in the repository.
+
+Not re-checked here: colour contrast. No colours changed; the new grey badges use the existing `--context` and
+`--ink-soft` tokens.

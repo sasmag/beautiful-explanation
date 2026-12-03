@@ -1,6 +1,12 @@
 Status: approved by owner with changes (2026-12-03) - ready to render
 
 **Change log**
+- 2026-12-03, page revision after the rubric critique ([critique.md](critique.md)): scene 5 now uses the team's own
+  rate (5 in deployment, 4 a week through it, about 1.25 weeks), because deployment is the last step and cannot pass
+  more than the 4 a week the team finishes; scene 10's final board has limits 4, 2 and 5 (deployment keeps the input's
+  five) with 8 epics on it and only feature acceptance at its limit, so the figure shows one full column instead of
+  every column full; in scenes 1-3 the waiting epics sit in development in front of feature acceptance, not in its
+  "ready" part. Ledger C27 updated to match.
 - 2026-12-03, owner review applied (details and reasons in section 8). Variant: **with prediction prompt**
   (predict-then-reveal), as planned (owner answer G11: one of the two prompted pages). All four prompts kept (scene-1
   prediction, scene-4 own-board prompt, scene-7 why-prompt, scene-10 recall prompts); the scene-1 reveal now marks the
@@ -303,7 +309,8 @@ real work, Kanban's other practices."
 - No worked example of a pile being shrunk over weeks with numbers; scene 8's slider is the only place where the pile
   gets smaller.
 - No week-by-week series of different start counts; scene 3 keeps a constant 6 started per week.
-- No per-column calculation other than scene 5's (5 in deployment, 5 leaving per week).
+- No per-column calculation other than scene 5's (5 in deployment, 4 leaving per week; was 5 per week before the
+  page revision, see change log).
 - Add no worked numerical example beyond those in this storyboard (8, 24, 4 a week, 6 started, 16, 1.5 weeks, the
   input's 5 / 2 epics and 10 / 50 / 0.2 s, the slider range and table, the 20 dot-strip values, the 3-week SLE).
 
@@ -411,7 +418,8 @@ real work, Kanban's other practices."
 - **New thing:** systems within systems (the law per column), which gives per-column limits a meaning.
 - **Prose gist:** Little's law applies to any part of a system with a clear entry and exit, as well as to the whole:
   a bank's customer line, each teller, and the whole branch (L3). On a board, each column is such a part. If
-  deployment holds 5 epics on average and 5 leave it per week, each spends about a week there (illustrative rate).
+  deployment holds 5 epics on average and, like the whole board, passes 4 a week, each spends about 1.25 weeks there
+  (illustrative; revised from "5 leave it per week", which contradicted the team's 4 a week).
   Capping the count in a column caps the average time spent in it, at a given rate.
 - **Figure:** the board, narrow class, with two nested braces: an outer blue brace "whole board: L, λ, W" and an
   inner brace on the deployment column "deployment only: its own L, λ, W". Beside it a tiny grey schematic of L3's
@@ -509,8 +517,9 @@ real work, Kanban's other practices."
   control how much is in progress (K3, K4; ledger C24). A board without limits shows the pile; a board with limits
   stops it from forming and points at the step that needs help. Back to Mara's stakeholder: with 24 in progress and 4
   a week, the honest answer was "about six weeks"; with the pile capped near the knee it is about two.
-- **Figure:** the running board, final state: purple limit badges on every column (illustrative values summing to
-  8), 8 blue cards, vermillion "4 per week", green bracket "about 2 weeks". Headline: "Visible and limited: the pile
+- **Figure:** the running board, final state: a limit badge on every column (illustrative 4, 2, 5; deployment keeps
+  the input's five), 8 blue cards, only feature acceptance at its limit (purple badge and stop bar), the others grey
+  (revised after the critique: with all columns full the figure could not show where to help), vermillion "4 per week", green bracket "about 2 weeks". Headline: "Visible and limited: the pile
   stays small and the board says where to help."
 - **Recall prompts (instead of a summary), each with a disclosure:** "Which items count as work in progress?" and
   "Your team starts 2 more items a week than it finishes. What happens to output and to waiting time?"
@@ -554,7 +563,7 @@ real work, Kanban's other practices."
 | C24 | Both traditions agree on making work visible and controlling WIP | K3 + K4 + C23; the Kanban Guide also requires that members "must explicitly control the number of work items" | added; its parts sourced, the comparison is our interpretation and stays flagged "our reading" on the page |
 | C25 | Real work varies, so real teams need slack above the toy knee | Pound, Bell and Spearman 2014 (excerpt): the right WIP limit "depends on how much variability there is", "a little extra WIP can greatly buffer variability"; Gallego's notes: with random processing times ("practical worst case") TH = w / (W0 + w - 1) r_b, about half of r_b at w = W0 (our arithmetic: 6 / 11 at W0 = 6) | added, sourced (manufacturing lines; transfer to knowledge work is an assumption, and no amount of slack is stated); flag on the figure kept |
 | C26 | Stuck people can help at the full step "if they can" | K6 + skill caveat | input + added qualifier; no source found that states it (DORA advises helping elsewhere in the value stream without the caveat; Wikipedia "Bottleneck (production)" names cross-training as a remedy, which implies but does not state it). **Stays visibly flagged** on the page as an assumption |
-| C27 | Team finishes 4 items a week; boards with 8 and 24 items; starts 6 a week; weeks 0/4/8 with 8/16/24; 1.5 weeks hands-on per item; slowest step = feature acceptance; deployment rate 5 a week in scene 5; limits summing to 8 in scene 10; 20 cycle times averaging 2 weeks; SLE "3 weeks"; scene-1 "your guess" brackets of about 3 and 1 weeks | invented | illustrative numbers (owner decision 3), tagged "illustrative"; all consistent with C10 (checked: 8/4 = 2, 24/4 = 6, 1.5 x 4 = 6) |
+| C27 | Team finishes 4 items a week; boards with 8 and 24 items; starts 6 a week; weeks 0/4/8 with 8/16/24; 1.5 weeks hands-on per item; slowest step = feature acceptance; 5 in deployment with the team's 4 a week passing through in scene 5 (was "5 a week"); final limits 4, 2 and 5 with 8 on the board in scene 10 (was "summing to 8"); 20 cycle times averaging 2 weeks; SLE "3 weeks"; scene-1 "your guess" brackets of about 3 and 1 weeks | invented | illustrative numbers (owner decision 3), tagged "illustrative"; all consistent with C10 (checked: 8/4 = 2, 24/4 = 6, 1.5 x 4 = 6) |
 | C28 | Toy-line formulas TH = min(w / T0, r_b), CT = max(T0, w / r_b); knee w* = r_b T0 | the "best case" of Hopp and Spearman: CT = T0, TH = w / T0 for w <= W0; CT = w / r_b, TH = r_b above; critical WIP W0 = r_b T0 (Gallego's notes, read in full; *Factory Physics* itself not read) | added, sourced; flagged "toy" |
 | C29 | Reader persona (Mara), the stakeholder question, wrong-model voices | invented | explanatory devices |
 | C30 | Push releases work on a schedule or request; pull releases work when the system has room (a pull system controls WIP and observes throughput) | Gallego's notes: "A push system schedules the release of work based on demand forecasts, while a pull system authorizes the release of work based on system status"; Kanban Guide: controlling WIP "should create a pull system" | added, sourced; scene 6 |
