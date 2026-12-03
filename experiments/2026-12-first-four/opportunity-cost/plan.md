@@ -1,5 +1,20 @@
-Status: awaiting owner review - not rendered. Section 3 (comprehension check) revised on 2026-12-03 to the
-measurement protocol in [../README.md](../README.md); the revision note is at the top of section 3.
+Status: approved by owner with changes (2026-12-03) - ready to render
+
+**Change log**
+- 2026-12-03, owner review applied (details and reasons in section 8). Variant: **with prediction prompt**
+  (predict-then-reveal), as planned (owner answer G11: one of the two prompted pages). All four prompts kept (scene-1
+  prediction, scene-3 self-explanation, scene-5 faded twin, scene-8 recall); the scene-1 reveal gains one "why is it
+  different?" line for every pick (RB2). Unanswered questions as pre-filled: Mira, net convention in the main line with
+  the dispute in a details box, economists' data as the hook, dollars, own-numbers fields kept, one definition shown.
+  Font: Literata from the shared page system (G3).
+- 2026-12-03, every added claim sourced before rendering (owner answer "Zusatzbehauptungen"): C12 and C18 now also
+  sourced to Wikipedia "Sunk cost" and CORE's *The Economy*; C13's premises sourced, its last step stays a flagged
+  explanation; new C33-C35 (the "gross" reading, brand spending as a sunk cost, the random-guess line); scene-1 wording
+  corrected to the source ("PhD economists and PhD students", not "annual meetings"). Two new `raw/` notes (section 5).
+- 2026-12-03, RB1 results applied: misconception table with evidence status (section 1.5); the comprehension items
+  were frozen with the RB1 proposals (former section 3.7) and the RB2/RB3 item proposals and moved to
+  [items.md](items.md), which the renderer does not get.
+- 2026-12-03, earlier the same day: section 3 revised to the measurement protocol; RB1 rows and ledger C31-C32 added.
 
 # Plan: Opportunity cost (abstract concept)
 
@@ -8,11 +23,15 @@ revision id not captured, CC BY-SA 4.0).
 Pipeline: steps 1-4 of the [text-to-explanation pipeline](../../../wiki/processes/text-to-explanation-pipeline.md)
 (DRAFT). Owner decisions applied: [owner decisions](../../../wiki/syntheses/owner-decisions.md) 1-4 (single-file
 HTML, static first, at most two interactive elements; devices free, new facts sourced or flagged "added"; this plan
-reviewed before rendering; comprehension and liking measured separately). Output language: English. Date: 2026-12-03.
+reviewed before rendering; comprehension and liking measured separately) and the plan review of 2026-12-03
+([review sheet](../review-sheet.md#entscheidungen-des-owners-2026-12-03): G2 English, G3 one embedded freely licensed
+font, G11 this page with a prediction prompt, added claims sourced before rendering; unanswered questions as
+pre-filled). Output language: English. Date: 2026-12-03.
 
 Per the owner's note on question 1 ("falls wir über Lernerfolg recherchieren müssen, dann plane da Recherche ein"),
-a short research pass on what readers get wrong about opportunity cost was run before writing this plan (section 1.5
-and ledger C20-C29); a fuller research block is proposed in R1 at the end.
+a short research pass on what readers get wrong about opportunity cost was run before writing this plan, and research
+block RB1 completed it (section 1.5, ledger C20-C32, concept page
+[opportunity-cost misconceptions](../../../wiki/concepts/opportunity-cost-misconceptions.md)).
 
 Input passages are cited below as **P1-P12**:
 
@@ -80,17 +99,17 @@ invented persona; chosen because the input's later half speaks to a small busine
 
 | Term or gap | What the expert text leaves implicit | How the page handles it |
 |---|---|---|
-| **choice as a comparison** | P1 says "value of the best alternative", but never says that the cost is therefore not a property of the option itself: the same option has a different cost when the alternatives change | the fork representation (scenes 2-3); check question Q1 changes an alternative |
-| "value" / "benefit" | P1 "value", P2 "benefit", P3 "potential gain": gross or net of what the alternative would have cost you? The input does not say | page uses **net value** (what the alternative would give you minus what it would cost you), the convention of Ferraro and Taylor (C21); the dispute goes to a details box (scene 4) |
-| **source inconsistency 1: two definitions** | P1 defines OC as the value of the best alternative; P5 says it "incorporates all associated costs ... both explicit and implicit", i.e. a total cost of the chosen option. These are two bookkeeping conventions, not one | main line: P1 definition; P5's "explicit plus implicit" appears as the full cost of the chosen branch in scene 5. Both reach the same decision when each item is counted once (O'Donnell, C25); recorded in the ledger |
+| **choice as a comparison** | P1 says "value of the best alternative", but never says that the cost is therefore not a property of the option itself: the same option has a different cost when the alternatives change | the fork representation (scenes 2-3); tested by a frozen item ([items.md](items.md), not given to the renderer) |
+| "value" / "benefit" | P1 "value", P2 "benefit", P3 "potential gain": gross or net of what the alternative would have cost you? The input does not say | page uses **net value** (what the alternative would give you minus what it would cost you), the convention of Ferraro and Taylor (C21) and of CORE's textbook glossary (C18); the dispute goes to a details box (scene 4) |
+| **source inconsistency 1: two definitions** | P1 defines OC as the value of the best alternative; P5 says it "incorporates all associated costs ... both explicit and implicit", i.e. a total cost of the chosen option. These are two bookkeeping conventions, not one | main line: P1 definition; P5's "explicit plus implicit" appears as the full cost of the chosen branch in scene 5. CORE names the two quantities separately: opportunity cost (net benefit of the forgone alternative) and "economic cost" (out-of-pocket cost plus opportunity cost) (C10, C18). Both reach the same decision when each item is counted once (O'Donnell, C25); recorded in the ledger |
 | **source inconsistency 2: implicit = "already occurred"** | P8 says implicit costs "are costs that have already occurred within a project, without exchanging cash"; read literally this describes sunk costs, which P10 says must not influence decisions | page does not repeat the phrase; an implicit cost is defined forward-looking: what you give up by using something you own instead of its best other use. Recorded in the ledger |
 | **source inconsistency 3: "cannot be identified"** | P8 says implicit costs "cannot be clearly identified, defined or reported"; P9 then puts an exact figure on one ($25) | page: "not on any receipt or account, but often estimable" |
 | "depreciation" sentence | P8, last sentence, is unclear ("implicit opportunity costs allow for depreciation of goods ...") | omitted from the page; noted in the ledger |
 | "historical costs" | P10 gives it as an alias of sunk costs | not used on the page (one word for one thing, rubric D2) |
 | "utility" | P5 | glossed once: "anything you value, money or not" |
 | mutually exclusive alternatives | P1 | shown, not named: one evening, one ticket, one branch can be taken |
-| why sunk costs drop out | P10 states the rule, not the reason | scene 7: a sunk cost is on every branch, so it cannot change which branch is best |
-| "assuming the best choice is made" | P2: if you choose badly, the forgone alternative is worth more than what you took | scene 3 decision rule: choose a branch only if it beats the best other branch; reserve check item Q5 (section 3) |
+| why sunk costs drop out | P10 states the rule, not the reason | scene 7: a sunk cost is on every branch, so it cannot change which branch is best (C12; the "cancellation" reason in Wikipedia "Sunk cost") |
+| "assuming the best choice is made" | P2: if you choose badly, the forgone alternative is worth more than what you took | scene 3 decision rule: choose a branch only if it beats the best other branch; reserve item Q5 ([items.md](items.md)) |
 | economic profit as a formula | P11-P12 give the purpose but no numbers | scene 6 with illustrative numbers (flagged) |
 | implicit cost of the $200 trip | P7 and P9 give the two parts but never add them | scene 5: $200 + $25 = $225 full cost |
 
@@ -111,20 +130,22 @@ their conversations with respondents.
 |---|---|---|---|---|---|
 | M1 | "It was free, so it cost me nothing." | **documented with source** (economists) | $0 chosen by 25.1 %; "many decided there must be no opportunity cost if the Clapton concert was free" (Ferraro and Taylor 2005, p. 4; authors "less certain" here than for $40 and $50). Rationale offered by O'Donnell 2009 (argument) | going to the free concert means not going to the other one, which was worth $10 net to you | 1, 3 |
 | M2 | "What I give up is the price of the other option." | **documented with source** (economists); contested as a convention | $40 chosen by 25.6 %; respondents "seemed to conflate the cost of the ticket to see Dylan with the opportunity cost" (same source). Potter and Sanders 2012 (abstract only) call every answer defensible under some accounting (C24) | by not going to Dylan you keep the $40; a price you do not pay is not something you lose | 4 |
-| M3 | "What I give up is the full enjoyment of the other option." | **documented with source** (economists); **contested** as a convention | $50 chosen by 27.6 %, the most chosen; respondents "erroneously believed that only the willingness to pay to see Dylan was relevant" (same source). Some economists call $50 the "gross" opportunity cost (same source, p. 7); a referee suggested some treated the $40 as sunk (footnote 5, plausible only); one-dimensional textbook examples (forgone wages) in 7 of 9 textbooks may feed it (authors' inference) | counting Dylan's $50 but not his $40 ticket counts half the branch; the page's rule "count each piece once" makes either bookkeeping reach the same decision | 4 |
+| M3 | "What I give up is the full enjoyment of the other option." | **documented with source** (economists); **contested** as a convention | $50 chosen by 27.6 %, the most chosen; respondents "erroneously believed that only the willingness to pay to see Dylan was relevant" (same source). Some economists call $50 the "gross" opportunity cost (same source, p. 7, C33); a referee suggested some treated the $40 as sunk (footnote 5, plausible only); one-dimensional textbook examples (forgone wages) in 7 of 9 textbooks may feed it (authors' inference) | counting Dylan's $50 but not his $40 ticket counts half the branch; the page's rule "count each piece once" makes either bookkeeping reach the same decision | 4 |
 | M4 | "A cost is money leaving my account; my own unpaid time and my savings cost nothing." | **documented with source** for consumers (cash vs forgone alternatives); **plausible only** for the business form (unpaid owner salary, capital tied up) | consumers "often fail" to generate the alternatives a purchase displaces (Frederick et al. 2009, abstract and press release, C26); out-of-pocket costs weigh more than forgone gains (Thaler 1980, via the 2017 Nobel background, C31; Mr. H mows his own lawn rather than pay $8); a standard test item offers "money cost" as an option (Shanahan, Foster and Meyer, no response shares). No study of owners ignoring their unpaid salary found | the $25 hour (P9); the unpaid salary turns an accounting profit into an economic loss (scene 6) | 5, 6 |
 | M5 | "I've already paid for it, so I should use it / keep going, or the money is wasted." | **documented with source** (students, theater-goers) | sunk cost effect: full-price season-ticket buyers attended more plays than discount buyers; "over half" chose the dearer, less enjoyable ski trip; motive "not to appear to be wasteful" (Arkes and Blumer 1985, as described in Arkes and Ayton 1999, read in full, C28). Original not fetched; "economics courses did not reduce it" (unverified) | the money is gone on every branch; it cannot make one branch better than another (P10) | 7 |
-| (reserve) | "The opportunity cost is the sum of all the alternatives I gave up." | **not found** | no study found; Frank's NYT definition "the total value of everything you must sacrifice" shows the phrasing in expert writing (assumption that it misleads) | covered by the "only the best other branch" rule in scene 3, reserve check item Q5 and retention item R1 (section 3) | 3 |
-| (reserve) | "I can't price the free concert without knowing what it is worth to me." | **plausible only** (anecdote) | "a couple" of two dozen pre-test colleagues (Ferraro and Taylor 2005, p. 6) | the cost is about the other branch; Clapton's own value only enters the decision, not the cost (scene 2 draws it as "?") | 2, 3 |
-| (not in plan) | "The half of the fee that pays for day two should decide." (distractor C of T2) | **not found** | no study found; a pro-rated variant of M5 (assumption) | see T2 | 7 |
+| (reserve) | "The opportunity cost is the sum of all the alternatives I gave up." | **not found** | no study found; Frank's NYT definition "the total value of everything you must sacrifice" shows the phrasing in expert writing (assumption that it misleads) | covered by the "only the best other branch" rule in scene 3; at the freeze kept out of the scored distractors and coded in the open answer only ([items.md](items.md)) | 3 |
+| (reserve) | "I can't price the free concert without knowing what it is worth to me." | **plausible only** (anecdote) | "a couple" of two dozen pre-test colleagues (Ferraro and Taylor 2005, p. 6) | the cost is about the other branch; Clapton's own value only enters the decision, not the cost (scene 2 draws it as "?"); coded in the open answer | 2, 3 |
+| (dropped) | "Only the part of a prepaid fee that covers what is left should decide." (a former item distractor) | **not found** | no study found; a pro-rated variant of M5 (assumption) | removed from the items at the freeze | 7 |
 
 Related evidence on difficulty (not misconceptions as such): opportunity cost is treated as a "threshold concept"
 in economics education (Shanahan, Foster and Meyer, C29); O'Donnell (2009) argues it is "not a simple concept but a
 difficult one" (C25). Ferraro and Taylor report that undergraduates who had taken an economics course answered their
 question correctly less often (7.4 %) than those who had not (17.2 %) (C23). **Framing:** asked for the minimum value
 of Clapton that makes his concert the better choice instead of "the opportunity cost", 15 of 34 economists (44 %)
-answered correctly, against 21.6 % (Ferraro and Taylor, pp. 7-8, C32). Consequences for the items: section 3,
-"RB1 consequences for the items".
+answered correctly, against 21.6 % (Ferraro and Taylor, pp. 7-8, C32). **Items:** the RB1 proposals were applied at
+the item freeze ([items.md](items.md), change log; not given to the renderer): scored distractors now stand only for
+documented models (M1-M5); where an item tests M4's business form, which is plausible only, its error rate is new
+evidence; the two undocumented ideas are coded in the open answer.
 
 ### 1.6 Extracted model
 
@@ -219,154 +240,31 @@ attempt-first element.
 
 ---
 
-## 3. Comprehension check (written before the storyboard; revised 2026-12-03)
+## 3. Comprehension check
 
-Kept out of the page and out of the renderer's context: the renderer receives this plan with section 3 removed.
-The format follows the measurement protocol in the [experiment README](../README.md#5-measuring-comprehension),
-which applies the [measuring-explanations strand](../../../wiki/syntheses/strand-measuring-explanations.md):
-4 transfer items (three-option multiple choice; one predict, one why, one apply to a new case, one two-tier
-misconception item), 2 retention items, 1 open diagnostic answer. Answered right after reading, with the page
-removed. Order: transfer items first, one per screen, no going back, the two-tier item last; then retention; then the
-open answer. Option order is shuffled per reader (assumption: enough against position cues). None of the items uses
-the page's numbers or examples, except the retention items, which ask what the page said. The Ferraro-Taylor
-question is on the page and is not used as an item.
+**Frozen on 2026-12-03 in [items.md](items.md)** (item freeze, README step 2). The renderer and the rubric reviewer
+receive this plan **with section 3 removed** and never see `items.md`.
 
-**Revision note (2026-12-03).** The first version (Q1-Q6, open answers with numbers) was revised where the
-measurement strand calls an item weak:
-- All items were open answers. They are now three-option multiple choice, with one two-tier item (T4). Reason:
-  closed items correlate highly with constructed answers and avoid LLM-written free text (Rodriguez, snippet level;
-  Veselovsky et al.).
-- **Q1 (free ticket with resale value) had five named wrong answers.** It is now the two-tier item T4. Part 1 keeps
-  the three answers that map to documented misconceptions ($0 = M1, $40, $50 = M3). Part 2 adds the reason tier,
-  which catches readers who pick the right number ($40) for M2's reason (the other concert's ticket price). That is
-  the case Treagust's two-tier format was built for.
-- **Q2 had an ambiguous key** ("accept 'it depends'"). It is moved to the reserve.
-- **The set had no predict item.** T1 is new. It predicts how the cost changes when an alternative changes, a point
-  of the extracted model (section 1.4: "the same option has a different cost when the alternatives change").
-- Q5 ("only the best, not the sum") is moved to the reserve, and the "only the best alternative" point is now in
-  retention item R1. The undocumented sum misconception stays a reserve candidate, as in section 1.5.
-- Two retention items were added (Mayer), and one open "why" answer (W) as a diagnostic that is not scored.
-- "Ideally after a delay" became immediate testing, with an optional delayed retest after 3-5 days (README).
-- Liking is no longer "clarity 1-5 and beauty 1-5 after the questions". It is now the protocol's instruments,
-  collected before the items (3.6).
-- Owner question R1 (d) asked whether a reworded Ferraro-Taylor question could serve as a pre/post measure. The
-  protocol answers no: a pretest on the same items raises later scores on those items (prequestion effect, g = 0.54,
-  [St. Hilaire et al. 2024](../../../raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md)).
-  A separate no-text group gives the baseline instead.
+Summary of what was frozen (details, keys and evidence per option in `items.md`): 4 transfer items (T1 predict, in
+decision wording: the cinema raises its price, what happens to the least the free museum evening must be worth; T2
+why: the second day of a useless prepaid course against a client job; T3 apply: a baker's books against a salaried job
+and her savings' return; T4 two-tier: a free ticket with a resale value and a better concert elsewhere), 2 retention
+items (R1 the definition, R2 an implicit cost of Mira's trip), 1 open "why" answer W (coded for M1-M5 and the two
+undocumented ideas), 2 reserves (Q2 tax return, Q5 sum vs best). T1 and T4 are tagged prediction-near, T2 and T3
+prediction-far (RB2). The RB1 proposals of the former section 3.7 and the RB2 and RB3 item proposals were applied at
+the freeze; the changes are listed in the change log of `items.md`.
 
-### 3.1 Transfer items (scored; the primary comprehension score, 0-4)
+The constraints the freeze puts on the page are listed at the top of section 4, which the renderer does get; they
+say what the page must not show, not what the items ask.
 
-**T1 (predict; M2, M1; new).** You have a free museum pass for tonight that cannot be resold. Your best alternative
-is the cinema: the ticket costs $12 and the film is worth $30 to you. Then the cinema raises its price to $20. What
-happens to the opportunity cost of using the museum pass?
-- A) It goes up, because the alternative you give up now costs more.
-- B) It goes down, because the cinema evening would now leave you a smaller net gain.
-- C) It stays at zero, because the museum pass is free either way.
-- *Key:* B (from $18 to $10). *Distractors:* A = M2 (the price of the other option is what you give up); C = M1.
-- *No-text risk:* medium (assumption).
+**Liking** (separate score, never added to comprehension): collected after reading and before the items, while the
+page is still visible: VisAWI-S (4 items, 7-point, "site" reworded to "page"), 3 extraneous-load items
+reverse-scored as perceived clarity (Leppink, 0-10), and 1 feeling-of-learning item (5-point). Details and sources in
+the [README](../README.md#6-measuring-liking).
 
-**T2 (why; M5; from Q3).** You paid $400, non-refundable, for a two-day course. After day one you find it useless.
-Day two clashes with a client job worth $350 to you. What should decide whether you go to day two?
-- A) The $400: skipping day two would waste the money already paid.
-- B) What day two is worth to you, compared with the $350 job.
-- C) The $200 of the fee that pays for day two, compared with the $350 job.
-- *Key:* B. *Distractors:* A = M5 (sunk cost); C = the half-fee wrong model from Q3.
-- *No-text risk:* high (assumption): the sunk-cost fallacy is widely taught. The human no-text group decides.
-
-**T3 (apply to a new case; M4; from Q4).** A baker's books show a profit of $30,000 for the year. She works full time
-in the shop without a salary, and $100,000 of her own savings are tied up in it; elsewhere they would earn 3 %
-($3,000 a year). A supermarket would hire her as a manager for $40,000 a year. In money alone, how much better or
-worse off is she by keeping the bakery rather than taking the job and investing her savings?
-- A) $30,000 better off.
-- B) $10,000 worse off.
-- C) $13,000 worse off.
-- *Key:* C (30,000 - 40,000 - 3,000). *Distractors:* A = M4 (only receipts count); B = the savings forgotten
-  (partial M4).
-- *Note:* "in money alone" excludes the non-money value of independence (P5), which the page treats in scene 6.
-- *No-text risk:* medium (assumption).
-
-**T4 (two-tier misconception item; M1, M2, M3; from Q1).** You won a free ticket to a concert tonight. You could
-resell it for $30. Your favourite alternative is a second concert the same night: its ticket costs $40 and you would
-pay up to $50 to see it. There are no other costs.
-- *Part 1. What is the opportunity cost of going to the free concert?*
-  - A) $0
-  - B) $40
-  - C) $50
-- *Part 2. Why?*
-  - a) Because the second concert's ticket costs $40.
-  - b) Because you give up the $30 resale plus the $10 the second concert leaves you after its ticket.
-  - c) Because a free ticket costs you nothing you have to pay.
-- *Key:* B + b, scored 1 only as a pair; part 1 alone is recorded too. *Distractors:* A and c = M1; C = M3 (gross
-  enjoyment); B with a = M2 (right number, wrong reason).
-- *Not answerable by recall:* the page's puzzle has no resale value, so the reader must rebuild the best
-  alternative.
-- *No-text risk:* low for the pair (assumption). Ferraro and Taylor's economists mostly missed the simpler version
-  (section 1.5).
-
-### 3.2 Retention items (scored separately, 0-2)
-
-**R1.** How does the page define the opportunity cost of a choice?
-- A) The price you pay for the option you choose.
-- B) The value of the best option you give up.
-- C) The total value of all the options you give up.
-- *Key:* B (scene 3; P1). *Distractors:* A = a cost is money paid (M4-type); C = the sum misconception (reserve
-  candidate in 1.5).
-
-**R2.** Which of these is an implicit cost of Mira's shopping trip on the page?
-- A) The $200 she paid for the office supplies.
-- B) The pay she could have earned in the hour the trip took.
-- C) The $6,000 she spent last year on her website.
-- *Key:* B (scene 5; P9). *Distractors:* A = explicit cost; C = sunk cost.
-
-### 3.3 Open diagnostic answer (not scored)
-
-**W.** A friend's small business shows a profit of $40,000 in its books, and she says this proves that running it
-beats taking a job. In one or two sentences: what would you need to know before agreeing, and why? (Paste disabled.
-Coded for M1-M5 and for misconceptions not on the list.)
-
-### 3.4 Reserve items (swap in if an item fails the pilot)
-
-- **Q2 (M4; tax return).** 5 hours of your own work against an accountant's $200, with paid client work at $60 an
-  hour available. Three options: doing it yourself, because it is free (M4); the accountant, cheaper by $100 (key);
-  the accountant costs $200 more. The stem must say that the client work is certain, which removes the ambiguity of
-  the first version.
-- **Q5 (sum vs best; decision rule).** Shift $80, helping a friend $30, lake $50; you chose the lake. Three options:
-  $110 (sum); $80 (key); $30 (the cheapest alternative).
-- **Q6 (convention).** Original wording; use it only if the owner keeps the convention dispute in the main line
-  (owner question R3).
-
-### 3.5 Screening status
-
-| Check | Status |
-|---|---|
-| Haladyna lint (LLM critic) | not run |
-| Option lengths balanced, no word echoes between stem and key | checked by hand at writing |
-| Leave-one-out | by hand: T4 part 2 (b) shows the "resale plus net" reasoning that helps T1, so T4 comes last among the transfer items; R1 states the definition, so retention comes after transfer |
-| No-text screen, model (novice role-play with a weaker model) | not run |
-| Human no-text group | round 2 (README) |
-
-### 3.6 Liking (separate score, never added to comprehension)
-
-Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
-"site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
-feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
-
-### 3.7 RB1 consequences for the items (2026-12-03; proposed, not yet applied)
-
-From the evidence status in 1.5 and the [concept page](../../../wiki/concepts/opportunity-cost-misconceptions.md).
-The owner decides; the items above are unchanged until then.
-
-| Item | Distractor | Status of its misconception | Proposal |
-|---|---|---|---|
-| T1 | A = M2, C = M1 | both documented | **Change C to M3**: "It stays the same, because the film is still worth $30 to you." M3 ($50, 27.6 %) is the most chosen documented error and has no option in T1, while M1 is caught twice in T4. **Reframe the stem as a decision** ("what happens to the least the museum evening must be worth to you for it to be the better choice?"): with the label "opportunity cost" the key B depends on the net convention, which Potter and Sanders contest; the decision answer (from $18 to $10) holds under every bookkeeping, and the decision framing raised economists' accuracy from 21.6 % to 44 % (C32), so the no-text screen must recheck difficulty |
-| T2 | A = M5, C = half-fee model | M5 documented; half-fee **not found** | **Replace C** with a documented model: "That going to day two costs nothing extra, since it is already paid for." (M1 transferred to a prepaid good: zero price taken as zero cost; the client job is ignored. Its reason differs from A, which is about waste, so the two stay distinguishable in the analysis.) Keep A. If the owner keeps the half-fee option, label it undocumented in the analysis |
-| T3 | A = M4, B = savings forgotten | M4 documented for consumers only; business form and "savings forgotten" **plausible only** | Keep; record in the analysis that this item tests the undocumented business form of M4, so a high error rate on A is new evidence, not a replication |
-| T4 part 1 | A $0 = M1, C $50 = M3 | documented; M3 contested | Keep the options. Consider the decision framing for the stem as in T1 ("the least the free concert must be worth to you for you to go"; key unchanged at $40, since selling the ticket and going to the other concert are compatible). Under a gross reading, $80 (resale plus full value) could be defended and is not offered (assumption about how Potter and Sanders' accountings extend to resale) |
-| T4 part 2 | a = M2, c = M1 | documented | Keep; the reason tier matches the authors' reported reasons for $40 and $0 |
-| R1 | A = cash model, C = sum | cash model documented (consumers; a TEL item uses "money cost"); sum **not found** | **Change C to M2**: "The price of the best option you give up." Documented (25.6 % among economists) and closer to the key than the sum option, so it discriminates retention of "value, not price" |
-| R2 | A = explicit, C = sunk | category confusions, not misconceptions | Keep |
-| Q5 (reserve) | $110 = sum | **not found** | Lower priority among reserves; swap in Q2 first |
-| W | coded for M1-M5 | - | Add two codes from 1.5: "needs Clapton's own value" (anecdotal) and "sum of alternatives" (not found), so the open answers can show whether they occur |
+History of this section: first version Q1-Q6 as open answers; revised on 2026-12-03 to the measurement protocol
+(T1-T4, R1-R2, W, reserves; revision note in the earlier version of this plan); RB1 proposals (section 3.7) written
+the same day; frozen and moved to `items.md` at the owner review.
 
 ---
 
@@ -385,22 +283,36 @@ Scope line under the title: "What a choice really costs. Opportunity cost from o
 used here (net values); other bookkeeping reaches the same decisions. Personal values and Mira's figures are
 illustrative."
 
+**Constraints from the item freeze (2026-12-03).** So that the page teaches the idea and not the test's answers:
+- No example in which an alternative's price changes, and no control on the concert prices.
+- No free ticket with a resale value in numbers; the scene-7 callback ("this is why the puzzle said the ticket has no
+  resale value") stays one sentence without numbers.
+- No prepaid course, trip or event in scene 7; the sunk example stays Mira's website and branding.
+- Mira's studio figures contain no savings, capital or interest; scene 5 may name "your savings" in words only.
+- Add no worked numerical example beyond those in this storyboard (concert $0/$10/$40/$50, supply run $200/$25, faded twin
+  $150 and 4 hours, Mira's studio figures and slider ranges, $6,000 website).
+
 ### Scene 1. A free ticket: what does it cost?
 - **New thing:** the puzzle (a free thing can have a cost).
-- **Prose gist:** One short paragraph, then the question exactly as Ferraro and Taylor posed it (C20): free Clapton
+- **Prose gist:** One short paragraph, then the question exactly as Ferraro and Taylor posed it (C19): free Clapton
   ticket with no resale value, Dylan the same night, Dylan ticket $40, you would pay up to $50 to see Dylan, no other
-  costs; what is the opportunity cost of seeing Clapton? "Pick an answer before reading on." After the pick: 199
-  economists at their 2005 annual meetings answered this; the answer the authors intended, $10, was the least chosen.
+  costs; what is the opportunity cost of seeing Clapton? "Pick an answer before reading on." After the pick: 199 PhD
+  economists and PhD students at the 2005 ASSA meetings in Philadelphia answered this (C20); the answer the authors
+  intended, $10, was the least chosen.
   The rest of the page shows why $10, and why each other answer is tempting.
 - **Figure (after the pick):** horizontal bars, one per answer, in answer order ($0, $10, $40, $50), axis 0-30 %:
   25.1, 21.6, 25.6, 27.6 % (C20). $10 bar vermillion, labelled "intended answer: least chosen"; others grey. A dashed
-  vertical reference at 25 % labelled "if everyone had guessed at random". The reader's choice marked by an ink ring
+  vertical reference at 25 % labelled "if everyone had guessed at random" (C35). The reader's choice marked by an ink ring
   "your answer". Headline annotation: "Most economists missed it too." Caption: "199 economists and PhD students at the
   2005 ASSA meetings (Ferraro and Taylor 2005)."
 - **Interaction 1 (prediction):** four native buttons ($0, $10, $40, $50) in a fieldset. Answer and chart hidden
   until a button is pressed. Reveal sentence ties back to the choice: "$0 is tempting because the ticket is free; see
   scene 3" / "$40: see scene 4" / "$50: see scene 4" / "$10: you are in the 21.6 %. Can you say why the others are
-  wrong? Scene 4." What it should make the reader think: "if it's free, why is it not zero?" Default state without JS:
+  wrong? Scene 4." For the three other picks the reveal adds one "why is it different?" line before the pointer: "The
+  intended answer is not yours. Before reading on: what does going to Clapton make you give up?" (RB2: the gap is
+  shown in the figure, the reader's pick ringed, and named in one line, the conditions under which predicting helped in
+  Kim et al. 2017; no answer field, the line is a thought prompt only.) What it should make the reader think: "if it's
+  free, why is it not zero?" The pick is logged by the test-time hook (README section 8). Default state without JS:
   question plus a `<details>` "show how economists answered", so the untouched page carries the point.
 - **Details:** "This is hard for students too: undergraduates who had taken an economics course got it right less
   often (7.4 %) than those who had not (17.2 %)" (C23).
@@ -443,7 +355,7 @@ illustrative."
 - **Prose gist:** $0 looks only at Clapton's price (M1). $40 counts Dylan's ticket as the thing you lose, but by not
   going you keep that $40 (M2). $50 counts Dylan's enjoyment but forgets you would have paid $40 for it (M3). The
   authors' reading of why people chose each answer is quoted, not guessed (C22). Granting what is right: $50 is a
-  real number in the problem, and some economists call it the "gross" cost; what matters is that every piece is
+  real number in the problem, and some economists call it the "gross" cost (C33); what matters is that every piece is
   counted once.
 - **Figure (contrasting cases):** four small forks in a row (two by two on a phone), same axis and encoding as scene
   3, all grey except the one piece each answer looks at, in ink, with the answer as panel title: "$0: only Clapton's
@@ -461,7 +373,7 @@ illustrative."
 - **New thing:** explicit vs implicit cost; full cost = both.
 - **Prose gist:** Mira leaves work for an hour and spends $200 on office supplies (P7). The $200 is on the receipt:
   an explicit cost, cash out (P6). The hour she could have billed at $25 is on no receipt: an implicit cost, value
-  given up (P9). The trip costs her $225 (computed). Implicit costs are opportunity costs of using something you
+  given up (P9). The trip costs her $225 (computed, C10). Implicit costs are opportunity costs of using something you
   already own, your time, your equipment, your savings, instead of its best other use (P8, wording adapted, see 1.4);
   they are not on any account, but they can often be estimated. The broken printer has both kinds: the technician's
   bill and the work that could not be printed (P7, P9). The $10 Dylan evening was an implicit cost too.
@@ -508,11 +420,13 @@ illustrative."
 ### Scene 7. Money already spent sits before the fork
 - **New thing:** why sunk costs drop out.
 - **Prose gist:** Last year Mira spent $6,000 on her website and branding (illustrative). It cannot be recovered
-  (P10). Voice M5 fairly: walking away feels like wasting it. But the $6,000 is gone on every road: if she keeps the
+  (P10; brand promotion is a standard example of a cost that cannot be recovered, C34). Voice M5 fairly: walking away
+  feels like wasting it (the documented motive, C28; not cited on the page). But the $6,000 is gone on every road: if she keeps the
   studio, it is spent; if she takes the job, it is spent. Something that is the same on every road cannot make one
-  road better than another, which is why sunk costs "should not influence present or future ... decisions" (P10).
-  Whatever she could still sell is not sunk: if her equipment would fetch money, keeping it costs her that amount,
-  an implicit cost (follows from P10 "cannot be recovered" and P8; added explanation). Callback: this is why the
+  road better than another (C12), which is why sunk costs "should not influence present or future ... decisions"
+  (P10). Whatever she could still sell is not sunk: if her equipment would fetch money, keeping it costs her that
+  amount, an implicit cost (C13: its premises are sourced, the step is reasoning; the prose says "it follows that",
+  so the reader sees it as an inference, not a quoted fact). Callback in one sentence, no numbers: this is why the
   puzzle said the ticket "has no resale value".
 - **Figure (contrasting cases):** two forks side by side, same $ axis, branches "keep the studio" and "take the job",
   drawn with the scene-6 default values (fixed, not linked to the sliders, so the picture is stable). Left, "counting
@@ -545,42 +459,50 @@ illustrative."
 
 ## 5. Claims ledger
 
-"Input" = [input.md](input.md). Numbers verbatim from the source. "Added" = not in the input.
+"Input" = [input.md](input.md). Numbers verbatim from the source. "Added" = not in the input. Every added claim used on
+the page was checked against its source on 2026-12-03 (Ferraro and Taylor re-read for C19-C22, C32-C33, C35); each
+source has a `raw/` note in `raw/experiment-research/`. Status of the owner's rule "added claims sourced before
+rendering, else flagged or dropped": all added factual claims on the page sourced; one reasoning step (C13) stays
+visibly flagged as an inference in the prose; nothing dropped. Rows marked "analysis only" or "not used" are not on the
+page.
 
 | # | Claim on the page | Source | Status |
 |---|---|---|---|
 | C1 | OC is the value of the best alternative forgone; limited resources; mutually exclusive alternatives | P1 | input |
 | C2 | Assuming the best choice is made, OC is the benefit of the second-best choice not enjoyed | P2 | input |
-| C3 | "the loss of potential gain from other alternatives when one alternative is chosen" (NOAD) | P3 | input (not shown on page unless the owner wants it, R7) |
+| C3 | "the loss of potential gain from other alternatives when one alternative is chosen" (NOAD) | P3 | input; not shown on the page (R7 default: one definition only) |
 | C4 | OC relates scarcity and choice; aim: efficient use of scarce resources | P4 | input (page: "the point of thinking this way") |
 | C5 | OC includes explicit and implicit costs; not only money: output forgone, lost time, pleasure, any benefit that provides utility | P5 | input |
 | C6 | Explicit costs: direct, cash or physical transfer, out-of-pocket, have a dollar value; listed in a firm's accounts | P6 | input |
 | C7 | Leaving work for an hour and spending $200 on office supplies: explicit cost $200; printer: amount paid to the repair technician | P7 | input, verbatim numbers |
 | C8 | Implicit costs: OC of using resources one owns; hidden; not recorded for accounting; small business owner not taking a salary | P8 | input. Page omits "already occurred within a project" (conflicts with P10) and the depreciation sentence (unclear); "cannot be clearly identified" softened to "not on any account, often estimable" because P9 quantifies one. Inconsistencies recorded in 1.4 |
 | C9 | Hourly rate $25: implicit cost $25 "that they could have earned instead"; printer: production time lost | P9 | input, verbatim numbers |
-| C10 | Full cost of the supply run $225 | computed from C7 + C9 | added, computed |
+| C10 | Full cost of the supply run $225 | computed from C7 + C9; the summing of cash paid and value given up matches CORE's "economic cost", "The out-of-pocket cost of an action, plus the opportunity cost" (The Economy 1.0, glossary and section 3.3, https://books.core-econ.org/the-economy-v1/book/text/03.html#33-opportunity-costs, [note](../../../raw/experiment-research/core-econ-the-economy-3-3-opportunity-costs-and-glossary.md)) | added, computed; the summing rule sourced |
 | C11 | Sunk costs: already incurred, cannot be recovered, should not influence present or future decisions | P10 | input |
-| C12 | A sunk cost is the same on every branch, so it cannot change which branch is best | derived from C11 and the model in 1.6 | added explanation (reasoning, not a new fact) |
-| C13 | Anything still recoverable (resale value) is not sunk; keeping it costs its resale value | derived from C11 ("cannot be recovered") and C8 | added explanation, flagged as such in prose |
+| C12 | A sunk cost is the same on every branch, so it cannot change which branch is best | derived from C11 and the model in 1.6; stated as a principle in Wikipedia, "Sunk cost" (revision 1380727336), section "Bygones principle": costs incurred before a decision "have already been incurred no matter what decision is made", and by "cancellation" it is rational to disregard any state that "yields the same outcome regardless of one's choice", https://en.wikipedia.org/wiki/Sunk_cost ([note](../../../raw/experiment-research/wikipedia-en-sunk-cost.md)) | added, sourced (tertiary source; the article's primary references are not read). The article also records exceptions (reputation, private information); not relevant to Mira's personal choice, not on the page |
+| C13 | Anything still recoverable (resale value) is not sunk; keeping it costs its resale value | premises sourced: a sunk cost is one that "cannot be recovered" (P10; Wikipedia "Sunk cost", lead, [note](../../../raw/experiment-research/wikipedia-en-sunk-cost.md)); implicit cost = opportunity cost of using what you own (P8); keeping and selling a good are alternative actions (CORE glossary, "reservation price": "keeping the good is the potential seller's reservation option", [note](../../../raw/experiment-research/core-econ-the-economy-3-3-opportunity-costs-and-glossary.md)). No source states the conclusion in these words | added explanation, **flagged** in prose as an inference ("it follows that"); not dropped because it carries the scene-7 callback to the puzzle's "no resale value" |
 | C14 | Accounting profit reports fiscal performance from tangible, measurable items (wages, rent); OC not considered; does not "infer anything about relative economic profitability" | P11 | input |
 | C15 | Economic profit includes OC to support decisions about allocation and reallocation | P12 | input |
 | C16 | Mira, her studio figures ($70,000 revenue, $22,000 expenses, $48,000 accounting profit, $55,000 job, $6,000 website, independence value) | invented | illustrative numbers and persona (owner decision 3), tagged "illustrative" on the page; arithmetic computed |
 | C17 | "Stay home" branch worth $0 net | invented | explanatory device, tagged in the figure |
-| C18 | Net-value bookkeeping (value minus cash cost) for each branch | Ferraro and Taylor (C21) | convention, named on the page |
+| C18 | Net-value bookkeeping (value minus cash cost) for each branch | Ferraro and Taylor (C21); CORE glossary: opportunity cost is "the net benefit of the foregone alternative", https://books.core-econ.org/the-economy-v1/book/text/50-02-glossary.html ([note](../../../raw/experiment-research/core-econ-the-economy-3-3-opportunity-costs-and-glossary.md)) | added, sourced; convention, named on the page; contested (C24) |
 | C19 | The concert question text (free Clapton ticket, no resale value; Dylan $40; willing to pay up to $50; no other costs; options $0/$10/$40/$50) | Ferraro and Taylor 2005, "Do Economists Recognize an Opportunity Cost When They See One? A Dismal Performance from the Dismal Science", Contributions in Economic Analysis & Policy, https://doi.org/10.2202/1538-0645.1469; full text read from https://mirror.explodie.org/ferrarotaylorbep.pdf (manuscript version); adapted by the authors from Frank and Bernanke's textbook | added, sourced (verbatim question) |
-| C20 | 199 respondents at the 2005 ASSA meetings; $0: 50 (25.1 %), $10: 43 (21.6 %), $40: 51 (25.6 %), $50: 55 (27.6 %); "The correct answer, $10, was the least popular" | same, Table 2 | added, sourced, verbatim numbers. Robert H. Frank, "The Opportunity Cost of Economics Education", New York Times, 1 September 2005 (copy at https://www.viet-studies.com/kinhte/Econ_OpCost_NYT.pdf) reports the same 21.6 % and "almost 200" respondents |
+| C20 | 199 respondents, PhD economists and PhD students, at the 2005 ASSA meetings in Philadelphia; $0: 50 (25.1 %), $10: 43 (21.6 %), $40: 51 (25.6 %), $50: 55 (27.6 %); "The correct answer, $10, was the least popular" | same, survey design section and Table 2 (re-read 2026-12-03). Robert H. Frank, "The Opportunity Cost of Economics Education", New York Times, 1 September 2005 (copy at https://www.viet-studies.com/kinhte/Econ_OpCost_NYT.pdf, read in full in RB1; the copy returned an empty file on 2026-12-03) reports the same 21.6 % and "almost 200" respondents | added, sourced, verbatim numbers. Scene 1 wording corrected at the owner review: "PhD economists and PhD students at the 2005 ASSA meetings", not "their 2005 annual meetings" (the source does not say "annual") |
 | C21 | $10 is the net benefit forgone: $50 benefit minus $40 cost of the Dylan concert | same, p. 3 ("the net benefit forgone") | added, sourced |
 | C22 | Reasons per wrong answer: $50 "only the willingness to pay to see Dylan was relevant"; $40 "conflate the cost of the ticket to see Dylan with the opportunity cost"; $0 "no opportunity cost if the Clapton concert was free" | same, p. 4 | added, sourced; the authors' interpretation from conversations, said so on the page |
 | C23 | Undergraduates: 7.4 % correct with a prior economics course, 17.2 % without (358 students, first week of an introductory course); 7 of 9 introductory textbooks do not give enough to answer the question | same, pp. 9-10 | added, sourced (details box and analysis only) |
 | C24 | Some economists argue the question is ambiguous: Potter and Sanders show "every answer to the multiple-choice question is defensible" under alternative accounting methods | Potter and Sanders 2012, Southern Economic Journal 79(2), 248-256, https://doi.org/10.4284/0038-4038-2011.218; **abstract only** (via OpenAlex; no open copy found in RB1); context: Journal of Economic Education 47(1) 2016 symposium (Parkin and comments), read only via a secondary summary; [raw note](../../../raw/experiment-research/potter-sanders-2012-and-jee-2016-opportunity-cost-definition-dispute.md) | added, sourced (abstract level); contradiction with C20-C21 recorded on the page, not resolved |
 | C25 | The same optimal decision follows "either on the basis of explicit costs alone, or on the more standard procedure of combining explicit costs and implicit (or opportunity) costs"; OC "not a simple concept but a difficult one" | O'Donnell 2009, "The Concept of Opportunity Cost: Is It Simple, Fundamental or Necessary?", Australasian Journal of Economics Education 6(1), 21-37, https://opus.lib.uts.edu.au/bitstream/10453/17209/1/2010006302OK.pdf | added, sourced (full text read); supports the "count each piece once" rule |
-| C26 | Consumers often fail to generate the alternatives a purchase displaces; cues to consider OC reduce purchase rates | Frederick, Novemsky, Wang, Dhar and Nowlis 2009, "Opportunity Cost Neglect", Journal of Consumer Research 36(4), 553-561, https://doi.org/10.1086/599764; **abstract** (via OpenAlex) and press release (ScienceDaily, 12 May 2009, https://www.sciencedaily.com/releases/2009/05/090512102558.htm); full paper not read (repository copy blocked in RB1); [raw note](../../../raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md) | added, sourced (analysis only; not shown on page unless R4 says so) |
-| C27 | Stereo anecdote ($1,000 vs $700 and "$300 worth of CDs") | Yale SOM news post, 9 December 2009, https://som.yale.edu/news/2009/12/another-shopping-tip-consider-opportunity-costs (secondary) | not used on the page; recorded as a candidate hook |
+| C26 | Consumers often fail to generate the alternatives a purchase displaces; cues to consider OC reduce purchase rates | Frederick, Novemsky, Wang, Dhar and Nowlis 2009, "Opportunity Cost Neglect", Journal of Consumer Research 36(4), 553-561, https://doi.org/10.1086/599764; **abstract** (via OpenAlex) and press release (ScienceDaily, 12 May 2009, https://www.sciencedaily.com/releases/2009/05/090512102558.htm); full paper not read (repository copy blocked in RB1); [raw note](../../../raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md) | added, sourced (analysis only; not on the page: R4 default keeps the economists' hook) |
+| C27 | Stereo anecdote ($1,000 vs $700 and "$300 worth of CDs") | Yale SOM news post, 9 December 2009, https://som.yale.edu/news/2009/12/another-shopping-tip-consider-opportunity-costs (secondary) | not used on the page (R4 default) |
 | C28 | Sunk cost effect: people continue or choose because of money already spent; motive: not wanting to appear wasteful | Arkes and Blumer 1985, "The psychology of sunk cost", Organizational Behavior and Human Decision Processes 35(1), 124-140, https://doi.org/10.1016/0749-5978(85)90049-4; original **not fetched** (host failed in RB1); theater and ski-trip studies read as described in Arkes and Ayton 1999, Psychological Bulletin 125(5), 591-600 (full text); [raw note](../../../raw/experiment-research/arkes-blumer-1985-sunk-cost-via-arkes-ayton-1999.md) | analysis only (M5 status); share and sample details of the 1985 studies (unverified); not shown on page |
 | C29 | Opportunity cost treated as a threshold concept in economics education; OC scores barely changed over a semester (3.58 to 3.68 of 5); a TEL item offers "money cost" as an option | Shanahan, Foster and Meyer, "Operationalising a Threshold Concept in Economics: A Pilot Study Using Multiple Choice Questions on Opportunity Cost", International Review of Economics Education 5(2), https://www.economicsnetwork.ac.uk/iree/v5n2/shanahan.pdf (full text read; year not printed in the PDF); [raw note](../../../raw/experiment-research/shanahan-foster-meyer-opportunity-cost-threshold-concept-mcq.md) | analysis only |
 | C30 | Reader persona, wrong-model voices, the fork metaphor, "receipt / no receipt" framing, faded-twin shop (4 hours, $150) | invented | explanatory devices |
-| C31 | Out-of-pocket costs are felt as losses and weigh more than opportunity costs, felt as forgone gains (Mr. H mows his own lawn rather than pay $8, would not mow a neighbour's for $20) | Thaler 1980, "Toward a positive theory of consumer choice", Journal of Economic Behavior & Organization 1(1), 39-60, **not read**; account and quotation in the Scientific Background on the 2017 Economics Nobel, https://www.kva.se/app/uploads/2017/10/scibackeken17.pdf; [raw note](../../../raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md) | analysis only (M4 status); candidate hook for M4 if the owner wants one |
-| C32 | Reworded as "what is the minimum amount (in dollars) you would have to value seeing Eric Clapton for you to choose his concert?", 15 of 34 economists (44 %) answered correctly, significantly more than 21.6 % | Ferraro and Taylor 2005, pp. 7-8 (full text); [raw note](../../../raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md) | analysis only (item framing, 3.7); candidate for the scene 4 details box |
+| C31 | Out-of-pocket costs are felt as losses and weigh more than opportunity costs, felt as forgone gains (Mr. H mows his own lawn rather than pay $8, would not mow a neighbour's for $20) | Thaler 1980, "Toward a positive theory of consumer choice", Journal of Economic Behavior & Organization 1(1), 39-60, **not read**; account and quotation in the Scientific Background on the 2017 Economics Nobel, https://www.kva.se/app/uploads/2017/10/scibackeken17.pdf; [raw note](../../../raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md) | analysis only (M4 status); not on the page |
+| C32 | Reworded as "what is the minimum amount (in dollars) you would have to value seeing Eric Clapton for you to choose his concert?", 15 of 34 respondents (44 %) answered correctly, significantly more than 21.6 % (chi-square 7.87, p = 0.005); a little over half of the 34 were ASSA participants, the rest from economics departments at three PhD-granting universities in Georgia | Ferraro and Taylor 2005, pp. 7-8 (re-read 2026-12-03); [note](../../../raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md) | analysis only (item framing, see [items.md](items.md)); not on the page |
+| C33 | Some economists call $50 the "gross" opportunity cost (as opposed to the "net" $10) | Ferraro and Taylor 2005, p. 7: colleagues proposed that $50 choosers "were focused on the 'gross' opportunity cost as opposed to the 'net' opportunity cost"; the authors reply that this cannot explain the $40 and $0 answers (re-read 2026-12-03); [note](../../../raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md) | added, sourced (scene 4 prose); was in the storyboard without a ledger row |
+| C34 | Spending on a brand (Mira's website and branding) is a standard example of a cost that cannot be recovered, i.e. sunk | Wikipedia, "Sunk cost" (revision 1380727336): "A common example of a sunk cost for a business is the promotion of a brand name"; such marketing costs "cannot normally be recovered", https://en.wikipedia.org/wiki/Sunk_cost ([note](../../../raw/experiment-research/wikipedia-en-sunk-cost.md)) | added, sourced (scene 7); the $6,000 itself stays illustrative (C16) |
+| C35 | Reference line at 25 %: what four options would each get if everyone had guessed at random | computed (1 in 4); the authors write that the economists' answers "appear to be randomly distributed across possible answers" (Ferraro and Taylor 2005, p. 3, re-read 2026-12-03); [note](../../../raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md) | added, computed; the label says "if everyone had guessed", not that they guessed (the pre-test respondents said they had not guessed, p. 6) |
 
 ---
 
@@ -589,9 +511,11 @@ illustrative."
 - **Format:** one self-contained HTML file, no network requests, no libraries. Inline SVG for all figures, vanilla JS
   for the two interactions and the optional own-numbers fields (about 120 lines expected). No KaTeX: the one formula
   (max over other branches) sits in a details box as HTML with `<var>`. Numbers formatted with `Intl.NumberFormat`
-  (en-US, $). Fonts: as in the heat-pump plan, `system-ui` fallback unless the owner wants IBM Plex embedded (R8).
-- **Page system:** default token set from [page system from tokens](../../../wiki/patterns/page-system-from-tokens.md)
-  unchanged (ground #F8F8F8, ink #444444, `--measure: 35em`, leading 1.6). Bound hues: `--c1` blue = value an option
+  (en-US, $).
+- **Page system:** the shared experiment page system, `../shared/page-system.css` and `../shared/fonts.css`, inlined
+  with `../shared/inline.py`, starting from `../shared/template.html` (see `../shared/README.md`; it has the prediction
+  panel component). Font: **Literata, embedded** (owner answer G3; SIL OFL, credited in the template footer). Tokens
+  unchanged from the shared file (ground #F8F8F8, ink #444444, `--measure` 33rem, leading 1.6). Bound hues: `--c1` blue = value an option
   gives you; `--c4` reddish purple = cash paid (explicit); `--c2` vermillion = value given up (opportunity / implicit),
   also `--accent`; `--context` grey for unchosen branches, sunk block (hatched) and context bars; `--scaffold` for axes
   and slider tracks. At most three bound hues per view. Width classes: scenes 2, 3 narrow; 1, 5, 8 column; 4, 6, 7 wide.
@@ -600,6 +524,9 @@ illustrative."
   axis, so the reader learns one picture and reads every scene through it.
 - **Banned defaults:** no hero gradient, no card grid, no drop shadows, no emoji, no coin or dollar-bill clip art, no
   animated counters, no pie charts, no cream-and-terracotta palette, no Inter.
+- **Reader prompts (owner answer G11: this page keeps them):** the scene-1 prediction (interaction 1), the scene-3
+  self-explanation prompt, the scene-5 faded twin and the two scene-8 recall prompts, each answered in a disclosure. No
+  other quiz or "check yourself" element. None of them may break the freeze constraints at the top of section 4.
 - **Motion:** none required. Slider updates redraw instantly. Any added transition only under
   `prefers-reduced-motion: no-preference`.
 - **Accessibility:**
@@ -629,7 +556,7 @@ illustrative."
 | ID | Criterion | Verdict | Note |
 |---|---|---|---|
 | A1 (G) | Finding worth showing | pass | one sentence with verbs; adds the fork picture the input lacks |
-| A2 | Named reader | pass | persona invented; owner may prefer another reader (R2) |
+| A2 | Named reader | pass | persona invented; kept by the owner (G1 and question 1, defaults) |
 | A3 | Form matches need | pass | understanding content; applied prompts stay small |
 | A4 | Novelty | doubt | decision trees and "road not taken" framings are common (unverified); novelty is the sunk-cost-before-the-fork picture and the use of documented wrong answers as structure |
 | B1 | Motivating opening | pass | prediction on a free ticket |
@@ -658,39 +585,55 @@ illustrative."
 | E2 | Explanation, not just output | pass | the waterfall shows where the gap comes from, not only the verdict |
 | E3 | Motion only for change | pass | no motion |
 | E4 | Generative activity | pass | prediction, self-explanation prompt, faded twin, recall prompts |
-| F1 (G) | Claims traceable | pass | ledger C1-C30; numbers to be matched automatically in step 6 |
+| F1 (G) | Claims traceable | pass | ledger C1-C35, every added claim on the page sourced or flagged (C13); numbers to be matched automatically in step 6 |
 | F2 | Simplifications flagged | pass | scope line, "illustrative", convention named, simplifications in scene 6 details |
 | F3 | Limits stated | pass | convention dispute (scene 4), estimates and personal values (scene 8), taxes and risk left out (scene 6) |
 | G1-G5 | Craft and accessibility | not yet checkable | specified in section 6 |
-| H1-H3 | Outcome | not yet checkable | items T1-T4, R1-R2, W ready (section 3, revised 2026-12-03); liking measured separately |
+| H1-H3 | Outcome | not yet checkable | items frozen in `items.md` (2026-12-03); liking measured separately |
 
-### Questions for the owner's review
+### Questions for the owner's review (all answered or defaulted, 2026-12-03)
 
-- **R1 (research on learning success; your note on question 1).** A first research pass is done and used above:
-  Ferraro and Taylor 2005 and Frank 2005 (full text), O'Donnell 2009 and Shanahan et al. (full text), Potter and
-  Sanders 2012 and Frederick et al. 2009 (abstracts), Arkes and Blumer 1985 (snippets only). Proposed research block,
-  in parallel with rendering: (a) ingest these as `raw/learning-science/` (or a new `raw/economics-education/`) notes
-  and add a concept page on documented misconceptions for this topic; (b) fetch the full texts of Potter and Sanders
-  and Arkes and Blumer; (c) look for opportunity-cost items in standard economics tests (e.g. the TUCE, assumption
-  that it has some) and for studies that compare ways of teaching it (a first search found none that tests the
-  net/gross confusion directly); (d) decide whether the Ferraro-Taylor question, rephrased with new numbers, can serve
-  as a pre/post measure across the four experiments. Approve?
-  *RB1 status (2026-12-03):* (a) done: six notes under `raw/experiment-research/` and the concept page
-  [opportunity-cost misconceptions](../../../wiki/concepts/opportunity-cost-misconceptions.md); (b) not achieved:
-  Potter and Sanders still abstract only, Arkes and Blumer read only through Arkes and Ayton 1999, Frederick et al.
-  still abstract and press release; (c) partly: the Test of Economic Literacy has opportunity-cost items (Shanahan,
-  Foster and Meyer quote one, key withheld, no response shares); no teaching comparison on the net/gross confusion
-  found; (d) answered in the section 3 revision note (no pre/post on the same item). Item proposals in 3.7.
-- **R2 Reader.** A freelancer weighing her studio against a job, or a first-year student? The input's firm-side half
-  suits the freelancer; a student would make the concert the main thread.
-- **R3 Convention.** The main line teaches the net convention ($10) and puts the dispute (every answer defensible,
-  same decision) in a details box. Alternatively the main line could teach only the decision rule and treat the
-  number as secondary. Which do you prefer?
-- **R4 Hook.** The opening uses real data on economists' answers (2005). Keep it, or open on a personal decision
-  (e.g. the stereo anecdote, C27, secondary source) and move the economists to a details box?
-- **R5 Currency and figures.** The input uses dollars; Mira's figures are in dollars for consistency. Switch to euros
-  for a DACH reader (all illustrative anyway)?
-- **R6 Own-numbers fields.** Scene 6 lets the reader type their own revenue and expenses. Is that within your "one or
-  two interactive elements", or should it go?
-- **R7 Definitions shown.** Show the NOAD dictionary definition (P3) next to P1, or keep one definition only?
-- **R8 Font.** As in the heat-pump plan: system fonts, or embed IBM Plex (size cost)?
+- **R1 Research on learning success.** Answered (G8): RB1-RB3 as planned. RB1 done: six notes under
+  `raw/experiment-research/` and the concept page
+  [opportunity-cost misconceptions](../../../wiki/concepts/opportunity-cost-misconceptions.md); full texts of Potter and
+  Sanders 2012, Frederick et al. 2009 and Arkes and Blumer 1985 still not obtained; the Test of Economic Literacy has
+  opportunity-cost items but no response shares were found; no teaching comparison on the net/gross confusion found;
+  no pre/post on the same item (section 3 history). Results in section 1.5 and `items.md`.
+- **R2 Reader.** Default (G1 and question 1): Mira, studio against a salaried job.
+- **R3 Convention.** Default (question 2): the main line teaches the net convention ($10); the dispute stays in the
+  scene-4 details box.
+- **R4 Hook.** Default (question 3): the economists' answers (2005) open the page; the stereo anecdote (C27) stays
+  unused.
+- **R5 Currency.** Default (question 4): dollars.
+- **R6 Own-numbers fields.** Default (question 5): kept, as part of interaction 2.
+- **R7 Definitions shown.** Default ("wie im Plan"): one definition (P1) only; NOAD (P3) not shown.
+- **R8 Font.** Answered (G3): one freely licensed text font embedded; Literata from the shared page system.
+- **Added claims.** Answered ("Zusatzbehauptungen vor dem Rendern belegen"): sourced; C13 stays flagged as an
+  inference; see section 5.
+
+---
+
+## 8. Owner review (2026-12-03): changes and reasons
+
+Each change is a training case for the automatic plan critic (README section 1, purpose 3; category as in README
+section 8). Source of the answers: [review sheet](../review-sheet.md#entscheidungen-des-owners-2026-12-03) and the
+summary in [owner decisions](../../../wiki/syntheses/owner-decisions.md#first-experiment-plan-review-2026-12-03).
+
+| # | Change | Owner answer | Category | Reason |
+|---|---|---|---|---|
+| 1 | Variant confirmed: with prediction prompt; scene-1 prediction, scene-3 self-explanation prompt, scene-5 faded twin and scene-8 recall prompts all kept; a "reader prompts" rule added to section 6 | G11 | pattern choice | this is one of the two prompted pages; keeping every prompt keeps the two variants cleanly apart (the no-prompt pages drop all prompts, not only the prediction) |
+| 2 | Scene-1 reveal: one "why is it different?" line for each wrong pick; the reader's pick stays ringed in the chart; the pick is logged | G8 (RB2 results) | pattern choice | RB2: predicting helped when the gap between guess and data was shown in the figure (Kim et al. 2017), not as text alone |
+| 3 | Scene-1 wording "199 economists at their 2005 annual meetings" corrected to "199 PhD economists and PhD students at the 2005 ASSA meetings in Philadelphia" | "Zusatzbehauptungen" | factual error | re-read of the source: it says neither "annual" nor that all were economists with a PhD |
+| 4 | Added claims sourced: C12 (Wikipedia "Sunk cost"), C18 and the summing rule of C10 (CORE *The Economy*); new rows C33 ("gross", in the storyboard without a row), C34 (brand spending as sunk), C35 (the 25 % line); two new `raw/` notes | "Zusatzbehauptungen" | factual error (prevention) | owner rule; the plan had three explanation claims without an outside source and two storyboard claims without a ledger row |
+| 5 | C13 (keeping something saleable costs its sale value) kept but worded on the page as an inference ("it follows that"), with its premises sourced | same | factual error (prevention) | no source states the conclusion in these words; dropping it would cut the scene-7 callback to the puzzle |
+| 6 | Misconception table with evidence status; the pro-rated-fee model dropped; the sum and "needs own value" ideas coded in the open answer only | G8 (RB1 results) | wrong finding (misconception list) | RB1: only M1-M5 documented; scored distractors should stand for documented models |
+| 7 | Items frozen and moved to `items.md` with the RB1 distractor proposals (former section 3.7), the RB2 proposals (new numbers where an item repeated the prediction's numbers; prompt-proximity tags) and the RB3 proposals (pilot free-text reason tier, crowd confidence rating, specification grid); item-level details in its change log, kept out of this plan because the renderer gets it | G8, G10 (default "passt") | other | RB1-RB3 proposals; the item rule "numbers and cases differ from the page's", which one item broke |
+| 8 | Freeze constraints on the page (top of section 4, so the renderer gets them): no alternative-price change, no resale numbers, no prepaid event, no savings in Mira's figures | none (freeze consequence) | other | each would teach an item's answer directly |
+| 9 | Font: system fonts / IBM Plex replaced by the shared page system with Literata embedded | G3 | other | owner answer; shared system already built for all four pages |
+| 10 | Defaults kept, no change: Mira (question 1), net convention with dispute in a details box (2), economists' hook (3), dollars (4), own-numbers fields (5), one definition (R7), baseline in page layout (G5), add-on not run (G6) | defaults | - | unanswered questions count as pre-filled |
+| 11 | Measurement scope: pilot with 5 readers from the owner's circle plus simulated readers; crowd round and its no-text group decided after the pilot | G4/G7, G9 | other | the items' no-text checks depend on the crowd round; until then the pilot ceiling rule applies (`items.md`) |
+
+Open items for the owner (do not block rendering): the CORE textbook (C10, C13, C18) is CC BY-NC-ND and the Wikipedia
+"Sunk cost" article CC BY-SA; the `raw/` notes hold facts and short quotes only, and no text from either goes into the
+generator's context beyond the facts in this plan. Full texts of Potter and Sanders 2012 and Arkes and Blumer 1985 are
+still missing (C24, C28; both analysis or details-box level).

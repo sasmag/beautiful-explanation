@@ -2,7 +2,7 @@
 title: Opportunity-cost misconceptions (what is documented, for whom)
 type: concept
 tags: [misconceptions, economics, opportunity-cost, sunk-cost, evidence, comprehension-items, experiment]
-sources: [raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md, raw/experiment-research/odonnell-2009-opportunity-cost-simple-fundamental-necessary.md, raw/experiment-research/potter-sanders-2012-and-jee-2016-opportunity-cost-definition-dispute.md, raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md, raw/experiment-research/arkes-blumer-1985-sunk-cost-via-arkes-ayton-1999.md, raw/experiment-research/shanahan-foster-meyer-opportunity-cost-threshold-concept-mcq.md]
+sources: [raw/experiment-research/ferraro-taylor-2005-and-frank-2005-clapton-dylan-survey.md, raw/experiment-research/odonnell-2009-opportunity-cost-simple-fundamental-necessary.md, raw/experiment-research/potter-sanders-2012-and-jee-2016-opportunity-cost-definition-dispute.md, raw/experiment-research/frederick-2009-opportunity-cost-neglect-and-thaler-1980-out-of-pocket.md, raw/experiment-research/arkes-blumer-1985-sunk-cost-via-arkes-ayton-1999.md, raw/experiment-research/shanahan-foster-meyer-opportunity-cost-threshold-concept-mcq.md, raw/experiment-research/core-econ-the-economy-3-3-opportunity-costs-and-glossary.md, raw/experiment-research/wikipedia-en-sunk-cost.md]
 updated: 2026-12-03
 ---
 # Opportunity-cost misconceptions
@@ -55,6 +55,20 @@ instead of "what is the opportunity cost", 15 of 34 economists (44 %) answered $
 question (Ferraro and Taylor, pp. 7-8). The decision question has the same answer under every bookkeeping that counts
 each piece once (O'Donnell's "same optimal decision" argument), so it sidesteps the definition dispute that Potter and
 Sanders raise about the labelled question.
+
+## Where textbooks stand on the convention (added at the item freeze, 2026-12-03)
+
+- CORE's open textbook *The Economy* defines opportunity cost as "the net benefit of the foregone alternative" and
+  names a second quantity, "economic cost", for the out-of-pocket cost plus the opportunity cost
+  ([note](../../raw/experiment-research/core-econ-the-economy-3-3-opportunity-costs-and-glossary.md)). So at least one
+  current textbook takes the net side that Ferraro and Taylor key as correct, while Potter and Sanders (abstract) hold
+  that every answer is defensible; the dispute stays open here. Ferraro and Taylor found that 7 of 9 textbooks of their
+  time did not give enough to answer the question; CORE's definition would (assumption: not checked against their
+  criteria).
+- The reason a sunk cost cannot change a choice is stated in Wikipedia's "Sunk cost" article as "cancellation":
+  disregard what yields the same outcome whatever one chooses
+  ([note](../../raw/experiment-research/wikipedia-en-sunk-cost.md)). This is the reason the opportunity-cost plan
+  draws as "money already spent sits before the fork".
 
 ## What was looked for and not found
 
