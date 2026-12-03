@@ -2,7 +2,7 @@
 title: Vi Hart
 type: entity
 tags: [person, visual-math-craft, video, hand-drawn, play, voice]
-sources: [raw/visual-math-craft/hart-doodling-in-math-class-secondary.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md]
+sources: [raw/visual-math-craft/hart-doodling-in-math-class-secondary.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md]
 updated: 2026-12-03
 ---
 # Vi Hart
@@ -37,3 +37,8 @@ Vimeo; Hart's own statement was not seen, so this rests on a single secondary so
 
 ## Gaps
 A first-hand look at two or three videos is needed to say anything reliable about structure.
+
+## Teardown (2026-12-03)
+Parable of the Polygons, co-authored with Nicky Case, was rendered and measured in a browser
+([note](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md); summary on
+[Parable of the Polygons](parable-of-the-polygons.md)).

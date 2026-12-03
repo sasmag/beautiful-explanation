@@ -2,8 +2,8 @@
 title: Parable of the Polygons
 type: entity
 tags: [project, exemplar, simulation, explorable-explanations, teardown]
-sources: [raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md]
-updated: 2026-12-02
+sources: [raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md]
+updated: 2026-12-03
 ---
 # Parable of the Polygons
 
@@ -52,3 +52,12 @@ text was read in full; the interactive panels were not run.
 ## Why it works as a template
 Any topic of the form *simple local rule -> surprising global outcome -> lever that changes the
 outcome* fits the same ten-step skeleton. Topics without an executable rule set do not.
+
+## Teardown (2026-12-03)
+Rendered and measured in a real browser; the panels were inspected, not played through
+([note](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md)). 14 paragraphs and 19 embedded
+canvases, no headings. Body text is the generic sans-serif at 22px / 30px in an 800px column (about 72
+characters per line). Small rule panels sit inside the column; the six experiments sit on full-bleed dark
+bands, each preceded by a bold, centred instruction line ("run this simulation a few times. what happens?").
+The bias slider's label is a live sentence with the number in red. The page has no viewport meta, so phones
+show the desktop layout scaled to about 0.375x.

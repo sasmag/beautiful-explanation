@@ -2,8 +2,8 @@
 title: Setosa "Explained Visually"
 type: entity
 tags: [project, interactive-articles, short-form, statistics, linear-algebra, playground]
-sources: [raw/interactive-articles/setosa-explained-visually.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/setosa-explained-visually.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md]
+updated: 2026-12-03
 ---
 # Setosa "Explained Visually"
 
@@ -50,6 +50,15 @@ long written sum ([survey note](../../raw/interactive-articles/hohman-2020-commu
 The README says the code is "quite outdated" and needs an old Node version to build. The pages depend on
 Angular (the version, 1.x, is our inference from directive-style templates; assumption) and a build pipeline. Compare Amit Patel's reduce-build-steps rule
 ([Red Blob Games](red-blob-games.md)) and [cost of interactivity](../concepts/cost-of-interactivity.md).
+
+## Teardown (2026-12-03)
+Markov Chains was rendered and measured
+([note](../../raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md)). Lato 300 at 18px with
+line-height `normal` in a 1000px column (about 104 characters per line), a 96px title, red links, no section
+headings, three 1000px SVG figures without captions. The watch-before-touch first figure and the hover link
+between matrix cell and arrow are confirmed. One colour per state (d3 blue and orange) runs through diagram,
+matrix and the weather letter sequences. The playground iframe is loaded over `http://` and stayed blank in
+the test, and the mobile viewport is fixed at 1100px. The page date on the index is 2014-11-07.
 
 ## Related
 

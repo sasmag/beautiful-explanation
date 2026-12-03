@@ -2,8 +2,8 @@
 title: Seeing Theory
 type: entity
 tags: [project, interactive-textbook, statistics, course-material, d3]
-sources: [raw/interactive-articles/seeing-theory.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/seeing-theory.md, raw/exemplar-teardowns/explainer-blogs-seeing-theory.md]
+updated: 2026-12-03
 ---
 # Seeing Theory
 
@@ -49,6 +49,16 @@ Every section read follows the same recipe:
   (README).
 - No narrative arc across sections and no motivating question. Compare
   [anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md).
+
+## Teardown (2026-12-03)
+The landing page and Chapter 1 were rendered, operated and measured
+([note](../../raw/exemplar-teardowns/explainer-blogs-seeing-theory.md)). A chapter is a split screen: a
+435px text column (Assistant 18px / 25.2px, about 50 characters per line) on a pale blue panel, and a fixed
+691px visualisation panel that switches with the section scrolled into view. Theory is blue, observation green,
+and the prose names these colours. The once / 100-times buttons and draggable true-probability bars match the
+template above, but on Chapter 1 the formula comes before the experiment, not after it: the template is not
+uniform across chapters. On a 390px phone the split layout is kept (text column 133px, about 20 characters per
+line, overlapping header): effectively unusable.
 
 ## Related
 

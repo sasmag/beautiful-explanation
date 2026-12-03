@@ -2,8 +2,8 @@
 title: Sam Rose (samwho.dev)
 type: entity
 tags: [person, interactive-articles, programming, simulation, llm-generation]
-sources: [raw/interactive-articles/rose-samwho-visualisations.md]
-updated: 2026-12-02
+sources: [raw/interactive-articles/rose-samwho-visualisations.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md]
+updated: 2026-12-03
 ---
 # Sam Rose (samwho.dev)
 
@@ -40,6 +40,21 @@ From search summaries of interviews and posts (unverified):
   [strand overview](../syntheses/strand-interactive-articles.md).
 - He draws the line this wiki cares about: components and visual style are shareable and, in his view,
   reproducible by an agent; the prose and sequencing are the authored part.
+
+## Teardown (2026-12-03)
+Two posts were rendered and measured in a real browser in their October 2026 Lit version
+([load balancing note](../../raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md),
+[hashing note](../../raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md)). Shared system: sans body
+(Seravek stack) at 18.67px / 28px in a 748px column (about 77-80 characters per line on desktop, 36-45 on a
+phone), serif headings (Iowan Old Style stack), links rgb(0,114,178), a light/dark toggle, no captions. Every
+figure is a web component at full column width in a hairline-bordered, rounded frame. Load balancing re-runs
+one simulation scene 15 times, each with one change, and the simulations are paused until the reader presses
+play; Hashing carries a good/bad pair (`murmur3` green, `stringSum` orange) through every figure and starts
+its grids in the end state. Both bind prose to figure with inline term chips that carry the object's colour
+and icon (77 chips in load balancing). Hashing adds a character, Haskie, who voices the reader's objections in
+full-bleed asides. Both end with stated limits or omissions and a playground. This confirms the earlier
+unverified claims that figures are full simulations and that he starts from the stripped-down case
+(one server, one request per second).
 
 ## Related
 

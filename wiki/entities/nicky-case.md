@@ -2,8 +2,8 @@
 title: Nicky Case
 type: entity
 tags: [person, explorable-explanations, game-design, simulation, process]
-sources: [raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/production-processes/nicky-case-how-i-make-explorable-explanations.md]
-updated: 2026-12-02
+sources: [raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-i-do-and-i-understand.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/production-processes/nicky-case-how-i-make-explorable-explanations.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md]
+updated: 2026-12-03
 ---
 # Nicky Case
 
@@ -69,3 +69,9 @@ Question first, concrete experience, BUT-chained climb up the ladder of abstract
 the reader's own questions; Case stresses the real process involves "backtracking and wrong turns"
 ([note](../../raw/production-processes/nicky-case-how-i-make-explorable-explanations.md)). See
 [question-first-story-planning](../concepts/question-first-story-planning.md).
+
+## Teardown (2026-12-03)
+Parable of the Polygons was rendered and measured in a browser
+([note](../../raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md); summary on
+[Parable of the Polygons](parable-of-the-polygons.md)). The instruction line above every experiment and the
+one-change-per-panel sequence described in his process writing are visible in the rendered page.
