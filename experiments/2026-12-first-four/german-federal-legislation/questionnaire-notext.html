@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilot questionnaire without the page: how German federal laws are passed (Bundestag and Bundesrat)</title>
+<!-- NO-TEXT COPY (control group): questionnaire.html of this folder with MODE_FIXED = "notext" and a neutral <title>.
+     Do not edit by hand; change questionnaire.html and copy it again with these two changes.
+     Pilot questionnaire, experiment 2026-12 "first four". Self-contained: loads nothing from the network.
+     Items: items.md of this folder, frozen 2026-12-03. Generated; edit the build data, not this file. -->
+<style>
+:root {
+  --ink: #1d1d1f; --ink-soft: #5a5a60; --paper: #fdfcf9; --line: #d9d6cf; --accent: #1f5f8b;
+  --accent-soft: #e7f0f6; --warn: #8a3b12; --warn-soft: #fbefe6; --ok: #2d6a3e;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 18px/1.55 Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.1rem 4rem; }
+header.top { border-bottom: 1px solid var(--line); padding-bottom: .6rem; margin-bottom: 1.4rem; }
+header.top .kicker { font: 600 .8rem/1.3 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; letter-spacing: .04em;
+  text-transform: uppercase; color: var(--ink-soft); margin: 0; }
+header.top .ptitle { margin: .2rem 0 0; font-size: 1.05rem; font-style: italic; }
+.progress { font: .85rem/1.3 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink-soft); margin-top: .5rem; }
+.bar { height: 4px; background: var(--line); border-radius: 2px; margin-top: .3rem; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--accent); width: 0; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 .8rem; }
+h2 { font-size: 1.2rem; line-height: 1.3; margin: 1.6rem 0 .5rem; }
+p { margin: 0 0 .9rem; }
+.de { font: .9rem/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink-soft);
+  border-left: 3px solid var(--line); padding: .3rem .7rem; margin: 0 0 1.1rem; }
+.note { background: var(--accent-soft); border-radius: 6px; padding: .7rem .9rem; margin: 0 0 1rem; }
+.warn { background: var(--warn-soft); border-radius: 6px; padding: .7rem .9rem; margin: 0 0 1rem; color: var(--warn); }
+.stem { font-size: 1.08rem; margin: 0 0 1rem; }
+.q { font-weight: bold; margin: 1rem 0 .6rem; }
+fieldset { border: 0; padding: 0; margin: 0 0 1.2rem; min-width: 0; }
+legend { padding: 0; font-weight: bold; margin-bottom: .5rem; }
+.opt { display: flex; gap: .65rem; align-items: flex-start; padding: .6rem .75rem; border: 1px solid var(--line);
+  border-radius: 6px; margin: 0 0 .5rem; cursor: pointer; background: #fff; }
+.opt:hover { border-color: var(--accent); }
+.opt input { margin-top: .35rem; flex: none; width: 1.05rem; height: 1.05rem; }
+.opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.scale { display: grid; gap: .25rem; margin: .2rem 0 .3rem; }
+.scale label { display: flex; flex-direction: column; align-items: center; font: .85rem/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: .35rem 0; border: 1px solid var(--line); border-radius: 5px; background: #fff; cursor: pointer; }
+.scale label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.scale input { margin: 0 0 .2rem; }
+.anchors { display: flex; justify-content: space-between; font: .8rem/1.3 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink-soft); margin-bottom: 1.1rem; gap: 1rem; }
+.anchors span:last-child { text-align: right; }
+.rating { margin-bottom: 1.2rem; }
+.rating .rt { margin: 0 0 .3rem; }
+textarea, input[type=text], input[type=number] { width: 100%; font: inherit; font-size: 1rem; padding: .5rem .6rem;
+  border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); }
+input[type=number] { width: 7rem; }
+textarea { min-height: 6rem; resize: vertical; }
+textarea.small { min-height: 3rem; }
+label.small, .small { font-size: .92rem; }
+.field { margin-bottom: 1.1rem; }
+.field > label, .field > .lbl { display: block; font-weight: bold; margin-bottom: .35rem; }
+.inline-opts { display: flex; flex-wrap: wrap; gap: .4rem .9rem; }
+.inline-opts label { display: flex; gap: .35rem; align-items: center; font-weight: normal; }
+button { font: 600 1rem/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: .75rem 1.2rem;
+  border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+button.secondary { background: #fff; color: var(--accent); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; align-items: center; }
+.err { color: var(--warn); font: .92rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; min-height: 1.3em; margin-top: .6rem; }
+.given { border-left: 3px solid var(--accent); padding: .3rem .7rem; margin: 0 0 1rem; background: #fff; }
+.given .lbl { font: .8rem/1.3 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink-soft); display: block; }
+table.marks { width: 100%; border-collapse: collapse; font-size: .95rem; margin-bottom: 1rem; }
+table.marks th, table.marks td { border-bottom: 1px solid var(--line); padding: .45rem .3rem; vertical-align: top; text-align: left; }
+table.marks th.c, table.marks td.c { text-align: center; width: 4.2rem; font: .78rem/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+table.marks td.c input { width: 1.1rem; height: 1.1rem; }
+table.marks input[type=text] { margin-top: .3rem; font-size: .9rem; padding: .3rem .45rem; }
+pre.json { white-space: pre-wrap; word-break: break-word; background: #fff; border: 1px solid var(--line); border-radius: 6px;
+  padding: .7rem; font: .78rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-height: 22rem; overflow: auto; }
+.footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: .8rem; font: .8rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink-soft); }
+.footer button { font-size: .8rem; padding: .3rem .6rem; }
+.status { font: .9rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ok); min-height: 1.3em; }
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  main { padding: 1rem .85rem 3rem; }
+  table.marks th.c, table.marks td.c { width: 2.6rem; font-size: .7rem; }
+  .scale label { font-size: .8rem; }
+}
+@media (prefers-reduced-motion: no-preference) { .bar > span { transition: width .2s; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <p class="kicker">Reader pilot · questionnaire</p>
+    <p class="ptitle" id="ptitle"></p>
+    <div class="progress" id="progress" aria-live="polite"></div>
+    <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+  </header>
+  <div id="screen"></div>
+  <div class="footer">
+    <p>This file stores your progress in this browser only, so you can close it and come back. Nothing is sent anywhere.
+      At the end you send your answers to the person who gave you this questionnaire.</p>
+    <button type="button" class="secondary" id="reset">Start again from scratch</button>
+  </div>
+</main>
+<noscript><p style="max-width:40rem;margin:1rem auto;padding:0 1rem">This questionnaire needs JavaScript. Please open it in an ordinary browser (Chrome, Firefox, Safari or Edge).</p></noscript>
+<script>
+"use strict";
+// Mode. "read": the normal pilot (read the page, then answer). "notext": control group, the same items without the page.
+// questionnaire-notext.html is this file with MODE_FIXED = "notext" (and a neutral <title>); it is the copy to hand out.
+// questionnaire.html?mode=notext or questionnaire.html#notext switches this file to the same mode.
+const MODE_FIXED = "notext";
+const MODE = MODE_FIXED || (/(^|&)mode=notext(&|$)/.test(location.search.slice(1)) || /^#(mode=)?notext$/.test(location.hash) ? "notext" : "read");
+const NOTEXT = MODE === "notext";
+const DATA = {
+ "slug": "german-federal-legislation",
+ "page_title": "For some bills, silence in the Bundesrat means no. For the rest, silence means yes.",
+ "topic": "how German federal laws are passed (Bundestag and Bundesrat)",
+ "interaction_label": "the vote sandbox (the clickable states)",
+ "prediction": null,
+ "sections": [
+  "1. 31 to 0, and the bill failed",
+  "2. Three ways in, one place to decide",
+  "3. Yes or no, never “yes, but”",
+  "4. Two kinds of bill",
+  "5. How the Bundesrat counts",
+  "6. Same vote, other bill",
+  "7. The only place where the text can change",
+  "8. When the Bundesrat objects, the Bundestag can overrule it",
+  "9. The whole route, and one odd consequence"
+ ],
+ "transfer": [
+  {
+   "id": "T1",
+   "stem": "The Bundesrat votes on a bill that needs its consent. States holding 33 votes are in favour, states holding 6 votes are against, and the remaining 30 votes belong to states whose governing coalitions cannot agree on the bill. What is the result?",
+   "options": [
+    [
+     "A",
+     "The bill gets consent: 33 in favour and 6 against is a clear majority."
+    ],
+    [
+     "B",
+     "The bill does not get consent: 33 votes are fewer than the 35 it needs."
+    ],
+    [
+     "C",
+     "There is no result yet: the Bundestag must first vote on the bill a second time."
+    ]
+   ]
+  },
+  {
+   "id": "T2",
+   "stem": "The Bundestag has passed a bill that needs the Bundesrat’s consent. Most states in the Bundesrat like the bill, except for one clause. Which route can remove that clause?",
+   "options": [
+    [
+     "A",
+     "The Bundesrat passes the bill without the clause, and the Bundestag then votes on that version."
+    ],
+    [
+     "B",
+     "The mediation committee proposes a version without the clause, and both chambers vote again."
+    ],
+    [
+     "C",
+     "The Bundesrat consents to the bill but excludes that one clause from its consent."
+    ]
+   ]
+  },
+  {
+   "id": "T3",
+   "stem": "A party in opposition in the Bundestag sits in the coalition governments of states that together hold 37 of the 69 Bundesrat votes. It governs no state alone. By refusing to agree inside those coalitions, which bills can it stop on its own?",
+   "options": [
+    [
+     "A",
+     "Only bills that need the Bundesrat’s consent."
+    ],
+    [
+     "B",
+     "Only bills that do not need the Bundesrat’s consent."
+    ],
+    [
+     "C",
+     "Both kinds of bill."
+    ]
+   ]
+  },
+  {
+   "id": "T4",
+   "two_tier": true,
+   "stem": "A state with 4 votes in the Bundesrat is governed by a coalition of two parties. One party supports a bill, the other opposes it.",
+   "part1_q": "What does this state’s vote do to the bill’s chances?",
+   "options": [
+    [
+     "A",
+     "It hurts the bill if the bill needs consent and helps it if the bill does not."
+    ],
+    [
+     "B",
+     "It helps the bill if the bill needs consent and hurts it if the bill does not."
+    ],
+    [
+     "C",
+     "Nothing either way: the state’s votes cancel out or are not counted."
+    ]
+   ],
+   "part2_q": "Which reason best supports your answer?",
+   "reasons": [
+    [
+     "a",
+     "The state casts 2 votes for and 2 against, so the outcome rests on the other states."
+    ],
+    [
+     "b",
+     "Every Bundesrat decision needs 35 votes for it out of all 69, so a state that abstains works against whatever is being decided."
+    ],
+    [
+     "c",
+     "An abstaining state’s votes are left out, so the threshold falls to a majority of the remaining votes."
+    ]
+   ]
+  }
+ ],
+ "retention": [
+  {
+   "id": "R1",
+   "stem": "The Bundesrat objects to a bill that does not need its consent, with 39 of its 69 votes. What does the Bundestag need to overrule the objection?",
+   "options": [
+    [
+     "A",
+     "More than half of the members present at the vote."
+    ],
+    [
+     "B",
+     "More than half of all its members."
+    ],
+    [
+     "C",
+     "Two thirds of the members present at the vote."
+    ]
+   ]
+  },
+  {
+   "id": "R2",
+   "stem": "By the page’s rule of thumb, what makes a bill one that needs the Bundesrat’s consent?",
+   "options": [
+    [
+     "A",
+     "The states have to carry it out."
+    ],
+    [
+     "B",
+     "The Bundesrat proposed it in the first place."
+    ],
+    [
+     "C",
+     "It passed the Bundestag with less than two thirds."
+    ]
+   ]
+  }
+ ],
+ "why": "In one or two sentences: why can the very same Bundesrat vote stop one bill and let another become law?"
+};
+const KEY = "pilot-2026-12-first-four:" + DATA.slug + (NOTEXT ? ":notext" : "");
+const VERSION = "pilot questionnaire 2026-12-03; items.md frozen 2026-12-03";
+
+const LIKERT7 = ["1", "2", "3", "4", "5", "6", "7"];
+const VISAWI = [
+  ["visawi_1", "Everything goes together on this page."],
+  ["visawi_2", "The layout is pleasantly varied."],
+  ["visawi_3", "The color composition is attractive."],
+  ["visawi_4", "The layout appears professionally designed."]
+];
+const EXTRANEOUS = [
+  ["extraneous_1", "The explanations on this page were very unclear."],
+  ["extraneous_2", "The explanations on this page were, in terms of learning, very ineffective."],
+  ["extraneous_3", "The explanations on this page were full of unclear language."]
+];
+const FOL = ["feeling_of_learning", "I feel like I learned a great deal from this explanation."];
+const EVANS = [
+  ["learned", "I learned something"],
+  ["love", "I love this"],
+  ["question", "I have a question"],
+  ["confused", "I’m confused"]
+];
+
+// ---------- state ----------
+function shuffle(a) {
+  const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  return b;
+}
+function newState() {
+  const order = {};
+  DATA.transfer.concat(DATA.retention).forEach(it => {
+    order[it.id] = shuffle(it.options.map(o => o[0]));
+    if (it.two_tier) order[it.id + "_reason"] = shuffle(it.reasons.map(o => o[0]));
+  });
+  return {
+    screen: 0, order: order, restarts: 0,
+    extraneous_order: shuffle(EXTRANEOUS.map(e => e[0])),
+    answers: { about: {}, reading: {}, ratings: {}, items: {}, end: {} },
+    log: { opened: new Date().toISOString() }
+  };
+}
+let S;
+let pageWin = null;
+function openPage() { try { pageWin = window.open("page.html", "_blank"); } catch (e) { pageWin = null; } }
+try { S = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { S = null; }
+if (!S || !S.answers) S = newState();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* storage unavailable: progress is kept only while the tab is open */ } }
+
+// ---------- helpers ----------
+const $ = sel => document.querySelector(sel);
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs) {
+    if (k === "text") e.textContent = attrs[k];
+    else if (k === "html") e.innerHTML = attrs[k];
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), attrs[k]);
+    else if (attrs[k] !== false && attrs[k] != null) e.setAttribute(k, attrs[k] === true ? "" : attrs[k]);
+  }
+  kids.flat().forEach(k => { if (k != null) e.appendChild(typeof k === "string" ? document.createTextNode(k) : k); });
+  return e;
+}
+function optText(item, letter, reasons) {
+  const list = reasons ? item.reasons : item.options;
+  const f = list.find(o => o[0] === letter); return f ? f[1] : "";
+}
+function radioGroup(name, choices, checked) {
+  return choices.map(([value, label]) => el("label", { class: "opt" },
+    el("input", { type: "radio", name: name, value: value, checked: checked === value }),
+    el("span", { text: label })));
+}
+function chosen(name) { const c = document.querySelector('input[name="' + name + '"]:checked'); return c ? c.value : null; }
+function noPaste(t) { t.addEventListener("paste", e => { e.preventDefault(); showErr("Please type your answer; pasting is switched off here."); }); t.addEventListener("drop", e => e.preventDefault()); }
+function words(s) { return (String(s || "").trim().match(/\S+/g) || []).length; }
+let errBox = null;
+function showErr(msg) { if (errBox) errBox.textContent = msg; }
+function scaleRow(name, labels, checked) {
+  const box = el("div", { class: "scale", role: "radiogroup", style: "grid-template-columns: repeat(" + labels.length + ", 1fr)" });
+  labels.forEach(v => box.appendChild(el("label", null,
+    el("input", { type: "radio", name: name, value: v, checked: String(checked) === v }), el("span", { text: v }))));
+  return box;
+}
+function rating(name, text, labels, lo, hi, prev) {
+  return el("div", { class: "rating" },
+    el("p", { class: "rt", text: text }),
+    scaleRow(name, labels, prev),
+    el("div", { class: "anchors" }, el("span", { text: lo }), el("span", { text: hi })));
+}
+
+// ---------- screens ----------
+const itemScreens = [];
+DATA.transfer.forEach((it, i) => {
+  if (it.two_tier) { itemScreens.push({ kind: "t4a", item: it, n: i + 1 }); itemScreens.push({ kind: "t4b", item: it, n: i + 1 }); }
+  else itemScreens.push({ kind: "item", item: it, n: i + 1, block: "transfer" });
+});
+DATA.retention.forEach((it, i) => itemScreens.push({ kind: "item", item: it, n: i + 1, block: "retention" }));
+
+const SCREENS = NOTEXT
+  ? [{ kind: "intro" }].concat(itemScreens).concat([{ kind: "why" }, { kind: "ntend" }, { kind: "done" }])
+  : [{ kind: "intro" }, { kind: "reading" }, { kind: "ratings" }, { kind: "close" }]
+    .concat(itemScreens)
+    .concat([{ kind: "why" }, { kind: "after" }, { kind: "marks" }, { kind: "done" }]);
+// Optional 1-5 confidence per answer, no-text mode only (the read mode has none).
+function confRating(name, prev) {
+  return rating(name, "How sure are you of this answer? (optional)", ["1", "2", "3", "4", "5"], "1 = pure guess", "5 = completely sure", prev);
+}
+function confValue(name) { const v = chosen(name); return v == null ? null : Number(v); }
+
+function go(next) {
+  S.screen = next; save(); render(); window.scrollTo(0, 0);
+  const h = document.querySelector("#screen h1"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+}
+function nav(label, onNext) {
+  errBox = el("div", { class: "err", role: "alert" });
+  return [el("div", { class: "actions" }, el("button", { type: "button", onclick: onNext, text: label })), errBox];
+}
+function stamp(key) { S.log[key] = new Date().toISOString(); }
+
+function render() {
+  const sc = SCREENS[S.screen];
+  const box = $("#screen"); box.innerHTML = "";
+  $("#ptitle").textContent = NOTEXT ? "Topic: " + DATA.topic : "Page: “" + DATA.page_title + "”";
+  const pct = Math.round(100 * S.screen / (SCREENS.length - 1));
+  $("#bar").style.width = pct + "%";
+  $("#progress").textContent = sc.kind === "done" ? "Finished" : "Step " + (S.screen + 1) + " of " + (SCREENS.length - 1);
+  box.appendChild(RENDER[sc.kind](sc));
+}
+
+const RENDER = {
+  intro() {
+    if (NOTEXT) return RENDER.ntintro();
+    const a = S.answers.about;
+    const f = el("div");
+    f.append(
+      el("h1", { text: "Read one page, then answer some questions" }),
+      el("p", { class: "de", lang: "de", text: "Kurz auf Deutsch: Erst die Seite in Ruhe lesen, dann die Fragen beantworten, ohne zur Seite zurückzugehen; am Ende die Antworten (JSON) kopieren oder herunterladen und zurückschicken." }),
+      el("p", null, "You will read a page that explains " + DATA.topic + ", then answer questions about it. We are testing the ",
+        el("strong", { text: "page" }), ", not you: a wrong answer tells us where the page fails."),
+      el("div", { class: "note" },
+        el("p", null, el("strong", { text: "Time. " }), "Reading the page takes most people about 10 to 15 minutes; take as long as you need. The questions afterwards take about 10 minutes. Please do it in one sitting."),
+        el("p", { style: "margin:0" }, el("strong", { text: "Reading time is recorded: " }), "you press a button when you start and when you finish reading, so please do not leave the page open while doing something else.")),
+      el("p", null, "Read it the way you would read an article you want to understand. Use any part of the page you like. Please do not look anything up and do not use AI tools: we want to know what the page alone does."),
+      el("p", null, "While you read, you can jot down where you ", el("em", { text: "learned something" }), ", ", el("em", { text: "loved something" }),
+        ", ", el("em", { text: "had a question" }), " or ", el("em", { text: "got confused" }), ". There is a notes box for that on the next screen."),
+      el("h2", { text: "Before you start" }),
+      el("div", { class: "field" }, el("label", { for: "code", text: "Your reader code (from the person who sent you this)" }),
+        el("input", { type: "text", id: "code", autocomplete: "off", value: a.reader_code || "", maxlength: "20" })),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "How much did you know about " + DATA.topic + " before today?" }),
+        scaleRow("prior", ["1", "2", "3", "4", "5"], a.prior_knowledge),
+        el("div", { class: "anchors" }, el("span", { text: "1 = nothing" }), el("span", { text: "5 = a lot" }))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "Have you studied or worked in this field?" }),
+        el("div", { class: "inline-opts" }, ...[["no", "No"], ["yes", "Yes"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "field", value: v, checked: a.trained_in_field === v }), l)))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "Is English your first language?" }),
+        el("div", { class: "inline-opts" }, ...[["yes", "Yes"], ["no", "No"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "l1", value: v, checked: a.english_first_language === v }), l)))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "What will you read the page on?" }),
+        el("div", { class: "inline-opts" }, ...[["laptop/desktop", "Laptop or desktop"], ["tablet", "Tablet"], ["phone", "Phone"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "dev", value: v, checked: a.device === v }), l)))),
+      el("div", { class: "field" }, el("label", { class: "small", style: "font-weight:normal" },
+        el("input", { type: "checkbox", id: "ta", checked: !!a.think_aloud }), " I am doing this as a think-aloud session (someone is listening while I read and answer).")),
+      el("div", { class: "note" }, "Next: press ", el("strong", { text: "Start reading" }), ". The page opens in a new tab (the file ",
+        el("code", { text: "page.html" }), " in the same folder as this questionnaire). Keep this tab open."),
+      ...nav("Start reading", () => {
+        const code = $("#code").value.trim();
+        if (!code) return showErr("Please enter your reader code.");
+        const prior = chosen("prior"), field = chosen("field"), l1 = chosen("l1"), dev = chosen("dev");
+        if (!prior || !field || !l1 || !dev) return showErr("Please answer the four short questions above.");
+        Object.assign(a, { reader_code: code, prior_knowledge: Number(prior), trained_in_field: field, english_first_language: l1, device: dev, think_aloud: $("#ta").checked });
+        S.answers.reading.started_at = new Date().toISOString();
+        save();
+        openPage();
+        go(S.screen + 1);
+      })
+    );
+    return f;
+  },
+
+  ntintro() {
+    const a = S.answers.about;
+    const nItems = DATA.transfer.length + DATA.retention.length;
+    return el("div", null,
+      el("h1", { text: "Answer some questions from what you already know" }),
+      el("p", { class: "de", lang: "de", text: "Kurz auf Deutsch: Hier gibt es keine Seite zum Lesen. Beantworte die Fragen nur mit dem, was du schon weißt. Bitte nichts nachschlagen, keine KI, niemanden fragen; Raten ist in Ordnung. Am Ende die Antworten (JSON) kopieren oder herunterladen und zurückschicken." }),
+      el("p", null, "Other people read a page that explains " + DATA.topic + " and then answer these questions. You get the same questions ",
+        el("strong", { text: "without the page" }), ". This tells us which questions people can already answer without it. We are testing the questions, not you."),
+      el("div", { class: "note" },
+        el("p", { style: "margin:0" }, el("strong", { text: "Time. " }), "About 5 to 10 minutes. Please do it in one sitting.")),
+      el("p", null, el("strong", { text: "Answer from what you already know. " }),
+        "Please do not look anything up, do not use AI tools and do not ask anyone. ",
+        el("strong", { text: "Guessing is fine: " }), "if you are unsure, choose the answer you think is most likely, and say how sure you are."),
+      el("p", null, "There are " + nItems + " multiple-choice questions, one per screen, and one short written answer. ",
+        el("strong", { text: "There is no going back" }), " to an earlier question. Some questions mention “the page”: that is the page the other people read. Answer those too, with your best guess."),
+      el("h2", { text: "Before you start" }),
+      el("div", { class: "field" }, el("label", { for: "code", text: "Your code (from the person who sent you this)" }),
+        el("input", { type: "text", id: "code", autocomplete: "off", value: a.reader_code || "", maxlength: "20" })),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "How much do you know about " + DATA.topic + "?" }),
+        scaleRow("prior", ["1", "2", "3", "4", "5"], a.prior_knowledge),
+        el("div", { class: "anchors" }, el("span", { text: "1 = nothing" }), el("span", { text: "5 = a lot" }))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "Have you studied or worked in this field?" }),
+        el("div", { class: "inline-opts" }, ...[["no", "No"], ["yes", "Yes"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "field", value: v, checked: a.trained_in_field === v }), l)))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "Is English your first language?" }),
+        el("div", { class: "inline-opts" }, ...[["yes", "Yes"], ["no", "No"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "l1", value: v, checked: a.english_first_language === v }), l)))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "What are you answering on?" }),
+        el("div", { class: "inline-opts" }, ...[["laptop/desktop", "Laptop or desktop"], ["tablet", "Tablet"], ["phone", "Phone"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "dev", value: v, checked: a.device === v }), l)))),
+      ...nav("Start the questions", () => {
+        const code = $("#code").value.trim();
+        if (!code) return showErr("Please enter your code.");
+        const prior = chosen("prior"), field = chosen("field"), l1 = chosen("l1"), dev = chosen("dev");
+        if (!prior || !field || !l1 || !dev) return showErr("Please answer the four short questions above.");
+        Object.assign(a, { reader_code: code, prior_knowledge: Number(prior), trained_in_field: field, english_first_language: l1, device: dev });
+        stamp("questions_started"); save(); go(S.screen + 1);
+      }));
+  },
+
+  ntend() {
+    const A = S.answers.end;
+    const comments = el("textarea", { id: "comments", "aria-label": "Any other comments" });
+    comments.value = A.comments || "";
+    return el("div", null,
+      el("h1", { text: "Almost done" }),
+      el("p", null, "The questions are done. One last, optional box."),
+      el("div", { class: "field" }, el("label", { for: "comments", text: "Anything else? For example: a question that was unclear, or where you knew the topic from (school, work, the news). (optional)" }), comments),
+      ...nav("Finish and show my answers", () => {
+        A.comments = comments.value.trim() || null;
+        stamp("submitted"); save(); go(S.screen + 1);
+      }));
+  },
+
+  reading() {
+    const r = S.answers.reading;
+    const notes = el("textarea", { id: "notes", "aria-label": "Notes while reading" });
+    notes.value = r.notes || "";
+    notes.addEventListener("input", () => { r.notes = notes.value; save(); });
+    return el("div", null,
+      el("h1", { text: "Now read the page" }),
+      el("p", null, "The page should have opened in a new tab. If it did not, ",
+        el("a", { href: "page.html", target: "_blank", onclick: e => { e.preventDefault(); openPage(); }, text: "open the page here" }),
+        " (or open the file page.html from the same folder)."),
+      el("p", null, "Take your time. When you have finished reading, come back to this tab and press ",
+        el("strong", { text: "I have finished reading" }), ". Leave the page's tab open for one more screen."),
+      el("div", { class: "field" }, el("label", { for: "notes", text: "Notes while reading (optional)" }),
+        el("p", { class: "small", style: "margin:0 0 .4rem;color:var(--ink-soft)", text: "For example: “Section 3, the figure with the arrows: confused”, “the last part: learned something”. You will be asked about this again at the end." }),
+        notes),
+      ...nav("I have finished reading", () => {
+        r.finished_at = new Date().toISOString();
+        r.seconds = Math.round((Date.parse(r.finished_at) - Date.parse(r.started_at)) / 1000);
+        save(); go(S.screen + 1);
+      })
+    );
+  },
+
+  ratings() {
+    const R = S.answers.ratings, r = S.answers.reading;
+    const blocks = [];
+    blocks.push(el("h1", { text: "Your impression of the page" }),
+      el("p", null, "Keep the page open for this screen; you may look at it while you answer."),
+      el("h2", { text: "How the page looks" }),
+      el("p", { class: "small", text: "How much do you agree? 1 = strongly disagree, 7 = strongly agree." }));
+    VISAWI.forEach(([k, t]) => blocks.push(rating(k, t, LIKERT7, "strongly disagree", "strongly agree", R[k])));
+    blocks.push(el("h2", { text: "How the explanation worked for you" }),
+      el("p", { class: "small", text: "0 = not at all the case, 10 = completely the case." }));
+    S.extraneous_order.forEach(k => { const t = EXTRANEOUS.find(e => e[0] === k)[1];
+      blocks.push(rating(k, t, ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], "not at all the case", "completely the case", R[k])); });
+    blocks.push(el("p", { class: "small", text: "How much do you agree? 1 = strongly disagree, 5 = strongly agree." }),
+      rating(FOL[0], FOL[1], ["1", "2", "3", "4", "5"], "strongly disagree", "strongly agree", R[FOL[0]]));
+    blocks.push(el("h2", { text: "Your reading time" }),
+      el("p", null, "Recorded: " + (function (m) { return m < 1 ? "less than a minute." : "about " + m + (m === 1 ? " minute." : " minutes."); })(Math.round((r.seconds || 0) / 60))),
+      el("div", { class: "field" }, el("label", { for: "intr", class: "small", text: "If you were interrupted or did something else while reading, for about how many minutes? (leave empty if not)" }),
+        el("input", { type: "number", id: "intr", min: "0", max: "600", value: r.interrupted_minutes != null ? r.interrupted_minutes : "" })));
+    blocks.push(...nav("Next", () => {
+      const keys = VISAWI.map(v => v[0]).concat(EXTRANEOUS.map(e => e[0]), [FOL[0]]);
+      const vals = {};
+      for (const k of keys) { const v = chosen(k); if (v == null) return showErr("Please answer every rating on this screen."); vals[k] = Number(v); }
+      Object.assign(R, vals);
+      R.extraneous_order_shown = S.extraneous_order.slice();
+      const iv = $("#intr").value.trim(); r.interrupted_minutes = iv === "" ? null : Number(iv);
+      stamp("ratings_done"); save(); go(S.screen + 1);
+    }));
+    return el("div", null, ...blocks);
+  },
+
+  close() {
+    const cb = el("input", { type: "checkbox", id: "closed" });
+    return el("div", null,
+      el("h1", { text: "Please close the page now" }),
+      el("div", { class: "warn" }, el("p", { style: "margin:0" }, "Close the tab with the page. From here on, please do not look at the page again until this questionnaire says you may.")),
+      el("p", null, "Next come six questions, one per screen, and one short written answer. ",
+        el("strong", { text: "There is no going back" }), " to an earlier question, so take your time on each one. If you are unsure, choose the answer you think is most likely."),
+      el("p", null, "Some questions describe a new situation that the page did not show. That is on purpose: use what the page taught you."),
+      el("div", { class: "field" }, el("label", { class: "small", style: "font-weight:normal" }, cb, " I have closed the page.")),
+      ...nav("Go to the questions", () => {
+        if (!cb.checked) return showErr("Please close the page and tick the box.");
+        try { if (pageWin && !pageWin.closed) pageWin.close(); } catch (e) { /* ignore */ }
+        stamp("questions_started"); save(); go(S.screen + 1);
+      }));
+  },
+
+  item(sc) {
+    const it = sc.item, I = S.answers.items, start = Date.now();
+    const prev = I[it.id] || {};
+    const order = S.order[it.id];
+    const head = sc.block === "transfer" ? "Question " + sc.n + " of " + DATA.transfer.length
+      : (NOTEXT ? "Last questions: " : "What the page said: question ") + sc.n + " of " + DATA.retention.length;
+    const comment = el("textarea", { class: "small", id: "cmt", "aria-label": "Comment on this question (optional)" });
+    comment.value = prev.comment || "";
+    const parts = [el("h1", { text: head })];
+    if (sc.block === "retention" && sc.n === 1) parts.push(el("p", { class: "note", text: NOTEXT
+      ? "The last two multiple-choice questions ask what the page said. You have not seen the page: choose the answer you think is most likely."
+      : "The last two multiple-choice questions ask what the page itself said." }));
+    parts.push(el("p", { class: "stem", text: it.stem }),
+      el("fieldset", null, el("legend", { class: "q", text: "Choose one answer." }), ...radioGroup("opt", order.map(l => [l, optText(it, l)]), prev.choice)),
+      NOTEXT ? confRating("conf", prev.confidence) : null,
+      el("div", { class: "field" }, el("label", { for: "cmt", class: "small", text: "Was anything about this question unclear, or could more than one answer be right? (optional)" }), comment),
+      ...nav("Next", () => {
+        const c = chosen("opt"); if (!c) return showErr("Please choose an answer.");
+        I[it.id] = { block: sc.block, choice: c, choice_text: optText(it, c), shown_order: order.slice(),
+          ...(NOTEXT ? { confidence: confValue("conf") } : {}),
+          seconds: Math.round((Date.now() - start) / 1000), comment: comment.value.trim() || null };
+        save(); go(S.screen + 1);
+      }));
+    return el("div", null, ...parts);
+  },
+
+  t4a(sc) {
+    const it = sc.item, I = S.answers.items, start = Date.now();
+    const prev = I[it.id] || {};
+    const order = S.order[it.id];
+    const because = el("textarea", { id: "because", "aria-label": "Because ..." });
+    because.value = prev.because || "";
+    noPaste(because);
+    return el("div", null,
+      el("h1", { text: "Question " + sc.n + " of " + DATA.transfer.length + ", part 1" }),
+      el("p", { class: "stem", text: it.stem }),
+      el("fieldset", null, el("legend", { class: "q", text: it.part1_q }), ...radioGroup("opt", order.map(l => [l, optText(it, l)]), prev.choice)),
+      NOTEXT ? confRating("conf", prev.confidence) : null,
+      el("div", { class: "field" }, el("label", { for: "because", text: "Why? Complete the sentence in your own words: “… because …”" }), because),
+      el("p", { class: "small", style: "color:var(--ink-soft)", text: "On the next screen you will also choose a reason from a list." }),
+      ...nav("Next", () => {
+        const c = chosen("opt"); if (!c) return showErr("Please choose an answer.");
+        if (words(because.value) < 2) return showErr("Please write a short reason in your own words.");
+        I[it.id] = { block: "transfer", two_tier: true, choice: c, choice_text: optText(it, c), shown_order: order.slice(),
+          ...(NOTEXT ? { confidence: confValue("conf") } : {}),
+          because: because.value.trim(), seconds_part1: Math.round((Date.now() - start) / 1000) };
+        save(); go(S.screen + 1);
+      }));
+  },
+
+  t4b(sc) {
+    const it = sc.item, rec = S.answers.items[it.id], start = Date.now();
+    const order = S.order[it.id + "_reason"];
+    const comment = el("textarea", { class: "small", id: "cmt", "aria-label": "Comment on this question (optional)" });
+    comment.value = rec.comment || "";
+    return el("div", null,
+      el("h1", { text: "Question " + sc.n + " of " + DATA.transfer.length + ", part 2" }),
+      el("p", { class: "stem", text: it.stem }),
+      el("div", { class: "given" }, el("span", { class: "lbl", text: it.part1_q + " Your answer (fixed):" }), el("span", { text: rec.choice_text })),
+      el("fieldset", null, el("legend", { class: "q", text: it.part2_q }), ...radioGroup("opt", order.map(l => [l, optText(it, l, true)]), rec.reason)),
+      NOTEXT ? confRating("conf", rec.reason_confidence) : null,
+      el("div", { class: "field" }, el("label", { for: "cmt", class: "small", text: "Was anything about this question unclear, or could more than one answer be right? (optional)" }), comment),
+      ...nav("Next", () => {
+        const c = chosen("opt"); if (!c) return showErr("Please choose a reason.");
+        Object.assign(rec, { reason: c, reason_text: optText(it, c, true), reason_shown_order: order.slice(),
+          ...(NOTEXT ? { reason_confidence: confValue("conf") } : {}),
+          seconds_part2: Math.round((Date.now() - start) / 1000), comment: comment.value.trim() || null });
+        save(); go(S.screen + 1);
+      }));
+  },
+
+  why() {
+    const E = S.answers.items, start = Date.now();
+    const t = el("textarea", { id: "why", "aria-label": "Your answer" });
+    t.value = (E.W && E.W.text) || "";
+    noPaste(t);
+    return el("div", null,
+      el("h1", { text: "One written answer" }),
+      el("p", { class: "stem", text: DATA.why }),
+      el("div", { class: "field" }, el("label", { for: "why", class: "small", text: NOTEXT ? "Type your answer (pasting is switched off). A plain, short answer is fine; if you are not sure, write your best guess." : "Type your answer (pasting is switched off). A plain, short answer is fine." }), t),
+      ...nav("Next", () => {
+        if (words(t.value) < 3) return showErr("Please write one or two sentences.");
+        E.W = { text: t.value.trim(), seconds: Math.round((Date.now() - start) / 1000) };
+        stamp("questions_done"); save(); go(S.screen + 1);
+      }));
+  },
+
+  after() {
+    const A = S.answers.end;
+    const parts = [el("h1", { text: "A few questions about how you read" }),
+      el("p", null, "The questions are done. Answer these from memory; you do not need the page yet.")];
+    if (DATA.prediction) parts.push(el("fieldset", null, el("legend", { class: "q", text: DATA.prediction.q }),
+      ...radioGroup("pred", DATA.prediction.options, A.prediction_pick)));
+    parts.push(el("fieldset", null, el("legend", { class: "q", text: "Did you use " + DATA.interaction_label + "?" }),
+      ...radioGroup("inter", [["used", "Yes, I tried it and watched what changed"], ["looked", "I looked at it but did not change anything"], ["missed", "I did not notice it"], ["unsure", "I don’t remember"]], A.interaction_use)));
+    parts.push(el("fieldset", null, el("legend", { class: "q", text: "Did you open any of the collapsed boxes (for example “Details”) on the page?" }),
+      ...radioGroup("det", [["most", "Most of them"], ["some", "Some"], ["none", "None"], ["unsure", "I don’t remember"]], A.details_opened)));
+    parts.push(...nav("Next", () => {
+      const p = DATA.prediction ? chosen("pred") : null, i = chosen("inter"), d = chosen("det");
+      if ((DATA.prediction && !p) || !i || !d) return showErr("Please answer each question on this screen.");
+      if (DATA.prediction) A.prediction_pick = p;
+      A.interaction_use = i; A.details_opened = d;
+      save(); go(S.screen + 1);
+    }));
+    return el("div", null, ...parts);
+  },
+
+  marks() {
+    const A = S.answers.end;
+    const prev = {}; (A.section_marks || []).forEach(m => prev[m.section] = m);
+    const tbody = el("tbody");
+    DATA.sections.concat(["The page as a whole"]).forEach((s, i) => {
+      const p = prev[s] || {};
+      const row = el("tr", { "data-sec": s });
+      row.appendChild(el("td", null, el("span", { text: s }),
+        el("input", { type: "text", "data-k": "note", "aria-label": "Note on: " + s, placeholder: "note (optional)", value: p.note || "" })));
+      EVANS.forEach(([k, l]) => row.appendChild(el("td", { class: "c" }, el("input", { type: "checkbox", "data-k": k, "aria-label": l + ": " + s, checked: !!p[k] }))));
+      tbody.appendChild(row);
+    });
+    const table = el("table", { class: "marks" },
+      el("thead", null, el("tr", null, el("th", { text: "Part of the page" }), ...EVANS.map(([k, l]) => el("th", { class: "c", text: l })))), tbody);
+    const comments = el("textarea", { id: "comments", "aria-label": "Any other comments" });
+    comments.value = A.comments || "";
+    const notes = S.answers.reading.notes;
+    return el("div", null,
+      el("h1", { text: "Where did the page work, and where not?" }),
+      el("p", null, "You may open the page again now (",
+        el("a", { href: "page.html", target: "_blank", text: "open the page" }), ") to find the parts you mean."),
+      el("p", null, "Tick what applies for each part, as many or as few as you like. Add a few words if it helps, for example which figure or sentence."),
+      notes ? el("div", { class: "given" }, el("span", { class: "lbl", text: "Your notes while reading:" }), el("span", { style: "white-space:pre-wrap", text: notes })) : null,
+      table,
+      el("div", { class: "field" }, el("label", { for: "comments", text: "Anything else? What would you change about the page or the questions?" }), comments),
+      ...nav("Finish and show my answers", () => {
+        A.section_marks = [...tbody.querySelectorAll("tr")].map(tr => {
+          const m = { section: tr.getAttribute("data-sec") };
+          tr.querySelectorAll("input").forEach(inp => { const k = inp.getAttribute("data-k"); m[k] = inp.type === "checkbox" ? inp.checked : (inp.value.trim() || null); });
+          return m;
+        });
+        A.comments = comments.value.trim() || null;
+        stamp("submitted"); save(); go(S.screen + 1);
+      }));
+  },
+
+  done() {
+    const out = buildResult();
+    const json = JSON.stringify(out, null, 2);
+    const status = el("div", { class: "status", role: "status" });
+    const pre = el("pre", { class: "json", id: "json", tabindex: "0", text: json });
+    const fname = (NOTEXT ? "pilot-notext_" : "pilot_") + DATA.slug + "_" + safe(out.reader.reader_code) + "_" + (out.timing.submitted_at || "").slice(0, 10) + ".json";
+    return el("div", null,
+      el("h1", { text: "Thank you. Please send your answers" }),
+      el("p", { class: "de", lang: "de", text: "Bitte die Antworten mit „Download“ speichern oder mit „Copy“ kopieren und an die Person schicken, von der du den Fragebogen hast." }),
+      el("p", null, "Your answers are below, in a format the analysis can read. Please either ", el("strong", { text: "download" }),
+        " the file and send it, or ", el("strong", { text: "copy" }), " the text and paste it into an e-mail or message, to the person who gave you this questionnaire."),
+      el("div", { class: "actions" },
+        el("button", { type: "button", onclick: () => copy(json, status), text: "Copy answers" }),
+        el("button", { type: "button", class: "secondary", onclick: () => download(json, fname, status), text: "Download " + fname })),
+      status,
+      pre,
+      el("p", { class: "small", style: "color:var(--ink-soft)" }, "The answers stay in this browser until you press “Start again from scratch”. You can close this tab now."));
+  }
+};
+
+function safe(s) { return String(s || "reader").replace(/[^A-Za-z0-9_-]+/g, "-").slice(0, 20); }
+function buildResult() {
+  const r = S.answers.reading;
+  const qs = S.log.questions_started, qd = S.log.questions_done;
+  const ordered = {};
+  SCREENS.forEach(sc => { if (sc.item && !ordered[sc.item.id]) ordered[sc.item.id] = S.answers.items[sc.item.id] || null; });
+  ordered.W = S.answers.items.W || null;
+  return {
+    questionnaire: DATA.slug,
+    mode: MODE,
+    version: VERSION,
+    page_file: NOTEXT ? null : "page.html",
+    reader: S.answers.about,
+    timing: {
+      reading_started_at: r.started_at || null, reading_finished_at: r.finished_at || null,
+      reading_seconds_recorded: r.seconds != null ? r.seconds : null,
+      interrupted_minutes_self_report: r.interrupted_minutes != null ? r.interrupted_minutes : null,
+      questions_seconds: qs && qd ? Math.round((Date.parse(qd) - Date.parse(qs)) / 1000) : null,
+      opened_at: S.log.opened || null, submitted_at: S.log.submitted || null,
+      session_seconds: S.log.opened && S.log.submitted ? Math.round((Date.parse(S.log.submitted) - Date.parse(S.log.opened)) / 1000) : null
+    },
+    ratings: S.answers.ratings,
+    items_in_order_shown: SCREENS.filter(sc => sc.item).map(sc => sc.item.id).filter((v, i, a) => a.indexOf(v) === i),
+    items: ordered,
+    after: S.answers.end,
+    reading_notes: r.notes || null,
+    restarts: S.restarts || 0,
+    viewport_width_px: window.innerWidth
+  };
+}
+function copy(text, status) {
+  const done = () => { status.textContent = "Copied. Now paste it into your e-mail or message."; };
+  const fallback = () => {
+    const ta = el("textarea", { style: "position:fixed;top:0;left:0;opacity:0" }); ta.value = text; document.body.appendChild(ta);
+    ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+    if (ok) done(); else { status.textContent = "Copy did not work in this browser. Select the text below by hand and copy it, or use Download."; selectPre(); }
+  };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+}
+function selectPre() { const p = $("#json"); const rg = document.createRange(); rg.selectNodeContents(p); const s = window.getSelection(); s.removeAllRanges(); s.addRange(rg); }
+function download(text, name, status) {
+  const blob = new Blob([text], { type: "application/json" });
+  const a = el("a", { href: URL.createObjectURL(blob), download: name });
+  document.body.appendChild(a); a.click(); a.remove();
+  status.textContent = "Saved as " + name + " (usually in your Downloads folder). Please send that file.";
+}
+
+$("#reset").addEventListener("click", () => {
+  if (!confirm("Delete all answers in this questionnaire and start again? Only do this if you were asked to.")) return;
+  const n = (S.restarts || 0) + 1; S = newState(); S.restarts = n; save(); render(); window.scrollTo(0, 0);
+});
+if (NOTEXT) {
+  document.title = "Pilot questionnaire without the page: " + DATA.topic;
+  document.querySelector("header.top .kicker").textContent = "Pilot · questions without the page";
+}
+if (S.screen >= SCREENS.length) S.screen = SCREENS.length - 1;
+render();
+</script>
+</body>
+</html>

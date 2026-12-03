@@ -16,6 +16,9 @@
   shared page system is in [shared/](shared/README.md).
 - Machine round (S1 no-text screen and S2 simulated readers, section 7) in each folder's `results/machine-round.md`.
 - Pilot package: one `questionnaire.html` per folder and the owner's [pilot guide](pilot-guide.md) (German).
+- No-text control group added to the pilot (owner decision, after the blind round in each folder's
+  `results/blind-round.md`): 1-2 people outside the five readers answer `questionnaire-notext.html` (same items, no
+  page, optional 1-5 confidence per answer, JSON `"mode": "notext"`); [pilot guide](pilot-guide.md), section 10.
 
 **Machine round, one line per text** (all simulated by one frontier model, not blind because the item files show
 keys; S1 scored 6/6 everywhere, so no page effect can be read; the weaker-model novice run is still open):

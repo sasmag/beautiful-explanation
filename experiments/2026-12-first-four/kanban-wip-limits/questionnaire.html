@@ -104,6 +104,12 @@ pre.json { white-space: pre-wrap; word-break: break-word; background: #fff; bord
 <noscript><p style="max-width:40rem;margin:1rem auto;padding:0 1rem">This questionnaire needs JavaScript. Please open it in an ordinary browser (Chrome, Firefox, Safari or Edge).</p></noscript>
 <script>
 "use strict";
+// Mode. "read": the normal pilot (read the page, then answer). "notext": control group, the same items without the page.
+// questionnaire-notext.html is this file with MODE_FIXED = "notext" (and a neutral <title>); it is the copy to hand out.
+// questionnaire.html?mode=notext or questionnaire.html#notext switches this file to the same mode.
+const MODE_FIXED = null;
+const MODE = MODE_FIXED || (/(^|&)mode=notext(&|$)/.test(location.search.slice(1)) || /^#(mode=)?notext$/.test(location.hash) ? "notext" : "read");
+const NOTEXT = MODE === "notext";
 const DATA = {
  "slug": "kanban-wip-limits",
  "page_title": "Two boards, one team: what a work-in-progress limit does",
@@ -281,7 +287,7 @@ const DATA = {
  ],
  "why": "A colleague says: “A WIP limit just makes people sit idle, so we’d deliver less.” In one or two sentences, what would you answer?"
 };
-const KEY = "pilot-2026-12-first-four:" + DATA.slug;
+const KEY = "pilot-2026-12-first-four:" + DATA.slug + (NOTEXT ? ":notext" : "");
 const VERSION = "pilot questionnaire 2026-12-03; items.md frozen 2026-12-03";
 
 const LIKERT7 = ["1", "2", "3", "4", "5", "6", "7"];
@@ -378,9 +384,16 @@ DATA.transfer.forEach((it, i) => {
 });
 DATA.retention.forEach((it, i) => itemScreens.push({ kind: "item", item: it, n: i + 1, block: "retention" }));
 
-const SCREENS = [{ kind: "intro" }, { kind: "reading" }, { kind: "ratings" }, { kind: "close" }]
-  .concat(itemScreens)
-  .concat([{ kind: "why" }, { kind: "after" }, { kind: "marks" }, { kind: "done" }]);
+const SCREENS = NOTEXT
+  ? [{ kind: "intro" }].concat(itemScreens).concat([{ kind: "why" }, { kind: "ntend" }, { kind: "done" }])
+  : [{ kind: "intro" }, { kind: "reading" }, { kind: "ratings" }, { kind: "close" }]
+    .concat(itemScreens)
+    .concat([{ kind: "why" }, { kind: "after" }, { kind: "marks" }, { kind: "done" }]);
+// Optional 1-5 confidence per answer, no-text mode only (the read mode has none).
+function confRating(name, prev) {
+  return rating(name, "How sure are you of this answer? (optional)", ["1", "2", "3", "4", "5"], "1 = pure guess", "5 = completely sure", prev);
+}
+function confValue(name) { const v = chosen(name); return v == null ? null : Number(v); }
 
 function go(next) {
   S.screen = next; save(); render(); window.scrollTo(0, 0);
@@ -395,7 +408,7 @@ function stamp(key) { S.log[key] = new Date().toISOString(); }
 function render() {
   const sc = SCREENS[S.screen];
   const box = $("#screen"); box.innerHTML = "";
-  $("#ptitle").textContent = "Page: “" + DATA.page_title + "”";
+  $("#ptitle").textContent = NOTEXT ? "Topic: " + DATA.topic : "Page: “" + DATA.page_title + "”";
   const pct = Math.round(100 * S.screen / (SCREENS.length - 1));
   $("#bar").style.width = pct + "%";
   $("#progress").textContent = sc.kind === "done" ? "Finished" : "Step " + (S.screen + 1) + " of " + (SCREENS.length - 1);
@@ -404,6 +417,7 @@ function render() {
 
 const RENDER = {
   intro() {
+    if (NOTEXT) return RENDER.ntintro();
     const a = S.answers.about;
     const f = el("div");
     f.append(
@@ -446,6 +460,57 @@ const RENDER = {
       })
     );
     return f;
+  },
+
+  ntintro() {
+    const a = S.answers.about;
+    const nItems = DATA.transfer.length + DATA.retention.length;
+    return el("div", null,
+      el("h1", { text: "Answer some questions from what you already know" }),
+      el("p", { class: "de", lang: "de", text: "Kurz auf Deutsch: Hier gibt es keine Seite zum Lesen. Beantworte die Fragen nur mit dem, was du schon weißt. Bitte nichts nachschlagen, keine KI, niemanden fragen; Raten ist in Ordnung. Am Ende die Antworten (JSON) kopieren oder herunterladen und zurückschicken." }),
+      el("p", null, "Other people read a page that explains " + DATA.topic + " and then answer these questions. You get the same questions ",
+        el("strong", { text: "without the page" }), ". This tells us which questions people can already answer without it. We are testing the questions, not you."),
+      el("div", { class: "note" },
+        el("p", { style: "margin:0" }, el("strong", { text: "Time. " }), "About 5 to 10 minutes. Please do it in one sitting.")),
+      el("p", null, el("strong", { text: "Answer from what you already know. " }),
+        "Please do not look anything up, do not use AI tools and do not ask anyone. ",
+        el("strong", { text: "Guessing is fine: " }), "if you are unsure, choose the answer you think is most likely, and say how sure you are."),
+      el("p", null, "There are " + nItems + " multiple-choice questions, one per screen, and one short written answer. ",
+        el("strong", { text: "There is no going back" }), " to an earlier question. Some questions mention “the page”: that is the page the other people read. Answer those too, with your best guess."),
+      el("h2", { text: "Before you start" }),
+      el("div", { class: "field" }, el("label", { for: "code", text: "Your code (from the person who sent you this)" }),
+        el("input", { type: "text", id: "code", autocomplete: "off", value: a.reader_code || "", maxlength: "20" })),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "How much do you know about " + DATA.topic + "?" }),
+        scaleRow("prior", ["1", "2", "3", "4", "5"], a.prior_knowledge),
+        el("div", { class: "anchors" }, el("span", { text: "1 = nothing" }), el("span", { text: "5 = a lot" }))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "Have you studied or worked in this field?" }),
+        el("div", { class: "inline-opts" }, ...[["no", "No"], ["yes", "Yes"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "field", value: v, checked: a.trained_in_field === v }), l)))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "Is English your first language?" }),
+        el("div", { class: "inline-opts" }, ...[["yes", "Yes"], ["no", "No"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "l1", value: v, checked: a.english_first_language === v }), l)))),
+      el("div", { class: "field" }, el("span", { class: "lbl", text: "What are you answering on?" }),
+        el("div", { class: "inline-opts" }, ...[["laptop/desktop", "Laptop or desktop"], ["tablet", "Tablet"], ["phone", "Phone"]].map(([v, l]) => el("label", null, el("input", { type: "radio", name: "dev", value: v, checked: a.device === v }), l)))),
+      ...nav("Start the questions", () => {
+        const code = $("#code").value.trim();
+        if (!code) return showErr("Please enter your code.");
+        const prior = chosen("prior"), field = chosen("field"), l1 = chosen("l1"), dev = chosen("dev");
+        if (!prior || !field || !l1 || !dev) return showErr("Please answer the four short questions above.");
+        Object.assign(a, { reader_code: code, prior_knowledge: Number(prior), trained_in_field: field, english_first_language: l1, device: dev });
+        stamp("questions_started"); save(); go(S.screen + 1);
+      }));
+  },
+
+  ntend() {
+    const A = S.answers.end;
+    const comments = el("textarea", { id: "comments", "aria-label": "Any other comments" });
+    comments.value = A.comments || "";
+    return el("div", null,
+      el("h1", { text: "Almost done" }),
+      el("p", null, "The questions are done. One last, optional box."),
+      el("div", { class: "field" }, el("label", { for: "comments", text: "Anything else? For example: a question that was unclear, or where you knew the topic from (school, work, the news). (optional)" }), comments),
+      ...nav("Finish and show my answers", () => {
+        A.comments = comments.value.trim() || null;
+        stamp("submitted"); save(); go(S.screen + 1);
+      }));
   },
 
   reading() {
@@ -521,17 +586,22 @@ const RENDER = {
     const it = sc.item, I = S.answers.items, start = Date.now();
     const prev = I[it.id] || {};
     const order = S.order[it.id];
-    const head = sc.block === "transfer" ? "Question " + sc.n + " of " + DATA.transfer.length : "What the page said: question " + sc.n + " of " + DATA.retention.length;
+    const head = sc.block === "transfer" ? "Question " + sc.n + " of " + DATA.transfer.length
+      : (NOTEXT ? "Last questions: " : "What the page said: question ") + sc.n + " of " + DATA.retention.length;
     const comment = el("textarea", { class: "small", id: "cmt", "aria-label": "Comment on this question (optional)" });
     comment.value = prev.comment || "";
     const parts = [el("h1", { text: head })];
-    if (sc.block === "retention" && sc.n === 1) parts.push(el("p", { class: "note", text: "The last two multiple-choice questions ask what the page itself said." }));
+    if (sc.block === "retention" && sc.n === 1) parts.push(el("p", { class: "note", text: NOTEXT
+      ? "The last two multiple-choice questions ask what the page said. You have not seen the page: choose the answer you think is most likely."
+      : "The last two multiple-choice questions ask what the page itself said." }));
     parts.push(el("p", { class: "stem", text: it.stem }),
       el("fieldset", null, el("legend", { class: "q", text: "Choose one answer." }), ...radioGroup("opt", order.map(l => [l, optText(it, l)]), prev.choice)),
+      NOTEXT ? confRating("conf", prev.confidence) : null,
       el("div", { class: "field" }, el("label", { for: "cmt", class: "small", text: "Was anything about this question unclear, or could more than one answer be right? (optional)" }), comment),
       ...nav("Next", () => {
         const c = chosen("opt"); if (!c) return showErr("Please choose an answer.");
         I[it.id] = { block: sc.block, choice: c, choice_text: optText(it, c), shown_order: order.slice(),
+          ...(NOTEXT ? { confidence: confValue("conf") } : {}),
           seconds: Math.round((Date.now() - start) / 1000), comment: comment.value.trim() || null };
         save(); go(S.screen + 1);
       }));
@@ -549,12 +619,14 @@ const RENDER = {
       el("h1", { text: "Question " + sc.n + " of " + DATA.transfer.length + ", part 1" }),
       el("p", { class: "stem", text: it.stem }),
       el("fieldset", null, el("legend", { class: "q", text: it.part1_q }), ...radioGroup("opt", order.map(l => [l, optText(it, l)]), prev.choice)),
+      NOTEXT ? confRating("conf", prev.confidence) : null,
       el("div", { class: "field" }, el("label", { for: "because", text: "Why? Complete the sentence in your own words: “… because …”" }), because),
       el("p", { class: "small", style: "color:var(--ink-soft)", text: "On the next screen you will also choose a reason from a list." }),
       ...nav("Next", () => {
         const c = chosen("opt"); if (!c) return showErr("Please choose an answer.");
         if (words(because.value) < 2) return showErr("Please write a short reason in your own words.");
         I[it.id] = { block: "transfer", two_tier: true, choice: c, choice_text: optText(it, c), shown_order: order.slice(),
+          ...(NOTEXT ? { confidence: confValue("conf") } : {}),
           because: because.value.trim(), seconds_part1: Math.round((Date.now() - start) / 1000) };
         save(); go(S.screen + 1);
       }));
@@ -570,10 +642,12 @@ const RENDER = {
       el("p", { class: "stem", text: it.stem }),
       el("div", { class: "given" }, el("span", { class: "lbl", text: it.part1_q + " Your answer (fixed):" }), el("span", { text: rec.choice_text })),
       el("fieldset", null, el("legend", { class: "q", text: it.part2_q }), ...radioGroup("opt", order.map(l => [l, optText(it, l, true)]), rec.reason)),
+      NOTEXT ? confRating("conf", rec.reason_confidence) : null,
       el("div", { class: "field" }, el("label", { for: "cmt", class: "small", text: "Was anything about this question unclear, or could more than one answer be right? (optional)" }), comment),
       ...nav("Next", () => {
         const c = chosen("opt"); if (!c) return showErr("Please choose a reason.");
         Object.assign(rec, { reason: c, reason_text: optText(it, c, true), reason_shown_order: order.slice(),
+          ...(NOTEXT ? { reason_confidence: confValue("conf") } : {}),
           seconds_part2: Math.round((Date.now() - start) / 1000), comment: comment.value.trim() || null });
         save(); go(S.screen + 1);
       }));
@@ -587,7 +661,7 @@ const RENDER = {
     return el("div", null,
       el("h1", { text: "One written answer" }),
       el("p", { class: "stem", text: DATA.why }),
-      el("div", { class: "field" }, el("label", { for: "why", class: "small", text: "Type your answer (pasting is switched off). A plain, short answer is fine." }), t),
+      el("div", { class: "field" }, el("label", { for: "why", class: "small", text: NOTEXT ? "Type your answer (pasting is switched off). A plain, short answer is fine; if you are not sure, write your best guess." : "Type your answer (pasting is switched off). A plain, short answer is fine." }), t),
       ...nav("Next", () => {
         if (words(t.value) < 3) return showErr("Please write one or two sentences.");
         E.W = { text: t.value.trim(), seconds: Math.round((Date.now() - start) / 1000) };
@@ -656,7 +730,7 @@ const RENDER = {
     const json = JSON.stringify(out, null, 2);
     const status = el("div", { class: "status", role: "status" });
     const pre = el("pre", { class: "json", id: "json", tabindex: "0", text: json });
-    const fname = "pilot_" + DATA.slug + "_" + safe(out.reader.reader_code) + "_" + (out.timing.submitted_at || "").slice(0, 10) + ".json";
+    const fname = (NOTEXT ? "pilot-notext_" : "pilot_") + DATA.slug + "_" + safe(out.reader.reader_code) + "_" + (out.timing.submitted_at || "").slice(0, 10) + ".json";
     return el("div", null,
       el("h1", { text: "Thank you. Please send your answers" }),
       el("p", { class: "de", lang: "de", text: "Bitte die Antworten mit „Download“ speichern oder mit „Copy“ kopieren und an die Person schicken, von der du den Fragebogen hast." }),
@@ -680,8 +754,9 @@ function buildResult() {
   ordered.W = S.answers.items.W || null;
   return {
     questionnaire: DATA.slug,
+    mode: MODE,
     version: VERSION,
-    page_file: "page.html",
+    page_file: NOTEXT ? null : "page.html",
     reader: S.answers.about,
     timing: {
       reading_started_at: r.started_at || null, reading_finished_at: r.finished_at || null,
@@ -722,6 +797,10 @@ $("#reset").addEventListener("click", () => {
   if (!confirm("Delete all answers in this questionnaire and start again? Only do this if you were asked to.")) return;
   const n = (S.restarts || 0) + 1; S = newState(); S.restarts = n; save(); render(); window.scrollTo(0, 0);
 });
+if (NOTEXT) {
+  document.title = "Pilot questionnaire without the page: " + DATA.topic;
+  document.querySelector("header.top .kicker").textContent = "Pilot · questions without the page";
+}
 if (S.screen >= SCREENS.length) S.screen = SCREENS.length - 1;
 render();
 </script>
