@@ -1,0 +1,35 @@
+---
+title: Owner decisions
+type: synthesis
+tags: [decisions, owner, experiment]
+sources: []
+updated: 2026-12-03
+---
+# Owner decisions
+
+Decisions taken by the owner on 2026-12-03, walking through section 1 of [open questions](open-questions.md).
+Each records the option chosen and what it rests on. Revisit when the evidence named changes.
+
+1. **Success measure: learning and liking, measured separately.** Each generated explanation is scored on
+   comprehension (3-5 discriminating questions answered after reading,
+   [test with questions, not ratings](../patterns/test-with-questions-not-ratings.md)) and, separately, on perceived
+   clarity and beauty. Rests on: felt understanding is unreliable
+   ([illusion of explanatory depth](../concepts/illusion-of-explanatory-depth.md)); the project also values beauty.
+2. **First output format: a single-file HTML page, static first with targeted interaction.** Text with SVG figures;
+   at most one or two interactive elements where they make the reader think (prediction, goal, own case). Rests on:
+   [cost of interactivity](../concepts/cost-of-interactivity.md),
+   [static-first visual storytelling](../concepts/static-first-visual-storytelling.md). Slides and static figure sets
+   follow from the same step list later ([one step list, many renders](../patterns/one-step-list-many-renders.md)).
+3. **Fact binding: explanatory devices free, new facts flagged.** The generator may invent examples, analogies,
+   misconceptions to address and illustrative numbers. New factual claims need a source or a visible "added" flag; a
+   claims ledger records where each claim comes from
+   ([flagged simplifications and sources](../patterns/flagged-simplifications-and-sources.md)).
+4. **Plan review: human in the experiment, automatic later.** In the first experiment the owner reviews every plan
+   before rendering, so we learn what an automatic plan critic must catch. In the product the review is automatic with
+   optional intervention ([plan before render](../patterns/plan-before-render.md)).
+5. **Next step: both in parallel.** (a) Exemplar teardowns in a real browser (screenshots, measured typography,
+   colour, figure treatment, interaction) and (c) a first build-and-test experiment with four texts of different
+   content types, chosen by the agent. Research option (b), more primary-source reading, is deferred.
+
+Not yet decided: defaults for the contested pattern pairs (open questions 1.6), aesthetic policy (1.7), output
+languages (1.8), real-reader testing budget (1.5).

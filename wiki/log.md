@@ -89,3 +89,6 @@ Still unreachable (paywalled): Sweller et al. 2019, Fyfe et al. 2014, several pr
 
 ## [2026-12-03] lint | Link and source-path check after deepening
 Mechanical check over 611 markdown files: relative links, `sources:` paths, front matter. Fixed what was broken.
+
+## [2026-12-03] query | Owner decisions on success measure, format, fact binding, plan review, next step
+Recorded in [owner decisions](syntheses/owner-decisions.md). Next: exemplar teardowns and a first four-text experiment, in parallel.

@@ -8,6 +8,7 @@ Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02
 - [Text-to-explanation pipeline](processes/text-to-explanation-pipeline.md) - the derived playbook from plain text to a checked explanation.
 - [Quality rubric](processes/quality-rubric.md) - how to judge one generated explanation.
 - [Open questions](syntheses/open-questions.md) - contradictions, gaps and decisions for the owner.
+- [Owner decisions](syntheses/owner-decisions.md) - decisions taken by the owner on 2026-12-03: success measure, first format, fact binding, plan review, next step.
 
 ## Patterns (46)
 
