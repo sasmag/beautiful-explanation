@@ -3,7 +3,7 @@ title: The Pudding
 type: entity
 tags: [publication, visual-essay, scrollytelling, process, tools]
 sources: [raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/production-processes/pudding-pitching-gendered-descriptions.md, raw/production-processes/pudding-how-to-make-dope-shit-part-3.md, raw/production-processes/storybench-pudding-structures-stories.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # The Pudding
 
@@ -17,14 +17,15 @@ editorial decisions. Most of what this strand knows about the mechanics of
 
 | Post | What it gives |
 |---|---|
-| "How to implement scrollytelling with six different libraries" (Russell Goldenberg, Jan 2017) | Definition of scrollytelling vs scrolljacking; the scroll-to-trigger + fixed-graphic pattern |
+| "How to implement scrollytelling with six different libraries" (Russell Goldenberg/Samora, Jan 2017) | Definition of scrollytelling vs scrolljacking; the scroll-to-trigger + fixed-graphic pattern |
 | "Responsive scrollytelling best practices" (Goldenberg, Apr 2017) | Scroll or stack on mobile; no steppers; no `vh`; replace hover with annotation; keep it short |
-| "Easier scrollytelling with position sticky" | Pin the graphic with CSS; side-by-side and overlay layouts |
+| "Easier scrollytelling with position sticky" (Elaina Natario and Russell Samora, June 2018) | Pin the graphic with CSS; side-by-side and overlay layouts |
 | "The Courage (and Disappointment) of Pitching a Visual Essay" (Erin Davis) | What gets accepted and rejected, with the editors' feedback |
 
-Not reachable, known from search summaries only: "An Introduction to Scrollama.js"; Ilia Blinderman's
-three-part "Making Internet Things" (data, design, storytelling); "Continue, Pivot, or Put it Down"; the
-pitch guidelines.
+Goldenberg's byline now reads Russell Samora (same person; the file names keep "goldenberg"). Ilia Blinderman's
+three-part "Making Internet Things" (data, design, storytelling; headings "How to Make Dope Shit") was read on
+2026-12-03. Still not read: "An Introduction to Scrollama.js"; "Continue, Pivot, or Put it Down"; the pitch
+guidelines.
 
 ## How they work, as documented
 
@@ -54,7 +55,7 @@ pitch guidelines.
 
 - "Women's Pockets are Inferior": https://pudding.cool/2018/08/pockets/
 - "Life After Death on Wikipedia": https://pudding.cool/2018/08/wiki-death/
-- Davis's essay on gendered physical descriptions in about 2,000 books (2020; URL not captured)
+- Davis's essay on gendered physical descriptions in about 2,000 books (2020; process post: https://pudding.cool/process/pitching-gendered-descriptions/)
 
 ## Related
 

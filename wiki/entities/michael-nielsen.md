@@ -3,7 +3,7 @@ title: Michael Nielsen
 type: entity
 tags: [person, tools-for-thought, representation, mnemonic-medium]
 sources: [raw/visual-math-craft/nielsen-discovery-fiction.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/explorable-explanations/nielsen-thought-as-a-technology.md, raw/explorable-explanations/matuschak-nielsen-transformative-tools-for-thought.md, raw/explorable-explanations/explorables-hub.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Michael Nielsen
 
@@ -37,8 +37,9 @@ Nielsen coined the term **discovery fiction** for an explanation written as a pl
 how a result could have been found - small ideas, false starts, backtracking, incremental
 improvement - while insisting that it is fiction, unlike both real discovery and the real history.
 By his estimate it runs 2-5 times the length of a conventional explanation
-(raw/visual-math-craft/nielsen-discovery-fiction.md; search excerpts only, his note at
-https://michaelnotebook.com/df/index.html was not opened). Grant Sanderson describes the form,
+(raw/visual-math-craft/nielsen-discovery-fiction.md; his note, dated 3 January 2023, at
+https://michaelnotebook.com/df/index.html was read on 2026-12-03: "the term 'discovery fiction' seems
+to be my coinage", "usually 2-5 times longer than a conventional explanation"). Grant Sanderson describes the form,
 crediting "a friend", and also recounts how Nielsen's quantum computing textbook got its figures:
 Nielsen wrote the text and his co-author marked every place that needed a diagram
 (raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md). See

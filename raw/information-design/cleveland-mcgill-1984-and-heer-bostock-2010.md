@@ -13,6 +13,8 @@ and of course pages and later papers that describe them (Cornell INFO 3312 pages
 2212.10533 "The Risks of Ranking", arXiv 1908.08893). The 1984 paper appeared in the Journal of the
 American Statistical Association; the 2010 paper at ACM CHI (DOI 10.1145/1753326.1753357).
 
+Re-check 2026-12-03: Heer and Bostock CHI 2010 pp. 203-212 and the DOI re-confirmed from search results; the PDF itself still could not be fetched (host unreachable), so the ranking and experiment details remain secondary.
+
 ## Summary
 Cleveland and McGill proposed that reading a graph consists of "elementary perceptual tasks" and ordered
 those tasks by how accurately people perform them, backed by experiments in which subjects judged what

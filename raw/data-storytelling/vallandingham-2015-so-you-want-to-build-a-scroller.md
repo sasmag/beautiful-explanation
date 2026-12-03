@@ -4,10 +4,16 @@ author: Jim Vallandingham
 year: 2015
 url: https://vallandingham.me/scroller.html
 type: article
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: partial
 ---
-Access note: vallandingham.me was not reachable. The tutorial text was read from a copy in a public GitHub
+Verification 2026-12-03: the live page at the URL above was reached; it is dated April 6th, 2015, calls Bostock's
+essay "a wonderful set of best practices", names Aisch's World Cup piece and Pearce's "American Truck Addiction"
+and "Measles Outbreak", ties the tutorial to his OpenVis Conf talk in April, and has a section on tracking the
+last section seen to deal with fast scrolling. The copy-based reading below therefore matches the original on
+these points; the code walk-through was still only skimmed.
+
+Original access note: vallandingham.me was not reachable. The tutorial text was read from a copy in a public GitHub
 repository (raw.githubusercontent.com/pdiazq/Scrolltelling/master/post.md), which reproduces the post in
 markdown; fidelity of that copy to the original was not checked. Introduction and structure sections were
 read; the code walk-through was skimmed. The README of his demo repository (vlandham/scroll_demo) was read

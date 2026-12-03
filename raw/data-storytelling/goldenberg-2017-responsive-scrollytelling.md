@@ -1,14 +1,15 @@
 ---
 title: Responsive scrollytelling best practices
-author: Russell Goldenberg (The Pudding)
+author: Russell Samora, credited as Russell Goldenberg when the filenames were set (The Pudding)
 year: 2017
 url: https://pudding.cool/process/responsive-scrollytelling/
 type: article
 accessed: 2026-12-02
 fetched: full
 ---
-Access note: pudding.cool was not reachable from the research sandbox. The article text (dated April 2017)
-was read from its source repository: github.com/the-pudding/responsive-scrollytelling, files
+Access note: first pass read the article text (dated April 2017) from its source repository (pudding.cool
+was not reachable then); on 2026-12-03 the live page was re-read and all key points, the three quotes and
+the closing pointer to Tony Chu's OpenVis talk were confirmed. Source repository: github.com/the-pudding/responsive-scrollytelling, files
 src/html/partials/story/intro.hbs and content.hbs. Embedded example links and demo graphics were not
 rendered, so the examples the article points to are not listed here.
 

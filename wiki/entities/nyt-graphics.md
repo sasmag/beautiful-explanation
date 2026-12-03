@@ -3,7 +3,7 @@ title: New York Times Graphics desk and The Upshot
 type: entity
 tags: [newsroom, data-storytelling, static-first, annotation, tools]
 sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/production-processes/storybench-nyt-graphics-ebola.md, raw/production-processes/corum-see-think-design-produce-3.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # New York Times Graphics desk and The Upshot
 
@@ -20,8 +20,7 @@ could not be reached from the research sandbox, so the page is thinner on people
   ([Static first](../concepts/static-first-visual-storytelling.md)).
 - **The annotation doctrine.** "The annotation layer is the most important thing we do", attributed to
   Amanda Cox ([Annotation layer](../concepts/annotation-layer.md); original context unverified).
-- **Scroll rules.** Mike Bostock wrote "How To Scroll" in 2014; the desk affiliation at the time is from
-  general knowledge, not from a source read here (unverified)
+- **Scroll rules.** Mike Bostock wrote "How To Scroll" (3 November 2014) while at the Times (Wikipedia lists him as a Times graphics editor, leaving in 2015)
   ([Mike Bostock](mike-bostock.md), [Scrollytelling](../concepts/scrollytelling.md)).
 - **Prediction as interaction.** "You Draw It" (Aisch, Cox, Quealy) is cited by Sarma and Kay as the
   newsroom example of interaction designed for learning rather than exploration

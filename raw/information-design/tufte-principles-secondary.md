@@ -12,6 +12,8 @@ online. The file was read in full. Its quotations and page numbers were not chec
 Two of them (the data-ink definition and "Maximize the data-ink ratio, within reason") are independently
 quoted by Wilke (see wilke-2019 note), which raises confidence for those two only.
 
+Re-check 2026-12-03: a search for the page numbers (VDQI p. 92, p. 67), "Compared to what?" wording and the 0.95-1.05 lie-factor band found no independent confirmation; one course source cites a "what is being compared" passage at p. 54 instead. Treat all page numbers and the band as unverified. The lie-factor definition itself (effect shown / effect in data) is confirmed by datavis.ca.
+
 ## Summary
 Ten rules for chart making, each with a quote or paraphrase from Tufte's "The Visual Display of
 Quantitative Information" (VDQI), "Envisioning Information" and "Visual Explanations", followed by the

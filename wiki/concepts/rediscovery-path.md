@@ -3,7 +3,7 @@ title: Rediscovery path (invented-it-yourself framing, discovery fiction)
 type: concept
 tags: [visual-math-craft, narrative, derivation, discovery-fiction, sanderson, nielsen]
 sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/nielsen-discovery-fiction.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Rediscovery path
 
@@ -31,7 +31,7 @@ Stated aim: "you could have invented calculus yourself".
 inadequate; expose the flaw; patch it; expose the next flaw; continue until the real construct
 stands. Sanderson: it motivates "very seemingly arbitrary constructs", and through most of the
 lesson the object on the table is one that will never be used
-(raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md). Nielsen's description, from search excerpts: a
+(raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md). Nielsen's description (his note, read 2026-12-03): a
 plausible path of small ideas, false starts, backtracking and incremental improvement
 (raw/visual-math-craft/nielsen-discovery-fiction.md).
 

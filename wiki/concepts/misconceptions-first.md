@@ -3,7 +3,7 @@ title: Misconceptions first (state and refute the wrong idea)
 type: concept
 tags: [visual-math-craft, learning-science, misconceptions, evaluation, veritasium]
 sources: [raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Misconceptions first
 
@@ -12,15 +12,16 @@ model is not enough: voice the wrong model, show where it fails, then give the r
 research behind this is [Derek Muller](../entities/derek-muller-veritasium.md)'s doctoral work on
 physics video (University of Sydney, 2008).
 
-**Sourcing warning.** None of Muller's texts could be opened in this research session. Everything
-below about the studies comes from search excerpts and third-party write-ups
-(raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md). Numbers are marked unverified. Read the papers
-before relying on details.
+**Sourcing.** Fact-check 2026-12-03: the JCAL abstract (via a PER blog) and Muller's own summary of
+his 2011 video were read; the papers' full texts and the video were not opened
+(raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md). The 2011 video's numbers remain
+unverified. Read the papers before relying on further details.
 
 ## What the studies reportedly did
 In the study published as "Saying the wrong thing: improving learning with multimedia by
-including misconceptions" (Journal of Computer Assisted Learning 24(2), 144-155), 678 students saw
-one of four videos on the same physics content:
+including misconceptions" (Journal of Computer Assisted Learning 24(2), 144-155, 2008), 364
+first-year physics students (corrected from an earlier "678") were randomly assigned to one of four
+online treatments on Newton's First and Second Laws:
 
 | Treatment | Content |
 |---|---|
@@ -30,8 +31,10 @@ one of four videos on the same physics content:
 | Dialogue | two people talk; one voices the misconceptions, they work through them |
 
 ## What was reportedly found
-- The misconception treatments (refutation, dialogue) produced larger learning gains than the
-  expositions.
+- The misconception treatments (refutation, dialogue) produced the largest learning gains; per the
+  abstract, effect sizes of 0.79 (refutation) and 0.83 (dialogue) relative to the plain exposition,
+  measured with mechanics concept-inventory questions. Low-prior-knowledge students gained most;
+  high-prior-knowledge students were not disadvantaged.
 - After the concise exposition, students' answers barely moved - write-ups of Muller's 2011 video
   on the topic give about 6 of 26 before and 6.3 of 26 after (unverified) - while their
   confidence rose. They had heard their own prior belief in the correct explanation.

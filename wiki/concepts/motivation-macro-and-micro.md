@@ -3,7 +3,7 @@ title: Motivation, macro and micro
 type: concept
 tags: [visual-math-craft, motivation, hooks, sequencing, sanderson, strogatz]
 sources: [raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Motivation, macro and micro
 
@@ -56,9 +56,9 @@ The micro test for a draft: for every definition, symbol, formula or diagram, ca
 what problem it was brought in to solve? If not, it is "handed down".
 
 ## Why it matters: the empathy argument
-Strogatz, as excerpted from a 2015 interview: when the audience does not appreciate the question,
+Strogatz, in a 2015 Physics Today interview (read 2026-12-03): when the audience does not appreciate the question,
 the answer will not move them however clearly it is explained; he calls it "a matter of empathy"
-(raw/visual-math-craft/strogatz-2015-physics-today-qa.md; search excerpt only).
+(raw/visual-math-craft/strogatz-2015-physics-today-qa.md; page read 2026-12-03).
 
 ## Limits
 - Hooks are audience-relative: a puzzle hook that works for enthusiasts does nothing for someone

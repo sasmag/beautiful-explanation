@@ -1,6 +1,6 @@
 ---
 title: "Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability of Charts (2010); and Stephen Few's reply The Chartjunk Debate (2011)"
-author: Scott Bateman, Regan L. Mandryk, Carl Gutwin, Aaron Genest, David McDine, Christopher Brooks (author list from memory, unverified); Stephen Few
+author: Scott Bateman, Regan L. Mandryk, Carl Gutwin, Aaron Genest, David McDine, Christopher Brooks (author list confirmed via dblp/bibtex search results 2026-12-03; CHI 2010, pp. 2573-2582); Stephen Few
 year: 2010; 2011
 url: https://vis.csail.mit.edu/classes/6.859/readings/pdfs/Bateman-UsefulJunk.pdf
 type: paper
@@ -17,7 +17,7 @@ data, measuring interpretation accuracy and recall. It became the standard citat
 reading of Tufte's data-ink rule, and drew methodological replies.
 
 ## Key points
-- Design as reported: 14 charts, each in an embellished and a plain version; 20 university participants;
+- Design as reported (re-confirmed 2026-12-03 from a second search-result summary): 14 charts from Holmes, each participant saw one version of each (7 embellished, 7 plain); 20 university participants, 10 tested for immediate and 10 for long-term recall;
   half tested for immediate recall, half after two to three weeks; eye tracking.
 - Findings as reported: interpretation accuracy with embellished charts was no worse than with plain
   ones; recall after two to three weeks was significantly better for embellished charts; participants did

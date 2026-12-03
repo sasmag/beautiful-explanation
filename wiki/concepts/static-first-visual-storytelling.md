@@ -3,7 +3,7 @@ title: Static first: the newsroom rules for when to make something interactive
 type: concept
 tags: [data-storytelling, interactivity, newsroom, rules, tooltip, mobile]
 sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/data-storytelling/nyt-ai2html-and-archieml.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Static first: the newsroom rules for when to make something interactive
 
@@ -18,10 +18,13 @@ explorable-explanations side) and [Cost of interactivity](cost-of-interactivity.
 
 The [NYT graphics desk](../entities/nyt-graphics.md) used to build steppers, tabs and sliders, often as a
 way to let readers "see more stuff". Readers were not getting to all of that content. Tse's explanation is
-one line: "Readers just want to scroll." The slides give no numbers. A secondary report of Dominikus Baur's
-2017 talk quotes an NYT figure that at least 85% of readers do not interact (unverified;
-[debate note](../../raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md)); Sarma and Kay
-cite Aisch and Tse for the same claim in general terms.
+one line: "Readers just want to scroll." The slides give no numbers (checked against the slide deck,
+2026-12-03). A figure that "85% of the Times' page visitors online simply ignore interactive infographics"
+circulated after a 2016 conference talk, but its source, Gregor Aisch, later disowned that reading: the number
+was the share of readers who did not click a prominent button in a couple of 2015 graphics, and "the 85% of
+readers didn't ignore the graphic, they just didn't click the button" (vis4.net, 31 March 2017;
+[debate note](../../raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md)). Sarma and Kay cite
+Aisch and Tse for the weaker claim that a large percentage of readers do not use interactive elements.
 
 ## Tse's three rules (2016)
 
@@ -61,8 +64,9 @@ Sources agree on the direction, not on the strictness:
 - **The Pudding (Goldenberg):** on mobile, remove hover events and replace them with fixed text or
   annotation; stray touches happen while scrolling
   ([note](../../raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md)).
-- **Gregor Aisch (via secondary sources, unverified wording):** low interaction rates only mean important
-  content must not be hidden; interactivity still earns trust by letting sceptical readers inspect the data.
+- **Gregor Aisch (post of 31 March 2017, read directly):** knowing most readers do not click buttons "means
+  that you should not hide important content behind interactions"; interactivity still earns trust by letting
+  sceptical readers inspect the data, and the static version should be great on its own.
 
 A rule that satisfies all four: **the message must be complete with zero interaction; interaction may add
 precision, personal relevance or the ability to check, never the point itself.**
@@ -96,7 +100,8 @@ annotated, responsive, and readable without input. See [Annotation layer](annota
 ## Open points
 
 - The reader-behaviour claim rests on internal newsroom analytics that were never published in detail
-  (as far as this strand could find).
+  (as far as this strand could find); the one number that circulated (85%) measured clicks on one button, not
+  attention (see above).
 - "Spectacular" is undefined. Candidates from other strands: a simulation the reader steers, a personal
   result, a prediction that gets checked (assumption).
 

@@ -3,23 +3,25 @@ title: "Strand overview: visual math craft"
 type: synthesis
 tags: [visual-math-craft, strand-overview, sequencing, motivation, quality-criteria, open-questions]
 sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2021-some1-announcement.md, raw/visual-math-craft/sanderson-2021-some1-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/azad-adept-method.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/visual-math-craft/kapur-2014-productive-failure.md, raw/visual-math-craft/kurzgesagt-process.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/visual-math-craft/feynman-explanatory-style-secondary.md, raw/visual-math-craft/nielsen-discovery-fiction.md, raw/visual-math-craft/holmer-beauty-of-bezier-curves-secondary.md, raw/visual-math-craft/hart-doodling-in-math-class-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Strand overview: visual math craft
 
 What the best mathematics and science explainers say about *how to explain*, read for principles
 that survive outside video. Sixteen source notes; seven are caption transcripts of
-[Grant Sanderson](../entities/grant-sanderson-3blue1brown.md) read directly, nine rest on search
-excerpts only.
+[Grant Sanderson](../entities/grant-sanderson-3blue1brown.md) read directly. Fact-check of
+2026-12-03: the ADEPT article, Nielsen's note, the Strogatz Q&A, Kurzgesagt's official page and the
+Forbes interview were then read; Muller's JCAL abstract was checked; Kapur 2014, Feynman primary
+texts, Holmer and Hart videos remain unread (Hart only via Wikipedia).
 
 ## Read this first: the evidence base is lopsided
 The research session could reach only raw files on GitHub and a search engine. Consequently:
 
 - **Well sourced**: Sanderson - a full award lecture, the Summer of Math Exposition announcement
   and three results videos, two series openers.
-- **Thinly sourced (search excerpts, nothing opened)**: Kalid Azad / ADEPT, Derek Muller's
-  research, Kapur, Kurzgesagt, Strogatz, Feynman, Nielsen's discovery fiction, Freya Holmer,
-  Vi Hart.
+- **Thinly sourced**: Derek Muller's research (abstract only), Kapur (a 2015 review, not the 2014
+  paper), Feynman (one secondary quotation), Freya Holmer, Vi Hart. Upgraded on 2026-12-03 to read
+  at source: Kalid Azad / ADEPT, Nielsen's discovery fiction, Strogatz, Kurzgesagt's process page.
 - **Nothing was watched or looked at.** This strand documents what explainers *say* they do, not
   what their visuals look like. Claims about visual style are absent on purpose.
 
@@ -54,8 +56,8 @@ absence, and plain pieces with a strong idea outlast polished ones
 first and supply the narrative; drawing a formula part by part is a method that works even
 without a prior insight ([Draw it from the inside out](../concepts/draw-it-from-the-inside-out.md)).
 
-**6. Felt clarity is not learning.** Muller's reported result - clear exposition raised
-confidence but not scores; confusing, misconception-laden video taught more - is the strand's
+**6. Felt clarity is not learning.** Muller's reported result (364 students; effect sizes 0.79 and 0.83 for misconception treatments, JCAL abstract) - clear exposition raised
+confidence but not scores (Muller's own summary of his video; the video's numbers unverified); confusing, misconception-laden video taught more - is the strand's
 one hard warning about evaluation ([Misconceptions first](../concepts/misconceptions-first.md)).
 
 ## Strongest transferable techniques
@@ -135,9 +137,10 @@ Then the checklist pass, then a reader test that measures answers, not satisfact
   make easy. That is the clearest opportunity this strand hands to the project (assumption).
 
 ## Open questions
-1. **Verify the thin sources.** Read Muller's two papers and Kapur 2014 for the actual designs,
-   measures and effect sizes; read the ADEPT article; read Nielsen's note; all currently
-   second-hand.
+1. **Verify the thin sources.** Read Muller's two papers and Kapur 2014 for the actual designs and
+   measures (ADEPT and Nielsen's note are now read at source). Known open conflict: Sanderson's
+   account of the Kapur study (basketball, middle school) differs from Kapur's own 2015 description
+   (soccer, ninth grade, Singapore) - see [Problem before instruction](../concepts/problem-before-instruction.md).
 2. **Look at the work.** Nothing visual was examined. Needed: frame-level study of two or three
    3Blue1Brown videos, a Kurzgesagt video with its source sheet, Holmer's Bezier video, a
    BetterExplained article, a Strogatz column, one Feynman lecture - recording layout, colour,

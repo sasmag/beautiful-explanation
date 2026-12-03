@@ -4,27 +4,32 @@ author: Sean McKenna, Nathalie Henry Riche, Bongshin Lee, Jeremy Boy, Miriah Mey
 year: 2017
 url: https://vdl.sci.utah.edu/publications/2017_eurovis_narrative-flow/
 type: paper
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
-Access note: the project page, the Wiley page (doi:10.1111/cgf.13195) and the PDF host were not reachable.
-Notes are from search-result excerpts of the abstract, plus the one-sentence account of the study in
-Hohman et al. 2020 (see raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md).
-Bibliographic data as returned by search: Computer Graphics Forum (EuroVis) 36(3), pp. 377-387.
+Access note: on 2026-12-03 the full abstract and bibliographic record were read on the Visualization Design
+Lab project page (vdl.sci.utah.edu); the PDF itself was not opened, so study details (conditions, effect
+sizes, which condition was stepper or scroller) are not verified here. Hohman et al. 2020 give a one-sentence
+account of the study (see raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md).
+Bibliographic data (project page): Computer Graphics Forum (EuroVis) 36(3): 377-387, doi:10.1111/cgf.13195, 2017.
 
 ## Summary
 An analysis of 80 data stories from popular websites that identifies seven "flow-factors", the properties
-that shape how a reader moves through a visual story, followed by a crowdsourced study comparing variants,
-including stepper-driven and scroller-driven versions.
+that shape how a reader moves through a visual story, followed by two exploratory studies of reader reactions
+and preferences for stepper- vs scroller-driven flows and a crowdsourced study with 240 participants on how
+combinations of flow-factors affect engagement.
 
 ## Key points
 - The seven flow-factors: navigation input, level of control, navigation progress, story layout, role of
   visualization, story progression, navigation feedback.
-- Study result as summarised by Hohman et al.: readers preferred either a scroller or a stepper over a
-  static version, with no difference in engagement between the two; desktop only.
-- A truncated abstract excerpt suggests that visuals and navigation feedback (static vs continuous) "may
-  not" matter as much as expected in some conditions; the sentence was cut off in the search result
-  (unverified).
+- Abstract, last sentence (read in full): "visuals and navigation feedback (e.g., static vs. animated
+  transitions) have an impact on readers' engagement, while level of control (e.g., discrete vs.
+  continuous) may not". So the "may not" applies to level of control (discrete = stepper-like, continuous =
+  scroll-like), not to visuals or navigation feedback, which do matter. This corrects the earlier note,
+  which had the truncated sentence reversed.
+- Study result as summarised by Hohman et al. (second-hand): readers preferred either a scroller or a
+  stepper over a static version, with no difference in engagement between the two; desktop only
+  (unverified against the paper; the abstract supports only the "level of control may not matter" part).
 
 ## Why it matters for this wiki
 The seven factors are a usable parameter list for a step-based explanation: what input advances it, how

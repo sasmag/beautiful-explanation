@@ -3,39 +3,41 @@ title: ADEPT method (Analogy, Diagram, Example, Plain English, Technical)
 type: concept
 tags: [visual-math-craft, template, sequencing, analogy, betterexplained]
 sources: [raw/visual-math-craft/azad-adept-method.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # ADEPT method
 
 [Kalid Azad](../entities/kalid-azad-betterexplained.md)'s five-part template for explaining (and
 for learning) a hard idea, from his site BetterExplained.
 
-**Sourcing warning.** The article (https://betterexplained.com/articles/adept-method/) could not
-be opened in this session; this page rests on search excerpts and secondary summaries
-(raw/visual-math-craft/azad-adept-method.md). The acronym and order are confirmed by an excerpt of the article
-itself; the per-step glosses are not.
+**Sourcing.** The article (https://betterexplained.com/articles/adept-method/) was read in full on
+2026-12-03 (raw/visual-math-craft/azad-adept-method.md); the acronym, order, step glosses and worked
+cases below are checked against it. It shows no publication date.
 
 ## The five parts, in order
 
 | Step | Question it answers | Output type |
 |---|---|---|
-| **A**nalogy | What is it like? | a familiar situation with the same structure |
-| **D**iagram | What does it look like? | a picture |
-| **E**xample | What happens when I try it? | a concrete case the reader can follow or run |
-| **P**lain English | How would I say it in everyday words? | one or two jargon-free sentences |
+| **A**nalogy | What else is it like? | a familiar situation with the same structure |
+| **D**iagram | What does it look like? (article: "engage that half of your brain") | a picture |
+| **E**xample | What happens when I try it? (article: "let me experience the idea") | a concrete case the reader can follow or run |
+| **P**lain English | How would I say it in everyday words? ("use your own words") | one or two jargon-free sentences |
 | **T**echnical definition | What is the precise statement? | notation, formal conditions |
 
 The order is the point: the technical description comes "and then", last. Azad's stated contrast
 is with lessons that deliver low-level details in a linear, logical-looking sequence; he wants the
-big picture - the "Aha! moment" - first and specifics after. In a podcast he describes it as
-starting from a blurry version and adding detail until the technical version is reached.
+big picture - the "Aha! moment" - first and specifics after. In the article he calls this the "blurry-to-sharp approach": start with a rough analogy and sharpen
+it until the technical details are covered. He adds that one can also work backwards from a technical
+description to the analogy, and that steps "might merge, but shouldn't be skipped without a good
+reason".
 
-## Worked case (as reported)
+## Worked case (from the article)
 Imaginary numbers: instead of "i is the square root of -1" with no context, relate them to the
-number line - besides left and right, numbers can go up and down, i.e. rotate. Secondary
-summaries give the example "four quarter-turns bring you back to the start" (i^4 = 1) and, for
-Euler's formula, the analogy of exponential growth bent into a circle with the technical form
-about polar and rectangular coordinates of one point (wording unverified).
+number line - besides left and right, numbers can go up and down, i.e. rotate. Example questions:
+what happens after 4 turns, after 2 turns. The article's appendix table also summarises Euler's
+formula (analogy: imaginary numbers spin exponential growth into a circle; example: the value of
+3^i), the Fourier transform (filtering a smoothie into ingredients) and distributed version control
+(a shared shopping list).
 
 ## How it relates to the other sequencing rules
 - [Concrete before abstract](concrete-before-abstract.md) (Sanderson) and "show, then tell" with
@@ -46,8 +48,8 @@ about polar and rectangular coordinates of one point (wording unverified).
   is like..."), and with a motivating question, which ADEPT has no slot for. Case allows any of
   the three. The sources do not argue this out; see the
   [strand synthesis](../syntheses/strand-visual-math-craft.md).
-- Analogies bring a known risk: they import properties that do not transfer. Secondary summaries
-  say Azad acknowledges analogies are imperfect scaffolding. Pair each analogy with a statement of
+- Analogies bring a known risk: they import properties that do not transfer. The article
+  itself calls analogies "fuzzy, not 100% accurate" and compares them to a raft to leave behind. Pair each analogy with a statement of
   where it breaks ([flagged simplification](flagged-simplification.md)) (assumption: our rule).
 
 ## Use as a gap check
@@ -72,4 +74,5 @@ A natural five-panel layout: card set, a five-slide sequence per concept, or a s
 ([details on demand](details-on-demand.md)).
 
 ## Evidence
-None beyond the author's practice and the popularity of the site, in what we could read.
+None beyond the author's practice (the article offers no study; the "forget 95% of what we learn"
+remark in it is unsourced there).

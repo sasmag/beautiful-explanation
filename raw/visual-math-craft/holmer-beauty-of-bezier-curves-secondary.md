@@ -16,14 +16,14 @@ a transcript site, and the title of a Patreon post "An update on the spline vide
 (raw/visual-math-craft/sanderson-2021-some1-results.md).
 
 ## Key points
-- About 24 minutes. Sequence per the listing: linear interpolation (lerp) -> quadratic and cubic
+- About 24 minutes (unverified; a 2026-12-03 search could not confirm the running time). Sequence per the listing: linear interpolation (lerp) -> quadratic and cubic
   curves -> De Casteljau's algorithm -> derivatives ->
   arc-length parameterisation. Each concept appears to be built from the one before, starting
   from lerp alone (assumption from the topic list).
 - Made almost entirely in the Unity game engine with her own tools: the Shapes vector-graphics
   plugin, the Mathfs library, a custom timeline tool for procedural animation and a custom frame
   recorder (transcript-site excerpt; unverified).
-- She cites Pomax's "A Primer on Bezier Curves" as reference to avoid errors (excerpt; unverified).
+- She cites Pomax's "A Primer on Bezier Curves" as reference to avoid errors (excerpt; unverified; the primer itself exists at https://pomax.github.io/bezierinfo/, but that she cites it was not confirmed). A 2026-12-03 search could not confirm the Unity/Shapes/Mathfs/timeline-tool claims above either; Holmer's Patreon and YouTube pages were not reachable.
 - A follow-up on splines was planned (Bezier splines, Catmull-Rom, Hermite, B-splines, NURBS); the
   Patreon post title links its production with burnout.
 - Sanderson's reason for featuring it in SoME1: a practitioner who uses the tool in her work,

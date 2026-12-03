@@ -3,7 +3,7 @@ title: Freya Holmer
 type: entity
 tags: [person, visual-math-craft, video, game-development, tooling, splines]
 sources: [raw/visual-math-craft/holmer-beauty-of-bezier-curves-secondary.md, raw/visual-math-craft/sanderson-2021-some1-results.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Freya Holmer
 
@@ -16,12 +16,13 @@ featured in the first [Summer of Math Exposition](summer-of-math-exposition.md).
 read directly.
 
 ## The Bezier video
-- About 24 minutes; she said it took about a month.
+- About 24 minutes (unverified); she said it took about a month (announcement excerpt, unverified).
 - Topic order per a course listing: linear interpolation -> quadratic and cubic curves ->
   De Casteljau's algorithm -> derivatives -> arc-length parameterisation.
 - Produced almost entirely in the Unity game engine with her own tools (Shapes for vector
   graphics, the Mathfs library, a custom timeline and frame recorder) - i.e. with a real-time
-  engine instead of an offline animation library (unverified detail).
+  engine instead of an offline animation library (unverified detail; a second search on
+  2026-12-03 could not confirm it either).
 
 ## Why Sanderson picked it
 "Not because of the smooth graphics": because a practitioner who uses the tool daily can motivate

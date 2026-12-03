@@ -3,7 +3,7 @@ title: Kurzgesagt - In a Nutshell
 type: entity
 tags: [studio, visual-math-craft, video, research-process, sourcing, illustration]
 sources: [raw/visual-math-craft/kurzgesagt-process.md, raw/production-processes/kurzgesagt-our-video-process.md, raw/production-processes/kurzgesagt-1200-hours-video.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Kurzgesagt - In a Nutshell
 
@@ -11,14 +11,15 @@ Munich-based animation studio (founded by Philipp Dettmer) publishing illustrate
 explainers on YouTube (https://kurzgesagt.org). Of interest here for its documented *research*
 pipeline rather than for its animation.
 
-**Sourcing.** No page or video could be opened in this session. Content below comes from search
-excerpts of the studio's "What we do" page, a 2024 Forbes interview with Dettmer and a fan-wiki
-transcript (raw/visual-math-craft/kurzgesagt-process.md). Location and founder are from general knowledge
-(unverified).
+**Sourcing.** Fact-check 2026-12-03: the studio's "What we do" page and the 2024 Forbes interview
+with Dettmer were opened and the points below checked against them; the fan-wiki transcript was not
+(raw/visual-math-craft/kurzgesagt-process.md). Forbes names Dettmer as founder; Munich is from
+Wikipedia (secondary).
 
 ## Pipeline as described
-1. **Deep dive**: books and research papers are read to build the scientific basis of a script.
-2. **Rough script.**
+1. **Deep dive**: books and primary sources (research papers) are read to build the scientific basis
+   of a script; experts are consulted (official page).
+2. **Rough script** (the official page says about a dozen drafts are typical).
 3. **Expert loop**: several experts are contacted; typically two or three work with the team;
    script goes out, notes come back, repeated until both sides accept the result. Dettmer
    describes this as fact-checking and simplification together.
@@ -34,7 +35,7 @@ a transcript puts fact-checking and source compilation alone near 100 hours per 
   while writing ([Flagged simplification](../concepts/flagged-simplification.md)).
 - A per-piece source document as a standard deliverable - directly applicable to generated
   explanations, where it can be produced alongside the visual.
-- The studio acknowledges erring and oversimplifying at times (transcript excerpt, unverified).
+- The studio acknowledges erring and oversimplifying at times (transcript excerpt, unverified; Forbes separately reports a video titled "We Lied to you...And We'll Do it Again" on information lost in simplification, and Dettmer's "fine line between over-simplifying and making things overly-complicated").
 
 ## What we do not know
 How scripts are structured, how visual metaphors and scale comparisons are chosen, how the

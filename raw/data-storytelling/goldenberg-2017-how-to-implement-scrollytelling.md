@@ -1,13 +1,14 @@
 ---
 title: How to implement scrollytelling with six different libraries
-author: Russell Goldenberg (The Pudding)
+author: Russell Samora, credited as Russell Goldenberg when the filenames were set (The Pudding)
 year: 2017
 url: https://pudding.cool/process/how-to-implement-scrollytelling/
 type: article
 accessed: 2026-12-02
 fetched: partial
 ---
-Access note: read from the source repository github.com/the-pudding/how-to-implement-scrollytelling
+Access note: 2026-12-03 re-check of the live page confirmed the definition, the scrolljacking sentence, the
+two goals, the January 2017 date and the November 2017 Scrollama update. First read from the source repository github.com/the-pudding/how-to-implement-scrollytelling
 (index.html on master). The introduction and the first four library sections (Waypoints, ScrollStory,
 ScrollMagic, graph-scroll.js) were read; the last two library sections and the conclusion were not. Demos
 were not run.

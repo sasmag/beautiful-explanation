@@ -3,14 +3,14 @@ title: Narrative visualisation design space (Segel and Heer)
 type: concept
 tags: [data-storytelling, taxonomy, genres, author-driven, reader-driven, messaging]
 sources: [raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Narrative visualisation design space (Segel and Heer)
 
 Segel and Heer's 2010 paper "Narrative Visualization: Telling Stories with Data" gave the field its
-vocabulary. This page is based on search summaries and on Sarma and Kay's description of the paper; the
-paper itself could not be fetched, so tactic labels are (unverified)
-([note](../../raw/data-storytelling/segel-heer-2010-narrative-visualization.md)).
+vocabulary. Read directly from the paper (abstract and section 4) on 2026-12-03; the tactic labels below are
+the paper's own ([note](../../raw/data-storytelling/segel-heer-2010-narrative-visualization.md)). An earlier
+version of this page rested on search summaries and flagged the labels as unverified.
 
 ## What they did
 
@@ -20,8 +20,9 @@ and visualisation research, and described each along three dimensions.
 ## 1. Genre: the overall visual form
 
 Seven genres: **magazine style** (a figure embedded in a page of text), **annotated chart**, **partitioned
-poster** (several views side by side), **flow chart**, **comic strip**, **slide show**, **video**.
-The one-line glosses in brackets are ours (assumption), the list is theirs.
+poster** (several views side by side), **flow chart**, **comic strip**, **slide show**, **film/video/animation**.
+The list is theirs; the glosses in brackets are ours (assumption). The paper says genres differ mainly in
+number of frames and ordering, and are not mutually exclusive.
 
 Genres combine. A scroll-driven article is roughly a slide show whose slides are annotated charts, advanced
 by scroll ([Scrollytelling](scrollytelling.md)) (assumption).
@@ -36,7 +37,7 @@ by scroll ([Scrollytelling](scrollytelling.md)) (assumption).
 
 ## 3. Narrative structure tactics: who controls what
 
-- **Ordering**: the path through the views (linear, random access, user-directed).
+- **Ordering**: the path through the views (linear, user-directed path, random access).
 - **Interactivity**: what the reader can manipulate.
 - **Messaging**: the words: headlines, captions, annotations, introductions, summaries.
 

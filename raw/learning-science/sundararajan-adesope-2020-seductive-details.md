@@ -25,7 +25,7 @@ decorative pictures) to instructional material; the construct dates from 1989.
   joke or image); more pronounced in some subjects (social studies, natural sciences).
 - Mechanism offered: the detail diverts attention from the relevant content. Prior knowledge is
   flagged as needing more study.
-- A later meta-analysis (Cheng et al., 2026, 50 studies; details not seen) reports a significant
+- A later meta-analysis (2026, Educational Psychology Review, 50 studies, 177 effect sizes, about 20,900 students, g = -0.16 per a EurekAlert release and AERA abstract; author name "Cheng" unverified) reports a significant
   but small negative effect with moderators including language of the materials, learning
   environment and sample size.
 - Alternative mechanism from Harp & Mayer (1998, "How seductive details do their damage"):

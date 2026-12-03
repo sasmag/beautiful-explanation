@@ -3,29 +3,34 @@ title: Hans Rosling
 type: entity
 tags: [person, presentation, data-storytelling, animation, narration]
 sources: [raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/ft-visual-vocabulary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Hans Rosling
 
 Swedish physician and public-health professor, co-founder of Gapminder, known for talks in which he
-narrated animated bubble charts of world development data; his 2006 TED talk is the usual reference. No
-primary source (the talks, gapminder.org) could be reached in this strand. Everything below is from search
-summaries of secondary analyses and is (unverified) against the talks; the biographical half-sentence above
-is general knowledge, also (unverified) here.
+narrated animated bubble charts of world development data; his 2006 TED talk ("The best stats you've ever
+seen", TED2006, February 2006, per ted.com) is the usual reference. The talk itself was not watched in this
+strand. The technique list below comes from Andrew Dlugan's 2008 analysis (read directly on 2026-12-03) and
+other secondary pieces, so it describes the talk as others saw it; items not in Dlugan's article are still
+(unverified). The biographical half-sentence above is general knowledge, (unverified) here.
 
 ## The technique, step by step
 
-1. **Teach the chart before using it.** He explains each axis, what a bubble is, what size and colour
-   mean. He does not assume the audience reads a scatterplot intuitively.
+1. **Teach the chart before using it** (Dlugan: about ninety seconds on the axes and the students'
+   prediction before the data moves). He explains each axis (Dlugan); that he also explains what a
+   bubble, size and colour mean is from other secondary pieces (unverified). He does not assume the audience reads a scatterplot intuitively.
 2. **Set up an expectation.** He reports what his students predicted, a belief the audience probably
    shares, before showing the data.
 3. **Play the change.** Time is shown by animation of an otherwise standard bubble plot.
-4. **Narrate like a sportscaster.** He calls the movement as it happens; he has said sports commentary was
-   his model. Sequences get an "action replay".
+4. **Narrate like a sportscaster.** TED's own description of the talk: "with the drama and urgency of a
+   sportscaster". He calls the movement as it happens. That sports commentary was his model is claimed
+   by one secondary blog without a source (unverified). The "action replay" may be TED's post-production
+   (Dlugan's suspicion).
 5. **Control the pace.** He slows down where something quick would be missed.
 6. **Zoom into a case.** He highlights one country or splits an aggregate into its parts to "unwrap" what
    an average hides.
-7. **Keep labels on the data** and colour by continent so regional patterns show.
+7. **Keep labels on the data** (Dlugan) and colour by continent so regional patterns show (the colour point
+   is not in Dlugan; unverified).
 8. **Make it physical** in other talks: props and his own body stand in for quantities.
 9. **Leave most of the data unexplained.** He picks the few movements that carry the argument.
 

@@ -20,8 +20,8 @@ Sourcing: abstract and secondary tables only
 |---|---|---|---|
 | **Passive** | attends, produces nothing | stores | reads, watches |
 | **Active** | manipulates the material without adding to it | integrates | scrolls step by step, clicks "next", drags a slider, highlights, replays |
-| **Constructive** | produces something not contained in the material | infers (label unverified) | predicts an outcome, explains a step, sketches, sets up a case to test an idea |
-| **Interactive** | two people build on each other's constructive contributions | co-infers (label unverified) | discusses a prompt with a peer; possibly a dialogue with a tutor that responds to the learner's own ideas |
+| **Constructive** | produces something not contained in the material | infers (label from a Chi et al. 2018 excerpt; not checked in the 2014 text) | predicts an outcome, explains a step, sketches, sets up a case to test an idea |
+| **Interactive** | two people build on each other's constructive contributions | co-infers (confirmed in a secondary summary table; not checked in the 2014 text) | discusses a prompt with a peer; possibly a dialogue with a tutor that responds to the learner's own ideas |
 
 The page-specific column is our mapping (assumption), except "pausing a video = active", which
 secondary summaries give.

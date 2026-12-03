@@ -1,14 +1,15 @@
 ---
 title: Easier scrollytelling with position sticky
-author: The Pudding (author not named in the files read; the text refers to Russell Goldenberg in the third person)
-year: not stated in the files read
+author: Elaina Natario and Russell Samora (The Pudding; Samora was formerly credited as Russell Goldenberg)
+year: 2018 (June 2018, per the byline on the live page)
 url: https://pudding.cool/process/scrollytelling-sticky/
 type: article
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: full
 ---
-Access note: read from the source repository github.com/the-pudding/blog_scrollytelling-sticky
-(template-data/copy.json, which holds the article copy). The three code listings (HTML, CSS, JS) are
+Access note: first read 2026-12-02 from the source repository github.com/the-pudding/blog_scrollytelling-sticky
+(template-data/copy.json, which holds the article copy); author and date were added on 2026-12-03 from the live page
+pudding.cool/process/scrollytelling-sticky/. The three code listings (HTML, CSS, JS) are
 separate partials and were not read; the two live demos were not run.
 
 ## Summary

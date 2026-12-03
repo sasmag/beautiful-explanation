@@ -3,7 +3,7 @@ title: Problem before instruction (productive failure, pause and ponder)
 type: concept
 tags: [visual-math-craft, learning-science, productive-failure, sequencing, sanderson]
 sources: [raw/visual-math-craft/kapur-2014-productive-failure.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Problem before instruction
 
@@ -23,9 +23,16 @@ on transfer "like one"; the problem-first students found the instruction harder 
 produced a wider variety of measures.
 
 **These figures are Sanderson's spoken recollection and were not checked against the paper
-(unverified).** He himself adds that education studies with small samples deserve a grain of salt.
+(unverified).** A fact-check on 2026-12-03 found a discrepancy: Kapur's own 2015 review
+("Learning from productive failure", Learning: Research and Practice 1(1)) describes the
+standard-deviation study as 133 ninth-grade students in Singapore, four 50-minute periods, with a
+task about the yearly goals of three *soccer* players - not basketball, middle schoolers or two
+hours. Sanderson may be conflating or recalling loosely; the 2014 Cognitive Science paper itself
+was not opened. The basic design (problem solving first versus instruction first, on standard
+deviation, with a consistency task) and the pattern (equal procedural fluency, better conceptual
+understanding and transfer for problem-first) are consistent between the two accounts. He himself adds that education studies with small samples deserve a grain of salt.
 A search excerpt of a 2021 meta-analysis reports a moderate average advantage for
-problem-solving-first (Hedges' g 0.36, larger after bias correction) and a *reversed* trend for
+problem-solving-first (Hedges' g 0.36, larger after bias correction; not confirmed on 2026-12-03, only the meta-analysis's existence and size, 53 studies, were) and a *reversed* trend for
 second-to-fifth graders and for domain-general skills (raw/visual-math-craft/kapur-2014-productive-failure.md;
 unverified).
 

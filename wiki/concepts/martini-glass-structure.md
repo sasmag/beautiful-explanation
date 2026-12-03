@@ -3,15 +3,18 @@ title: Martini glass structure
 type: concept
 tags: [data-storytelling, narrative-structure, author-driven, exploration]
 sources: [raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Martini glass structure
 
 A two-phase structure named by Segel and Heer (2010): the piece starts with a tightly guided, author-driven
 narrative (the narrow **stem**) and, once the author's point is made, opens into free, reader-driven
 exploration (the wide **bowl**)
-([note](../../raw/data-storytelling/segel-heer-2010-narrative-visualization.md); from search summaries, the
-paper was not read directly).
+([note](../../raw/data-storytelling/segel-heer-2010-narrative-visualization.md); sections 4.3-4.4 of the
+paper were read directly on 2026-12-03). In the paper the stem is introduced by "questions, observations, or
+written articles"; occasionally no text is used and the piece relies on an interesting default view or
+annotations. The authors report it as the most common structure across the interactive examples they
+examined.
 
 ## How it works
 
@@ -40,16 +43,19 @@ stem supplies both (assumption; this is the usual reading of the pattern).
 ## What the evidence says about the bowl
 
 In Sarma and Kay's experiment the stem did the work: narrative raised recall by about 10 points; adding the
-exploratory part added about 2, statistically indistinguishable from nothing. Readers who had read a
-narrative section also tended to spend less time in the exploratory section (they report this as consistent
-with Boy et al.). Newsroom experience points the same way: most readers never touch the controls
+exploratory part added about 2, statistically indistinguishable from nothing. On time and
+interactions, narrative may have had a small positive effect on time spent and likely did not raise the
+number of non-trivial interactions (wide intervals). An earlier version of this page said narrative readers
+spent less time in the exploratory section; the paper does not say that (corrected 2026-12-03). Newsroom
+experience points the same way, with a caveat: Aisch measured that most readers did not click a prominent
+button in some 2015 graphics, and warns against reading that as "readers ignore interactives"
 ([Static first](static-first-visual-storytelling.md)).
 
 So the bowl is not where the explanation happens. Reasons to include one anyway:
 
 - **Personal relevance**: "what about my country / my income / my town".
-- **Trust**: sceptical readers can check that the author did not cherry-pick (Aisch's argument, unverified
-  wording, untested per Sarma and Kay).
+- **Trust**: sceptical readers can check that the author did not cherry-pick (Aisch's argument in his 31 March 2017 post
+  "In Defense of Interactive Graphics"; untested per Sarma and Kay).
 - **Reference use**: the piece doubles as a look-up tool after the story is read.
 
 ## When to use / when not

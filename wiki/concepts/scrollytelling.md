@@ -3,7 +3,7 @@ title: Scrollytelling (scroll-driven sequence with a pinned graphic)
 type: concept
 tags: [data-storytelling, scrollytelling, layout, sticky-graphic, responsive, implementation]
 sources: [raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Scrollytelling (scroll-driven sequence with a pinned graphic)
 
@@ -44,8 +44,8 @@ should be triggered by scroll.
 
 ## Rules
 
-Bostock's "How To Scroll" gives five (wording from secondary paraphrase, unverified;
-[note](../../raw/data-storytelling/bostock-2014-how-to-scroll.md)):
+Bostock's "How To Scroll" (3 November 2014) gives five; the headings below are verbatim from the essay
+([note](../../raw/data-storytelling/bostock-2014-how-to-scroll.md)):
 
 1. Prefer scrolling to clicking.
 2. Allow rapid, incremental, reversible scrolling.
@@ -56,7 +56,7 @@ Bostock's "How To Scroll" gives five (wording from secondary paraphrase, unverif
 Practical corollaries from the other sources:
 
 - **Something must always move.** If the reader scrolls and nothing responds, the page feels broken
-  (Bostock, search excerpt). The moving step text provides this for free in the side-by-side layout.
+  (Bostock, rule 3). The moving step text provides this for free in the side-by-side layout.
 - **Every step defines a complete state.** Fast scrolling can skip step events. Vallandingham's fix: draw
   everything once, give each step a function that shows its own elements and hides its neighbours', and on a
   jump run all intermediate steps in order
@@ -94,10 +94,10 @@ highlighted). Stack when consecutive steps are different pictures.
 
 ## Criticism
 
-Robert Kosara's "The Scrollytelling Scourge" (2016) calls the form often "awkward, brittle, and in the
-way", objecting chiefly to scroll-jacking and to pages where scrolling merely advances an animation instead
-of moving content; his advice is to follow Bostock if you must scroll at all (unverified wording;
-[debate note](../../raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md)). The
+Robert Kosara's "The Scrollytelling Scourge" (2016) calls the form often "awkward, brittle, and gets in
+the way", objecting chiefly to scroll-jacking and to pages where scrolling merely advances an animation instead
+of moving content; his advice is to follow Bostock if you must scroll at all, but "even better: don't" (checked against the
+post of 25 May 2016; [debate note](../../raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md)). The
 definition at the top of this page already excludes what he attacks most. The remaining dispute is covered
 in [Scroller vs stepper](scroller-vs-stepper.md).
 

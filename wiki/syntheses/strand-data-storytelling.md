@@ -3,7 +3,7 @@ title: "Strand overview: data storytelling, narrative visualisation and scrollyt
 type: synthesis
 tags: [data-storytelling, strand-overview, scrollytelling, annotation, interactivity, newsroom]
 sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/goldenberg-2017-how-to-implement-scrollytelling.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/ft-visual-vocabulary.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/davis-2020-pitching-a-visual-essay.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md, raw/data-storytelling/zhi-2019-linking-and-layout.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/data-storytelling/rosling-presentation-technique-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Strand overview: data storytelling, narrative visualisation and scrollytelling
 
@@ -14,13 +14,22 @@ deadline, and therefore the most opinionated about what is *not* worth building.
 
 ## Source quality, stated first
 
-The research sandbox could reach GitHub only. Read in full or in substantial part, from primary files:
+Update 2026-12-03 (fact-check pass): the network was wider, and several sources were re-read directly: Bostock's
+"How To Scroll" (full), Segel and Heer 2010 (design-space section and discussion), Kosara's essay and its
+comments, Aisch's "In Defense of Interactive Graphics", the abstracts of McKenna et al. and Zhi et al., the
+Pudding posts, the Making Internet Things series, Sarma and Kay (key claims re-checked against the PDF), and
+TED's page for Rosling's 2006 talk. Still unverified: Armstrong and Baur (medium.com blocked), FT Chart Doctor
+columns, Rosling talk content beyond Dlugan's analysis, nytimes.com and reuters.com story pages. The paragraph
+below describes the state before that pass.
+
+The first research pass could reach GitHub only. Read in full or in substantial part, from primary files:
 Tse's slides, the Sarma and Kay manuscript, three Pudding process posts and one contributor essay, the
 Scrollama, svelte-scroller, Reuters Scroller, FT Visual Vocabulary, ai2html, ArchieML and ProPublica
-documents, Pearce's chart diary, a copy of Vallandingham's tutorial. **Known only from search summaries**:
+documents, Pearce's chart diary, a copy of Vallandingham's tutorial. **Known only from search summaries** at that time:
 Segel and Heer 2010, Bostock's "How To Scroll", McKenna et al. 2017, Zhi et al. 2019, the Kosara / Armstrong
 / Baur / Aisch / FT essays, all Rosling material, The Pudding's "Making Internet Things". Claims resting on
-the second group are marked (unverified) on the pages. No published story page from any newsroom was
+the second group were marked (unverified) on the pages; those marks that the re-read resolved have been
+removed. No published story page from any newsroom was
 opened, so nothing here is based on looking at the exemplars themselves.
 
 ## What this strand teaches
@@ -98,8 +107,9 @@ Our synthesis (assumption), to be tested in a later stage:
 ## Disagreements between sources
 
 - **Scroller or stepper.** Practitioners (Tse, Goldenberg, Bostock) prefer scroll because clicks lose
-  readers. The two controlled studies found no engagement difference (McKenna et al.) and *better*
-  comprehension with a slideshow (Zhi et al.). Armstrong argues for hybrids. Unresolved; likely they
+  readers. The two controlled studies found that level of control (discrete vs continuous) may not change engagement
+  (McKenna et al., abstract) and *better*
+  comprehension with a slideshow (Zhi et al.). Armstrong argues for hybrids (search summary, unverified: medium.com blocked). Unresolved; likely they
   measure different things: completion in the field vs comprehension among those who finish
   ([Scroller vs stepper](../concepts/scroller-vs-stepper.md)).
 - **How dead is hover.** NYT: assume nobody sees it. ProPublica: fine for detail, never for a comparison.
@@ -129,9 +139,10 @@ Our synthesis (assumption), to be tested in a later stage:
 
 ## Open questions
 
-1. **Full-text verification** of Segel and Heer, Bostock, McKenna, Zhi, Aisch, Kosara, Armstrong and the
-   Rosling talk. Hosts needed: vis.stanford.edu or idl.uw.edu, bost.ocks.org, eagereyes.org, vis4.net,
-   medium.com, pudding.cool, ted.com or gapminder.org, nytimes.com, ft.com.
+1. **Full-text verification** (partly done 2026-12-03). Done: Bostock, Aisch, Kosara, Segel and Heer (design
+   space), abstracts of McKenna and Zhi. Still open: full text of McKenna and Zhi (study conditions, effect
+   sizes; Wiley/Eurographics PDFs), Armstrong and Baur (medium.com blocks automated fetches), the FT Chart
+   Doctor column, and the Rosling talk itself (TED transcript not read).
 2. **Look at the exemplars.** No story page was opened. A later pass should dissect five to ten pieces step
    by step (what each step shows, highlights, says).
 3. **Field data on scroll vs click.** Is there any published completion or reach data behind "readers just

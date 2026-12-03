@@ -3,7 +3,7 @@ title: Vi Hart
 type: entity
 tags: [person, visual-math-craft, video, hand-drawn, play, voice]
 sources: [raw/visual-math-craft/hart-doodling-in-math-class-secondary.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Vi Hart
 
@@ -32,8 +32,8 @@ sometimes excessive. For self-paced formats (pages, slides) the pacing objection
 the drawing-as-thinking sequence can be kept as a step-by-step build (assumption).
 
 ## Status
-An encyclopedia excerpt says Hart removed the YouTube channel in 2025 and that the videos are now
-on Vimeo (unverified).
+Wikipedia (read 2026-12-03) says Hart deleted the YouTube channel in 2025 and the videos remain on
+Vimeo; Hart's own statement was not seen, so this rests on a single secondary source.
 
 ## Gaps
 A first-hand look at two or three videos is needed to say anything reliable about structure.

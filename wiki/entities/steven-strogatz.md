@@ -3,7 +3,7 @@ title: Steven Strogatz
 type: entity
 tags: [person, visual-math-craft, writing, empathy, teaching]
 sources: [raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Steven Strogatz
 
@@ -12,15 +12,16 @@ mathematics for general readers (*The Joy of x*, *Infinite Powers*; a New York T
 In this wiki he stands for one idea, stated more plainly by him than by anyone else: **the
 question has to matter to the audience before the answer can.**
 
-**Sourcing.** Interview pages were not accessible; this page uses search excerpts
-(raw/visual-math-craft/strogatz-2015-physics-today-qa.md). Book and column details are from general knowledge
+**Sourcing.** The 2015 Physics Today Q&A (dated 8 April 2015) was read on 2026-12-03
+(raw/visual-math-craft/strogatz-2015-physics-today-qa.md); the other interview positions below remain
+search excerpts. Book and column details are from general knowledge
 (unverified).
 
 ## The empathy argument
 From a 2015 Physics Today Q&A, as excerpted: if students and the public do not appreciate the
 questions, the answers will not move them, however important or clearly explained - he calls
-this "a matter of empathy", adding (per the excerpt) how boring it is to listen to an answer to a
-question one does not understand.
+this "a matter of empathy", adding, verified on the page: "Think of how boring it is to listen to an answer to a
+question you don't understand."
 
 Other excerpted positions:
 - Misunderstandings must be surfaced before learners can move on; they are hidden out of fear of

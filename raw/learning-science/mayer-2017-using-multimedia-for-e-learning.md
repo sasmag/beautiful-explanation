@@ -19,7 +19,9 @@ Multimedia Learning.
   d = 1.67 based on five experimental comparisons (computer-based instruction).
 - Principles for **reducing extraneous processing** (processing unrelated to the instructional
   objective): coherence d = 0.70, signalling d = 0.46, redundancy d = 0.87, spatial contiguity
-  d = 0.79, temporal contiguity d = 1.30.
+  d = 0.79, temporal contiguity d = 1.30 (fact-check 2026-12-02: only the contiguity 1.30 fragment was
+  visible in a re-search; coherence, signalling, redundancy and spatial values are unverified, and 0.46
+  is confirmed only for pre-training).
 - Principles for **managing essential processing** (mentally representing the essential
   material): segmenting d = 0.70, pre-training d = 0.46, modality d = 0.72.
 - Principles for **fostering generative processing** (processing aimed at making sense of the

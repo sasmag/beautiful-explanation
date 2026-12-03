@@ -3,7 +3,7 @@ title: Scroller vs stepper
 type: concept
 tags: [data-storytelling, navigation, scrollytelling, stepper, slides, evidence]
 sources: [raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md, raw/data-storytelling/zhi-2019-linking-and-layout.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Scroller vs stepper
 
@@ -21,9 +21,13 @@ differ in the input that advances the sequence:
 - **Goldenberg (The Pudding)**: does not recommend steppers. The move to scrollytelling was "to get away
   from forcing the user to click to reveal content"; scrolling "doesn't hide content". He also advises
   against swipe/tap because it overrides default browser behaviour.
-- **Bostock**: rule one of "How To Scroll" is to prefer scrolling to clicking (unverified wording).
-- Even the form's best-known critic, Kosara, wrote that he prefers scrolling to step-by-step clicking
-  (search summary, unverified).
+- **Bostock**: rule one of "How To Scroll" is "Prefer scrolling to clicking"; clicking a tab or stepper
+  "requires greater deliberation" (essay of 3 November 2014, read directly).
+- **Kosara**, the form's best-known critic, takes the opposite side: use a stepper
+  (["The scrollytelling scourge"](../../raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md),
+  25 May 2016). An earlier version of this page said he conceded preferring scrolling; the post and its
+  comments do not support that (corrected 2026-12-03). Commenters Andy Cotgreave and Rich Harris argue the
+  scroll side, the latter citing user testing he does not show.
 
 The argument is about **attrition**: each required click loses readers; scrolling is what they do anyway.
 
@@ -47,8 +51,8 @@ each ([note](../../raw/data-storytelling/vallandingham-2015-so-you-want-to-build
 
 | Study | Compared | Result | Caveat |
 |---|---|---|---|
-| McKenna et al. 2017 | static, stepper, scroller variants | Readers preferred either over static; no engagement difference between the two (via Hohman et al.) | Desktop only; paper not read directly |
-| Zhi, Ottley, Metoyer 2019 | vertical scroll vs slideshow; text-chart linking on/off | Comprehension significantly better with slideshow; linking raised engagement; slideshow + linking best for recall | Desktop; abstract-level only |
+| McKenna et al. 2017 | stepper- vs scroller-driven flows; crowdsourced study (240 participants) of flow-factor combinations | Abstract: visuals and navigation feedback (static vs animated transitions) affect engagement; level of control (discrete vs continuous) "may not". Hohman et al. add (second-hand, unverified): either form preferred over static, no engagement difference between them | Desktop only (via Hohman); abstract read directly, paper not |
+| Zhi, Ottley, Metoyer 2019 | vertical scroll vs slideshow; text-chart linking on/off (180 participants) | Abstract: comprehension significantly better with slideshow; linking significantly increased engagement; recall better with slideshow when linking was present; linking and slideshow preferred | Desktop (via Hohman); abstract-level only |
 
 So the controlled evidence does **not** support the practitioners' preference on comprehension; if anything
 it leans towards steps. The two are not in direct conflict: studies measure people who were paid to finish;

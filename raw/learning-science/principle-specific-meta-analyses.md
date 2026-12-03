@@ -16,7 +16,7 @@ from abstracts shown in search results. The URL above is the DOI of the segmenti
 - **Spatial contiguity / split attention.** "Spatial contiguity and spatial split-attention
   effects in multimedia learning environments: a meta-analysis" (Schroeder & Cenkci, Educational
   Psychology Review, 2018): random-effects, 58 independent comparisons, n = 2,426, overall
-  g = 0.63.
+  g = 0.63 (confirmed by fact-check 2026-12-02; DOI 10.1007/s10648-018-9435-9).
 - **Segmenting.** Rey and colleagues (2019): people learn better when multimedia instruction is
   presented in learner-paced segments rather than as a continuous unit; significant effect across
   56 investigations and 88 comparisons, small-to-medium for both retention and transfer (exact g

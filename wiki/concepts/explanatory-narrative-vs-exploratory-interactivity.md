@@ -3,7 +3,7 @@ title: Explanatory narrative vs exploratory interactivity (the evidence)
 type: concept
 tags: [data-storytelling, evidence, recall, narrative, interactivity, engagement-metrics]
 sources: [raw/data-storytelling/sarma-kay-2018-tell-dont-just-show.md, raw/data-storytelling/zhi-2019-linking-and-layout.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md, raw/data-storytelling/segel-heer-2010-narrative-visualization.md, raw/data-storytelling/interactivity-and-scrolling-debate-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Explanatory narrative vs exploratory interactivity (the evidence)
 
@@ -58,11 +58,12 @@ each. It is the main piece of controlled evidence behind the practitioner rule
 
 ## Neighbouring findings
 
-- Zhi, Ottley and Metoyer 2019 (abstract-level, unverified details): a slideshow layout gave better
+- Zhi, Ottley and Metoyer 2019 (abstract read directly; effect sizes not seen): a slideshow layout gave better
   comprehension than vertical scroll; explicit text-to-chart **linking** raised engagement and, with
   slides, recall ([note](../../raw/data-storytelling/zhi-2019-linking-and-layout.md)).
-- McKenna et al. 2017 (via Hohman et al.): readers preferred scroller or stepper over static, with no
-  engagement difference between the two
+- McKenna et al. 2017 (abstract read directly; the preference result is second-hand via Hohman et al.): visuals
+  and navigation feedback affected engagement while level of control (discrete vs continuous) may not; Hohman
+  et al. report readers preferred scroller or stepper over static, with no engagement difference between the two
   ([note](../../raw/data-storytelling/mckenna-2017-visual-narrative-flow.md)).
 
 Taken together: sequencing and messaging help; which input advances the sequence matters less; free

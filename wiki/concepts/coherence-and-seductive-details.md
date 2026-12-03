@@ -18,7 +18,7 @@ striking photo, the fun fact, background music, the decorative illustration.
   (raw/learning-science/mayer-2021-principle-tables-secondary.md).
 - Independent meta-analysis (Sundararajan & Adesope 2020): 58 studies, more than 7,500 learners -
   those given seductive details scored lower. The pooled effect size could not be read in this
-  session. A 2026 meta-analysis over 50 studies reports the effect as significant but small.
+  session. A 2026 meta-analysis over 50 studies (about 20,900 students; Educational Psychology Review, per a EurekAlert release and a conference abstract, not the paper) reports a significant but small negative effect, Hedges g = -0.16, with extraneous load as the main mediator.
 - Coherence / removal of seductive details is among the robust principles in the overview of 29
   reviews (Noetel et al.).
 - Parallel result for pictures in motion: animation helped when it was *representational*

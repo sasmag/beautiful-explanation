@@ -11,6 +11,8 @@ Access note: cs.umd.edu and the UMD repository could not be opened. Content is f
 of the abstract and repository metadata. Published in Proc. IEEE Symposium on Visual Languages 1996,
 pp. 336-343 (DOI 10.1109/VL.1996.545307); also UMD technical report TR 96-66.
 
+Re-check 2026-12-03: pages 336-343, DOI and the seven-types/seven-tasks lists re-confirmed from search results (full text still not openable, hosts unreachable). Tech-report numbering varies by source (ISR-TR-96-66 / CS-TR-3665 in DRUM; some slides cite HCIL TR 96-13).
+
 ## Summary
 The paper states the Visual Information-Seeking Mantra, "Overview first, zoom and filter, then
 details-on-demand", and organises information visualization by seven data types and seven tasks.

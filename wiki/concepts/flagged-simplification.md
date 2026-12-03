@@ -3,7 +3,7 @@ title: Flagged simplification (honest hand-waving)
 type: concept
 tags: [visual-math-craft, accuracy, simplification, trust, sourcing]
 sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/feynman-explanatory-style-secondary.md, raw/visual-math-craft/kurzgesagt-process.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/sanderson-2021-some1-results.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Flagged simplification
 
@@ -27,7 +27,7 @@ point where it occurs, and state the scope of what is being claimed.
   (raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md).
 - [Kurzgesagt](../entities/kurzgesagt.md) institutionalises it: simplification is negotiated with
   two or three experts per topic over several rounds, and a source document is published with
-  each video (raw/visual-math-craft/kurzgesagt-process.md; search excerpts only).
+  each video (raw/visual-math-craft/kurzgesagt-process.md; official page and Forbes interview read 2026-12-03).
 
 ## Related language rule
 Avoid "obviously" and "clearly", and tell the reader that not seeing it at once is normal

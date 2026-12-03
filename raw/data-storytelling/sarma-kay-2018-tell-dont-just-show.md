@@ -7,6 +7,17 @@ type: paper
 accessed: 2026-12-02
 fetched: partial
 ---
+Verification 2026-12-03: the PDF was re-read against the claims below. Confirmed verbatim in the abstract and
+introduction: "~10 percentage points, 95% CI: [6.1, 14.3]"; exploratory interactivity "mean: 2.3 percentage
+points, 95%CI: [-1.4, 6.0]"; Turkers; a ten-item True/False questionnaire; four professionally produced base
+visualisations giving 16 designs; pre-registered primary analysis; the abstract calls the narrative effect "a
+weak positive effect". Also confirmed: martini-glass design of the Nar+Int versions, Aisch [2] and Tse [47]
+cited for readers not using interactive elements, and Aisch's trust argument cited as untested (footnote and
+discussion). Correction: the results do not say narrative readers spent less time exploring; narrative "may
+have a small positive effect on time spent" and likely did not increase non-trivial interactions (wide
+intervals). The publication venue is still unknown: the PDF carries placeholder IEEE TVCG data
+(unverified).
+
 Access note: PDF read from the author's GitHub Pages repository
 (raw.githubusercontent.com/abhsarma/abhsarma.github.io/master/pubs/MTOP2018.pdf). Read in full: abstract,
 introduction, background (section 2), discussion (section 6), conclusion. Skimmed: study design (section 3).

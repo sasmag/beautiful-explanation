@@ -45,9 +45,9 @@ results in n experimental tests.
 |---|---|---|---|---|
 | Multimedia | Words + graphics, not words alone | 1.67 (5 tests) | 1.35 (13/13); 1.39 (11 tests, 2009) | g = 0.39 in a meta-analysis of Mayer's own studies |
 | Coherence | Remove interesting-but-irrelevant words, pictures, sounds | 0.70 | 0.86 (23/23, or 18/19) | negative effect of seductive details across 58 studies |
-| Signaling | Highlight the essential material and its organisation | 0.46 | 0.41 (24/28); 0.70 (26/28) | d = 0.38 (Alpizar et al. 2020) |
-| Redundancy | Do not duplicate narration as on-screen text | 0.87 | 0.10 (8/12) | "verbal redundancy" robust in Noetel et al. |
-| Spatial contiguity | Put words next to the part of the picture they describe | 0.79 | - | g = 0.63 (58 comparisons) |
+| Signaling | Highlight the essential material and its organisation | 0.46 (unverified; a re-check of the 2017 abstract found 0.46 only for pre-training) | 0.41 (24/28); 0.70 (26/28) | d = 0.38 (Alpizar et al. 2020) |
+| Redundancy | Do not duplicate narration as on-screen text | 0.87 (unverified) | 0.10 (8/12) | "verbal redundancy" robust in Noetel et al. |
+| Spatial contiguity | Put words next to the part of the picture they describe | 0.79 (unverified) | - | g = 0.63 (58 comparisons; Schroeder & Cenkci 2018, confirmed) |
 | Temporal contiguity | Present corresponding words and pictures at the same time | 1.30 | - | among the largest in Noetel et al. |
 | Segmenting | Break the lesson into learner-paced parts | 0.70 | 0.82 (9 tests) | small-to-medium (88 comparisons) |
 | Pre-training | Teach names and properties of key components first | 0.46 | 0.78 (10/10) | - |

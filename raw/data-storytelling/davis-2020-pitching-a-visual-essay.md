@@ -1,14 +1,15 @@
 ---
 title: The Courage (and Disappointment) of Pitching a Visual Essay
 author: Erin Davis (for The Pudding, "Behind the scenes with The Pudding")
-year: 2020 (inferred from the embedded tweet dated 16 July 2020 announcing the published project) (assumption)
-url: https://github.com/the-pudding/pitch-blog
+year: 2020 (inferred from the embedded tweet dated 16 July 2020 announcing the published project; the post itself carries no date) (assumption)
+url: https://pudding.cool/process/pitching-gendered-descriptions/
 type: article
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: full
 ---
-Access note: read from the built page in the source repository (the-pudding/pitch-blog, docs/index.html).
-The canonical pudding.cool URL of the post was not confirmed. Images, footnotes and the two linked pitch
+Access note: first read from the built page in the source repository (the-pudding/pitch-blog, docs/index.html);
+on 2026-12-03 the live page at the URL above was re-read and the byline (Erin Davis), the 40 hours of mapping,
+the editors' reply, the quotes and the year-long timeline were confirmed. The URL was previously the GitHub repository. Images, footnotes and the two linked pitch
 documents were not read.
 
 ## Summary
