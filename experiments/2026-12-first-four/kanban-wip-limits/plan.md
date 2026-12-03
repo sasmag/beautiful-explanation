@@ -103,15 +103,20 @@ because the input's example uses software terms such as epics, feature acceptanc
 
 ### 1.5 Likely misconceptions of this reader
 
-| ID | Wrong model (as Mara would say it) | Status | Where it fails | Scene |
-|---|---|---|---|---|
-| M1 | "If we start more, we finish more. Busy people produce." | (assumption) that Mara holds it. Documented relative: well-educated adults often fail simple stock-and-flow tasks and assume a stock follows the pattern of its inflow ("correlation heuristic"; Booth Sweeney and Sterman 2000, System Dynamics Review 16, 249-294; Cronin, Gonzalez and Sterman 2009, Organizational Behavior and Human Decision Processes 108(1), 116-130; abstracts read at https://mitmgmtfaculty.mit.edu/jsterman/bathtubdynamics/ and https://mitmgmtfaculty.mit.edu/jsterman/whydontwelleducatedadultsunderstand/). Transfer to work items on a board is (assumption) | starting 6 a week while finishing 4 a week grows the pile by 2 a week; output stays at 4 (bottleneck) | 1, 3 |
-| M2 | "A WIP limit makes people sit idle, so the team delivers less." | (assumption); partly true, and the input itself shows people getting stuck (K6, K7) | idle people at a non-bottleneck step do not lower output as long as the bottleneck keeps working; they can help there (K6); but a limit set too low does starve the bottleneck and lowers output | 6, 7, 8 |
-| M3 | "Work in progress is what people are actively working on; items waiting for review or deployment don't count." | (assumption) | K3 counts everything between started and finished; L4 adds the nine waiting jobs to the one in service | 2 |
-| M4 | "Little's law proves that halving WIP halves the time for every item." | (assumption); the overclaim is plausible because practitioner material often states Little's law as a lever (a scrum.org page found in a search notes that the throughput form "requires some assumptions" (unverified, snippet only)) | the law relates long-term averages in a stable system (L1); it says nothing about one item; it shortens average time only while throughput holds | 8, 9 |
-| M5 | "We have a Kanban board, so we do Kanban." | (assumption) | both traditions in the input name limiting WIP next to visualising (K4; K3 "how WIP will be controlled"); a board without limits shows the pile but never says stop | 6, 10 |
+| ID | Wrong model (as Mara would say it) | Status | Evidence (RB1, 2026-12-03) | Where it fails | Scene |
+|---|---|---|---|---|---|
+| M1 | "If we start more, we finish more. Busy people produce." | **documented with source** for the accumulation half (lab, students) and as a practitioner claim for the output half; not measured among board users, so that Mara holds it stays (assumption) | Stock-flow failure: highly educated adults draw a stock with the shape of its flow ("correlation heuristic"); in a make-to-stock task only 44 % of MIT students drew production overshooting orders to rebuild inventory, 89 % violated conservation of material (Booth Sweeney and Sterman 2000, System Dynamics Review 16(4), 249-286 per Crossref, doi 10.1002/sdr.198); on the department store (a queue) 29-30 % put the stock's peak at the net-flow peak (Cronin, Gonzalez and Sterman 2009, OBHDP 108(1), 116-130). Both read in full ([note](../../../raw/experiment-research/booth-sweeney-sterman-2000-bathtub-dynamics.md), [note](../../../raw/experiment-research/cronin-gonzalez-sterman-2009-stock-flow-failure.md)). Practitioner claims: managers facing long cycle times start more work (Vacanti 2018, [note](../../../raw/experiment-research/vacanti-2018-littles-law-for-professional-scrum-with-kanban.md)); "rookie managers" multitask people to raise throughput ([DORA note](../../../raw/experiment-research/dora-wip-limits-capability-page.md)) | starting 6 a week while finishing 4 a week grows the pile by 2 a week; output stays at 4 (bottleneck) | 1, 3 |
+| M2 | "A WIP limit makes people sit idle, so the team delivers less." | **documented with source** as a practitioner concern, and **partly true** in field data; prevalence of the belief not measured | DORA: limits "can result in teams sitting idle"; relaxing limits when people are idle listed as a pitfall. Ahmad et al. 2014: "hard to manage WIP limit" rated the second-largest adoption challenge (mean 3.9/5, 21 respondents) ([note](../../../raw/experiment-research/ahmad-2014-kanban-usage-survey-finnish-companies.md)). Sjøberg 2018 (abstract): in one company lower WIP went with shorter lead time **and** lower productivity ([note](../../../raw/experiment-research/sjoberg-2012-kanban-vs-scrum-and-2018-wip-study.md)) | idle people at a non-bottleneck step do not lower output as long as the bottleneck keeps working; they can help there (K6); but a limit set too low does starve the bottleneck and lowers output | 6, 7, 8 |
+| M3 | "Work in progress is what people are actively working on; items waiting for review or deployment don't count." | **plausible only** (assumption); no source found that states this belief | Related, not the same: many fail to recognise a stock at all, e.g. people in a store (Cronin et al. 2009); DORA lists "not counting invisible work" (beyond the team's part of the value stream) | K3 counts everything between started and finished; L4 adds the nine waiting jobs to the one in service | 2 |
+| M4 | "Little's law proves that halving WIP halves the time for every item." | **documented with source** as a practitioner-reported misuse; prevalence not measured | Vacanti 2018 (scrum.org whitepaper, read in full; replaces the earlier unverified snippet): the law is backward-looking, "not meant to be used to make deterministic predictions", and forecasting from averages is weak. Little and Graves 2008: exact "after the fact", "observing and measuring not forecasting"; a worked "naive application" ([note](../../../raw/experiment-research/little-graves-2008-littles-law-chapter.md)) | the law relates long-term averages over a window in which WIP and its age are not drifting (L1; Little and Graves); it says nothing about one item; it shortens average time only while throughput holds | 8, 9 |
+| M5 | "We have a Kanban board, so we do Kanban." | **documented with source** as practice (boards with unused limits), not as a stated belief | Ahmad et al. 2014 interview: teams "don't actually use the WIP limits", which were "set without any planning" (8 interviews); DORA: only limits plus pull "actually create a Kanban board" | both traditions in the input name limiting WIP next to visualising (K4; K3 "how WIP will be controlled"); a board without limits shows the pile but never says stop | 6, 10 |
+| M6 (new, not on the page) | "Little's law only works if all items are the same size; our items differ, so the pile tells us nothing." | **documented with source** as a practitioner claim ("Most people assume", Vacanti 2018) | Vacanti 2018 | the law is about averages and needs no equal sizes (L2: "practically anything else") | open-answer coding only |
+| M7 (new, measured relative) | "The pile is biggest in the week when starts exceed finishes by the most." | **documented with source** (lab): 29-30 % on the department store (Cronin et al. 2009) | Cronin et al. 2009 | the pile keeps growing as long as starts exceed finishes at all; it peaks when finishes catch up | 3 (candidate reserve item Q7) |
 
-The predictions are not validated for this audience; see question R1 for the owner (research block).
+RB1 summary (2026-12-03): the accumulation error behind M1 and M7 is measured, in students, on tasks that are
+structurally a board; M2, M4, M5 and M6 are documented only as practitioner claims or practices; M3 was not found.
+Details and the field data on WIP limits: [Kanban and flow misconceptions](../../../wiki/concepts/kanban-and-flow-misconceptions.md)
+and [stock-flow failure](../../../wiki/concepts/stock-flow-failure.md). Distractor proposals from RB1 are in 3.7.
 
 ### 1.6 Extracted model
 
@@ -337,6 +342,26 @@ what would you answer? (Paste disabled. Coded for M1-M5 and for misconceptions n
 Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
 "site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
 feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
+
+### 3.7 RB1 proposals for the item freeze (2026-12-03; not yet applied, for the owner)
+
+Statuses refer to the table in 1.5. Items above are unchanged until the owner approves.
+
+| Item | Option | Mapped to | RB1 status | Proposal |
+|---|---|---|---|---|
+| T1 | A (12 / 9, active only) | M3 | plausible only | keep; it tests the plan's only unsourced misconception, so its pilot share is the check |
+| T1 | C ("cannot be estimated without timing each ticket") | "cannot be determined" | measured analogue: 17-27 % gave this answer on the department store (Cronin et al. 2009) | keep; relabel from "does not know the law" to this documented pattern |
+| T2 | stem | - | - | fix an inconsistency: "starts a new item only when one is finished" keeps the pile at 30. Proposed: "It stops starting new items until only 10 are in progress, and from then on starts one only when one is finished. Over the following months it still finishes about 5 a week." Stating the later averages also keeps the key inside what Little's law can say (measuring a period, not forecasting; Vacanti 2018, Little and Graves 2008) |
+| T2 | C ("somewhat longer, because the team now has less work in hand") | M2 | no source for this form | replace with "It cannot be said in advance; it depends on how long each item takes to work on" (documented relatives: "cannot be determined", Cronin et al.; equal-size assumption M6, Vacanti 2018). It overlaps T1 C in kind; acceptable, since both test the same documented pattern on different numbers |
+| T2 | A ("about the same, because the team's pace has not changed") | M1 | practitioner claim | keep |
+| T3 | A (full column read as busy) | M3 | plausible only | keep |
+| T3 | C (empty column read as the problem) | - | not documented | keep as a plausible distractor; label it so |
+| T4 | b ("Every new draft adds to what the team will deliver in the end") | M1 | practitioner claim | reword: as written it is arguably true (the draft will be delivered eventually), which breaks the one-best-answer rule. Proposed: "Starting more drafts makes the team deliver more each week." |
+| T4 | C / c (raise the limit; "a limit that stops someone is set too low and costs the team output") | M2 | practitioner concern; partly true in field data (Sjøberg 2018) | keep; the key is supported by documented practice (DORA: do not relax limits when people are idle, help where the work is stuck) and by the input (K6-K7). Code W answers as M2 only when they ignore whether the bottleneck keeps working |
+| R2 | A ("lower is always better") | M4-type | not documented as a belief | keep; label plausible only |
+| Q4 (reserve) | whole item | M4 | documented practitioner misuse | M4 is now better documented than M3; consider Q4 as the first swap-in, as three-option multiple choice |
+| Q7 (new reserve) | whole item | M1, M7 | best-documented distractors in the plan (lab shares) | add: "A team starts 8, 10, 7, 5, 4 and 3 items in six successive weeks and finishes 6 each week. At the end of which week were the most items in progress?" A) week 2, when starts exceeded finishes by the most (M7, about 30 % on the department store); B) week 3, the last week in which starts exceeded finishes (key: net +2, +4, +1, then -1, -2, -3); C) it cannot be determined without the number in progress at the start ("cannot be determined", 17-27 %). Paraphrases the department store task (Cronin et al. 2009) on a board |
+| W (open answer) | coding scheme | - | - | add codes M6 (equal sizes needed), M7 (peak at the largest gap) and "cannot be determined" |
 
 ---
 
@@ -581,7 +606,7 @@ real work, Kanban's other practices."
 | C19 | WIP: "The number of work items started but not finished"; Throughput: "The number of work items finished per unit of time"; Cycle Time: "The elapsed time between when a work item started and when a work item finished"; Work Item Age: elapsed time from start to now | The Kanban Guide, May 2025 (Coleman, Vacanti et al.), https://kanbanguides.org/english/, "Flow Metrics", CC BY-SA 4.0 | added, sourced |
 | C20 | SLE has two parts, a period of elapsed time and a probability, e.g. "85% of work items will be finished in eight days or less" | same Kanban Guide, "Defining and Visualizing the Workflow" | added, sourced; quoted as an example only |
 | C21 | "Ideally, the system would operate neither above nor below the agreed upon control" | same Kanban Guide, "Actively Managing Items in a Workflow" | added, sourced; supports scene 8 (both sides of the knee) |
-| C22 | Highly educated adults often fail simple stock-flow tasks and assume a stock follows the pattern of its inflow ("correlation heuristic") | Cronin, Gonzalez and Sterman 2009, OBHDP 108(1), 116-130, doi 10.1016/j.obhdp.2008.03.003; Booth Sweeney and Sterman 2000, System Dynamics Review 16, 249-294, doi 10.1002/sdr.198; abstracts at the two MIT URLs in 1.5 | added, sourced (abstracts only); details box in scene 3 |
+| C22 | Highly educated adults often fail simple stock-flow tasks and assume a stock follows the pattern of its inflow ("correlation heuristic") | Cronin, Gonzalez and Sterman 2009, OBHDP 108(1), 116-130, doi 10.1016/j.obhdp.2008.03.003; Booth Sweeney and Sterman 2000, System Dynamics Review 16(4), 249-286 (Crossref; the MIT page says 249-294), doi 10.1002/sdr.198; pre-final versions read in full (RB1, raw notes linked in 1.5) | added, sourced (full text); details box in scene 3 |
 | C23 | The Kanban Guide lists three practices (defining and visualizing a workflow, actively managing items, improving a workflow) | same Kanban Guide, "Definition of Kanban" | added, sourced; closing details block |
 | C24 | Both traditions agree on making work visible and controlling WIP | K3 + K4 + C23 | added, interpretation of sourced texts; flagged "our reading" on the page |
 | C25 | Real work varies, so real teams need slack above the toy knee | none fetched (*Factory Physics* best/practical-worst-case curves seen only in search snippets) | added (assumption), flagged on the figure |
@@ -591,9 +616,13 @@ real work, Kanban's other practices."
 | C29 | Reader persona (Mara), the stakeholder question, wrong-model voices | invented | explanatory devices |
 
 Not used on the page: L2's sentence "In most queuing systems, service time is the bottleneck that creates the queue"
-(vague; see 1.4). Field evidence that WIP limits shorten lead times in software teams (e.g. Sjøberg, Johnsen and
-Solberg 2012, IEEE Software 29(5), 47-53, doi 10.1109/ms.2012.110) was found only as search snippets with conflicting
-sample sizes; it stays out of the page unless R1 checks it.
+(vague; see 1.4). Field evidence on WIP limits in software teams stays out of the page. RB1 (2026-12-03) checked
+Sjøberg, Johnsen and Solberg 2012 (IEEE Software 29(5), 47-53, doi 10.1109/ms.2012.110) against the authors'
+preprint: more than 12,000 work items collected 2009-2011, 10,804 analysed after removing the longest 10 % per
+quarter; average lead time about halved after the switch from Scrum to Kanban (bugs 12 to 5 days, PBIs 14 to 7), but
+Scrum teams were already at the Kanban level in 2010, so the study cannot attribute the drop to WIP limits. Sjøberg
+2018 (ESEM, abstract only) found lower WIP with shorter lead times and lower productivity in one company
+([note](../../../raw/experiment-research/sjoberg-2012-kanban-vs-scrum-and-2018-wip-study.md)).
 
 ---
 
@@ -713,6 +742,6 @@ sample sizes; it stays out of the page unless R1 checks it.
   Method's practices (K4). The plan names this only in a closing details block. Should the page say it in the main
   line, or not at all?
 - **R6 Stock-flow research on the page.** The details box in scene 3 cites the correlation-heuristic studies to
-  reassure the reader that M1 is a common blind spot. Keep it (sourced, abstracts only) or leave research out of the
+  reassure the reader that M1 is a common blind spot. Keep it (sourced; full texts read in RB1) or leave research out of the
   reader-facing page?
 - **R7 Length.** Ten scenes. Merge scene 5 into scene 4 and scene 7 into scene 6 to reach eight?

@@ -53,5 +53,7 @@ For flow topics, keep one manipulable model only if it comes with a goal or a qu
 fallback carry the point with two or three states side by side ([small multiples](small-multiples.md)). The
 better-supported interaction on such a page is the prediction before the reveal, not the slider.
 
-Related: [misconceptions first](misconceptions-first.md), [causal loop diagram](causal-loop-diagram.md),
+Related: [stock-flow failure](stock-flow-failure.md) (what the errors are),
+[Kanban and flow misconceptions](kanban-and-flow-misconceptions.md),
+[misconceptions first](misconceptions-first.md), [causal loop diagram](causal-loop-diagram.md),
 [explaining without a simulatable model](explaining-without-a-simulatable-model.md).
