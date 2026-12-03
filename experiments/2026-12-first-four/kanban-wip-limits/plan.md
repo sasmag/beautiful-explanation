@@ -1,5 +1,23 @@
-Status: awaiting owner review - not rendered. Section 3 (comprehension check) revised on 2026-12-03 to the
-measurement protocol in [../README.md](../README.md); the revision note is at the top of section 3.
+Status: approved by owner with changes (2026-12-03) - ready to render
+
+**Change log**
+- 2026-12-03, owner review applied (details and reasons in section 8). Variant: **with prediction prompt**
+  (predict-then-reveal), as planned (owner answer G11: one of the two prompted pages). All four prompts kept (scene-1
+  prediction, scene-4 own-board prompt, scene-7 why-prompt, scene-10 recall prompts); the scene-1 reveal now marks the
+  reader's pick on the board figure and gives one "why is it different?" line for every pick (RB2). Unanswered
+  questions as pre-filled: Mara, deterministic toy line flagged, "epics", the two Kanban traditions in a closing details
+  box, ten scenes, stock-flow details box in scene 3 kept. Font: Literata from the shared page system (G3).
+- 2026-12-03, every added claim sourced before rendering (owner answer "Zusatzbehauptungen"): C14-C21, C23, C25 and
+  C28 now carry checked sources with `raw/` notes (Wikipedia "Bottleneck (production)" and "Little's law", the Kanban
+  Guide, Gallego's course notes on the *Factory Physics* relations, Pound, Bell and Spearman 2014); new rows C30-C32
+  (push vs pull, the conditions of Little's law, the Kanban Guide's licence). C26 ("if they can") stays visibly
+  flagged as an assumption; C24 stays flagged "our reading". Five new `raw/` notes (section 5).
+- 2026-12-03, RB1 results applied: misconception table with evidence status (section 1.5); scene 9 states Little and
+  Graves' conditions; scene-3 details box reworded to what the studies measured; the comprehension items were frozen
+  with the RB1 proposals (former section 3.7) and the RB2/RB3 item proposals and moved to [items.md](items.md), which
+  the renderer does not get.
+- 2026-12-03, earlier the same day: section 3 revised to the measurement protocol; RB1 rows M6, M7 and ledger C22
+  updated.
 
 # Plan: Kanban and work-in-progress limits, with Little's law (professional method)
 
@@ -8,7 +26,10 @@ revision 1388176106, excerpts, CC BY-SA 4.0). Pipeline: steps 1-4 of the
 [text-to-explanation pipeline](../../../wiki/processes/text-to-explanation-pipeline.md) (DRAFT). Owner decisions
 applied: [owner decisions](../../../wiki/syntheses/owner-decisions.md) 1-4 (single-file HTML, static first, at most
 two interactive elements; devices free, new facts sourced or flagged "added"; this plan reviewed before rendering;
-comprehension and liking measured separately). Output language: English. Date: 2026-12-03.
+comprehension and liking measured separately) and the plan review of 2026-12-03
+([review sheet](../review-sheet.md#entscheidungen-des-owners-2026-12-03): G2 English, G3 one embedded freely licensed
+font, G11 this page with a prediction prompt, added claims sourced before rendering; unanswered questions as
+pre-filled). Output language: English. Date: 2026-12-03.
 
 Input passages are cited below as **K1-K8** (Kanban) and **L1-L4** (Little's law):
 
@@ -61,7 +82,8 @@ L = λW, L1-L4) but **never connects them**: the Kanban part does not mention Li
 does not mention Kanban. The connection (WIP = L, items finished per week = λ, time from started to finished = W) is
 the finding this plan makes explicit. It is supported by an outside source (Little's law article, same Wikipedia
 page outside the excerpt: "widely used in manufacturing to predict lead time based on the production rate and the
-amount of work-in-process") and by the Kanban Guide's flow metrics (WIP, throughput, cycle time); see ledger C17-C21.
+amount of work-in-process"), by Little and Graves 2008 (operations management states the law as TH = WIP / CT, Hopp
+and Spearman's form) and by the Kanban Guide's flow metrics (WIP, throughput, cycle time); see ledger C17-C21.
 The caveat: Little's law is a relation between long-run averages, not a promise that lowering WIP speeds things up;
 that holds only while the number finished per week stays the same. The page states this limit (scene 8, 9).
 
@@ -86,12 +108,12 @@ because the input's example uses software terms such as epics, feature acceptanc
 | Term or gap | What the input leaves implicit | How the page handles it |
 |---|---|---|
 | work in progress (WIP) | K3 defines it precisely (everything between started and finished), but a reader's everyday sense is "what someone is working on right now" | scene 2: waiting cards are drawn and counted as WIP; the input's own L4 example (nine waiting + one in service = ten in system) is the second instance |
-| pull vs push | K2 says "pulled as capacity permits" and never names the alternative | scene 6 names push (start when asked) vs pull (start when a slot frees) in one sentence each |
+| pull vs push | K2 says "pulled as capacity permits" and never names the alternative | scene 6 names push (start when asked) vs pull (start when a slot frees) in one sentence each (added, sourced: C30) |
 | throughput | used in L4 without definition; Kanban Guide: "The number of work items finished per unit of time" | glossed at first use as "finished per week" |
 | cycle time | not in the input; L1 says "time that a customer spends in the system"; Kanban Guide: "The elapsed time between when a work item started and when a work item finished" | page term "cycle time (time from started to finished)", mapped once onto W |
-| arrival rate vs throughput | L1 uses arrival rate λ; L4 uses throughput; they are equal only in a stable system | details box in scene 4: "in a board that is not growing, items start as fast as they finish, so either rate works" (added, sourced: the Little's law article's store example) |
-| "long-term average", "stationary" | L1 states them; a practitioner skips them | scene 9 makes them the point (M4) |
-| bottleneck | K1 names "system-level bottlenecks", L2 names service time as the bottleneck; neither says that the slowest step caps the output of the whole chain | scene 3, sourced: Wikipedia "Bottleneck (production)" |
+| arrival rate vs throughput | L1 uses arrival rate λ; L4 uses throughput; they are equal only in a stable system | details box in scene 4: "in a board that is not growing, items start as fast as they finish, so either rate works" (added, sourced: the Little's law article's store example and Little and Graves' conservation of flow; C18) |
+| "long-term average", "stationary" | L1 states them; a practitioner skips them | scene 9 makes them the point (M4), in Little and Graves' board-friendly form: nothing lost, WIP about the same at the start and end of the window, its age not drifting (C31) |
+| bottleneck | K1 names "system-level bottlenecks", L2 names service time as the bottleneck; neither says that the slowest step caps the output of the whole chain | scene 3, sourced: Wikipedia "Bottleneck (production)"; Gallego's course notes (bottleneck rate); Pound, Bell and Spearman 2014 ("the system would run at the rate of the slowest process") (C14, C15) |
 | **the hidden link** | WIP limits (K) and L = λW (L) sit side by side without a bridge | scenes 4-5 build the bridge from a picture of a queue |
 | systems within systems | L3 says the law applies to parts; the input's WIP limits are per step (K5-K6) | scene 5: the law per column, which is why a per-column limit means something |
 | SLE | K3 calls it a forecast; how it relates to Little's average is not said | scene 9: Little gives the average; an SLE is a forecast for a single item (Kanban Guide example, added, sourced) |
@@ -111,12 +133,13 @@ because the input's example uses software terms such as epics, feature acceptanc
 | M4 | "Little's law proves that halving WIP halves the time for every item." | **documented with source** as a practitioner-reported misuse; prevalence not measured | Vacanti 2018 (scrum.org whitepaper, read in full; replaces the earlier unverified snippet): the law is backward-looking, "not meant to be used to make deterministic predictions", and forecasting from averages is weak. Little and Graves 2008: exact "after the fact", "observing and measuring not forecasting"; a worked "naive application" ([note](../../../raw/experiment-research/little-graves-2008-littles-law-chapter.md)) | the law relates long-term averages over a window in which WIP and its age are not drifting (L1; Little and Graves); it says nothing about one item; it shortens average time only while throughput holds | 8, 9 |
 | M5 | "We have a Kanban board, so we do Kanban." | **documented with source** as practice (boards with unused limits), not as a stated belief | Ahmad et al. 2014 interview: teams "don't actually use the WIP limits", which were "set without any planning" (8 interviews); DORA: only limits plus pull "actually create a Kanban board" | both traditions in the input name limiting WIP next to visualising (K4; K3 "how WIP will be controlled"); a board without limits shows the pile but never says stop | 6, 10 |
 | M6 (new, not on the page) | "Little's law only works if all items are the same size; our items differ, so the pile tells us nothing." | **documented with source** as a practitioner claim ("Most people assume", Vacanti 2018) | Vacanti 2018 | the law is about averages and needs no equal sizes (L2: "practically anything else") | open-answer coding only |
-| M7 (new, measured relative) | "The pile is biggest in the week when starts exceed finishes by the most." | **documented with source** (lab): 29-30 % on the department store (Cronin et al. 2009) | Cronin et al. 2009 | the pile keeps growing as long as starts exceed finishes at all; it peaks when finishes catch up | 3 (candidate reserve item Q7) |
+| M7 (new, measured relative) | "The pile is biggest in the week when starts exceed finishes by the most." | **documented with source** (lab): 29-30 % on the department store (Cronin et al. 2009) | Cronin et al. 2009 | the pile keeps growing as long as starts exceed finishes at all; it peaks when finishes catch up | 3 (items only, see `items.md`) |
 
 RB1 summary (2026-12-03): the accumulation error behind M1 and M7 is measured, in students, on tasks that are
 structurally a board; M2, M4, M5 and M6 are documented only as practitioner claims or practices; M3 was not found.
 Details and the field data on WIP limits: [Kanban and flow misconceptions](../../../wiki/concepts/kanban-and-flow-misconceptions.md)
-and [stock-flow failure](../../../wiki/concepts/stock-flow-failure.md). Distractor proposals from RB1 are in 3.7.
+and [stock-flow failure](../../../wiki/concepts/stock-flow-failure.md). The RB1 distractor proposals (former section
+3.7) were applied at the item freeze ([items.md](items.md), change log).
 
 ### 1.6 Extracted model
 
@@ -129,7 +152,7 @@ Little's law (L1):           L = λ W           long-run averages, stable system
   on a board (added, C17):   cycle time = items in progress / items finished per week
 stock and flow (added, C16): change in WIP per week = started per week - finished per week
 bottleneck (added, C15):     finished per week <= capacity of the slowest step
-toy line (illustrative, derived; used only in scene 8):
+toy line (illustrative numbers; best-case formulas sourced, C28; used only in scene 8):
   r_b = 4 items/week (slowest step), T0 = 1.5 weeks of hands-on work per item, w = WIP limit
   finished per week   TH(w) = min(w / T0, r_b)
   cycle time          CT(w) = w / TH(w) = max(T0, w / r_b)
@@ -141,10 +164,13 @@ toy line (illustrative, derived; used only in scene 8):
 ```
 
 The toy line has no variability: every item needs the same work and nothing waits by chance. It reproduces Little's
-law exactly (CT = w / TH) and is the same shape as the "best case" in the *Factory Physics* tradition (Hopp and
-Spearman; seen only in search snippets, (unverified)); the page presents it as "a toy team without surprises" and
-says that real teams need some slack above w* because work varies (added, assumption). No other quantity on the page
-is simulated.
+law exactly (CT = w / TH) and is the "best case" of the *Factory Physics* tradition (Hopp and Spearman): TH = w / T0
+and CT = T0 up to the critical WIP W0 = r_b T0, then TH = r_b and CT = w / r_b, the bound that no real line beats
+(Gallego's course notes, read in full, C28). The page presents it as "a toy team without surprises" and says that real
+teams need some slack above w* because work varies (added, sourced: with random work times the same notes' "practical
+worst case" reaches only about half the bottleneck rate at W0; Pound, Bell and Spearman 2014: "a little extra WIP can
+greatly buffer variability"; C25). How much slack a real team needs is not stated on the page. No other
+quantity on the page is simulated.
 
 Cause -> effect chain: start more than the slowest step finishes -> pile grows (stock and flow) -> a new item waits
 behind the pile (W = L / λ) -> cycle time grows while output stays flat. With a WIP limit: pile capped -> wait capped ->
@@ -201,7 +227,7 @@ does not apply in full: this method has one (Little's law), so the page can use 
 | Pattern | Reason for rejection |
 |---|---|
 | [Simulation as argument](../../../wiki/patterns/simulation-as-argument.md) | A stochastic board simulation would show variability and queues building at high load, but every run differs, it needs invented arrival and service distributions, and it would be a third interactive element. The deterministic toy (scene 8) shows the knee with honest, checkable arithmetic. Recorded as a later variant (R3). |
-| [Branching scenario](../../../wiki/patterns/branching-scenario.md) | Fits "what do you do when the limit stops you?" (the selection guide's choice for judgement), but the input gives only one response (help where the work is stuck, K6-K7); more options with consequences would be invented practice advice. Used as a check question (Q3) instead. |
+| [Branching scenario](../../../wiki/patterns/branching-scenario.md) | Fits "what do you do when the limit stops you?" (the selection guide's choice for judgement), but the input gives only one response (help where the work is stuck, K6-K7); more options with consequences would be invented practice advice. Used as a check question instead (frozen in `items.md`). |
 | [Cast and scene](../../../wiki/patterns/cast-and-scene.md) | Personifying steps (Dev, Acceptance, Deployment) is tempting, but the point is a count and a rate, not motives; characters would be charm without mechanism (rubric D1). Mara stays a reader persona, not a character on the page. |
 | [Bounded analogy](../../../wiki/patterns/bounded-analogy.md) | A motorway or a funnel is the usual analogy; the input already supplies real instances (server queue, bank branch, L3-L4), which need no breaking point. |
 | [Reactive sentence](../../../wiki/patterns/reactive-sentence.md) | "24 items, 4 a week -> 6 weeks" invites draggable numbers, but the own-board calculation is a better generative act done by the reader with her real board (static prompt in scene 4); a slider is easier to operate by keyboard than draggable prose. |
@@ -219,149 +245,32 @@ real instances.
 
 ---
 
-## 3. Comprehension check (written before the storyboard; revised 2026-12-03)
+## 3. Comprehension check
 
-Kept out of the page and out of the renderer's context: the renderer receives this plan with section 3 removed.
-The format follows the measurement protocol in the [experiment README](../README.md#5-measuring-comprehension),
-which applies the [measuring-explanations strand](../../../wiki/syntheses/strand-measuring-explanations.md):
-4 transfer items (three-option multiple choice; one predict, one troubleshoot, one apply to a new case, one two-tier
-misconception item), 2 retention items, 1 open diagnostic answer. Answered right after reading, with the page
-removed. Order: transfer items first, one per screen, no going back, the two-tier item last; then retention; then the
-open answer. Option order is shuffled per reader (assumption: enough against position cues). The numbers, teams and
-domains of the transfer items differ from the page's.
+**Frozen on 2026-12-03 in [items.md](items.md)** (item freeze, README step 2). The renderer and the rubric reviewer
+receive this plan **with section 3 removed** and never see `items.md`.
 
-**Revision note (2026-12-03).** The first version (Q1-Q6, open answers) was revised where the measurement strand
-calls an item weak:
-- All items were open answers. They are now three-option multiple choice, with one two-tier item (T4) (Rodriguez,
-  snippet level; Veselovsky et al.).
-- **Q2 nearly repeated the page's own recall prompt.** Scene 10 asks "Your team starts 2 more items a week than it
-  finishes. What happens to output and to waiting time?", and Q2 asked the same about a team starting 10 and
-  finishing 6. A reader who answered the page prompt would be tested on recall, not transfer. Q2 is replaced by T2,
-  which runs the stock-flow logic backwards (a shrinking pile). Q2 is kept as a reserve in case the scene-10 prompt
-  is changed. Q2 also had three parts (a, b, c), against the one-point-per-item rule.
-- **Q3 had a partly right distractor** ("(C) is a policy change worth discussing ... (D) is acceptable only if she
-  cannot help"). A key with partial credit is ambiguous (Haladyna: one best answer). It is now the two-tier item T4
-  with three options and an explicit reason tier.
-- Q4 (M4, limits of Little's law) is moved to the reserve, because the four-item mix needs a predict item and Q4 is
-  an open "name two things" answer. M4 is the misconception the scored set no longer covers; swap Q4 in if T2 hits
-  the ceiling in the pilot.
-- Q5 lost its second part ("who should help whom"). It asks only where the bottleneck is (T3).
-- Two retention items were added (Mayer), and one open "why" answer (W) as a diagnostic that is not scored.
-- "Ideally after a delay" became immediate testing, with an optional delayed retest after 3-5 days (README).
-- Liking is no longer "clarity 1-5 and beauty 1-5 after the questions". It is now the protocol's instruments,
-  collected before the items (3.6).
+Summary of what was frozen (details, keys and evidence per option in `items.md`): 4 transfer items (T1 apply: average
+time on a support board whose waiting tickets have their own column; T2 predict: a pile shrunk on purpose at the same
+output, with the later averages stated; T3 troubleshoot: where the bottleneck is on a three-step board; T4 two-tier:
+what a designer does when a full, busy review column stops her, and why), 2 retention items (R1 the full deployment
+column, R2 the toy team below the knee), 1 open "why" answer W (the "limits make people idle" objection, coded for
+M1-M7, "cannot be determined" and four OK codes), 4 reserves (Q4 Little's law as a promise, now the first swap-in; Q7
+the peak of a pile from a week-by-week series; Q2; Q6). T1 and T2 are tagged prediction-near, T3 and T4
+prediction-far (RB2). The RB1 proposals of the former section 3.7 and the RB2 and RB3 item proposals were applied at
+the freeze; the changes are listed in the change log of `items.md`.
 
-### 3.1 Transfer items (scored; the primary comprehension score, 0-4)
+The constraints the freeze puts on the page are listed at the top of section 4, which the renderer does get; they
+say what the page must not show, not what the items ask.
 
-**T1 (apply to a new case; M3; from Q1).** A support team's board shows 12 tickets being worked on and 24 more in a
-"waiting for review" column. All of them have been started and none finished. The team closes about 9 tickets a week,
-and the board has looked like this for months. On average, about how long does a ticket take from start to finish?
-- A) About 1.3 weeks.
-- B) About 4 weeks.
-- C) It cannot be estimated without timing each ticket.
-- *Key:* B (36 / 9; waiting tickets are WIP, K3; Little's law, L1, L4). *Distractors:* A = M3 (12 / 9, only active
-  tickets); C = does not know the law.
-- *No-text risk:* medium (assumption): anyone who knows Little's law answers it.
+**Liking** (separate score, never added to comprehension): collected after reading and before the items, while the
+page is still visible: VisAWI-S (4 items, 7-point, "site" reworded to "page"), 3 extraneous-load items
+reverse-scored as perceived clarity (Leppink, 0-10), and 1 feeling-of-learning item (5-point). Details and sources in
+the [README](../README.md#6-measuring-liking).
 
-**T2 (predict; M1; new).** A team has 30 items in progress and finishes about 5 a week. From now on it starts a new
-item only when one is finished, and it lets the pile shrink to 10 while still finishing about 5 a week. Once things
-have settled, how long does a newly started item take on average, compared with before?
-- A) About the same, because the team's pace has not changed.
-- B) About a third as long: roughly 2 weeks instead of 6.
-- C) Somewhat longer, because the team now has less work in hand.
-- *Key:* B (Little's law: 30 / 5 = 6 weeks, 10 / 5 = 2 weeks). *Distractors:* A = M1 (time depends on effort, not on
-  the pile); C = M2 (less work started means less gets done).
-- *No-text risk:* medium (assumption).
-
-**T3 (troubleshoot; M3; from Q5).** A board has three steps with WIP limits. Build (limit 4) holds 4 items, all
-finished and waiting to move on. Test (limit 3) holds 3 items, all being tested. Release (limit 3) is empty. Where is
-the bottleneck right now?
-- A) Build: its column is full.
-- B) Test: work stops both before and after it.
-- C) Release: nothing is happening there.
-- *Key:* B (K6-K7 logic: a full column with blocked work before it and starved work after it). *Distractors:* A = M3
-  (a column full of waiting items read as busy); C = an empty column read as the problem.
-- *No-text risk:* low to medium (assumption).
-
-**T4 (two-tier misconception item; M2, M1; from Q3).** A design team has a limit of 2 on its review column, and the
-column is full. A designer finishes a draft but cannot move it into review.
-- *Part 1. What should she do first?*
-  - A) Start her next draft, so that she stays productive.
-  - B) Help get one of the reviews finished.
-  - C) Ask for the review limit to be raised, so that the draft can move.
-- *Part 2. Why?*
-  - a) A full column shows where work is stuck; finishing work there lets items flow again.
-  - b) Every new draft adds to what the team will deliver in the end.
-  - c) A limit that stops someone is set too low and costs the team output.
-- *Key:* B + a, scored 1 only as a pair; part 1 alone is recorded too. *Distractors:* A and b = M1; C and c = M2.
-- *Note:* the first version accepted "wait" if she cannot help; the stem now leaves no reason why she could not.
-- *No-text risk:* medium (assumption): "stop starting, start finishing" is a common slogan.
-
-### 3.2 Retention items (scored separately, 0-2)
-
-**R1.** In the page's example, what happened while the deployment column held five epics, its limit?
-- A) An urgent sixth epic was let in anyway.
-- B) No epic could move into deployment until one was delivered.
-- C) Finished epics skipped deployment and went straight to delivered.
-- *Key:* B (scene 6; K6).
-
-**R2.** On the page's toy team, what happened when the WIP limit was set below the knee of the curve?
-- A) Items were finished faster and output rose.
-- B) Output stayed the same and waiting time grew.
-- C) Fewer items were finished, because the slowest step ran out of work.
-- *Key:* C (scene 8). *Distractors:* A = "lower is always better" (M4-type); B = what happens above the knee.
-
-### 3.3 Open diagnostic answer (not scored)
-
-**W.** A colleague says: "A WIP limit just makes people sit idle, so we'd deliver less." In one or two sentences,
-what would you answer? (Paste disabled. Coded for M1-M5 and for misconceptions not on the list.)
-
-### 3.4 Reserve items (swap in if an item fails the pilot)
-
-- **Q4 (M4).** "Little's law proves that if we halve our WIP limit, every item will be finished in half the time."
-  Three options: right, that is what the law says (M4); wrong only because the law is about customer queues, not
-  work items (misses L3); wrong, because the law is about averages, and the average halves only if the team keeps
-  finishing items at the same rate (key).
-- **Q2 (M1; original scenario, single part).** Start 10 a week while finishing 6: what happens to the time a new
-  item takes? Use it only if the scene-10 recall prompt is changed.
-- **Q6 (systems within systems).** 5 items on average in "deployment", 5 leave per week: time spent there. Three
-  options: about 1 week (key); about 5 weeks; it cannot be said for one column (misses L3).
-
-### 3.5 Screening status
-
-| Check | Status |
-|---|---|
-| Haladyna lint (LLM critic) | not run |
-| Option lengths balanced, no word echoes between stem and key | checked by hand at writing |
-| Leave-one-out | by hand: T1 and T2 both use Little's law with different numbers and test different misconceptions (M3, M1); T2's key states two averages that could hint at T1, so the order is T1, T3, T2, T4 (A) |
-| No-text screen, model (novice role-play with a weaker model) | not run |
-| Human no-text group | round 2 (README) |
-
-### 3.6 Liking (separate score, never added to comprehension)
-
-Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
-"site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
-feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
-
-### 3.7 RB1 proposals for the item freeze (2026-12-03; not yet applied, for the owner)
-
-Statuses refer to the table in 1.5. Items above are unchanged until the owner approves.
-
-| Item | Option | Mapped to | RB1 status | Proposal |
-|---|---|---|---|---|
-| T1 | A (12 / 9, active only) | M3 | plausible only | keep; it tests the plan's only unsourced misconception, so its pilot share is the check |
-| T1 | C ("cannot be estimated without timing each ticket") | "cannot be determined" | measured analogue: 17-27 % gave this answer on the department store (Cronin et al. 2009) | keep; relabel from "does not know the law" to this documented pattern |
-| T2 | stem | - | - | fix an inconsistency: "starts a new item only when one is finished" keeps the pile at 30. Proposed: "It stops starting new items until only 10 are in progress, and from then on starts one only when one is finished. Over the following months it still finishes about 5 a week." Stating the later averages also keeps the key inside what Little's law can say (measuring a period, not forecasting; Vacanti 2018, Little and Graves 2008) |
-| T2 | C ("somewhat longer, because the team now has less work in hand") | M2 | no source for this form | replace with "It cannot be said in advance; it depends on how long each item takes to work on" (documented relatives: "cannot be determined", Cronin et al.; equal-size assumption M6, Vacanti 2018). It overlaps T1 C in kind; acceptable, since both test the same documented pattern on different numbers |
-| T2 | A ("about the same, because the team's pace has not changed") | M1 | practitioner claim | keep |
-| T3 | A (full column read as busy) | M3 | plausible only | keep |
-| T3 | C (empty column read as the problem) | - | not documented | keep as a plausible distractor; label it so |
-| T4 | b ("Every new draft adds to what the team will deliver in the end") | M1 | practitioner claim | reword: as written it is arguably true (the draft will be delivered eventually), which breaks the one-best-answer rule. Proposed: "Starting more drafts makes the team deliver more each week." |
-| T4 | C / c (raise the limit; "a limit that stops someone is set too low and costs the team output") | M2 | practitioner concern; partly true in field data (Sjøberg 2018) | keep; the key is supported by documented practice (DORA: do not relax limits when people are idle, help where the work is stuck) and by the input (K6-K7). Code W answers as M2 only when they ignore whether the bottleneck keeps working |
-| R2 | A ("lower is always better") | M4-type | not documented as a belief | keep; label plausible only |
-| Q4 (reserve) | whole item | M4 | documented practitioner misuse | M4 is now better documented than M3; consider Q4 as the first swap-in, as three-option multiple choice |
-| Q7 (new reserve) | whole item | M1, M7 | best-documented distractors in the plan (lab shares) | add: "A team starts 8, 10, 7, 5, 4 and 3 items in six successive weeks and finishes 6 each week. At the end of which week were the most items in progress?" A) week 2, when starts exceeded finishes by the most (M7, about 30 % on the department store); B) week 3, the last week in which starts exceeded finishes (key: net +2, +4, +1, then -1, -2, -3); C) it cannot be determined without the number in progress at the start ("cannot be determined", 17-27 %). Paraphrases the department store task (Cronin et al. 2009) on a board |
-| W (open answer) | coding scheme | - | - | add codes M6 (equal sizes needed), M7 (peak at the largest gap) and "cannot be determined" |
+History of this section: first version Q1-Q6 as open answers; revised on 2026-12-03 to the measurement protocol
+(T1-T4, R1-R2, W, reserves; revision note in the earlier version of this plan); RB1 proposals (section 3.7) written
+the same day; frozen and moved to `items.md` at the owner review.
 
 ---
 
@@ -388,6 +297,16 @@ Scope line under the title: "Why limiting work in progress shortens the wait, an
 team, one board, illustrative numbers unless marked. Not covered: how to choose your first limits, variability in
 real work, Kanban's other practices."
 
+**Constraints from the item freeze (2026-12-03).** So that the page teaches the idea and not the test's answers:
+- No support, ticket or design-team example, and no columns named review, build, test or release; the running board
+  keeps the input's steps (development, feature acceptance, deployment).
+- No worked example of a pile being shrunk over weeks with numbers; scene 8's slider is the only place where the pile
+  gets smaller.
+- No week-by-week series of different start counts; scene 3 keeps a constant 6 started per week.
+- No per-column calculation other than scene 5's (5 in deployment, 5 leaving per week).
+- Add no worked numerical example beyond those in this storyboard (8, 24, 4 a week, 6 started, 16, 1.5 weeks, the
+  input's 5 / 2 epics and 10 / 50 / 0.2 s, the slider range and table, the 20 dot-strip values, the 3-week SLE).
+
 ### Scene 1. Same team, two boards: which one delivers sooner?
 - **New thing:** the puzzle (more started does not mean more finished, but does mean longer waits).
 - **Prose gist:** A stakeholder asks Mara when their epic will be done. Imagine her team at two moments: on board A,
@@ -405,6 +324,14 @@ real work, Kanban's other practices."
   before choosing): the question plus a "show the answer" disclosure, so the untouched page carries the point. The
   reveal sentence names the choice ("You picked ...") and says that the reason comes in the next three scenes;
   the "B" option is acknowledged fairly ("that is the intuition this page is about").
+- **Reveal marks the pick on the figure (RB2).** Next to board B's green bracket, a dashed grey bracket labelled
+  "your guess" shows the wait the pick implies, relative to board A's 2 weeks: "about the same" -> 2 weeks; "A, a
+  little sooner" -> about 3 weeks (shape only, labelled "a little longer"); "A, about three times sooner" -> 6 weeks
+  (the dashed bracket coincides with the real one, labelled "your guess: right"); "B, because more is moving" -> about
+  1 week. Under the figure, one "why is it different?" line for each pick, e.g. for "about the same": "Both boards
+  finish 4 a week, but on B a new epic has 24 ahead of it instead of 8." The pick is logged (README section 8). Kim et
+  al. 2017 found no benefit when the gap between guess and data was shown only as text
+  ([prediction before reveal](../../../wiki/concepts/prediction-before-reveal.md)).
 - **Connective to 2:** But to see why, we first need to be precise about what "in progress" means.
 
 ### Scene 2. Everything between start and finish counts, including waiting
@@ -431,8 +358,8 @@ real work, Kanban's other practices."
   capped by the slowest step.
 - **Prose gist:** Starting more feels productive, and the belief that busy people produce more is reasonable (M1
   voiced fairly). Suppose Mara's team starts 6 epics a week while it finishes 4. Finishing is capped by the slowest
-  step: a chain of steps cannot deliver more than its narrowest link lets through (added, sourced: Wikipedia
-  "Bottleneck (production)"; K1 names bottlenecks). So every week the pile grows by 2: 8 at week 0, 16 at week 4,
+  step: a chain of steps cannot deliver more than its narrowest link lets through (added, sourced: C14-C15, Wikipedia
+  "Bottleneck (production)" and Pound, Bell and Spearman 2014; K1 names bottlenecks). So every week the pile grows by 2: 8 at week 0, 16 at week 4,
   24 at week 8. Board A has become board B, and output never moved.
 - **Figure:** small multiples, three board frames side by side on identical scales: "week 0", "week 4", "week 8",
   with 8, 16, 24 blue cards. Above each start line a grey arrow "6 started per week"; at each finish line the
@@ -440,10 +367,14 @@ real work, Kanban's other practices."
   is drawn as a narrower column with the label "slowest step: 4 per week". Annotation on week 8: "+2 a week, piling up
   in front of the slowest step". Headline: "Starting more does not finish more; the difference waits."
 - **Interaction:** none.
-- **Details box (added, sourced):** "This is a well-documented blind spot. In studies, highly educated adults
-  often assumed that a stock follows the pattern of its inflow (the 'correlation heuristic'; Cronin, Gonzalez and
-  Sterman 2009; Booth Sweeney and Sterman 2000)." Flag: the studies used bathtubs, inventories and CO2, not work
-  boards.
+- **Details box (added, sourced, C22; owner default on R6: kept):** "This is a well-documented blind spot. In
+  studies with MIT business students, most with engineering or science degrees, many drew a stock with the shape of
+  its inflow or net flow instead of adding up the difference (Booth Sweeney and Sterman 2000); asked when a
+  department store held the most people, only 44 % answered correctly, and 29 % picked the moment when the most
+  people were coming in compared with going out (Cronin, Gonzalez and Sterman 2009, who call this the 'correlation
+  heuristic')." Flag: the studies used bathtubs, cash accounts, a factory's inventory and a department store, not work
+  boards, and students, not team leads. Corrected at the owner review: the earlier wording said "its inflow" only and
+  named CO2 tasks that neither study used.
 - **Connective to 4:** But the stakeholder's question was about time. What does a pile of 24 mean for the epic
   Mara starts today?
 
@@ -464,11 +395,13 @@ real work, Kanban's other practices."
   Headline: "Average time = items in progress / items finished per week."
 - **Prompt (own board, self-explanation, no JS):** "Count the items between start and finish on your own board,
   waiting ones included. How many did you finish per week over the last month? Divide. Is that close to what you tell
-  stakeholders?" With a disclosure: "If your board has grown over that month, the answer is an underestimate; scene 9
-  says why."
-- **Details box (added, sourced):** "Little's law uses the rate at which items arrive; a board's throughput is the
+  stakeholders?" With a disclosure: "If your board has grown or shrunk over that month, the division is not yet a
+  stable average; scene 9 says why." (Changed at the owner review from "the answer is an underestimate", which is
+  not right in general: it depends on which time is compared.)
+- **Details box (added, sourced, C18):** "Little's law uses the rate at which items arrive; a board's throughput is the
   rate at which they leave. When the board is not growing, the two are the same" (Little's law article, store
-  example). Note that board B in scene 3 was growing, so the 6 weeks is "the pile ahead of you", not yet a long-run
+  example; Little and Graves 2008: operations management states the law with the output rate, which needs average
+  output = average input). Note that board B in scene 3 was growing, so the 6 weeks is "the pile ahead of you", not yet a long-run
   average; flagged as a simplification.
 - **Interaction:** none.
 - **Connective to 5:** Therefore the only two levers on the average wait are the pile and the finishing rate. But a
@@ -490,10 +423,10 @@ real work, Kanban's other practices."
 ### Scene 6. The limit says stop: deployment is full
 - **New thing:** the WIP limit as a pull signal (push vs pull; key frame 1 of the input's example).
 - **Prose gist:** With push, an item starts whenever someone asks; with pull, it moves into a step only when that step
-  has room (K2). Deployment has a limit of five and holds five epics, so nothing more can move in until one is
+  has room (K2; the push/pull distinction added, sourced, C30). Deployment has a limit of five and holds five epics, so nothing more can move in until one is
   delivered (K6). That protects deployment from being overwhelmed, and the feature-acceptance people may get stuck,
   because their finished epics cannot move on. They can see why on the board, and help with the deployments, if they
-  can (K6; "if they can" added).
+  can (K6; "if they can" added and flagged on the page as our assumption, C26).
 - **Figure (key-frame panel 1 of 3, wide):** the board; deployment column header carries a purple badge "5 / 5" and
   a purple stop bar on its left edge; 5 blue cards in deployment (filled); 2 outlined blue cards in the "ready"
   sub-column of feature acceptance (K7) with a short purple label "can't move: deployment is full". Small grey figure
@@ -539,17 +472,26 @@ real work, Kanban's other practices."
   - Computation: TH = min(w / 1.5, 4); CT = max(1.5, w / 4); displayed to one decimal.
   - Default state (untouched): w = 24 with the full curves drawn, so the knee and board B's position on it are visible
     without dragging.
+  - Static fallback (no JS) carries the point on its own (RB2: no direct evidence for the slider, so the figure must
+    not depend on it): the two curves with three marked states, and three small board strips side by side on the same
+    scale at limits 3, 6 and 24 (output 2, 4, 4 per week; 1.5, 1.5, 6 weeks), plus the data table of section 6.
   - Goal: find the smallest limit with 4 per week (answer 6, shown by the curve's knee). What it should make the
     reader think: "there is a right size; above it we only wait longer, below it we lose output."
 - **Flag on the figure:** "Toy team without surprises: every epic needs the same 1.5 weeks of hands-on work. Real
-  work varies, so real teams need some slack above the knee (added, assumption)."
+  work varies, so real teams need some slack above the knee." (Added, sourced, C25: Pound, Bell and Spearman 2014;
+  the toy curves are the *Factory Physics* best case, C28, which the sources section names. No amount of slack is
+  given.)
 - **Connective to 9:** But even at the right limit, Little's law promises less than it seems to.
 
 ### Scene 9. What Little's law does not promise
 - **New thing:** the law's conditions (long-run averages, stable system) and the difference between an average and a
   single item's forecast (SLE).
-- **Prose gist:** Little's law speaks about long-term averages in a stable system (L1): a board that is growing, as in
-  scene 3, is not stable yet. And an average says nothing about any one epic: some take a week, some take five. That
+- **Prose gist:** Little's law speaks about long-term averages in a stable system (L1). On a board that means, over
+  the weeks you measure: nothing is lost (every started epic is finished or still counted), the pile is about the
+  same size at the start and at the end, and the cards on it are not getting older on average (added, sourced, C31:
+  Little and Graves 2008). A board that is growing, as in scene 3, is not stable yet, and a few cards left on the
+  board for months break the law the same way. Little and Graves call the law exact "after the fact": it measures, it
+  does not forecast (C31). And an average says nothing about any one epic: some take a week, some take five. That
   is why the Definition of Workflow includes a service level expectation, a forecast of how long one item should take
   (K3), which the Kanban Guide gives with a probability, for example "85% of work items will be finished in eight days
   or less" (added, sourced). Lowering WIP lowers the average only while the finishing rate holds (scene 8) (M4).
@@ -575,7 +517,8 @@ real work, Kanban's other practices."
 - **Closing blocks:** details "What the source lists" (the six Definition of Workflow elements, K3; the two plus four
   practices of the Kanban Method, K4; the Kanban Guide's three practices, with each tradition named); scope and
   simplifications list; sources (claims ledger rendered as a sources section with input passages and URLs);
-  attribution and licence line for the Wikipedia excerpts and the Kanban Guide (both CC BY-SA 4.0).
+  attribution and licence line for the Wikipedia excerpts (CC BY-SA 4.0) and the Kanban Guide (CC BY-SA 4.0 by the
+  page's licence notice; its closing section says CC BY 4.0; BY-SA honours both, C32).
 
 ---
 
@@ -598,22 +541,25 @@ real work, Kanban's other practices."
 | C11 | Not influenced by arrival distribution, service distribution, service order | L2 | input |
 | C12 | Applies to systems within systems; bank branch: customer line, each teller, whole branch | L3 | input |
 | C13 | mean response time = mean number in system / mean throughput; "nine jobs waiting", "Add one", "ten jobs", "50 per second", "0.2 seconds = 10 / 50 per second" | L4 | input, verbatim numbers |
-| C14 | A bottleneck is a process in a chain whose limited capacity reduces the capacity of the whole chain | Wikipedia, "Bottleneck (production)", https://en.wikipedia.org/wiki/Bottleneck_(production) (article carries a "more citations needed" banner) | added, sourced |
-| C15 | Output of the team is capped by its slowest step | C14 applied to a board | added, derived from C14 |
-| C16 | Change in WIP per week = started per week - finished per week | definition (conservation of items between two lines) | added, derived; no source needed beyond C3 (assumption that items do not vanish or split) |
-| C17 | Little's law is widely used in manufacturing to predict lead time from the production rate and the amount of work-in-process | Wikipedia, "Little's law" (outside the excerpt), https://en.wikipedia.org/wiki/Little%27s_law, section "Applications" | added, sourced; supports the board mapping |
-| C18 | If items enter at the rate they leave, the system is stable; if arrivals exceed exits, the number inside grows without bound | same Little's law article, "Customers in the store" | added, sourced |
-| C19 | WIP: "The number of work items started but not finished"; Throughput: "The number of work items finished per unit of time"; Cycle Time: "The elapsed time between when a work item started and when a work item finished"; Work Item Age: elapsed time from start to now | The Kanban Guide, May 2025 (Coleman, Vacanti et al.), https://kanbanguides.org/english/, "Flow Metrics", CC BY-SA 4.0 | added, sourced |
-| C20 | SLE has two parts, a period of elapsed time and a probability, e.g. "85% of work items will be finished in eight days or less" | same Kanban Guide, "Defining and Visualizing the Workflow" | added, sourced; quoted as an example only |
-| C21 | "Ideally, the system would operate neither above nor below the agreed upon control" | same Kanban Guide, "Actively Managing Items in a Workflow" | added, sourced; supports scene 8 (both sides of the knee) |
-| C22 | Highly educated adults often fail simple stock-flow tasks and assume a stock follows the pattern of its inflow ("correlation heuristic") | Cronin, Gonzalez and Sterman 2009, OBHDP 108(1), 116-130, doi 10.1016/j.obhdp.2008.03.003; Booth Sweeney and Sterman 2000, System Dynamics Review 16(4), 249-286 (Crossref; the MIT page says 249-294), doi 10.1002/sdr.198; pre-final versions read in full (RB1, raw notes linked in 1.5) | added, sourced (full text); details box in scene 3 |
-| C23 | The Kanban Guide lists three practices (defining and visualizing a workflow, actively managing items, improving a workflow) | same Kanban Guide, "Definition of Kanban" | added, sourced; closing details block |
-| C24 | Both traditions agree on making work visible and controlling WIP | K3 + K4 + C23 | added, interpretation of sourced texts; flagged "our reading" on the page |
-| C25 | Real work varies, so real teams need slack above the toy knee | none fetched (*Factory Physics* best/practical-worst-case curves seen only in search snippets) | added (assumption), flagged on the figure |
-| C26 | Stuck people can help at the full step "if they can" | K6 + skill caveat | input + added qualifier (assumption) |
-| C27 | Team finishes 4 items a week; boards with 8 and 24 items; starts 6 a week; weeks 0/4/8 with 8/16/24; 1.5 weeks hands-on per item; slowest step = feature acceptance; deployment rate 5 a week in scene 5; limits summing to 8 in scene 10; 20 cycle times averaging 2 weeks; SLE "3 weeks" | invented | illustrative numbers (owner decision 3), tagged "illustrative"; all consistent with C10 (checked: 8/4 = 2, 24/4 = 6, 1.5 x 4 = 6) |
-| C28 | Toy-line formulas TH = min(w / T0, r_b), CT = max(T0, w / r_b) | derived from C10 and C15 for a line without variability | added, derived; flagged "toy" |
+| C14 | A bottleneck is a process in a chain whose limited capacity reduces the capacity of the whole chain | Wikipedia, "Bottleneck (production)", revision 1374872546, https://en.wikipedia.org/wiki/Bottleneck_(production), lead ([note](../../../raw/experiment-research/wikipedia-en-bottleneck-production.md); article carries a "more citations needed" banner, so C15 adds two further sources) | added, sourced |
+| C15 | Output of the team is capped by its slowest step | C14 applied to a board; bottleneck rate r_b = "the rate of the process center having least long-term capacity" and TH <= r_b (Gallego, IEOR 4000 notes, https://www.columbia.edu/~gmg2/4000/pdfold/throughput.pdf, [note](../../../raw/experiment-research/gallego-ieor4000-throughput-wip-cycle-time-notes.md)); a decoupled line "would run at the rate of the slowest process" (Pound, Bell and Spearman 2014, excerpt, https://www.dom.edu/sites/default/files/images/Factory%20Physics%20for%20Managers%20Excerpt_0.pdf, [note](../../../raw/experiment-research/pound-bell-spearman-2014-factory-physics-for-managers-excerpt.md)) | added, sourced (manufacturing sources; transfer to a team board is the page's mapping) |
+| C16 | Change in WIP per week = started per week - finished per week | conservation of items between the two lines (C3); conservation of flow is a stated condition of Little's law in operations form (Little and Graves 2008, [note](../../../raw/experiment-research/little-graves-2008-littles-law-chapter.md)); stock = accumulated inflow minus outflow is the principle tested in Booth Sweeney and Sterman 2000 ([note](../../../raw/experiment-research/booth-sweeney-sterman-2000-bathtub-dynamics.md)) | added, sourced (assumes items do not vanish or split) |
+| C17 | Little's law is widely used in manufacturing to predict lead time from the production rate and the amount of work-in-process | Wikipedia, "Little's law" (outside the excerpt, same revision 1388176106), https://en.wikipedia.org/wiki/Little%27s_law, section "Applications" ([note](../../../raw/experiment-research/wikipedia-en-littles-law-outside-input.md); the sentence's own citation is a practitioner page); operations management states the law as TH = WIP / CT (Little and Graves 2008, quoting Hopp and Spearman) | added, sourced; supports the board mapping |
+| C18 | If items enter at the rate they leave, the system is stable; if arrivals exceed exits, the number inside grows without bound; with the output rate in place of the arrival rate the law needs average output = average input | same Little's law article, "Customers in the store" ("would gradually increase towards infinity"); Little and Graves 2008 (conservation of flow) | added, sourced |
+| C19 | WIP: "The number of work items started but not finished"; Throughput: "The number of work items finished per unit of time"; Cycle Time: "The elapsed time between when a work item started and when a work item finished"; Work Item Age: elapsed time from start to the current date | The Kanban Guide, May 2025 (v2025.5; Coleman, Vacanti et al.), https://kanbanguides.org/english/, "Flow Metrics" ([note](../../../raw/experiment-research/kanban-guide-2025.md)); quotes checked 2026-12-03 | added, sourced |
+| C20 | SLE has two parts, a period of elapsed time and a probability, e.g. "85% of work items will be finished in eight days or less" | same Kanban Guide, "Defining and Visualizing the Workflow" (checked) | added, sourced; quoted as an example only |
+| C21 | "Ideally, the system would operate neither above nor below the agreed upon control" | same Kanban Guide, "Actively Managing Items in a Workflow" (checked) | added, sourced; supports scene 8 (both sides of the knee) |
+| C22 | MIT business students, most with engineering or science degrees, often drew a stock with the shape of its inflow or net flow; on the department store 44 % found the peak and 29 % put it at the largest net inflow ("correlation heuristic") | Cronin, Gonzalez and Sterman 2009, OBHDP 108(1), 116-130, doi 10.1016/j.obhdp.2008.03.003; Booth Sweeney and Sterman 2000, System Dynamics Review 16(4), 249-286 (Crossref; the MIT page says 249-294), doi 10.1002/sdr.198; pre-final versions read in full (RB1, raw notes linked in 1.5) | added, sourced (full text); details box in scene 3 |
+| C23 | The Kanban Guide lists three practices (defining and visualizing a workflow, actively managing items, improving a workflow) | same Kanban Guide, "Definition of Kanban" (checked) | added, sourced; closing details block |
+| C24 | Both traditions agree on making work visible and controlling WIP | K3 + K4 + C23; the Kanban Guide also requires that members "must explicitly control the number of work items" | added; its parts sourced, the comparison is our interpretation and stays flagged "our reading" on the page |
+| C25 | Real work varies, so real teams need slack above the toy knee | Pound, Bell and Spearman 2014 (excerpt): the right WIP limit "depends on how much variability there is", "a little extra WIP can greatly buffer variability"; Gallego's notes: with random processing times ("practical worst case") TH = w / (W0 + w - 1) r_b, about half of r_b at w = W0 (our arithmetic: 6 / 11 at W0 = 6) | added, sourced (manufacturing lines; transfer to knowledge work is an assumption, and no amount of slack is stated); flag on the figure kept |
+| C26 | Stuck people can help at the full step "if they can" | K6 + skill caveat | input + added qualifier; no source found that states it (DORA advises helping elsewhere in the value stream without the caveat; Wikipedia "Bottleneck (production)" names cross-training as a remedy, which implies but does not state it). **Stays visibly flagged** on the page as an assumption |
+| C27 | Team finishes 4 items a week; boards with 8 and 24 items; starts 6 a week; weeks 0/4/8 with 8/16/24; 1.5 weeks hands-on per item; slowest step = feature acceptance; deployment rate 5 a week in scene 5; limits summing to 8 in scene 10; 20 cycle times averaging 2 weeks; SLE "3 weeks"; scene-1 "your guess" brackets of about 3 and 1 weeks | invented | illustrative numbers (owner decision 3), tagged "illustrative"; all consistent with C10 (checked: 8/4 = 2, 24/4 = 6, 1.5 x 4 = 6) |
+| C28 | Toy-line formulas TH = min(w / T0, r_b), CT = max(T0, w / r_b); knee w* = r_b T0 | the "best case" of Hopp and Spearman: CT = T0, TH = w / T0 for w <= W0; CT = w / r_b, TH = r_b above; critical WIP W0 = r_b T0 (Gallego's notes, read in full; *Factory Physics* itself not read) | added, sourced; flagged "toy" |
 | C29 | Reader persona (Mara), the stakeholder question, wrong-model voices | invented | explanatory devices |
+| C30 | Push releases work on a schedule or request; pull releases work when the system has room (a pull system controls WIP and observes throughput) | Gallego's notes: "A push system schedules the release of work based on demand forecasts, while a pull system authorizes the release of work based on system status"; Kanban Guide: controlling WIP "should create a pull system" | added, sourced; scene 6 |
+| C31 | Little's law on a board holds over a window in which nothing is lost, WIP is about the same at the start and end, and the average age of WIP is not drifting; it is exact "after the fact", "observing and measuring not forecasting" | Little and Graves 2008, chapter 5 in *Building Intuition* (Springer), course copy https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf ([note](../../../raw/experiment-research/little-graves-2008-littles-law-chapter.md)); Vacanti 2018: "not meant to be used to make deterministic predictions" (checked) | added, sourced (RB1); scene 9 |
+| C32 | Licence of the Kanban Guide | Kanban Guide page: licence notice "Attribution ShareAlike" (CC BY-SA 4.0 linked) near the top; closing "License" section "Creative Commons Attribution 4.0" | sourced; the page credits it as CC BY-SA 4.0, which meets both statements |
 
 Not used on the page: L2's sentence "In most queuing systems, service time is the bottleneck that creates the queue"
 (vague; see 1.4). Field evidence on WIP limits in software teams stays out of the page. RB1 (2026-12-03) checked
@@ -630,14 +576,16 @@ Scrum teams were already at the Kanban level in 2010, so the study cannot attrib
 
 - **Format:** one self-contained HTML file, no network requests, no libraries. Inline SVG for all figures (board
   frames, cards, braces, small charts), vanilla JS for the two interactions (estimated 150-200 lines). No KaTeX: one
-  formula (L = λW and its rearrangement) set as HTML with `<var>`, coloured by role. Fonts: `system-ui` unless the
-  owner wants IBM Plex embedded (same question as in the heat-pump plan).
+  formula (L = λW and its rearrangement) set as HTML with `<var>`, coloured by role.
 - **Board drawing as a component:** one JS function `board(state)` draws every board figure from data (columns,
   limits, cards with status, braces, labels), so scenes 1-3, 5-8 and 10 are renders of states, not hand-placed SVGs
   ([one step list, many renders](../../../wiki/patterns/one-step-list-many-renders.md) in miniature). Static figures
   are still emitted as inline SVG at build time so the page reads without JS.
-- **Page system:** the default token set from [page system from tokens](../../../wiki/patterns/page-system-from-tokens.md)
-  unchanged (ground #F8F8F8, ink #444444, measure 35em, leading 1.6, width classes narrow / column / wide). Bound hues:
+- **Page system:** the shared experiment page system, `../shared/page-system.css` and `../shared/fonts.css`, inlined
+  with `../shared/inline.py`, starting from `../shared/template.html` (see `../shared/README.md`; it has the prediction
+  panel component). Font: **Literata, embedded** (owner answer G3; SIL OFL, credited in the template footer); its
+  subset includes λ, the arrows and subscripts the formula and figures need. Tokens unchanged from the shared file
+  (ground #F8F8F8, ink #444444, `--measure` 33rem, leading 1.6, width classes narrow / column / wide). Bound hues:
   `--c1` blue = items in progress, `--c2` vermillion = finished per week, `--c3` bluish green = cycle time, `--c4`
   reddish purple = WIP limit / stop. `--context` grey for not-WIP cards, people icons, the bank schematic; `--scaffold`
   for column frames, gridlines, slider track. At most three bound hues per view (scene 4 uses three: L, λ, W; the
@@ -648,6 +596,9 @@ Scrum teams were already at the Kanban level in 2010, so the study cannot attrib
 - **Banned defaults:** no hero gradient, no card grid layout for the page itself (the only cards are work items), no
   drop shadows, no sticky-note yellow or skeuomorphic board, no emoji, no animated counters, no cards sliding across
   the board, no Inter, no cream-and-terracotta palette.
+- **Reader prompts (owner answer G11: this page keeps them):** the scene-1 prediction (interaction 1), the scene-4
+  own-board prompt, the scene-7 why-prompt and the two scene-10 recall prompts, each answered in a disclosure. No
+  other quiz or "check yourself" element. None of them may break the freeze constraints at the top of section 4.
 - **Motion:** none required. Key frames are static panels. If a transition is added in rendering (cards re-laying out
   when the slider moves), only under `prefers-reduced-motion: no-preference`, at most 200 ms.
 - **Accessibility:**
@@ -660,7 +611,8 @@ Scrum teams were already at the Kanban level in 2010, so the study cannot attrib
     5 of 5, then 2 of 5, then 0 of 5"; S8 "Charts against WIP limit: output rises to 4 at limit 6 then flat; cycle
     time flat at 1.5 weeks to limit 6 then rising"; S9 "20 cycle times, average 2 weeks, 85 percent within 3 weeks".
   - Data tables for scenes 3 (week, started, finished, in progress), 8 (current values plus a 6-row table at limits
-    3, 6, 8, 12, 24, 30) and 9.
+    3, 6, 8, 12, 24, 30) and 9. Interaction 1's reveal also states the reader's pick and the "your guess" bracket in
+    words, so the marked pick is not only visual.
   - Card status never by colour alone: filled vs outlined plus the words "working" / "waiting" in the long description;
     the limit badge shows text "5 / 5".
   - Interaction 1: native `<button>`s in a `fieldset` with `legend`; reveal in an `aria-live="polite"` region; works
@@ -680,7 +632,7 @@ Scrum teams were already at the Kanban level in 2010, so the study cannot attrib
 | ID | Criterion | Verdict | Note |
 |---|---|---|---|
 | A1 (G) | Finding worth showing | pass | one sentence with verbs; the bridge between the two halves of the input is the finding |
-| A2 | Named reader | pass | persona invented; owner may want a non-software reader (R2) |
+| A2 | Named reader | pass | persona invented; owner kept the software team lead (default on R2) |
 | A3 | Form matches need | pass | understanding only; the reference lists go to one details block; setup how-to excluded in the scope line |
 | A4 | Novelty | doubt | Little's law on a Kanban board is common in practitioner talks; novelty is the queue picture plus the starving side from the input's own example (unverified) |
 | B1 | Motivating opening | pass | stakeholder question and prediction; no promise of importance |
@@ -709,39 +661,60 @@ Scrum teams were already at the Kanban level in 2010, so the study cannot attrib
 | E2 | Explanation, not just output | pass | the board strip shows the idle slowest step, not only numbers |
 | E3 | Motion only for change | pass | no motion |
 | E4 | Generative activity | pass | prediction, own-board prompt, why-prompt, recall prompts |
-| F1 (G) | Claims traceable | pass | ledger C1-C29; number match to be checked automatically in step 6 |
+| F1 (G) | Claims traceable | pass | ledger C1-C32; every added claim sourced except C26 (flagged) and C24 (flagged "our reading"); number match to be checked automatically in step 6 |
 | F2 | Simplifications flagged | pass | scope line, "illustrative", "toy", "our reading" tags |
 | F3 | Limits stated | pass | scene 9 is about the law's limits; variability excluded and said |
 | G1-G5 | Craft and accessibility | not yet checkable | specified in section 6; checked after render |
-| H1-H3 | Outcome | not yet checkable | items T1-T4, R1-R2, W ready (section 3, revised 2026-12-03); liking measured separately |
+| H1-H3 | Outcome | not yet checkable | items frozen in `items.md` (2026-12-03); liking measured separately |
 
-### Questions for the owner's review
+### Questions for the owner's review (all answered or defaulted, 2026-12-03)
 
-- **R1 (research on learning success; per your note "falls wir über Lernerfolg recherchieren müssen").** Proposed
-  research block, to run in parallel with rendering, scoped to what this plan rests on:
-  (a) ingest the stock-flow literature as `raw/learning-science/` notes (Booth Sweeney and Sterman 2000; Cronin,
-  Gonzalez and Sterman 2009; the 2017 follow-up on graphical features by Gonzalez and colleagues found in the same
-  search) and add a wiki concept page "stock-flow failure", which the wiki does not have yet. These studies are also a
-  ready source of tested question formats for stock-flow items such as T2 and reserve Q2 (their tasks are an inventory).
-  (b) look for evidence that M2 and M4 are real among practitioners (surveys of Kanban adopters, practitioner
-  research such as Vacanti's on the assumptions of Little's law, of which only snippets were seen).
-  (c) check the field study on Kanban vs Scrum lead times (Sjøberg et al. 2012) against the published paper before any
-  number is used.
-  (d) look for studies of teaching queueing or flow with simulations or classroom games versus text, to test
-  whether interaction 2 is worth its cost. The heat-pump plan asks a parallel question (R1 there); one shared research
-  task for all four experiments may be cheaper. Approve?
-- **R2 Reader.** A software team lead fits the input's vocabulary. If the four experiments should share one reader
-  type (for example trainers or learners in DACH organisations), a non-software team (marketing, HR) would need the
-  epic/deployment example replaced by an illustrative one, losing traceability to K6-K7. Which do you prefer?
-- **R3 Toy model.** Scene 8 uses a deterministic toy line with a sharp knee. Alternatives: (a) keep it, flagged;
-  (b) a small stochastic simulation showing the soft real curve, at the cost of invented distributions and a
-  re-run button; (c) drop the interaction and show the two curves static. The plan picks (a).
-- **R4 Items vs epics.** The input's example uses epics; finishing 4 epics a week is unrealistic for many teams.
-  Keep "epics" (faithful to K6-K7) or say "items" throughout and mention once that the source's items were epics?
-- **R5 Two Kanban traditions.** The input mixes the Kanban Guide's Definition of Workflow (K3) with the Kanban
-  Method's practices (K4). The plan names this only in a closing details block. Should the page say it in the main
-  line, or not at all?
-- **R6 Stock-flow research on the page.** The details box in scene 3 cites the correlation-heuristic studies to
-  reassure the reader that M1 is a common blind spot. Keep it (sourced; full texts read in RB1) or leave research out of the
-  reader-facing page?
-- **R7 Length.** Ten scenes. Merge scene 5 into scene 4 and scene 7 into scene 6 to reach eight?
+- **R1 Research on learning success.** Answered (G8): RB1-RB3 as planned. RB1 done: eight notes under
+  `raw/experiment-research/` and the concept pages [stock-flow failure](../../../wiki/concepts/stock-flow-failure.md)
+  and [Kanban and flow misconceptions](../../../wiki/concepts/kanban-and-flow-misconceptions.md); (c) Sjøberg et al.
+  2012 checked against the authors' preprint (section 5 note); Gonzalez et al. 2017 still snippets only, Korzilius et
+  al. 2013 and Sjøberg 2018 abstracts only. (d) answered by RB2
+  ([teaching flow and accumulation with simulations](../../../wiki/concepts/teaching-flow-and-accumulation-with-simulations.md)):
+  no study compares a queueing simulation with an equally good text; the slider stays only with its goal and a static
+  fallback that carries the point (scene 8). Results in section 1.5 and `items.md`.
+- **R2 Reader.** Default (question 1): Mara, software team lead.
+- **R3 Toy model.** Default (question 2): (a) deterministic toy line, flagged; now sourced as the *Factory Physics*
+  best case (C28).
+- **R4 Items vs epics.** Default (question 3): "epics" throughout, as in K6-K7.
+- **R5 Two Kanban traditions.** Default (question 4): closing details block only.
+- **R6 Stock-flow research on the page.** Default ("wie im Plan"): the scene-3 details box stays, reworded to what
+  the studies measured (C22).
+- **R7 Length.** Default (question 5): ten scenes.
+- **R8 Font.** Answered (G3): one freely licensed text font embedded; Literata from the shared page system.
+- **Added claims.** Answered ("Zusatzbehauptungen vor dem Rendern belegen"): sourced, see section 5; C26 stays
+  flagged, C24 stays flagged "our reading".
+
+---
+
+## 8. Owner review (2026-12-03): changes and reasons
+
+Each change is a training case for the automatic plan critic (README section 1, purpose 3; category as in README
+section 8). Source of the answers: [review sheet](../review-sheet.md#entscheidungen-des-owners-2026-12-03) and the
+summary in [owner decisions](../../../wiki/syntheses/owner-decisions.md#first-experiment-plan-review-2026-12-03).
+
+| # | Change | Owner answer | Category | Reason |
+|---|---|---|---|---|
+| 1 | Variant confirmed: with prediction prompt; scene-1 prediction, scene-4 own-board prompt, scene-7 why-prompt and scene-10 recall prompts all kept; a "reader prompts" rule added to section 6 | G11 | pattern choice | this is one of the two prompted pages; keeping every prompt keeps the two variants cleanly apart (the no-prompt pages drop all prompts, not only the prediction) |
+| 2 | Scene-1 reveal: the reader's pick drawn as a dashed "your guess" bracket on board B, one "why is it different?" line for each pick, the pick logged | G8 (RB2 results) | pattern choice | RB2: predicting helped when the gap between guess and data was shown in the figure (Kim et al. 2017), not as text alone; the plan's reveal named the pick only in text |
+| 3 | Scene 8: static fallback with three board strips (limits 3, 6, 24) and three marked states on the curves | G8 (RB2 results) | pattern choice | RB2: no evidence that the slider teaches; interaction without a question did not raise comprehension (Mosca et al. 2021), so the untouched page must carry the trade-off |
+| 4 | Scene 9: the law's conditions stated as Little and Graves give them (nothing lost, WIP about the same at the start and end, its age not drifting; exact "after the fact") instead of only "stable system" | G8 (RB1 results) | wrong finding (precision) | RB1: the primary source gives conditions a board reader can check; stale cards break the law |
+| 5 | Scene-3 details box reworded: "inflow or net flow", the measured shares (44 %, 29 %), the population (students), and "CO2" removed | "Zusatzbehauptungen" | factual error | re-read of the two studies: neither used CO2 tasks, and the correlation heuristic is defined on inflow or net flow |
+| 6 | Scene-4 disclosure: "the answer is an underestimate" replaced by "not yet a stable average" | none (found while sourcing C18/C31) | factual error | whether the division under- or overestimates depends on which time is compared; the old sentence was not right in general |
+| 7 | Added claims sourced: C14-C18 (Wikipedia "Bottleneck (production)" and "Little's law", Gallego's notes, Pound, Bell and Spearman 2014, Little and Graves 2008), C19-C21 and C23 (Kanban Guide, quotes checked), C25 and C28 (from "assumption" and "derived" to sourced: *Factory Physics* best and practical worst case), new rows C30 (push/pull), C31 (conditions of the law), C32 (licence); five new `raw/` notes | "Zusatzbehauptungen" | factual error (prevention) | owner rule; the plan had one claim marked "assumption" (C25), one "unverified" source (*Factory Physics*, section 1.6) and seven sourced rows (C14, C17-C21, C23) without `raw/` notes |
+| 8 | C26 ("if they can") kept and flagged on the page as an assumption; C24 kept with "our reading" | same | other | no source states the qualifier; dropping it would make the page claim that anyone can help in any step |
+| 9 | Kanban Guide licence: the page notice says CC BY-SA 4.0, its closing section CC BY 4.0; the page credits BY-SA, which meets both (C32) | none (found while sourcing) | factual error (prevention) | the plan named only BY-SA; the inconsistency is recorded in the `raw/` note |
+| 10 | Misconception table with evidence status, M6 and M7 added | G8 (RB1 results) | wrong finding (misconception list) | RB1: M1 and M7 measured (lab), M2, M4-M6 practitioner claims, M3 not found |
+| 11 | Items frozen and moved to `items.md` with the RB1 distractor proposals (former section 3.7), the RB2 proposals (new numbers where an item repeated the scene-1 reveal; prompt-proximity tags) and the RB3 proposals (pilot free-text reason tier, crowd confidence rating, specification grid); item-level details in its change log, kept out of this plan because the renderer gets it | G8, G10 (default "passt") | other | RB1-RB3 proposals; the item rule "numbers and cases differ from the page's", which one item broke |
+| 12 | Freeze constraints on the page (top of section 4, so the renderer gets them): no ticket, review or design-team example, no shrinking-pile worked example, no week-by-week start series, no further per-column calculation | none (freeze consequence) | other | each would teach an item's answer directly |
+| 13 | Font: system fonts / IBM Plex replaced by the shared page system with Literata embedded | G3 | other | owner answer; shared system already built for all four pages, with λ in the subset |
+| 14 | Defaults kept, no change: Mara (question 1), deterministic toy (2), "epics" (3), traditions in a details box (4), ten scenes (5), stock-flow box kept (R6), baseline in page layout (G5), add-on not run (G6) | defaults | - | unanswered questions count as pre-filled |
+| 15 | Measurement scope: pilot with 5 readers from the owner's circle plus simulated readers; crowd round and its no-text group decided after the pilot | G4/G7, G9 | other | the items' no-text checks depend on the crowd round; until then the pilot ceiling rule applies (`items.md`) |
+
+Open items for the owner (do not block rendering): *Factory Physics* itself (Hopp and Spearman) was not read; C25 and
+C28 rest on course notes and a publisher excerpt of a later book by one of its authors, both from manufacturing.
+Gonzalez et al. 2017 (full text) and Sjøberg 2018 (full text) are still missing; neither is used on the page.
