@@ -116,3 +116,14 @@ screen must be repeated with a stripped, shuffled item sheet and a weaker model.
 items close to the prompt; interaction without a question shows no comprehension gain. RB3: no validated clarity
 scale for written explanations; Leppink load items stay as a proxy. Pilot package: four questionnaire.html files
 and a German pilot-guide.md.
+
+## [2026-12-03] synthesis | First experiment: polish pass, second review, blind no-text screen
+
+Polish pass front-loaded each scene's key sentence and made headings and figure titles state the full point;
+second independent browser review (one remaining fail: heat-pump E4 generative activity) and one fix round per
+page, logged in each critique.md. Stripped, shuffled item sheets (results/blind-sheet.md, blind-key.md). First
+blind run invalid (answerers never saw the sheet); rerun: no-text Haiku and Sonnet score at or near ceiling on all
+four texts (heat-pump 4/2 both; legislation 3/2 and 4/2; opportunity cost 4/2 both; Kanban 4/2 both), the same as
+the hurried skim of the polished pages. Conclusion: the frozen items leave no model-level headroom for a page
+effect; whether they discriminate for humans is open until the pilot. Reserve swaps proposed per text in
+results/blind-round.md, not applied.

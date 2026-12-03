@@ -31,7 +31,7 @@ status: SIMULATED. Not evidence of human learning.
 Codes in the misconception column come from the distractor map in `blind-key.md`. Confidence is the answerer's own
 1-5 rating.
 
-### 1.1 No-text, Haiku and Sonnet
+### 1.1 No-text, Haiku and Sonnet (first run: INVALID, sheet not seen; superseded by the rerun below)
 
 | Item | Haiku answer | Haiku correct? | Haiku conf. | Sonnet answer | Sonnet correct? | Sonnet conf. | Misconception chosen |
 |---|---|---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Codes in the misconception column come from the distractor map in `blind-key.md`
 | 7 | none | not coded | 1 | none | not coded | 1 | n/a |
 
 Both returned a single "no answer" entry (Haiku also noting that it had not written a sheet), and both refused to
-guess for lack of question text. **The no-text screen produced no data.** It is a procedure failure (stems not passed
+guess for lack of question text. **The no-text screen produced no data (first run INVALID: the answerers never saw the sheet; see "Rerun (2026-12-03)" at the end).** It is a procedure failure (stems not passed
 in the task text), not a result: nothing can be said about what the items measure without the page.
 
 ### 1.2 Hurried skim of the polished page, Sonnet
@@ -87,7 +87,7 @@ Codes: **OK-ALT**, **OK-VALUE**. No M1-M5, no OWN-VALUE, no SUM. **OK-CAP is abs
 not what her own money in the business would earn elsewhere (the "capital missing" pattern that `machine-round.md`
 section 4 predicted for the hurried reader). Not scored. The two no-text answerers gave nothing to code (NONE).
 
-## 4. Items both no-text models got right with confidence >= 4
+## 4. Items both no-text models got right with confidence >= 4 (first run: INVALID, superseded by Rerun section 4)
 
 **None.** Neither no-text model answered any item, so no item can be flagged as non-discriminating on this evidence, and
 no swap to a reserve is indicated for any item. The possible-ceiling concern from `machine-round.md` (T1-T4, R1, R2 all
@@ -128,3 +128,93 @@ Reading (all simulated, one run each, so no more than a lead):
   rule.
 - The hurried skim answered 4/4 and 2/2, so this screen cannot separate the page from the item set: the headroom
   question stays open until the no-text rerun and the pilot.
+
+
+## Rerun (2026-12-03)
+
+**All simulated. Not evidence of human learning.** The earlier no-text results (sections 1.1, 2 rows "no-text", 3 last
+sentence, 4) are invalid: the answerers never saw the sheet. In this rerun both no-text models (Haiku, Sonnet; no page,
+no tools) read `blind-sheet.md` only. Scored with `blind-key.md` (fixed order: 1 C, 2 A, 3 B, 4 p1 C + p2 a, 5 A, 6 C);
+sheet 7 coded with the W table in `items.md` section 3. Confidence is the answerer's own 1-5 rating.
+
+### R.1 Answers per answerer and item
+
+| Item | Haiku answer | Correct? | Conf. | Misconception chosen | Sonnet answer | Correct? | Conf. | Misconception chosen |
+|---|---|---|---|---|---|---|---|---|
+| 1 | C | yes | 3 | none | B in the answer field; stated final answer C | yes by stated final answer (no by the field) | 3 | field B = M2 (T1 A), self-corrected to C in the text |
+| 2 | A | yes | 4 | none | A | yes | 5 | none |
+| 3 | B | yes | 3 | none | B | yes | 4 | none |
+| 4 p1 | C | yes | 3 | none | A in the field ("A+a"); stated final answer C | yes by stated final answer (no by the field) | 3 | field A = M2 (T4 B), self-corrected to C |
+| 4 p2 | a | yes | 3 | none | a | yes | 3 | none |
+| 5 | A | yes | 5 | none | A | yes | 3 | none |
+| 6 | C | yes | 4 | none | C | yes | 4 | none |
+| 7 | open | not scored | 4 | see R.3 | open | not scored | 4 | see R.3 |
+
+Sonnet's items 1 and 4 are inconsistent: the answer field holds the intuitive M2 option (B; "A+a"), and the "why"
+text works out the net value and ends "Final answer: C" / "C+a". The main scoring below follows the stated final
+answer; the strict (answer-field) score is given next to it. The sheet's A/B/C letters were kept; the sheet was not
+reordered. The self-correction is chain-of-thought work that a human reader under time pressure may not do (assumption).
+Sonnet's item 5 reasoning says "I have not seen the page, so this is general knowledge".
+
+### R.2 Scores
+
+| Answerer | Transfer (0-4) | T4 part 1 alone | Retention (0-2) |
+|---|---|---|---|
+| no-text, Haiku | **4** | correct (C) | **2** |
+| no-text, Sonnet (stated final answers) | **4** | correct (C) | **2** |
+| no-text, Sonnet (strict, answer field) | 2 (sheets 2, 3) | wrong (A, M2) | 2 |
+| hurried skim of polished page, Sonnet (from section 2) | 4 | correct | 2 |
+
+Prediction-anchoring check: no $40 or $50 guess was logged; Sonnet's initial B (sheet 1) and A (sheet 4 p1) are the M2
+option (the $40-type answer), but the answerer replaced them within the same response.
+
+### R.3 Open answer (sheet 7), coded
+
+- Haiku: asks for the owner's unpaid labour and the return her capital could earn elsewhere; subtract these implicit
+  costs to get economic profit; running beats the job only if $36,000 exceeds the job plus the investment return.
+  Codes: **OK-ALT**, **OK-CAP**. No M1-M5, no OK-VALUE.
+- Sonnet: asks what she could earn elsewhere (salary) and the return on the money tied up in the business; books count
+  only explicit costs and leave out her time and capital. Codes: **OK-ALT**, **OK-CAP**. No M1-M5, no OK-VALUE.
+- Both no-text models reach OK-CAP from general knowledge, which the hurried page reader did not (section 3). OK-CAP
+  therefore does not show a page effect against a model baseline.
+
+### R.4 Items both no-text models answered correctly (flag: likely non-discriminating)
+
+Rule: both models correct (Sonnet by stated final answer) = flagged; both with confidence >= 4 = strongly flagged.
+
+| Item | Haiku conf. | Sonnet conf. | Flag |
+|---|---|---|---|
+| 1 (T1) | 3 | 3 | flagged (Sonnet only by its self-correction; not flagged under strict scoring) |
+| 2 (T2) | 4 | 5 | **strongly flagged** |
+| 3 (T3) | 3 | 4 | flagged |
+| 4 (T4, pair) | 3 | 3 | flagged (Sonnet only by its self-correction; not flagged under strict scoring) |
+| 5 (R1) | 5 | 3 | flagged |
+| 6 (R2) | 4 | 4 | **strongly flagged** |
+
+Every scored item is flagged; two are strong (T2, R2).
+
+### R.5 Reserve swaps (items.md section 4)
+
+- **T2 (strong):** no reserve fits. Q2 (tax return) tests forgone paid work (M4, M3), not the sunk-cost point; Q5 tests
+  sum versus best. A swap would remove M5 and M1 from the scored items (items.md section 5). items.md already rated
+  T2's no-text risk as high (A, the sunk-cost fallacy is widely taught), so this is the predicted result. Recommendation:
+  keep T2, treat it as a check that the page does no harm, and let the human no-text group (if run) decide. No swap.
+- **R2 (strong):** no retention reserve exists. Keep; retention is reported separately and R1/R2 ask what the page said.
+- **T3 (flagged, conf. 3 and 4):** the first reserve Q2 is written for T3 at ceiling. Not recommended on this evidence:
+  confidence is below the strong threshold and T3 is the only item whose answer shifted between page versions
+  (section 5). If a swap is made, Q2 replaces T3, and Q5 stays second.
+- **T1, T4, R1 (flagged, below strong):** no reserve is meant for them; keep.
+- Net recommendation: no swap now. The reserves would not fix the ceiling because the ceiling comes from the models'
+  general knowledge, not from one weak item.
+
+### R.6 Conclusion: room for a page effect
+
+Both no-text models score 4/4 transfer and 2/2 retention by their stated final answers (Sonnet 2/4 on the strict
+answer field), and the hurried page reader also scored 4/4 and 2/2, so against a model baseline the items leave almost
+no room for a page effect: a page-minus-baseline difference of zero is the expected outcome whatever the page does.
+The only visible trace of the distractors is Sonnet's first instinct for M2 on sheets 1 and 4, which it overrode by
+computing net values; that shows the M2 options attract an intuitive reading, but not that the page is needed. The
+items were designed against human readers (documented error shares are for economists, students and consumers), and
+the models answered from general economics knowledge, so this screen cannot say how much headroom a novice human has;
+that stays with the pilot and the human no-text group. Until then no claim about the page's effect should rest on model
+answerers, and all of the above is simulated, not evidence of human learning.
