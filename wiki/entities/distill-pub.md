@@ -2,8 +2,8 @@
 title: Distill (distill.pub)
 type: entity
 tags: [publication, interactive-articles, machine-learning, review, editing]
-sources: [raw/aesthetics/distill-template-css.md, raw/interactive-articles/olah-carter-2017-research-debt.md, raw/interactive-articles/distill-2021-hiatus.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/distill-reviewer-worksheet.md, raw/production-processes/distill-review-process-and-worksheet.md]
-updated: 2026-12-02
+sources: [raw/aesthetics/distill-template-css.md, raw/interactive-articles/olah-carter-2017-research-debt.md, raw/interactive-articles/distill-2021-hiatus.md, raw/interactive-articles/hohman-2020-communicating-with-interactive-articles.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/distill-reviewer-worksheet.md, raw/production-processes/distill-review-process-and-worksheet.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md]
+updated: 2026-12-03
 ---
 # Distill (distill.pub)
 
@@ -97,3 +97,18 @@ Reviewer Worksheet are summarised in [explanation-quality-rubrics](../concepts/e
 
 ## Visual design tokens (aesthetics strand)
 Template stylesheets: 14px/16px root, line-height 1.6, system sans, caption 12-13px at 60% black, link `#004276`, named-line grid with text/page/screen spans. See [page layout](../concepts/page-layout-and-figure-width-ladder.md) and [raw note](../../raw/aesthetics/distill-template-css.md).
+
+## Teardown (2026-12-03)
+Two articles were rendered and measured in a real browser
+([momentum note](../../raw/exemplar-teardowns/red-blob-and-distill-momentum.md),
+[Gaussian processes note](../../raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md)). They show two
+template generations. Momentum (2017): Georgia body 20px / 31px in a 648px column, Hoefler Text headings (H1
+56px), figures 900-984px wide (about 1.5x the column), 13px grey sans captions beside or above figures, custom SVG
+sliders, focus terms in equations black and the rest grey; on a 390px screen the figures keep their desktop width
+and overflow. Gaussian processes (2019): system sans 16.96px / 28.8px in a 704px column (about 79 characters per
+line), figures exactly column width, a full-bleed annotated hero band, captions under figures, native sliders,
+radio buttons and checkboxes, and figures that reflow on mobile. This confirms the "hero figure at the top" trait
+for both, and that asides are rendered as numbered footnotes and citations (11 and 13 elements); the earlier
+statement that the template body is 14-16px holds for Gaussian processes but not for the 20px Georgia of the
+momentum article. Both put the operating instruction in the caption or nowhere, not in the sentence above.
+

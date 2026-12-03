@@ -2,8 +2,8 @@
 title: Red Blob Games (Amit Patel)
 type: entity
 tags: [person, interactive-tutorials, algorithms, process, svg, diagram-design]
-sources: [raw/aesthetics/red-blob-games-css.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/interactive-articles/patel-redblobgames-secondary.md, raw/production-processes/redblobgames-making-of.md]
-updated: 2026-12-02
+sources: [raw/aesthetics/red-blob-games-css.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/interactive-articles/patel-redblobgames-secondary.md, raw/production-processes/redblobgames-making-of.md, raw/exemplar-teardowns/red-blob-and-distill-hexagons.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md]
+updated: 2026-12-03
 ---
 # Red Blob Games (Amit Patel)
 
@@ -85,3 +85,19 @@ relevance: [llm-mirror-of-human-production](../concepts/llm-mirror-of-human-prod
 
 ## Stylesheet as design system (aesthetics strand)
 Fluid measure token (66 characters), font-size derived from width, line-height 1.5x, one line of margin between blocks, a single `--hue` per page, serif body with sans headings. See [typography](../concepts/typography-for-long-form-reading.md) and [raw note](../../raw/aesthetics/red-blob-games-css.md).
+
+## Teardown (2026-12-03)
+Both tutorials were rendered and measured in a real browser
+([hexagons note](../../raw/exemplar-teardowns/red-blob-and-distill-hexagons.md),
+[A* note](../../raw/exemplar-teardowns/red-blob-and-distill-a-star.md)). They share one stylesheet: serif body
+("Iowan Old Style" stack) at 20px / 30px in a 660px column (about 70 characters per line), one line (30px)
+between paragraphs and around figures, sans headings on a red band, link and accent colour rgb(172,57,57), and
+a font size that scales with the viewport (13.9px at 390px wide). Figures are at most the column width (A*: 660px
+or half-width pairs; hexagons: 200-522px, often floated beside the text), mostly uncaptioned, introduced by an
+instruction in the sentence above. The colour-coding of `q`/`r`/`s` across prose, code and diagrams in the
+hexagon guide is now confirmed (green, blue, magenta), and A* binds `frontier`, `neighbors`, `reached`, start and
+goal by colour and inline icon across prose, code and figure. Interaction is cheap and repeated: hover, toggles
+inside sentences, radio buttons, step and scrub controls, dragging start, goal and walls. The hexagon guide is a
+reference matrix (operation x coordinate system) that opens with scope, not a hook; A* is a one-change-per-section
+narrative that opens with a working demo.
+

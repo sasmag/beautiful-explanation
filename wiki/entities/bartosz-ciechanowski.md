@@ -2,8 +2,8 @@
 title: Bartosz Ciechanowski
 type: entity
 tags: [person, interactive-articles, physics, engineering, webgl, unverified]
-sources: [raw/aesthetics/ciechanowski-site-css.md, raw/interactive-articles/ciechanowski-articles-secondary.md, raw/interactive-articles/rose-samwho-visualisations.md]
-updated: 2026-12-02
+sources: [raw/aesthetics/ciechanowski-site-css.md, raw/interactive-articles/ciechanowski-articles-secondary.md, raw/interactive-articles/rose-samwho-visualisations.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md, raw/exemplar-teardowns/ciechanowski-gps.md]
+updated: 2026-12-03
 ---
 # Bartosz Ciechanowski
 
@@ -51,7 +51,7 @@ from 2014 to 17 Dec 2024 (checked).
 Sam Rose reportedly cites him as an inspiration for samwho.dev (unverified; not found in the interview read on 2026-12-03; see
 [Sam Rose](sam-rose-samwho.md)).
 
-## Still to check (site is reachable now)
+## Still to check (site is reachable now; answered by the 2026-12-03 teardown below)
 
 1. Exact section order of the three articles and how each new part is motivated.
 2. The ratio of figures to paragraphs and the number of controls per figure.
@@ -59,6 +59,32 @@ Sam Rose reportedly cites him as an inspiration for samwho.dev (unverified; not 
    exploded-view amount).
 4. How colour is used to tie words in the prose to parts in the figure.
 5. How each article opens and ends.
+
+## Teardown (2026-12-03)
+
+The three articles were rendered in a real browser (Chromium, 1280x900 and 390x844), measured with computed
+styles and partly operated. Notes: [Mechanical Watch](../../raw/exemplar-teardowns/ciechanowski-mechanical-watch.md),
+[Internal Combustion Engine](../../raw/exemplar-teardowns/ciechanowski-internal-combustion-engine.md),
+[GPS](../../raw/exemplar-teardowns/ciechanowski-gps.md). This answers items 1-5 of "Still to check" above.
+
+- **Counts (checked):** figures / prose paragraphs / sliders: Watch 93 / 155 / 82, Engine 69 / 117 / 42,
+  GPS 62 / 170 / 53. One `<canvas>` per figure; no HTML captions in any of the three; no content images.
+- **Controls:** one slider per figure dominates in the Watch (77 of 93 figures); the Engine has more
+  autoplay and watch-only figures (29 with no slider); GPS has the most multi-slider figures (15 with 2-3)
+  and 30 ochre in-prose action links (`rgb(202,152,57)`) that set a figure to the state the sentence names.
+  Sliders bind to time, crank angle, assembly amount, a part's turn, or a hidden variable (GPS clock bias).
+- **Colour:** prose words, 3D parts and (Watch, GPS) slider knobs share a colour; unrelated parts are pale
+  grey. Up to five hues appear at once, so this is multi-accent on grey rather than one reserved accent.
+- **Typography (checked):** IBM Plex Sans 19.2px / 1.6 `#444` on `#F8F8F8`, 704px column (about 72
+  characters per line), Inter 600 38.4px headings; figures 450px wide by default (about 64% of the column),
+  700-704px for plots and side-by-side views; 36.8px / 32px around figures. On mobile the text size is kept
+  (about 36 characters per line) and figures scale to the 352px column.
+- **Structure:** each article opens with one or two sentences of context and the finished object (or
+  live constellation) as a draggable figure, then promises to build it from something much simpler; each
+  step is motivated by the previous step's visible failure; the Engine and GPS build a toy version first;
+  all three end with further watching/reading and a short reflective close. Figures are announced by a
+  sentence ending in a colon and followed by "Notice that..." (Watch 25, GPS 21, Engine 9 times).
+- **Absent (checked):** prediction prompts, questions to the reader, recall quizzes, a closing sandbox.
 
 ## Related
 
