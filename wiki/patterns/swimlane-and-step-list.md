@@ -1,9 +1,9 @@
 ---
 title: Swimlane and step list
 type: pattern
-tags: [visual-form, process, procedure, non-stem, professional, legal-design]
-sources: [raw/non-stem-and-professional-explanation/govuk-step-by-step-navigation.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md, raw/non-stem-and-professional-explanation/haapio-passera-2017-contracts-as-interfaces.md, raw/non-stem-and-professional-explanation/nng-service-blueprints-definition.md, raw/non-stem-and-professional-explanation/nng-journey-mapping-101.md, raw/non-stem-and-professional-explanation/wikipedia-service-blueprint.md, raw/slides-course-material/van-merrienboer-4cid.md]
-updated: 2026-12-02
+tags: [visual-form, process, procedure, non-stem, professional, legal-design, action-knowledge]
+sources: [raw/non-stem-and-professional-explanation/govuk-step-by-step-navigation.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md, raw/non-stem-and-professional-explanation/haapio-passera-2017-contracts-as-interfaces.md, raw/non-stem-and-professional-explanation/nng-service-blueprints-definition.md, raw/non-stem-and-professional-explanation/nng-journey-mapping-101.md, raw/non-stem-and-professional-explanation/wikipedia-service-blueprint.md, raw/slides-course-material/van-merrienboer-4cid.md, raw/how-to-exemplars/evans-2021-notes-on-building-debugging-puzzles.md, raw/how-to-exemplars/burian-2014-emergency-and-abnormal-checklists.md]
+updated: 2026-12-03
 ---
 # Swimlane and step list
 
@@ -52,6 +52,22 @@ and errors occur; a blueprint with a line of visibility when seen and unseen wor
 - Supportive vs procedural information (4C/ID) ([instructional design models](../concepts/instructional-design-models-for-course-sequencing.md)).
 - See also [legal and policy design](../concepts/legal-and-policy-design.md).
 
+## Action knowledge: where a procedure goes next
+Added 2026-12-03. This page lays out a whole procedure; the action-knowledge patterns handle what a layout cannot:
+- the wording of each step (one action, expected result, error note): [do-see-fix step](do-see-fix-step.md);
+- the split between teaching and the aid used at work: [lesson plus job aid](lesson-plus-job-aid.md);
+- a short verification at a named moment, or a card opened on a trigger: [pause-point checklist and trigger card](pause-point-checklist-and-trigger-card.md);
+- a branch that turns on a few cues: [if-then decision card](if-then-decision-card.md);
+- steps without a fixed order, chosen by judgement (conversations, facilitation): [phase map and move cards](phase-map-and-move-cards.md);
+- a tool or hand skill: [operator-view demonstration](operator-view-demonstration.md).
+
+**Contradiction (flowcharts)**: this page allows a flowchart "only if real branches exist"; Julia Evans rejected
+flowcharts for debugging altogether because they are never exhaustive
+([note](../../raw/how-to-exemplars/evans-2021-notes-on-building-debugging-puzzles.md)); Burian documents that flow
+lines become hard to follow across pages and when nested
+([note](../../raw/how-to-exemplars/burian-2014-emergency-and-abnormal-checklists.md)). Working rule (assumption): a
+flowchart for a few real branches that fit on one page; a catalogue or practice for open diagnosis.
+
 ## Generating it from text
 Extract actors, steps, preconditions, hand-offs, durations and failure points as data before drawing
 ([plan before render](plan-before-render.md)). Every step must map to a source clause or sentence; exceptions
@@ -63,4 +79,6 @@ clause; filter by role.
 
 ## Related patterns
 [Form from the question](form-from-the-question.md) · [Uniform-scale timeline](uniform-scale-timeline.md) ·
-[Main line plus details](main-line-plus-details.md) · [Branching scenario](branching-scenario.md)
+[Main line plus details](main-line-plus-details.md) · [Branching scenario](branching-scenario.md) ·
+[Do-see-fix step](do-see-fix-step.md) · [Lesson plus job aid](lesson-plus-job-aid.md) ·
+[If-then decision card](if-then-decision-card.md)

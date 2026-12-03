@@ -2,7 +2,7 @@
 title: Animation versus static graphics (congruence and apprehension)
 type: concept
 tags: [learning-science, animation, static-graphics, small-multiples, tversky, congruence, apprehension]
-sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md]
+sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md, raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md, raw/procedural-instructions/de-koning-tabbers-2011-movements-in-dynamic-visualizations.md, raw/motor-tool-and-behaviour/ashford-bennett-davids-2006-observational-modeling-meta-analysis.md, raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md]
 updated: 2026-12-03
 ---
 # Animation versus static graphics
@@ -97,6 +97,32 @@ Rules that carry over from the research:
 Related: [progressive construction](progressive-construction.md),
 [static-first visual storytelling](static-first-visual-storytelling.md),
 [segmenting](segmenting-and-pre-training.md).
+
+## Human movement and procedural-motor knowledge
+
+Added 2026-12-03 from the procedural and motor strands. Whether animation helps more when the content is **how to move
+or handle something** is contested:
+
+- Hoffler & Leutner 2007 (26 studies, 76 comparisons; abstract): overall d = 0.37; realistic video 0.76; **procedural-motor
+  knowledge d = 1.06** (CI 0.72-1.40) ([note](../../raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md)).
+  Per Berney & Betrancourt, that category rested on 5 comparisons.
+- Berney & Betrancourt 2016 (full text): overall g = 0.226; **procedural g = 0.387, not significant** (k = 15, CI about
+  -0.15 to 0.92); no evidence that the effect varies by knowledge type. They attribute the difference to more studies,
+  excluded video studies, other outcome coding and a procedural category mixing cognitive and motor procedures
+  ([note](../../raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md)).
+- De Koning & Tabbers 2011 cite studies where dynamic beat static for **human movement** (first aid, origami, knot-tying)
+  and van Gog et al.'s claim that dynamic visualisations help mainly for human, not mechanical, movement; they call the
+  mirror-neuron explanation plausible but speculative ([note](../../raw/procedural-instructions/de-koning-tabbers-2011-movements-in-dynamic-visualizations.md)).
+- Demonstrations change the **form** of a movement much more than its **outcome**: observational modelling effects
+  0.77 on movement dynamics vs 0.17 on movement outcome ([Ashford et al. 2006](../../raw/motor-tool-and-behaviour/ashford-bennett-davids-2006-observational-modeling-meta-analysis.md), abstract).
+- **First-person** video of an assembly improved accuracy over third-person (partial eta squared .06 and .08; one task,
+  immediate test) ([Fiorella et al. 2017](../../raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md)).
+
+Working position (our synthesis): for hand movements and body movements, a **reader-controlled video or key-frame
+sequence from the performer's viewpoint** is the default; for stage-like procedures (assembly steps, software states)
+the static and stepped substitutes above remain adequate. Neither form delivers the outcome without practice and
+feedback ([modelling examples and demonstrations](modelling-examples-and-demonstrations.md),
+[knowledge-types hub](knowledge-types-for-explanation.md)).
 
 ## Disagreement with craft sources
 

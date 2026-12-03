@@ -2,7 +2,7 @@
 title: Contrasting cases (a time for telling)
 type: concept
 tags: [explanation-structure, comparison, sequencing, schwartz, small-multiples]
-sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md]
+sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md, raw/interpersonal-skills/baldwin-1992-positive-and-negative-models.md]
 updated: 2026-12-03
 ---
 # Contrasting cases
@@ -106,3 +106,22 @@ In ill-structured domains one pair is not enough: Spiro's cognitive flexibility 
 short cases cross-coded by theme, with commentary per theme, compared along each theme in turn
 ([cognitive flexibility](cognitive-flexibility-and-ill-structured-domains.md)). A branching scenario
 ends well with a contrast of the paths taken ([scenario-based learning](scenario-based-learning.md)).
+
+## Extension: action knowledge (2026-12-03)
+
+Comparison also carries principles of **action**, in three forms recorded on other pages:
+
+- **Two cases of one principle, compared side by side** (analogical encoding): in negotiation training, 48% vs 16% of
+  dyads used the principle a week later when two cases were read on one page with "what are the key parallels?"
+  ([Loewenstein et al. 1999](../../raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md);
+  [structure-mapping](structure-mapping-and-analogy.md#analogical-encoding-comparing-two-cases-of-one-principle)).
+  These cases share structure and differ in surface - the inverse of contrasting cases, which differ in one deep feature.
+- **Good and weak model of the same move**: positive plus negative models improved generalisation of assertive
+  communication and reduced reproduction ([Baldwin 1992](../../raw/interpersonal-skills/baldwin-1992-positive-and-negative-models.md),
+  abstract; [modelling examples](modelling-examples-and-demonstrations.md)).
+- **One's own reasoning against experts'** in the same scenario (ShadowBox;
+  [recognition-primed decisions](recognition-primed-decisions-and-intuitive-expertise.md)).
+
+Which of the three to use depends on the [kind of action knowledge](knowledge-types-for-explanation.md) (assumption):
+analogical pairs for a principle that must transfer across surfaces, good/weak pairs for a move whose form matters,
+expert comparison for judgement.

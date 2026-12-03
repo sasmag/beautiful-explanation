@@ -2,7 +2,7 @@
 title: Instructional design models for course sequencing (Gagné, Merrill, 4C/ID, backward design)
 type: concept
 tags: [instructional-design, course-material, sequencing, gagne, merrill, 4cid, backward-design]
-sources: [raw/slides-course-material/gagne-nine-events.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md, raw/slides-course-material/wiggins-mctighe-backward-design.md]
+sources: [raw/slides-course-material/gagne-nine-events.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md, raw/slides-course-material/wiggins-mctighe-backward-design.md, raw/skill-learning-science/costa-miranda-melo-2022-4cid-meta-analysis.md, raw/skill-learning-science/neck-leuders-reinhold-2025-4cid-professional-development.md]
 updated: 2026-12-03
 ---
 # Instructional design models for course sequencing
@@ -61,3 +61,12 @@ Not resolved here; no outcome comparison was found.
 [Cathy Moore](../entities/cathy-moore.md)'s action mapping starts from a business goal and the behaviours needed, builds practice
 scenarios, and adds information last ([scenario-based learning](scenario-based-learning.md)); evidence
 is practitioner-level.
+
+## Addendum: 4C/ID from primary and meta-analytic sources (2026-12-03)
+
+4C/ID now has its own page, [four-component instructional design](four-component-instructional-design.md), built from
+two meta-analyses: d = 0.79 across 12 studies, none randomised ([Costa et al. 2022](../../raw/skill-learning-science/costa-miranda-melo-2022-4cid-meta-analysis.md))
+and pre-post g = 0.76 with medicine at -0.03 ([Neck et al. 2025](../../raw/skill-learning-science/neck-leuders-reinhold-2025-4cid-professional-development.md)).
+Its split of **routine** aspects (procedural information, just in time) from **non-routine** aspects (supportive
+information, before the tasks) is one of the two cuts used by the wiki's
+[knowledge-types hub](knowledge-types-for-explanation.md) for action knowledge. Entity: [Jeroen van Merriënboer](../entities/jeroen-van-merrienboer.md).

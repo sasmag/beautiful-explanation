@@ -2,7 +2,7 @@
 title: Comprehension test design (items that separate understanding from recall)
 type: concept
 tags: [evaluation, measurement, comprehension, transfer, misconceptions, item-writing, measuring-explanations]
-sources: [raw/measuring-explanations/mayer-1997-retention-and-transfer-tests.md, raw/measuring-explanations/hestenes-1992-force-concept-inventory.md, raw/measuring-explanations/treagust-two-tier-diagnostic-items.md, raw/measuring-explanations/haladyna-2002-mc-item-writing-guidelines.md, raw/measuring-explanations/rodriguez-2003-2005-item-format-evidence.md, raw/measuring-explanations/adams-wieman-2011-instrument-development.md, raw/measuring-explanations/powers-1993-and-katz-1990-passage-independence.md, raw/measuring-explanations/kaushik-lipton-2018-how-much-reading.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/habiddin-2021-multi-tier-instruments-treagust-steps.md]
+sources: [raw/measuring-explanations/mayer-1997-retention-and-transfer-tests.md, raw/measuring-explanations/hestenes-1992-force-concept-inventory.md, raw/measuring-explanations/treagust-two-tier-diagnostic-items.md, raw/measuring-explanations/haladyna-2002-mc-item-writing-guidelines.md, raw/measuring-explanations/rodriguez-2003-2005-item-format-evidence.md, raw/measuring-explanations/adams-wieman-2011-instrument-development.md, raw/measuring-explanations/powers-1993-and-katz-1990-passage-independence.md, raw/measuring-explanations/kaushik-lipton-2018-how-much-reading.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/habiddin-2021-multi-tier-instruments-treagust-steps.md, raw/measuring-performance/shavelson-gao-baxter-1993-sampling-variability-performance-assessments.md]
 updated: 2026-12-03
 ---
 # Comprehension test design
@@ -120,6 +120,13 @@ observations per reader, and this raises power without adding readers
 explanation (assumption) is 4 transfer items (at least one predict, one troubleshoot or why, one two-tier
 misconception item), plus 2 retention items and 1 optional short explanation. That is 6-7 scored items, about 5-8
 minutes.
+
+## When the target is doing, not understanding (added 2026-12-03)
+
+Comprehension items cover Miller's "knows" level only. For procedures, judgements, conversations, movements and habits,
+add judgement items, constructed-response performance prompts and scored performance tasks, and expect task sampling
+rather than item writing to limit reliability: see [measuring action knowledge](measuring-action-knowledge.md) and
+[situational judgement tests](situational-judgement-tests.md) ([Shavelson et al. 1993](../../raw/measuring-performance/shavelson-gao-baxter-1993-sampling-variability-performance-assessments.md)).
 
 ## Related
 

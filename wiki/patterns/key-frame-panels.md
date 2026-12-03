@@ -1,8 +1,8 @@
 ---
 title: Key-frame panels
 type: pattern
-tags: [visual-form, process, animation, comics, motion, reduced-motion, all-formats]
-sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/webdev-prefers-reduced-motion.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/tooling/manim-ce-readme.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md, raw/exemplar-teardowns/ciechanowski-gps.md]
+tags: [visual-form, process, animation, comics, motion, reduced-motion, all-formats, action-knowledge, assembly, motor-skills]
+sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/webdev-prefers-reduced-motion.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/tooling/manim-ce-readme.md, raw/exemplar-teardowns/data-journalism-reuters-drone-rescue.md, raw/exemplar-teardowns/red-blob-and-distill-gaussian-processes.md, raw/exemplar-teardowns/explainer-blogs-alammar-illustrated-transformer.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/procedural-instructions/agrawala-2003-step-by-step-assembly-instructions.md, raw/procedural-instructions/heiser-2004-cognitive-design-principles-assembly-instructions.md, raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md, raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md, raw/procedural-instructions/de-koning-tabbers-2011-movements-in-dynamic-visualizations.md, raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md, raw/how-to-exemplars/zhuang-2018-ikea-wordless-instructions.md]
 updated: 2026-12-03
 ---
 # Key-frame panels
@@ -65,6 +65,37 @@ then as a reader-driven, eased, staged transition with a static twin.
 - [Chartability](../entities/chartability.md)'s 2 s motion ceiling is stricter than Heer-Robertson timings
   ([strand: accessible and inclusive explanations](../syntheses/strand-accessible-and-inclusive-explanations.md)).
 
+## Action knowledge: panels for doing, not only for understanding
+Added 2026-12-03 from the procedural, how-to exemplars and motor/tool strands. When the panels are instructions to
+perform (assembly, a hand skill, a device), five rules from assembly-instruction research tighten the general recipe
+above:
+1. **Action diagrams**, not structural ones: show the new part separated from the assembly with arrows or guidelines
+   to where it attaches, rather than only the finished state of each step.
+2. **One significant part per panel** (fasteners and small parts may come along); **every new part visible** - Agrawala
+   et al. call visibility "perhaps the strongest design principle" - and the mode of attachment not hidden by the part.
+3. **Every distinct step shown**, repeated operations collapsed after a few full showings ("repeat for each shelf").
+4. **Constant viewpoint**; if it must change, make the change easy to follow; stable, physically possible orientations.
+5. **Operator viewpoint**: draw or film the hands and work as the performer sees them, especially for complex steps
+   ([operator-view demonstration](operator-view-demonstration.md)).
+
+Evidence: generated instructions following these principles were assembled in 10.2 min vs 16.0 (factory) vs 18.9
+(hand-drawn), errors 0.5 vs 0.6 vs 1.6, with 10 people per condition; the error gain over the factory set is negligible
+([Heiser et al. 2004](../../raw/procedural-instructions/heiser-2004-cognitive-design-principles-assembly-instructions.md),
+[Agrawala et al. 2003](../../raw/procedural-instructions/agrawala-2003-step-by-step-assembly-instructions.md)).
+First-person video improved assembly accuracy (partial eta squared .06 and .08;
+[Fiorella et al. 2017](../../raw/motor-tool-and-behaviour/fiorella-2017-first-person-video-modeling.md)). IKEA opens
+the booklet with the finished product, general tips and a parts check before the steps
+([note](../../raw/how-to-exemplars/zhuang-2018-ikea-wordless-instructions.md)).
+
+**When motion is the content (narrowed).** For procedures, the case for motion is strongest where the action is a
+**human movement** (first aid, knots, origami, as cited by de Koning & Tabbers): then a short clip plus a static twin
+of key frames. **Contradiction**: Höffler & Leutner report d = 1.06 for procedural-motor knowledge (5 comparisons);
+Berney & Bétrancourt find procedural g = 0.387, not significant (k = 15, video excluded)
+([Höffler & Leutner](../../raw/procedural-instructions/hoffler-leutner-2007-instructional-animation-vs-static-pictures.md),
+[Berney & Bétrancourt](../../raw/procedural-instructions/berney-betrancourt-2016-does-animation-enhance-learning.md),
+[de Koning & Tabbers](../../raw/procedural-instructions/de-koning-tabbers-2011-movements-in-dynamic-visualizations.md)).
+The page's default (stills) stands for non-human processes and most software steps.
+
 ## Generating it from text
 Extract the states (before/after pairs) from process verbs; emit a panel list with {state, changed element,
 transition type, caption}; check that every gap is narratable (else add a panel). If a transition is
@@ -76,4 +107,5 @@ eased transition between frames.
 
 ## Related patterns
 [One new thing per step](one-new-thing-per-step.md) · [One step list, many renders](one-step-list-many-renders.md) ·
-[Cast and scene](cast-and-scene.md) · [Small multiples with shared scale](small-multiples-shared-scale.md)
+[Cast and scene](cast-and-scene.md) · [Small multiples with shared scale](small-multiples-shared-scale.md) ·
+[Operator-view demonstration](operator-view-demonstration.md) · [Do-see-fix step](do-see-fix-step.md)

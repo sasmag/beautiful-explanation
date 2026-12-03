@@ -1,8 +1,8 @@
 ---
 title: Contrasting cases
 type: pattern
-tags: [strategy, comparison, concept-teaching, contrastive, all-formats]
-sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/non-stem-and-professional-explanation/spiro-1988-cognitive-flexibility-theory.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md]
+tags: [strategy, comparison, concept-teaching, contrastive, all-formats, action-knowledge, analogical-encoding]
+sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/non-stem-and-professional-explanation/spiro-1988-cognitive-flexibility-theory.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md, raw/exemplar-teardowns/red-blob-and-distill-a-star.md, raw/exemplar-teardowns/explainer-blogs-samwho-hashing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-wiki-death.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/decision-and-tacit-knowledge/gentner-loewenstein-thompson-2003-analogical-encoding.md, raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md]
 updated: 2026-12-03
 ---
 # Contrasting cases
@@ -39,6 +39,11 @@ Variants:
 - **Cross-coded mini-cases**: short cases tagged by theme, compared along one theme at a time, with
   commentary.
 
+- **Two cases, one principle (analogical encoding)** - for strategies and action principles: two short cases from
+  *different* surface domains that apply the *same* strategy, on one page, with the prompt "What do these two have in
+  common? Write the shared principle." Then the principle is named, then a transfer task. Added for action knowledge
+  (decision and interpersonal strands); see Evidence.
+
 ## Exemplars
 - Gapminder Dollar Street: the same household object photographed across incomes
   (https://www.gapminder.org/dollar-street).
@@ -67,6 +72,19 @@ Variants:
 - Alignment highlights differences ([structure mapping and analogy](../concepts/structure-mapping-and-analogy.md)).
 - Cognitive flexibility theory recommends criss-crossing cases in ill-structured domains
   ([cognitive flexibility](../concepts/cognitive-flexibility-and-ill-structured-domains.md)).
+- **Analogical encoding for action principles** (negotiation): comparing two cases of the same strategy on one page
+  vs reading them separately - 48% vs 19% transfer in a written test case (N = 128); in live dyad negotiations
+  contingent contracts by 90% / 70% / 55% / 37% of pairs (guided analogy / compare / separate cases / none), after
+  a pilot with a different transfer task showed weak effects
+  ([Gentner, Loewenstein & Thompson 2003](../../raw/decision-and-tacit-knowledge/gentner-loewenstein-thompson-2003-analogical-encoding.md)).
+  Kellogg master's students one week later: 48% (13/27) vs 16% (5/31) of dyads; naming the strategy made no
+  difference (30% vs 32%); comparison is not spontaneous - 17% of no-compare participants referred to the first case
+  ([Loewenstein, Thompson & Gentner 1999](../../raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md)).
+- **Contradiction (commonalities or differences?)**: analogical encoding prompts for what two cases *share*; this
+  page's core prompt asks what *differs*; Alfieri et al. reportedly favoured similarity-only prompts (abstract level).
+  Working rule (assumption): shared structure when teaching a strategy to transfer, differences when teaching a
+  boundary or a discrimination ([good and weak model pair](good-and-weak-model-pair.md),
+  [situation-recognition drill](situation-recognition-drill.md)).
 - The Schwartz papers and Park & Tennyson (conference version) were read in full or in large part on
   2026-12-03; the Alfieri meta-analysis, the Tennyson & Park review and Miller 2019 here are still abstract or
   snippet level.
@@ -76,6 +94,8 @@ Extract the principle and the variable it turns on; generate or select 2-6 cases
 variable (verify each); add the near miss or naive-rule breaker; write the prompt question; place the
 principle sentence after the panel. For definitions, derive critical attributes from the definition first.
 For "why" text, write the foil explicitly before deciding which causes to keep.
+For a strategy (analogical encoding), pick two source cases with different surfaces and the same principle, check
+that a reader could not match them by surface features, and write the commonalities prompt before naming the principle.
 
 ## Fits
 All. Static: small-multiple panel with identical encodings. Slides: the panel, a prompt build, then the
@@ -83,4 +103,5 @@ rule. Interactive: reader sorts or classifies the cases before the rule appears.
 
 ## Related patterns
 [Small multiples with shared scale](small-multiples-shared-scale.md) · [Wrong model made to fail](wrong-model-made-to-fail.md) ·
-[Instances before the rule](instances-before-the-rule.md) · [Attempt before instruction](attempt-before-instruction.md)
+[Instances before the rule](instances-before-the-rule.md) · [Attempt before instruction](attempt-before-instruction.md) ·
+[Good and weak model pair](good-and-weak-model-pair.md) · [Situation-recognition drill](situation-recognition-drill.md)

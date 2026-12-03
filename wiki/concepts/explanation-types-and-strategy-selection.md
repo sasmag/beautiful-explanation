@@ -2,8 +2,8 @@
 title: Explanation types and strategy selection
 type: concept
 tags: [explanation-structure, taxonomy, classification, strategy, llm-generation]
-sources: [raw/explanation-structure/keil-2006-explanation-and-understanding.md, raw/explanation-structure/lombrozo-explanation-research.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/diataxis-explanation.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/olson-abt-and-parker-stone.md]
-updated: 2026-12-02
+sources: [raw/explanation-structure/keil-2006-explanation-and-understanding.md, raw/explanation-structure/lombrozo-explanation-research.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/diataxis-explanation.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/olson-abt-and-parker-stone.md, raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md]
+updated: 2026-12-03
 ---
 # Explanation types and strategy selection
 
@@ -12,6 +12,14 @@ A working taxonomy for an LLM that receives a text and must decide *what kind of
 ## Step 0: reader need (Diataxis cut)
 
 Before typing the content, decide what the reader came to do ([Diataxis](../entities/diataxis.md)): learn by doing (tutorial), complete a task (how-to), look something up (reference), or understand (explanation). Only the last is the subject of this page. A mixed text should be **split** and each part given its own form; mixing is the documented commonest cause of confusing documentation. Visual consequence (assumption): reference becomes a table or annotated diagram, how-to a numbered [step sequence](steps-as-data.md), tutorial a [worked, faded example](worked-examples-and-fading.md), explanation everything below.
+
+**Action knowledge (added 2026-12-03).** When the text teaches someone to *do* something - a procedure, a judgement, a
+conversation, a movement, a habit - route it to the [knowledge-types hub](knowledge-types-for-explanation.md) before
+Step 1: it classifies the kind of action knowledge, and the reader's situation decides the form. Diataxis' own
+distinction between tutorial (the user at study) and how-to guide (the user at work), "the single most common
+conflation" in software documentation ([note](../../raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md)),
+is developed in [perform now vs learn for later](perform-now-versus-learn-for-later.md). Only the conceptual part of an
+action text - the mental model behind a skill, 4C/ID's supportive information - continues with the steps below.
 
 ## Step 1: what question does the text answer?
 

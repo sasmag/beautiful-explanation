@@ -2,7 +2,7 @@
 title: Structure-mapping and explanatory analogy
 type: concept
 tags: [explanation-structure, analogy, structure-mapping, gentner, side-by-side]
-sources: [raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/glynn-twa-and-richland-2007-analogy-supports.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md]
+sources: [raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/glynn-twa-and-richland-2007-analogy-supports.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/decision-and-tacit-knowledge/gentner-loewenstein-thompson-2003-analogical-encoding.md, raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md]
 updated: 2026-12-03
 ---
 # Structure-mapping and explanatory analogy
@@ -108,3 +108,30 @@ analogy may run; a comparison that shares one relation gets one sentence.
 Extract the target's objects and relations; propose three candidate bases; for each, emit the
 correspondence table and non-transfer list; score by number of connected relations shared and by
 audience familiarity; render the winner side by side.
+
+## Analogical encoding: comparing two cases of one principle
+
+Added 2026-12-03 from the decision and interpersonal strands. Structure-mapping also explains how people learn a
+principle of **action** from cases. *Analogical encoding* means comparing two examples of the same principle while both
+are still new, so that the shared relational structure stands out and incidental details recede.
+
+- **Negotiation, MBA students** ([Loewenstein, Thompson & Gentner 1999](../../raw/interpersonal-skills/loewenstein-thompson-gentner-1999-analogical-encoding-negotiation.md),
+  full text): two 225-word cases of contingent contracts, read **on one page with "what are the key parallels?"** vs on
+  separate pages with per-case questions. A week later, in a face-to-face course negotiation, 48% (13/27) of compare
+  dyads vs 16% (5/31) of no-compare dyads made a contingent contract. Giving the strategy a name ("bet") made no
+  difference (30% vs 32%). Comparison is not automatic: with the two cases in sequence, only 17% of no-compare
+  participants referred to the first case when writing about the second, against 87% with the comparison prompt.
+- **Three experiments** ([Gentner, Loewenstein & Thompson 2003](../../raw/decision-and-tacit-knowledge/gentner-loewenstein-thompson-2003-analogical-encoding.md),
+  full text): "compare them" vs "read each" on separate pages, transfer 48% vs 19% (Exp. 2, N = 128); gains were specific
+  to the principle in the cases. In live negotiations (Exp. 3, 79 pairs) contingent contracts were formed by 90% (guided
+  analogy: definition, diagram, stepwise mapping), 70% (compare), 55% (separate cases), 37% (no training); comparison
+  beat non-comparison, but guided analogy vs plain comparison was not tested separately. A pilot with a different
+  transfer task found weak transfer (5% to 25%); the effect depended on a task that made the opportunity visible.
+- Authors' caveat: comparison is "not a panacea"; instruction should not rely on learners comparing spontaneously.
+
+For action knowledge this gives the cheapest transfer device in the wiki (our synthesis): **two short cases from
+different surface domains, side by side, with an explicit question for the parallels, before the principle is named**.
+It is the same mechanism as [contrasting cases](contrasting-cases.md) (cases that differ in one feature) and complements
+[case libraries](case-libraries-and-case-based-reasoning.md) and [modelling examples](modelling-examples-and-demonstrations.md);
+see also the [knowledge-types hub](knowledge-types-for-explanation.md) and [transfer of training](transfer-of-training.md).
+Whether the effect holds for leadership or agile practices is an assumption; the data are from negotiation.

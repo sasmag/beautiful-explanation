@@ -69,4 +69,5 @@ All by construction: interactive (scroller, stepper), static (stack), slides (on
 
 ## Related patterns
 [One new thing per step](one-new-thing-per-step.md) · [Key-frame panels](key-frame-panels.md) ·
-[Layered figure description](layered-figure-description.md) · [Plan before render](plan-before-render.md)
+[Layered figure description](layered-figure-description.md) · [Plan before render](plan-before-render.md) ·
+[Do-see-fix step](do-see-fix-step.md) (the step object for procedures to be performed) · [Lesson plus job aid](lesson-plus-job-aid.md)

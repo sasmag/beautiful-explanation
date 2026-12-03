@@ -1,8 +1,8 @@
 ---
 title: Test with questions, not ratings
 type: pattern
-tags: [system, evaluation, fluency, learner-testing, process]
-sources: [raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/production-processes/nngroup-thinking-aloud.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/other-traditions-and-critiques/bastani-2025-guardrails.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md, raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md]
+tags: [system, evaluation, fluency, learner-testing, process, action-knowledge, performance-assessment]
+sources: [raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/llm-generated-explanations/code2video-manim-lineage.md, raw/llm-generated-explanations/learn-your-way-google.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/production-processes/nngroup-thinking-aloud.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/other-traditions-and-critiques/bastani-2025-guardrails.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md, raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/st-hilaire-2024-prequestion-effect-meta-analysis.md, raw/measuring-performance/singh-gupta-shah-2026-millers-pyramid-re-examined.md, raw/measuring-performance/shavelson-gao-baxter-1993-sampling-variability-performance-assessments.md, raw/measuring-performance/mcdaniel-2007-sjt-response-instructions-meta-analysis.md, raw/measuring-performance/davis-2006-physician-self-assessment-accuracy.md, raw/measuring-performance/beckman-2022-mi-self-assessment-vs-miti.md, raw/measuring-performance/lund-kordahl-2019-cpr-self-report-vs-manikin.md, raw/measuring-performance/sitzmann-yeo-2013-self-efficacy-within-person-meta-analysis.md, raw/measuring-performance/alliger-1997-relations-among-training-criteria.md, raw/measuring-performance/fox-ericsson-best-2011-think-aloud-reactivity.md, raw/measuring-performance/roth-bobko-mcfarland-2005-work-sample-validity.md, raw/skill-learning-science/taylor-russ-eft-taylor-2009-transfer-of-management-training.md]
 updated: 2026-12-03
 ---
 # Test with questions, not ratings
@@ -60,6 +60,44 @@ places.
   [measuring liking and aesthetics](../concepts/measuring-liking-and-aesthetics.md); the full protocol is in the
   [measuring-explanations strand](../syntheses/strand-measuring-explanations.md).
 
+## Action knowledge: test what was taught at the level it was taught
+Added 2026-12-03 from the measuring-performance strand. For skills, comprehension questions test only knowing *that*.
+Treat Miller's levels (knows, knows how, shows how, does) as **kinds of evidence**, not a ladder, and choose items by
+what the material claims to teach (Singh et al. argue the levels are integrated and that a method is a sampling
+strategy; [note](../../raw/measuring-performance/singh-gupta-shah-2026-millers-pyramid-re-examined.md)):
+- **Knows / knows how**: discriminating questions as above; for procedures, order and condition items ("which step
+  comes before X; when would you skip Y").
+- **Judgement**: situational judgement items with "What should you do?" and an expert key - see the check variant of
+  [commit, then compare with the expert](commit-then-compare-with-expert.md). They predicted job performance at
+  rho = .26 ([McDaniel et al. 2007](../../raw/measuring-performance/mcdaniel-2007-sjt-response-instructions-meta-analysis.md)).
+- **Shows how**: several short constructed-response "show me" prompts ("write your next line", "do the first three
+  steps"), scored with the [observable behaviour checklist](behaviour-checklist.md). **Sample tasks, not raters**: with
+  one task, generalisability was .12-.32 and 8-35 tasks were needed for .80
+  ([Shavelson et al. 1993](../../raw/measuring-performance/shavelson-gao-baxter-1993-sampling-variability-performance-assessments.md));
+  work samples predicted job performance at r = .26 observed
+  ([Roth et al. 2005](../../raw/measuring-performance/roth-bobko-mcfarland-2005-work-sample-validity.md)).
+- **Does**: a later behavioural check at work (the occasion named in the [hand-over close](hand-over-close.md)), by an
+  observer, peer or subordinate rather than the learner: self- and superior ratings inflated transfer of management
+  training ([Taylor et al. 2009](../../raw/skill-learning-science/taylor-russ-eft-taylor-2009-transfer-of-management-training.md)).
+
+**Self-assessment is no substitute.** 13 of 20 comparisons in practising physicians showed little, no or inverse
+relation to external assessment, worst among the least skilled and most confident
+([Davis et al. 2006](../../raw/measuring-performance/davis-2006-physician-self-assessment-accuracy.md)); self-rated and
+coded motivational-interviewing skills correlated weakly
+([Beckman et al. 2022](../../raw/measuring-performance/beckman-2022-mi-self-assessment-vs-miti.md)); self-efficacy is
+mainly a product of past performance (within person rho = .06 once the trend is controlled;
+[Sitzmann & Yeo 2013](../../raw/measuring-performance/sitzmann-yeo-2013-self-efficacy-within-person-meta-analysis.md)).
+**Contradiction**: in CPR, self-reported skills were associated with manikin-measured performance on all but one
+indicator ([Lund-Kordahl et al. 2019](../../raw/measuring-performance/lund-kordahl-2019-cpr-self-report-vs-manikin.md));
+plausibly concrete, closed skills are easier to self-judge than open ones (assumption).
+
+**If you ask for reactions, ask about utility** ("Was this useful for your job?"), which related more strongly to
+learning and transfer than liking did ([Alliger et al. 1997](../../raw/measuring-performance/alliger-1997-relations-among-training-criteria.md)).
+**Think-aloud while testing** does not change performance in its plain form (r = -.03), but asking people to *explain*
+while performing does ([Fox et al. 2011](../../raw/measuring-performance/fox-ericsson-best-2011-think-aloud-reactivity.md)),
+so use plain think-aloud for observation and keep explanation prompts out of the test. The full minimal protocol is in
+the [measuring-performance strand](../syntheses/strand-measuring-performance.md).
+
 ## Generating it from text
 Generate the question set from the plan before writing the explanation (backward design); keep it out of the
 generator's context when grading (assumption: to avoid teaching to the test). Store results per pattern so the
@@ -86,4 +124,6 @@ written before rendering and kept away from the renderer and reviewers. Before a
 
 ## Related patterns
 [Self-explanation and recall prompts](self-explanation-and-recall-prompts.md) · [Editorial lint pass](editorial-lint-pass.md) ·
-[Wrong model made to fail](wrong-model-made-to-fail.md) · [Backward-designed lesson](backward-designed-lesson.md)
+[Wrong model made to fail](wrong-model-made-to-fail.md) · [Backward-designed lesson](backward-designed-lesson.md) ·
+[Observable behaviour checklist](behaviour-checklist.md) · [Commit, then compare with the expert](commit-then-compare-with-expert.md) ·
+[Hand-over close](hand-over-close.md)

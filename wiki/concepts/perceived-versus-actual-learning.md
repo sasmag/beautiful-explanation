@@ -2,7 +2,7 @@
 title: Perceived versus actual learning (why ratings mislead, and how to use them anyway)
 type: concept
 tags: [evaluation, measurement, metacognition, fluency, self-report, measuring-explanations]
-sources: [raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/rhodes-castel-2008-font-size-judgments-of-learning.md, raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/measuring-explanations/leppink-2013-cognitive-load-instrument.md]
+sources: [raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/measuring-explanations/sitzmann-2010-self-assessment-meta-analysis.md, raw/measuring-explanations/rhodes-castel-2008-font-size-judgments-of-learning.md, raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/measuring-explanations/leppink-2013-cognitive-load-instrument.md, raw/measuring-performance/davis-2006-physician-self-assessment-accuracy.md, raw/measuring-performance/beckman-2022-mi-self-assessment-vs-miti.md, raw/measuring-performance/sitzmann-yeo-2013-self-efficacy-within-person-meta-analysis.md, raw/measuring-performance/lund-kordahl-2019-cpr-self-report-vs-manikin.md, raw/skill-learning-science/schmidt-bjork-1992-new-conceptualizations-of-practice.md]
 updated: 2026-12-03
 ---
 # Perceived versus actual learning
@@ -55,6 +55,25 @@ understanding. This page collects the evidence for that split and turns it into 
 5. **Expect a desirable-difficulty explanation to be liked less.** Explanations built on prediction prompts,
    attempt-first tasks or self-explanation should score higher on transfer and may score lower on liking, as in the
    physics classroom. A generator tuned on liking alone would remove them (assumption, from Deslauriers et al.).
+
+## Self-assessment of skill (added 2026-12-03)
+
+For action knowledge the gap is at least as large, with one exception:
+
+- Physicians' self-assessments mostly failed to track observed competence (13 of 20 comparisons little, none or
+  inverse), worst among the least skilled and most confident ([Davis et al. 2006](../../raw/measuring-performance/davis-2006-physician-self-assessment-accuracy.md)).
+- Counsellors' self-ratings of motivational-interviewing skill barely correlated with coded sessions, and a year of
+  objective feedback did not improve accuracy ([Beckman et al. 2022](../../raw/measuring-performance/beckman-2022-mi-self-assessment-vs-miti.md)).
+- Within a person, confidence follows past performance (.40) and predicts the next performance at .06 n.s. once trend is
+  controlled ([Sitzmann & Yeo 2013](../../raw/measuring-performance/sitzmann-yeo-2013-self-efficacy-within-person-meta-analysis.md)).
+- Performance **during practice** misleads too: conditions that look worse in practice (random order, less feedback)
+  produce better delayed retention ([Schmidt & Bjork 1992](../../raw/skill-learning-science/schmidt-bjork-1992-new-conceptualizations-of-practice.md)).
+- Exception: self-rated CPR quality matched manikin data on all but one indicator ([Lund-Kordahl et al. 2019](../../raw/measuring-performance/lund-kordahl-2019-cpr-self-report-vs-manikin.md)) -
+  perhaps because the procedure is closed and its criteria visible (assumption).
+- Reaction and behaviour can point in opposite directions: mandatory diversity training had worse reactions and larger
+  behaviour effects ([intention-behaviour gap](intention-behaviour-gap-and-persuasion.md)).
+
+See [measuring action knowledge](measuring-action-knowledge.md) and [self-efficacy](self-efficacy.md).
 
 ## Related
 

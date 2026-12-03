@@ -1,8 +1,8 @@
 ---
 title: Predict, then reveal
 type: pattern
-tags: [strategy, interaction, prediction, retrieval, all-formats]
-sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/experiment-research/kim-reinecke-hullman-2017-explaining-the-gap.md, raw/experiment-research/rogha-2024-elicitation-recall-news-visualization.md, raw/experiment-research/crouch-2004-and-hegarty-2003-predict-before-observing.md]
+tags: [strategy, interaction, prediction, retrieval, all-formats, action-knowledge, interpersonal]
+sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/ciechanowski-gps.md, raw/exemplar-teardowns/explainer-blogs-ncase-polygons.md, raw/exemplar-teardowns/explainer-blogs-samwho-load-balancing.md, raw/exemplar-teardowns/explainer-blogs-setosa-markov-chains.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/exemplar-teardowns/red-blob-and-distill-momentum.md, raw/experiment-research/kim-reinecke-hullman-2017-explaining-the-gap.md, raw/experiment-research/rogha-2024-elicitation-recall-news-visualization.md, raw/experiment-research/crouch-2004-and-hegarty-2003-predict-before-observing.md, raw/interpersonal-skills/stokoe-carm-conversation-analytic-role-play-method.md, raw/interpersonal-skills/pilnick-2018-conversation-analysis-role-play-simulation-review.md, raw/interpersonal-skills/heritage-2007-some-vs-any-unmet-concerns.md]
 updated: 2026-12-03
 ---
 # Predict, then reveal
@@ -83,6 +83,25 @@ answer, then show guess and truth together with one sentence explaining the gap.
   for the first experiment ([open questions](../syntheses/open-questions.md) 1.6,
   [exemplar teardowns section 7](../syntheses/exemplar-teardowns.md#7-research-to-plan-learning-success)).
 
+## Action knowledge variant: stop before the turn
+Added 2026-12-03 from the interpersonal strand. For conversation and other interaction skills the prediction is
+**"what would you say (or do) next?"**. Play or show a transcript of a **real** encounter, stop just before the
+professional's key turn, the learner writes or says their own next line, then the real line is revealed together with
+what the other person did next, and the group discusses which word choice helped or hindered the outcome. This is
+the workshop sequence of Stokoe's Conversation Analytic Role-play Method (CARM)
+([note](../../raw/interpersonal-skills/stokoe-carm-conversation-analytic-role-play-method.md)).
+- Reveal word-level findings where they exist, e.g. "willing" vs "interested" in mediation calls (second-hand
+  report, not checked against primary studies), or "Is there something else ...?" vs "anything else" for unmet
+  concerns (SOME wording eliminated 78% of unmet concerns relative to control in one randomised study of 20 physicians;
+  [Heritage et al. 2007](../../raw/interpersonal-skills/heritage-2007-some-vs-any-unmet-concerns.md)).
+- Evidence for the method itself is **asserted, not measured**: no outcome data show that CARM changes later
+  behaviour; its cost is no real-time pressure and no feedback on one's own attempt
+  ([Pilnick et al. 2018](../../raw/interpersonal-skills/pilnick-2018-conversation-analysis-role-play-simulation-review.md)).
+  Pair it with rehearsal ([rules, model, rehearse](rules-model-rehearse.md)) and score written next lines with the
+  [behaviour checklist](behaviour-checklist.md).
+- A generator must not invent "real" transcripts: use recorded material from the source, or label a constructed
+  dialogue as constructed ([modelled performance](modelled-performance-with-visible-thinking.md)).
+
 ## Generating it from text
 Scan the input for quantitative, comparative or counter-intuitive claims. For each candidate: write the
 question, the input type, two or three distractors drawn from documented misconceptions (else mark
@@ -119,4 +138,5 @@ legislation had none, in the admired pages' style). Observations:
 ## Related patterns
 [Wrong model made to fail](wrong-model-made-to-fail.md) · [Concrete hook](concrete-hook.md) ·
 [Self-explanation and recall prompts](self-explanation-and-recall-prompts.md) ·
-[Input-output figure](input-output-figure.md)
+[Input-output figure](input-output-figure.md) · [Commit, then compare with the expert](commit-then-compare-with-expert.md) ·
+[Good and weak model pair](good-and-weak-model-pair.md)

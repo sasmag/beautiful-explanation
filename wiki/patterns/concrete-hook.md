@@ -92,4 +92,5 @@ slide replaced by the question slide; the closing slide answers it.
 
 ## Related patterns
 [Predict, then reveal](predict-then-reveal.md) · [Wrong model made to fail](wrong-model-made-to-fail.md) ·
-[But/therefore spine](but-therefore-spine.md) · [Minimal running example](minimal-running-example.md)
+[But/therefore spine](but-therefore-spine.md) · [Minimal running example](minimal-running-example.md) ·
+[Why, how, you can](why-how-you-can.md) (a "why this matters" hook for action knowledge must be followed by how and you-can)

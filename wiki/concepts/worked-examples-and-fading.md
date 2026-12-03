@@ -2,7 +2,7 @@
 title: Worked examples and fading
 type: concept
 tags: [learning-science, worked-examples, fading, completion-problems, procedural, cognitive-load]
-sources: [raw/learning-science/renkl-2023-worked-examples-for-ill-structured-content.md, raw/learning-science/fiorella-2023-making-sense-of-generative-learning.md, raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md]
+sources: [raw/learning-science/renkl-2023-worked-examples-for-ill-structured-content.md, raw/learning-science/fiorella-2023-making-sense-of-generative-learning.md, raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/decision-and-tacit-knowledge/van-gog-paas-van-merrienboer-process-oriented-worked-examples.md, raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md]
 updated: 2026-12-03
 ---
 # Worked examples and fading
@@ -91,3 +91,26 @@ For any input text that describes a method, calculation, derivation or decision 
    printed upside-down or at the end.
 5. Keep any explanation prompt small and structured ("which rule justifies this step?" with
    options), given the mixed evidence on open prompts.
+
+## Process-oriented worked examples
+
+Added 2026-12-03 from the decision and skill-learning strands. For complex skills with several possible solution paths,
+an example can show only the solution (**product-oriented**) or also the rationale - the principled "why" and strategic
+"how" experts use (**process-oriented**) ([van Gog, Paas & van Merrienboer 2004-2008](../../raw/decision-and-tacit-knowledge/van-gog-paas-van-merrienboer-process-oriented-worked-examples.md),
+partial):
+
+- In circuit troubleshooting (2006), worked examples beat conventional problems on transfer with less time and effort,
+  but **adding process information did not raise transfer** in combination with worked examples; it raised invested
+  effort.
+- In 2008 process information helped at first and became redundant later, hampering efficiency - an
+  [expertise reversal](expertise-reversal-effect.md) within one training sequence. Recommendation: start
+  process-oriented, switch to product-oriented.
+
+Beyond well-structured tasks, worked and modelling examples have been used for argumentation, legal case reasoning,
+assertive communication and collaboration; examples can carry topic, skill and strategy at once ("double-content"),
+so the learner should be focused on one level ([van Gog & Rummel 2010](../../raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md)).
+For judgement and conversation skills, the generated "why" annotation per step is the process information; fade it as
+the learner progresses (assumption, from the 2008 result). Related: [modelling examples and demonstrations](modelling-examples-and-demonstrations.md),
+[cognitive apprenticeship](cognitive-apprenticeship.md) (modelling with visible thinking),
+[four-component instructional design](four-component-instructional-design.md) (worked examples as the first whole tasks),
+[knowledge-types hub](knowledge-types-for-explanation.md).

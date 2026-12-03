@@ -1,8 +1,8 @@
 ---
 title: Backward-designed lesson
 type: pattern
-tags: [slides, course-material, lesson, instructional-design, uniform-template]
-sources: [raw/slides-course-material/wiggins-mctighe-backward-design.md, raw/slides-course-material/gagne-nine-events.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md, raw/interactive-articles/seeing-theory.md, raw/interactive-articles/setosa-explained-visually.md]
+tags: [slides, course-material, lesson, instructional-design, uniform-template, action-knowledge]
+sources: [raw/slides-course-material/wiggins-mctighe-backward-design.md, raw/slides-course-material/gagne-nine-events.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md, raw/interactive-articles/seeing-theory.md, raw/interactive-articles/setosa-explained-visually.md, raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md, raw/skill-learning-science/blume-2010-transfer-of-training-meta-analysis.md]
 updated: 2026-12-03
 ---
 # Backward-designed lesson
@@ -50,6 +50,22 @@ shape so readers learn the interface once and each unit stands alone.
 - Uniform template vs narrative arc: observed variation, no evidence ([anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)).
 - Andragogy as justification is weak ([andragogy and its critiques](../concepts/andragogy-and-its-critiques.md)).
 
+## Action knowledge: lessons whose goal is doing
+Added 2026-12-03. When a lesson teaches a skill, procedure, judgement or habit rather than an idea:
+- **Desired results** are written as an [observable behaviour checklist](behaviour-checklist.md), not as
+  "understand X"; **acceptable evidence** is chosen per level (judgement items, show-me prompts, a later behavioural
+  check; [test with questions, not ratings](test-with-questions-not-ratings.md)).
+- **Activities** follow the kind of knowledge: [rules, model, rehearse](rules-model-rehearse.md) for interpersonal
+  skills, [do-see-fix steps](do-see-fix-step.md) and an [operator-view demonstration](operator-view-demonstration.md)
+  for procedures and tools, a [situation-recognition drill](situation-recognition-drill.md) and
+  [commit, then compare](commit-then-compare-with-expert.md) for judgement (see the knowledge-type table in the
+  [pattern catalogue](README.md)).
+- Every such lesson **ends with a [hand-over close](hand-over-close.md)** and, where the task recurs, hands over a
+  job aid ([lesson plus job aid](lesson-plus-job-aid.md)). Behaviour-modelling training transferred best with goal
+  setting and support at work ([Taylor et al. 2005](../../raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md),
+  as summarised), and open skills depend on the work environment
+  ([Blume et al. 2010](../../raw/skill-learning-science/blume-2010-transfer-of-training-meta-analysis.md), second-hand).
+
 ## Generating it from text
 Generate learning objectives and check questions from the source first; verify each question is answerable
 from the planned content; then the lesson skeleton with the slots above; then fill. Keep the check questions as
@@ -61,4 +77,5 @@ workbook.
 
 ## Related patterns
 [Assertion-evidence slide](assertion-evidence-slide.md) · [Self-explanation and recall prompts](self-explanation-and-recall-prompts.md) ·
-[One step list, many renders](one-step-list-many-renders.md)
+[One step list, many renders](one-step-list-many-renders.md) · [Hand-over close](hand-over-close.md) ·
+[Observable behaviour checklist](behaviour-checklist.md)

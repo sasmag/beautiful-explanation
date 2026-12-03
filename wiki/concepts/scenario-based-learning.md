@@ -2,7 +2,7 @@
 title: Scenario-based and branching-scenario learning
 type: concept
 tags: [scenario, branching, action-mapping, soft-skills, judgement, non-stem]
-sources: [raw/non-stem-and-professional-explanation/moore-action-mapping.md, raw/non-stem-and-professional-explanation/moore-scenario-blog-posts.md, raw/non-stem-and-professional-explanation/clark-scenario-based-elearning-snippets.md, raw/non-stem-and-professional-explanation/ncase-adventures-with-anxiety.md, raw/non-stem-and-professional-explanation/wikipedia-andragogy.md]
+sources: [raw/non-stem-and-professional-explanation/moore-action-mapping.md, raw/non-stem-and-professional-explanation/moore-scenario-blog-posts.md, raw/non-stem-and-professional-explanation/clark-scenario-based-elearning-snippets.md, raw/non-stem-and-professional-explanation/ncase-adventures-with-anxiety.md, raw/non-stem-and-professional-explanation/wikipedia-andragogy.md, raw/interpersonal-skills/kron-2017-mpathic-vr-virtual-human-rct.md, raw/measuring-performance/mcdaniel-2007-sjt-response-instructions-meta-analysis.md]
 updated: 2026-12-03
 ---
 # Scenario-based and branching-scenario learning
@@ -56,6 +56,16 @@ perspective the reader normally cannot occupy.
 - No measured learning outcome for branching scenarios was found or checked in this strand.
 - Andragogy (problem-centred, experience-based adult learning) is the usual justification, but its evidence
   is weak and the adult/child split is contested ([andragogy and critiques](andragogy-and-its-critiques.md)).
+- **Update 2026-12-03 (action-knowledge strands).** Measured outcomes now exist for close relatives of branching
+  scenarios. A virtual-human branching simulation with after-action review beat a multimedia module in an RCT with 421
+  medical students, but only slightly on an unannounced OSCE days later (global composite eta squared 0.0145; the
+  simulation arm also had an extra module) ([Kron et al. 2017](../../raw/interpersonal-skills/kron-2017-mpathic-vr-virtual-human-rct.md);
+  [role play and simulation](role-play-simulation-and-authenticity.md)). Scenario items keyed by experts predict job
+  performance at about .26 as tests ([McDaniel et al. 2007](../../raw/measuring-performance/mcdaniel-2007-sjt-response-instructions-meta-analysis.md);
+  [situational judgement tests](situational-judgement-tests.md)). For learning from scenarios, comparing two cases side by
+  side transferred better than reading them separately ([structure-mapping](structure-mapping-and-analogy.md#analogical-encoding-comparing-two-cases-of-one-principle)),
+  and expert rationale after a block of items was rated fairer than item-by-item feedback ([feedback interventions](feedback-interventions.md)).
+  Still no outcome study of Moore-style branching scenarios themselves was read.
 
 ## Generating it from text
 

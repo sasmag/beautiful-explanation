@@ -2,7 +2,7 @@
 title: Motivation, macro and micro
 type: concept
 tags: [visual-math-craft, motivation, hooks, sequencing, sanderson, strogatz]
-sources: [raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md]
+sources: [raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/motor-tool-and-behaviour/sheeran-harris-epton-2014-risk-appraisals-meta-analysis.md, raw/motor-tool-and-behaviour/peters-ruiter-kok-2013-threatening-communication.md, raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md]
 updated: 2026-12-03
 ---
 # Motivation, macro and micro
@@ -73,3 +73,15 @@ wrong explanation; any surprising number or pattern. Choose one hook type from t
 was found and by the stated audience; render it as the first screen or slide in under roughly ten
 percent of the piece (assumption: our budget, the sources say only "short"). Then, for each later
 idea, generate the one-line "because we now need..." bridge and drop ideas for which none exists.
+
+## Motivating action, not only attention (added 2026-12-03)
+
+The hooks above win attention for an idea. When the goal is that people **do** something, the action-knowledge strands
+add a constraint: a "why" (consequences, risk) moves intention more than behaviour, and works only beside a "how" and a
+"you can". Raising risk appraisals alone moved behaviour by d = .23; with response efficacy and self-efficacy raised as
+well, .45 ([Sheeran, Harris & Epton 2014](../../raw/motor-tool-and-behaviour/sheeran-harris-epton-2014-risk-appraisals-meta-analysis.md));
+threat had a behaviour effect only under high efficacy ([Peters, Ruiter & Kok 2013](../../raw/motor-tool-and-behaviour/peters-ruiter-kok-2013-threatening-communication.md)).
+A "cost of getting it wrong" hook therefore needs a concrete behaviour and an efficacy element close by
+([intention-behaviour gap and persuasion](intention-behaviour-gap-and-persuasion.md), [self-efficacy](self-efficacy.md)).
+Tutorials add a micro-level rule: deliver visible results early and often, so each step motivates the next
+([Diataxis](../../raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md)).

@@ -73,4 +73,5 @@ if presented.
 
 ## Related patterns
 [Input-output figure](input-output-figure.md) · [Simulation as argument](simulation-as-argument.md) ·
-[One new thing per step](one-new-thing-per-step.md)
+[One new thing per step](one-new-thing-per-step.md) ·
+[Operator-view demonstration](operator-view-demonstration.md) (for tool skills: an in-context overlay guides the first run and is then faded; it prevented errors without raising learning)

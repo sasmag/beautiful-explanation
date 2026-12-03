@@ -2,7 +2,7 @@
 title: Expertise reversal effect (why no explanation fits everyone)
 type: concept
 tags: [learning-science, expertise-reversal, prior-knowledge, audience, adaptivity, cognitive-load]
-sources: [raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/barbieri-2023-worked-examples.md]
+sources: [raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/decision-and-tacit-knowledge/van-gog-paas-van-merrienboer-process-oriented-worked-examples.md, raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md]
 updated: 2026-12-03
 ---
 # Expertise reversal effect
@@ -96,3 +96,24 @@ Strength: well replicated as an interaction; the size for any one technique is l
 This is the experimental form of the "curse of knowledge" discussed under
 [concrete before abstract](concrete-before-abstract.md), and the justification for multi-level
 explanations (the same idea at several difficulty levels).
+
+## Reversal in action knowledge
+
+Added 2026-12-03 from the action-knowledge strands. The same pattern appears where the target is doing, not
+understanding:
+
+- **Process information** (the "why" and strategy behind each step of an example) helped early in troubleshooting
+  training and became redundant later, hampering efficiency; start process-oriented, switch to product-oriented
+  ([van Gog, Paas & van Merrienboer](../../raw/decision-and-tacit-knowledge/van-gog-paas-van-merrienboer-process-oriented-worked-examples.md);
+  [process-oriented worked examples](worked-examples-and-fading.md#process-oriented-worked-examples)).
+- **Models and examples**: correct plus incorrect solutions helped far transfer for learners with higher prior knowledge,
+  correct-only was better for low prior knowledge (Grosse & Renkl); weak learners learned more from weak models, better
+  learners from good ones (Braaksma et al.); mentally rehearsing a procedure helps learners with prior knowledge and
+  harms those without - all as reviewed by [van Gog & Rummel 2010](../../raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md).
+- **Errors in training**: error management training helped more on adaptive than on analogical transfer; the wiki's
+  [error management](error-management-and-learning-from-errors.md) page records that novices may need guidance first
+  (assumption about sequencing).
+- **Support fading** is built into [4C/ID](four-component-instructional-design.md): worked-out solution, completion task,
+  whole task within each task class; procedural information is reduced on later tasks.
+- **Perform now vs learn for later**: experts need a checklist or reference, novices a tutorial
+  ([perform now vs learn for later](perform-now-versus-learn-for-later.md)).

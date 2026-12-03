@@ -2,8 +2,8 @@
 title: Steps as data (the text-to-graphic interface newsrooms already use)
 type: concept
 tags: [data-storytelling, pipeline, archieml, schema, generation, accessibility]
-sources: [raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md]
-updated: 2026-12-02
+sources: [raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/scrollama-readme.md, raw/data-storytelling/svelte-scroller-readme.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/pudding-scrollytelling-sticky.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/how-to-exemplars/google-developer-style-guide-procedures.md, raw/how-to-exemplars/wikihow-writers-guide.md, raw/how-to-exemplars/burian-2014-emergency-and-abnormal-checklists.md, raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md]
+updated: 2026-12-03
 ---
 # Steps as data (the text-to-graphic interface newsrooms already use)
 
@@ -109,3 +109,30 @@ document (step text, figure, caption, long description) for no-JS, print, narrow
 with Next/Previous buttons gives keyboard operation. This follows from the schema; no newsroom documentation read here
 describes such a fallback (assumption). Extend `altText` with a longer description field and a "what changed" sentence.
 Details: [accessible interactive figures](accessible-interactive-figures.md), [describing explanatory figures](describing-explanatory-figures.md).
+
+## Procedural steps as data (added 2026-12-03)
+
+The newsroom step object sequences a *story*. When the input is a procedure, the how-to and procedural strands suggest
+extra fields per step so that one step list can render as a tutorial, a how-to page, a slide build and a job aid
+(our synthesis; field sources in brackets):
+
+```
+step:
+  location:   where the action happens, first            # Google developer style guide
+  goal:       why this step, before the action           # Google
+  action:     one imperative action, verb first          # Google; wikiHow
+  result:     what the performer should see next         # Google; Diataxis "narrative of the expected"
+  check:      how to tell it worked / signs of going wrong  # Diataxis; ATK and Evans exemplars
+  decision:   if-then branch, with an undo or way back   # Burian emergency checklists
+  visual:     key frame, performer's viewpoint for hand work  # see animation page
+  routine:    true | false (job aid vs supportive explanation)  # 4C/ID
+```
+
+Rationale and evidence: [event segmentation and step structure](event-segmentation-and-step-structure.md) (step
+grammar, step size), [checklists and job aids](checklists-and-job-aids.md) (rendering the same list as a checklist),
+[perform now vs learn for later](perform-now-versus-learn-for-later.md) (which render to choose),
+[animation vs static graphics](animation-versus-static-graphics.md#human-movement-and-procedural-motor-knowledge).
+Sources: [Google style guide](../../raw/how-to-exemplars/google-developer-style-guide-procedures.md),
+[wikiHow](../../raw/how-to-exemplars/wikihow-writers-guide.md), [Burian 2014](../../raw/how-to-exemplars/burian-2014-emergency-and-abnormal-checklists.md),
+[Diataxis](../../raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md). The `routine` flag is an
+assumption about how 4C/ID's split would be encoded ([four-component instructional design](four-component-instructional-design.md)).

@@ -100,4 +100,5 @@ This project's own observations from four generated pages, two model reviews eac
 
 ## Related patterns
 [Predict, then reveal](predict-then-reveal.md) · [Contrasting cases](contrasting-cases.md) ·
-[Flaw-and-fix path](flaw-and-fix-path.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md)
+[Flaw-and-fix path](flaw-and-fix-path.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md) ·
+[Mistake gallery and error-framed practice](mistake-gallery-and-error-framed-practice.md) (errors of action rather than of understanding)

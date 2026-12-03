@@ -2,8 +2,8 @@
 title: Retrieval practice and desirable difficulties
 type: concept
 tags: [learning-science, retrieval-practice, testing-effect, spacing, desirable-difficulties, prediction, bjork]
-sources: [raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md]
-updated: 2026-12-02
+sources: [raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/skill-learning-science/schmidt-bjork-1992-new-conceptualizations-of-practice.md]
+updated: 2026-12-03
 ---
 # Retrieval practice and desirable difficulties
 
@@ -82,3 +82,29 @@ convert it into learning, the generator should attach, by default:
 Question generation from text is a task LLMs do well; the constraint the research adds is
 *what to ask* (the load-bearing idea, in the reader's words) and *when* (before reveals, and
 after a delay).
+
+## Skill practice schedules: performance versus learning
+
+Added 2026-12-03 from the skill-learning strand. The same storage/retrieval logic was found first in motor learning
+([Schmidt & Bjork 1992](../../raw/skill-learning-science/schmidt-bjork-1992-new-conceptualizations-of-practice.md),
+full text), which separates **performance** during practice from **learning**, visible only on delayed retention or
+transfer tests:
+
+| Manipulation | During practice | On delayed retention / transfer | Study cited |
+|---|---|---|---|
+| **Random vs blocked** order of three movement tasks (contextual interference) | random worse | random better 10 days later | Shea & Morgan 1979 |
+| **Feedback** summarised over 1, 5 or 15 trials | every-trial best | every-trial worst, 15-trial summary best | Schmidt et al. 1989 |
+| Feedback on 50% of trials, **faded** | equal to 100% | better, more so at longer intervals | Winstein & Schmidt 1990 |
+| **Variable** practice (four speeds; 2 ft and 4 ft throws) | less accurate | more accurate on novel speeds; better on the 3 ft test | Catalano & Kleiner 1984; Kerr & Booth 1978 |
+
+Common principle: added difficulty helps when it demands processing the later test also needs (retrieval, evaluating
+one's own feedback, relating task variants); interpolated unrelated tasks hurt both. Learners and trainers misjudge
+learning from practice performance ([perceived versus actual learning](perceived-versus-actual-learning.md)).
+
+For generated practice material (our synthesis, assumption where not cited): **mix** the situations a skill is practised
+in rather than blocking them; **vary** surfaces (another counterpart, another tool state); **fade** feedback within a
+practice set; and judge a training design only on a delayed test with new cases
+([measuring action knowledge](measuring-action-knowledge.md)). Tension: [deliberate practice](deliberate-practice-and-its-critiques.md)
+asks for immediate feedback on each attempt, and [feedback interventions](feedback-interventions.md) records the
+unresolved question of frequency. The effects come from simple motor and verbal tasks; for complex skills, 4C/ID
+recommends variability across whole tasks ([four-component instructional design](four-component-instructional-design.md)).

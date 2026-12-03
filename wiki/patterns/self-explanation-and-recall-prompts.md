@@ -1,8 +1,8 @@
 ---
 title: Self-explanation and recall prompts
 type: pattern
-tags: [structure, retrieval, self-explanation, mnemonic-medium, evaluation, all-formats]
-sources: [raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/chi-wylie-2014-icap-framework.md, raw/explorable-explanations/matuschak-nielsen-transformative-tools-for-thought.md, raw/explorable-explanations/matuschak-orbit-readme.md, raw/explorable-explanations/matuschak-why-books-dont-work.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md]
+tags: [structure, retrieval, self-explanation, mnemonic-medium, evaluation, all-formats, action-knowledge]
+sources: [raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/chi-wylie-2014-icap-framework.md, raw/explorable-explanations/matuschak-nielsen-transformative-tools-for-thought.md, raw/explorable-explanations/matuschak-orbit-readme.md, raw/explorable-explanations/matuschak-why-books-dont-work.md, raw/exemplar-teardowns/ciechanowski-mechanical-watch.md, raw/exemplar-teardowns/data-journalism-pudding-pockets.md, raw/how-to-exemplars/giacomino-2020-peyton-four-step-meta-analysis.md, raw/measuring-performance/fox-ericsson-best-2011-think-aloud-reactivity.md, raw/skill-learning-science/collins-brown-holum-1991-cognitive-apprenticeship.md]
 updated: 2026-12-03
 ---
 # Self-explanation and recall prompts
@@ -50,6 +50,18 @@ reread; optionally re-present them on a spaced schedule.
   ([raw](../../raw/exemplar-teardowns/data-journalism-pudding-pockets.md)). The admired canon is not evidence for or against this pattern; the
   evidence above comes from lessons, not from voluntary reading.
 
+## Action knowledge: narrate the next step
+Added 2026-12-03. For procedures and skills the prompt is not "why does this follow?" but **"say what you will do
+next and why, before you do it"** - articulation in cognitive apprenticeship terms
+([Collins et al.](../../raw/skill-learning-science/collins-brown-holum-1991-cognitive-apprenticeship.md), framework).
+It is beat 3 of Peyton's four steps, where the learner talks the instructor through the procedure
+([Giacomino et al. 2020](../../raw/how-to-exemplars/giacomino-2020-peyton-four-step-meta-analysis.md); see
+[rules, model, rehearse](rules-model-rehearse.md) for the effect sizes and their limits). Recall for procedures asks
+for the order and the conditions ("what comes after X; when would you skip Y"), not for definitions. Asking people to
+explain while they perform changes their performance, whereas plain thinking aloud does not
+([Fox et al. 2011](../../raw/measuring-performance/fox-ericsson-best-2011-think-aloud-reactivity.md)): use the
+explain prompt in practice, not in a test.
+
 ## Generating it from text
 From the plan's key claims, generate per section one reason-prompt with options built from plausible wrong
 reasons, and 2-4 recall questions whose answers are in the text. Check each question is answerable from the
@@ -70,4 +82,5 @@ also state it outside the prompt for readers who skip it (assumption, one page).
 
 ## Related patterns
 [Predict, then reveal](predict-then-reveal.md) · [Worked example, then faded twin](worked-example-then-faded-twin.md) ·
-[Backward-designed lesson](backward-designed-lesson.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md)
+[Backward-designed lesson](backward-designed-lesson.md) · [Test with questions, not ratings](test-with-questions-not-ratings.md) ·
+[Rules, model, rehearse](rules-model-rehearse.md) · [Do-see-fix step](do-see-fix-step.md)
