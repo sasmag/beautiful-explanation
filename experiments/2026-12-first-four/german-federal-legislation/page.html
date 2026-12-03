@@ -650,7 +650,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
   .v-head { font-weight: 700; color: var(--ink-head); }
   .v-motion strong { color: var(--ink-head); }
   .vbar-svg { display: block; width: 100%; height: auto; margin: 0.5em 0 0.2em; overflow: visible; }
-  .vbar-svg text { font-size: 14px; }
+  .verdict .vbar-svg text, .verdict .vbar-svg text.small { font-size: 14px; }
   .v-count output { min-width: 0; text-align: left; }
   .v-verdict { font-weight: 700; color: var(--accent-text); transition: opacity var(--motion-reveal) var(--ease); }
   .v-verdict.changing { opacity: 0.2; }
@@ -983,7 +983,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
           <div class="branch old">
             <p class="branch-head">Objection bill</p>
             <ol class="steps">
-              <li class="step s-c4 old"><span class="lane-tag t-c4">Bundesrat</span><span class="step-text">Calls the committee? Within 3 weeks; if not: law</span><a class="flag flag-added" href="#claim-C41">added</a></li>
+              <li class="step s-c4 old"><span class="lane-tag t-c4">Bundesrat</span><span class="step-text">Calls the committee? within 3 weeks; if not: law</span><a class="flag flag-added" href="#claim-C41">added</a></li>
               <li class="step s-c3 old"><span class="lane-tag t-c3">Committee</span><span class="step-text">proposes</span></li>
               <li class="step s-c1 old"><span class="lane-tag t-c1">Bundestag</span><span class="step-text">Votes again</span></li>
               <li class="step s-c4 old"><span class="lane-tag t-c4">Bundesrat</span><span class="step-text">May object, only after the committee</span><a class="flag flag-added" href="#claim-C9">added</a></li>
@@ -992,7 +992,7 @@ output, .readout { font-weight: 700; color: var(--ink-head); min-width: 3ch; tex
         </div>
       </div>
       <figcaption id="fig-7-cap"><span class="fig-num">Figure 7.</span> The <span class="c3">committee</span> sits between the two chambers
-        and only proposes; both must vote again. The grey branch below is the objection bill’s route, drawn per
+        and only proposes; both must vote again. The grey branch is the objection bill’s route, drawn per
         Article 77 of the Basic Law.</figcaption>
       <details class="figure-description">
         <summary>Figure 7 in words</summary>
