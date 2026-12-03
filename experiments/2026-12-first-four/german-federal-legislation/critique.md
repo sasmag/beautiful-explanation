@@ -210,3 +210,109 @@ carries their claim, see s3 and s7). JavaScript, figures and layout are unchange
 | Sandbox | default 31 / 0 (no consent: fails; no objection: becomes law); Brandenburg one tap 35, consent; two more taps back to 31; seven states to opposes 36, "Objection: fails unless overruled" with the majority-of-members override; reset restores 31 / 0; live region announces counts and verdicts |
 | No-JS | tiles not buttons, Reset hidden, answer paragraph shown (now "for the two kinds of bill") |
 | Heading accessible names | without the section number |
+
+## 4. Second review (2026-12-03)
+
+An independent second reviewer read the page in headless Chromium (1280x900 and 390x844, deviceScaleFactor 1) without
+`items.md` or `results/`. No console errors. Verdicts and notes as given by the reviewer, shortened:
+
+| Criterion | Verdict | Note |
+|---|---|---|
+| A1 (G) Finding worth showing | pass | h1 states the finding with verbs; scenes 1, 5, 6, 9 return to it |
+| A2 Named reader | pass | header names the reader; s3 speaks to the US/UK model |
+| A3 Form matches need | pass | understanding only; detail in collapsed boxes |
+| A4 Novelty | doubt | "same vote, two bills" sandbox is strong; not checked against other explainers |
+| B1 Motivating opening | pass | "31 to 0, and the bill failed"; the 38 "not counted as for" give part of the answer early |
+| B2 Micro-motivation | pass | each section ends on the next section's question |
+| B3 Causal spine | doubt | s6 opened with its conclusion before setting up the scenario |
+| B4 Concrete before abstract | pass | bill versions before the rule; 31/38 before 35-of-69 |
+| B5 One new thing per step | doubt | s5 paragraph 1 packed block voting, abstention, composition, election, coalitions in a muddled order, with three flags incl. "added 17 19" |
+| B6 Misconception confronted | pass | M1, M2, M4, M5, M6 confronted; s3 stated the rule before the expectation, which weakens the refutation |
+| B7 Focused structure | pass | nine sections, one point each; scope line |
+| B8 Rediscoverable steps | doubt | bill-type criterion stated, not derived (limit of the source) |
+| C1 Core ideas have figures | pass | every section has a figure |
+| C2 One idea per figure | doubt | fig 6 bars drew only the "for" count, abstentions in the same grey as zero opposition; fig 9 timeline inset is a second idea |
+| C3 Form fits relation | pass | swimlanes, unit bars, aligned panels, seat strip |
+| C4 Emphasis on the point | doubt | fig 9 version-A trace at stroke-opacity 0.3 rendered peach/tan, close to the government orange |
+| C5 Words at the parts | pass | small misses: fig 2 comment card floating; fig 8 "our example: 40" between rows; fig 8 description "lower step" |
+| C6 (G) Graphical integrity | doubt | fig 9 claimed "every path" and "every end state" but had no branch for a Bundestag rejection or a committee without change proposal |
+| C7 Diagram stands alone | doubt | fig 5 flagged "real vote weights" without state names; midline "16 of 31: a majority" invites reading 16 as the 16 states |
+| C8 Colour vocabulary | pass | four actor hues bound; prose contrast >= 4.5:1; exception the fig 9 trace |
+| D1 No seductive details | pass | no ornament |
+| D2 Jargon handled | pass | terms defined at first use |
+| D3 Bounded analogy | pass | no analogy by owner decision |
+| D4 Realistic examples | pass | plausible invented bill; real 2002 case in Details |
+| D5 Personal voice | pass | direct address |
+| D6 Concise | doubt | about 1,485 words main prose; 23 boxed flags, several mid-sentence; s5 repeated the abstention point |
+| E1 Interaction buys thinking | pass | two goals with definite answers; feedback works; phone sticky summary |
+| E2 Explanation, not output | doubt | bars did not show the abstentions; "Objection: fails unless overruled" reads as "the objection fails" |
+| E3 Motion only for change | pass | 150 ms fade; reduced-motion rule |
+| E4 Generative activity | pass | n/a by owner G11; sandbox goals are the activity |
+| F1 (G) Claims traceable | doubt | all ledger rows and numbers match; one unsourced word, s7 "which is stricter" |
+| F2 Simplifications flagged | pass | invented / simplified / added flags present |
+| F3 Limits stated | pass | scope line |
+| G1 (G) It works | pass | no errors; no overflow at 390 and 640; tiles, reset, details, radio table work |
+| G2 (G) Accessibility floor | pass | buttons, focus ring, radio twin, live region, SVG titles; fig 9 trace at 0.3 opacity under 3:1 |
+| G3 Figure description | pass | fixed order; fig 8 "lower step" mismatch |
+| G4 Reading system | pass | Literata, 627 px column, about 76 cpl |
+| G5 Not the default look | pass | calm serif document register |
+| H1-H3 Outcome | doubt | not testable; predicted confusion: fig 6 version-B verdict wording, dense s5 paragraph 1 |
+
+No fails. Beauty note (shortened): calm and well made; three things keep it below the exemplars: the dense boxed
+"ADDED" tags, the washed-out fig 9 trace, and fig 6 bars that do not draw the abstentions the page is about.
+
+### Fixes requested
+
+1. Fig 6: split each 69-cell bar into for / abstaining / against, labelled on the bar.
+2. Version-B success verdict: "Objection carried: the bill fails unless the Bundestag overrules it"; phone strip
+   "bill fails unless overruled".
+3. Fig 9: solid vermillion 3-4 px trace beside the route; add "rejects → Fails" at "Debates and votes" and "Votes
+   again", or narrow the title and caption.
+4. s5 paragraph 1 in dependency order, no repetition, one flag per sentence end, no "added 17 19".
+5. Fig 5: label the 16 blocks or drop the "real vote weights" flag; relabel the midline "more than half of the 31
+   votes cast".
+6. s6: setup first, consequence last.
+7. s7: replace "which is stricter" with "which puts the committee before any objection".
+8. Move mid-sentence flags to clause or sentence ends; consider a lighter marker for "added" in running prose.
+9. s3: the reader's expectation first, then the correction (as the plan specifies).
+10. Fig 2 comment card attached to its arrow; fig 8 example label inside or beside the 35-45 box; fig 8 description
+    "lower step"; ledger intro "rows C32, C43".
+
+### What was changed
+
+| Fix | Change |
+|---|---|
+| 1 | Both verdict bars now draw the whole vote in three parts, ordered for / abstain / against the motion: votes for the motion in ink, abstentions in light grey, votes against in ink outline. Each part is bracketed under the bar and labelled ("31 for · 38 abstain · 0 against" for consent; "0 for · 38 abstain · 31 against" for an objection), so the same 38 abstentions sit on the non-counting side of both motions. The count line reads "Only the 31 votes for consent count; 35 needed" (and "Only the 0 votes for an objection count"). The script redraws brackets and labels on every change, places the middle label between the two end labels, and re-places them once the embedded font has loaded. Threshold lines shortened so they do not cross the brackets. Static no-JS version carries the same three parts. Fig 6 description updated. |
+| 2 | Verdict, sticky strip and live region use the new wording. The override note under it now reads "overruling needs a majority of all Bundestag members" / "... two thirds of the votes cast, including a majority of all Bundestag members", so the verdict and note no longer repeat each other. |
+| 3 | Trace: 3.5 px solid vermillion at full opacity, drawn beside the connectors (offset 6 px) and behind the boxes; the 12 px band at 0.3 opacity is gone. Added "rejects → Fails" at the first Bundestag vote (wide SVG and phone step list). Not added at "Votes again": what happens when the Bundestag rejects the committee's proposal is not in the ledger and I could not source it here, and drawing it as "Fails" may be wrong (unverified). Instead the title now reads "From draft to law: the paths a federal bill can take" and the caption says every path drawn ends in law or failure and names the two turns that are not drawn (the committee proposing no change; the Bundestag rejecting the committee's proposal). s9 prose "all the paths" became "the paths"; description and SVG title updated. |
+| 4 | s5 paragraph 1 rewritten in dependency order: membership (C31), votes per state and 69 in all (C17), one block (C19), coalitions and abstention (C20, C21, input). One flag per sentence end; the "added 17 19" chip is gone. |
+| 5 | The "real vote weights" flag (C18) moved from fig 5 to fig 6, whose tiles name each state and its votes. Fig 5 caption: "One block per state, sized by its votes; Figure 6 names the states." Midline relabelled "more than half of the 31 votes cast" at both widths; description and SVG title no longer say "16". |
+| 6 | s6 paragraph 1 now runs setup (keep every state, make it version B, which motion is voted on), rule (an objection needs 35 for it), consequence (nobody votes to object, so the abstentions that blocked A let B through). The heading still states the point for skimmers. |
+| 7 | "which is stricter" → "which puts the committee before any objection". |
+| 8 | Flags moved off mid-sentence positions: s1 ("Act [invented] with" → end of sentence), s7 ("Bundesrat [added] bargain", "Bundesrat [added], in an abbreviated procedure" → sentence ends). New flags follow the page's existing "word[flag]." pattern. |
+| 9 | s3 paragraph 1 opens with the reader's expectation (flag C35), then "That is the picture to drop, drawn dashed below: the Bundesrat cannot amend a bill", then the rule (flag C38). Heading unchanged, so the rule still survives a skim. |
+| 10 | Fig 2: the comment card has a pink outline and a leader to a dot on the pink Bundesrat → Bundestag arrow. Fig 8: "our example: 40 invented" now sits inside the "35 to 45 votes" box (second line on the wide figure, right-aligned on the phone), clear of the arrow. Description: "the 35-to-45 step". Ledger intro: "rows C32, C43". |
+
+### Not changed
+
+- **Fix 8, second half (a lighter superscript marker for "added").** The flag style is part of the shared
+  `page-system.css` used by all four experiment pages; changing it on one page would break that system. Main-prose
+  flags went from 17 to 18 (the "17 19" chip became two single flags at sentence ends) while prose fell from 1,292 to
+  1,286 words (same script as section 3). Worth deciding for the page system as a whole.
+- **Fix 3, "Votes again → Fails" stub.** See fix 3: not sourced, possibly wrong; the title and caption were narrowed
+  instead.
+- **C2, fig 9 timeline inset** (not in the fixes list). Left as is: it carries the s9 heading's second half.
+- **A4, B8, H1-H3.** Not fixable on the page (novelty check, source limit, needs readers).
+
+### Re-check (headless Chromium, 1280x900, 390x844 and 640x900, deviceScaleFactor 1)
+
+| Check | Result |
+|---|---|
+| Console errors and warnings, page errors, network requests | none at any width |
+| Horizontal overflow | none (scrollWidth 1280 / 390 / 640); no element past the viewport |
+| In-page links | every `#` link resolves; 15 details elements open |
+| Fig 6 bars, default | A: 31 for / 38 abstain / 0 against; B: 0 for / 38 abstain / 31 against; labels do not overlap at either width |
+| Sandbox | Lower Saxony one tap: 37, "Consent: becomes law", goal 1 message; seven states (four 6-vote, Hesse, Brandenburg, Bremen): 36, "Objection carried: the bill fails unless the Bundestag overrules it", note "overruling needs a majority of all Bundestag members", goal 2 message; ten states: 46, two-thirds note, "Can fewer do it?"; all supports: 69 / 0; reset restores 31 / 0; live region announces the new wording; phone sticky strip shows "bill fails unless overruled" |
+| No-JS | no buttons; both bars drawn in three parts with labels; verdicts for the example |
+| Fig 9 | trace visibly vermillion and distinct from the government orange; "rejects → Fails" clear of the lane label and the trace |
+| Fig 5, fig 8, fig 2 | new labels fit at both widths; fig 8 phone example label clear of the arrow and the "invented" flag |
