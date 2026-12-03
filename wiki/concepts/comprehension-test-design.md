@@ -2,7 +2,7 @@
 title: Comprehension test design (items that separate understanding from recall)
 type: concept
 tags: [evaluation, measurement, comprehension, transfer, misconceptions, item-writing, measuring-explanations]
-sources: [raw/measuring-explanations/mayer-1997-retention-and-transfer-tests.md, raw/measuring-explanations/hestenes-1992-force-concept-inventory.md, raw/measuring-explanations/treagust-two-tier-diagnostic-items.md, raw/measuring-explanations/haladyna-2002-mc-item-writing-guidelines.md, raw/measuring-explanations/rodriguez-2003-2005-item-format-evidence.md, raw/measuring-explanations/adams-wieman-2011-instrument-development.md, raw/measuring-explanations/powers-1993-and-katz-1990-passage-independence.md, raw/measuring-explanations/kaushik-lipton-2018-how-much-reading.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md]
+sources: [raw/measuring-explanations/mayer-1997-retention-and-transfer-tests.md, raw/measuring-explanations/hestenes-1992-force-concept-inventory.md, raw/measuring-explanations/treagust-two-tier-diagnostic-items.md, raw/measuring-explanations/haladyna-2002-mc-item-writing-guidelines.md, raw/measuring-explanations/rodriguez-2003-2005-item-format-evidence.md, raw/measuring-explanations/adams-wieman-2011-instrument-development.md, raw/measuring-explanations/powers-1993-and-katz-1990-passage-independence.md, raw/measuring-explanations/kaushik-lipton-2018-how-much-reading.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/habiddin-2021-multi-tier-instruments-treagust-steps.md]
 updated: 2026-12-03
 ---
 # Comprehension test design
@@ -60,6 +60,8 @@ interview students from the population the test is for, and prefer a forced-choi
 student conceptions ([note](../../raw/measuring-explanations/treagust-two-tier-diagnostic-items.md)). On one
 photosynthesis item, 38.7% of Year 8 students chose the right gas but only 8.8% chose it for the right reason. The
 reason tier is what separates understanding from a lucky or memorised answer, and it is still machine-scorable.
+Treagust's ten development steps, the four answer-reason categories and the three- and four-tier extensions with
+confidence ratings are on [two-tier and multi-tier items](two-tier-and-multi-tier-items.md).
 
 For this project the misconceptions come from the plan: the generator already lists them under
 [misconceptions first](misconceptions-first.md) and [wrong model made to fail](../patterns/wrong-model-made-to-fail.md).

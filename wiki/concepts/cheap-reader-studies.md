@@ -2,7 +2,7 @@
 title: Cheap reader studies (pilot rounds, crowd platforms, attention checks, minimal credible tests)
 type: concept
 tags: [evaluation, user-study, crowdsourcing, prolific, pilot, measuring-explanations]
-sources: [raw/measuring-explanations/nielsen-2000-five-users.md, raw/measuring-explanations/peer-2022-online-platform-data-quality.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/measuring-explanations/he-2022-beauvis-scale.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/moshagen-thielsch-visawi.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/measuring-explanations/borkin-2013-2016-memorability.md]
+sources: [raw/measuring-explanations/nielsen-2000-five-users.md, raw/measuring-explanations/peer-2022-online-platform-data-quality.md, raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md, raw/measuring-explanations/he-2022-beauvis-scale.md, raw/measuring-explanations/brysbaert-2019-power-analysis-tutorial.md, raw/measuring-explanations/moshagen-thielsch-visawi.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/measuring-explanations/borkin-2013-2016-memorability.md, raw/measuring-explanations/leiner-2019-too-fast-too-straight-too-weird.md, raw/measuring-explanations/greszki-2014-impact-of-speeding.md]
 updated: 2026-12-03
 ---
 # Cheap reader studies
@@ -37,8 +37,9 @@ is 41% with 5 and 65% with 10 (computed). Five readers catch the common problems
 - **Attention.** One instructed-response item (the preface tells you which option to choose) and one covert
   nonsense item in a scale. Passing attention checks is not the same as understanding the instructions, so add one
   check that instructions were understood (Peer et al., citing Berinsky et al. 2014).
-- **Reading time.** Record time on page. A minimum plausible reading time (for example 40% of the median) is a
-  common exclusion rule. It is an assumption here; no source read for a threshold.
+- **Reading time.** Record time on page and exclude readings far below the median. Survey research uses
+  50-70% of the median page time; Leiner's pragmatic cut-off is 50% (speed index 2.0). Details and a recommended
+  rule for this project on [reading-time exclusion](reading-time-exclusion.md).
 - **AI use.** About a third of Prolific workers used an LLM for a 2023 summarisation task. Asking directly not to
   use one, and blocking paste, roughly halved it
   ([note](../../raw/measuring-explanations/veselovsky-2023-llm-use-in-crowd-work.md)). Score comprehension with

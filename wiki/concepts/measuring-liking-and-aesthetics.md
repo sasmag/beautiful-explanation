@@ -2,7 +2,7 @@
 title: Measuring liking and aesthetics (perceived beauty, clarity and engagement scales)
 type: concept
 tags: [evaluation, measurement, aesthetics, questionnaire, engagement, measuring-explanations]
-sources: [raw/measuring-explanations/lavie-tractinsky-2004-perceived-visual-aesthetics.md, raw/measuring-explanations/moshagen-thielsch-visawi.md, raw/measuring-explanations/he-2022-beauvis-scale.md, raw/measuring-explanations/obrien-2018-user-engagement-scale-short-form.md, raw/measuring-explanations/leppink-2013-cognitive-load-instrument.md, raw/measuring-explanations/klepsch-2017-naive-rating-cognitive-load.md, raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/production-processes/distill-review-process-and-worksheet.md]
+sources: [raw/measuring-explanations/lavie-tractinsky-2004-perceived-visual-aesthetics.md, raw/measuring-explanations/moshagen-thielsch-visawi.md, raw/measuring-explanations/he-2022-beauvis-scale.md, raw/measuring-explanations/obrien-2018-user-engagement-scale-short-form.md, raw/measuring-explanations/leppink-2013-cognitive-load-instrument.md, raw/measuring-explanations/klepsch-2017-naive-rating-cognitive-load.md, raw/measuring-explanations/deslauriers-2019-actual-vs-feeling-of-learning.md, raw/production-processes/distill-review-process-and-worksheet.md, raw/measuring-explanations/obrien-2018-ues-sf-items-and-scoring.md, raw/measuring-explanations/knol-2016-instructional-skills-questionnaire.md]
 updated: 2026-12-03
 ---
 # Measuring liking and aesthetics
@@ -32,7 +32,9 @@ verdicts. BeauVis says the mean "should be seen in comparison and not be interpr
 
 ## Perceived clarity
 
-No validated "explanation clarity" scale was found in this strand. The nearest validated items are the
+No validated "explanation clarity" scale was found in this strand, nor in research block RB3, which found
+validated clarity scales only for lectures and teachers (ISQ Explication, TCSI) and a satisfaction scale for AI
+explanations; see [perceived clarity scales](perceived-clarity-scales.md). The nearest validated items are the
 extraneous-load items of cognitive-load questionnaires ([cognitive load ratings](cognitive-load-ratings.md)):
 
 - Leppink et al. 2013 (0-10): "The instructions and/or explanations during the activity were very unclear";
@@ -57,10 +59,14 @@ measure the gap to the test score, not as a quality score
 ## Engagement
 
 The User Engagement Scale short form (UES-SF) has 12 items in four subscales: focused attention, perceived
-usability, aesthetic appeal and reward ([note](../../raw/measuring-explanations/obrien-2018-user-engagement-scale-short-form.md);
-snippet level, item wording not seen). It is the standard choice when an interactive element is under test. For
-static pages its aesthetic and usability subscales duplicate VisAWI-S and the clarity items, so it is optional
-(assumption).
+usability, aesthetic appeal and reward, rated 1-5 ([full-text note](../../raw/measuring-explanations/obrien-2018-ues-sf-items-and-scoring.md)
+with the item wordings; earlier [snippet note](../../raw/measuring-explanations/obrien-2018-user-engagement-scale-short-form.md)).
+Examples: "I lost myself in this experience" (focused attention), "I found this Application X confusing to use"
+(usability, reverse-scored), "This Application X was attractive" (aesthetic appeal), "Using Application X was
+worthwhile" (reward). Subscale score = mean of its three items; the authors allow rewording "Application X" and using
+single subscales if engagement as a whole is not claimed. Subscale omegas were .70-.88. It is the standard choice
+when an interactive element is under test. For static pages its aesthetic and usability subscales duplicate VisAWI-S
+and the clarity items, so only focused attention and reward would add information (assumption).
 
 ## Administration
 

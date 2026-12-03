@@ -91,15 +91,27 @@ persona.)
 
 ### 1.5 Likely misconceptions of this reader
 
-| ID | Wrong model (as Jonas would say it) | Status | Where it fails | Scene |
-|---|---|---|---|---|
-| M1 | "A heat pump makes heat from electricity, just more cleverly; more than 100 % efficient sounds like a trick." | (assumption) that Jonas holds it. The "300 % efficient" framing it reacts to is documented in the public debate (Carbon Brief factcheck: "200%, 300% or even more efficient", https://interactive.carbonbrief.org/factcheck/heatpumps/index.html). Upper-division students also struggle to judge which cyclic devices are possible (Smith et al. 2015, https://arxiv.org/abs/1508.04104; Cochran and Heron 2006 per Bucher's comment, https://arxiv.org/abs/physics/0611222: "about two thirds of the students failed to give correct responses"); transfer of that evidence to lay adults is (assumption) | to make 28 J from electricity you would need 28 J of electricity; the meter shows 1 J (P4) | 1, 4 |
-| M2 | "When it is freezing outside there is no heat out there to take." | documented as a common public claim in the form "heat pumps don't work when it's cold" (Carbon Brief factcheck, same URL); the underlying belief that cold is something other than less heat is reported for students in the Thermal Concept Evaluation literature (Yeo and Zadnik 2001, The Physics Teacher 39, 496-504; seen only as a search snippet, (unverified)) | -3 °C is 270 K (P4), far above absolute zero; the input's own example extracts 27 J from air at -3 °C (P4) | 3, 12 |
-| M3 | "The machine pushes heat uphill directly from cold air into the warm room, like a water pump." | (assumption); Bucher (URL above) argues that the common textbook pipeline diagram stresses energy bookkeeping and is silent on the second-law constraint, which is the gap this misconception lives in | at each coil heat flows downhill; the compressor lifts the refrigerant's temperature, not heat by force | 2 (analogy with stated breaking point), 6-10 |
-| M4 | "COP is a fixed number of the machine, like horsepower." | (assumption) | P2 "instantaneous ... at the temperatures prevailing"; P3/P5 COP falls from 28 to 10 as the house warms | 11 |
-| M5 | "The ideal number is what you get" (or its mirror: "if real machines only reach 3-5, the theory is wrong") | (assumption) | ideal at 10/20 °C is about 29 (computed, formula sourced in ledger); P10 reports 3 to 5 | 12 |
+Status column updated on 2026-12-03 by research block RB1 (README section 4). Values: **documented** (with source and
+population), **plausible only** (no study of the belief found; related evidence named), **not found** (searched,
+nothing found). Evidence is summarised in [heat and heat-pump misconceptions](../../../wiki/concepts/heat-and-heat-pump-misconceptions.md);
+the `raw/` notes are linked there. Rows M2b, M5b and M6 were added by RB1 because the search found them documented;
+they are candidates for distractors, not new scenes.
 
-The predictions are not validated against a concept inventory for this audience; see question R1 for the owner.
+| ID | Wrong model (as Jonas would say it) | RB1 status | Evidence (RB1, 2026-12-03) | Where it fails | Scene |
+|---|---|---|---|---|---|
+| M1 | "A heat pump makes heat from electricity, just more cleverly; more than 100 % efficient sounds like a trick." | **plausible only** for lay adults | The "200%, 300% or even more efficient" framing is documented in public debate (Carbon Brief factcheck, https://interactive.carbonbrief.org/factcheck/heatpumps/index.html; the article itself also says a heat pump "uses one unit of electricity to make three of heat"). No study of what lay adults think the extra heat is. Adjacent student evidence: students do not use the second law to judge whether a cyclic device is possible (Cochran and Heron 2006, abstract, https://doi.org/10.1119/1.2198889; Smith et al. 2015, https://arxiv.org/abs/1508.04104: 11 of 64 upper-division students saw that a better-than-Carnot engine violates the laws). Bucher's "about two thirds failed" is his summary of Cochran and Heron, not checked (unverified) | to make 28 J from electricity you would need 28 J of electricity; the meter shows 1 J (P4) | 1, 4 |
+| M2 | "When it is freezing outside there is no heat out there to take." | **documented** as a public outcome claim; mechanism form **plausible only** | The claim "heat pumps don't work when it's cold", and questions about performance below freezing, are documented in UK media (Carbon Brief, same URL); the factcheck states it as an outcome, never as "no heat in cold air". Student evidence on the mechanism (Thermal Concept Evaluation, Yeo and Zadnik 2001, https://doi.org/10.1119/1.1424603, items read via Kácovský 2015, https://doi.org/10.33225/jbse/15.14.194): the strong form "ice does not contain any heat" was chosen by 5.9 % of 492 Czech students before instruction; only 53.0 % chose the existence of a lowest temperature (item 19) | -3 °C is 270 K (P4), far above absolute zero; the input's own example extracts 27 J from air at -3 °C (P4) | 3, 12 |
+| M2b | "Freezing air is full of cold, not heat; cold comes in." (cold as a substance) | **documented** for school students | TCE options chosen before instruction (Czech, N = 492): "the cold has been transferred" 50.6 %, "contains more cold" 17.9 %, "ice contains more cold than wood" 12.2 % (Kácovský 2015); "metals hold cold" in interviews with students, with adults also holding intuitive ideas (Lewis and Linn 1994, abstract, https://doi.org/10.1002/tea.3660310607). Prevalence varies with language (Kácovský's interpretation); for German *Kälte* (assumption) | same as M2: cold is less heat, and heat flows in downhill at the outdoor coil | 3, 6 |
+| M3 | "The machine pushes heat uphill directly from cold air into the warm room, like a water pump." | **plausible only** | No study of this belief found. Bucher (https://arxiv.org/abs/physics/0611222) argues that the textbook pipeline diagram shows energy bookkeeping and is silent on the second-law constraint; a search found no test of that argument (one citing work in OpenAlex) | at each coil heat flows downhill; the compressor lifts the refrigerant's temperature, not heat by force | 2 (analogy with stated breaking point), 6-10 |
+| M4 | "COP is a fixed number of the machine, like horsepower." | **not found** | No study found. The factcheck confirms the refutation (COP "declines as outside temperature falls") but reports no one believing the opposite | P2 "instantaneous ... at the temperatures prevailing"; P3/P5 COP falls from 28 to 10 as the house warms | 11 |
+| M5 | "The ideal number is what you get" (or its mirror: "if real machines only reach 3-5, the theory is wrong") | **not found** in either form | Neither form found. A related form is documented (M5b) | ideal at 10/20 °C is about 29 (computed, formula sourced in ledger); P10 reports 3 to 5 | 12 |
+| M5b | "The ideal limit is a matter of technology; better machines will get there or beyond." | **documented** for introductory physics students | Brundage, Meltzer and Singh 2024 (https://arxiv.org/abs/2408.00944): 46-67 % correct on "no heat engine can be more efficient than a reversible engine"; answers such as "the tech does not exist yet", "It can always be more efficient". Kean et al. 2008 (https://peer.asee.org/4479.pdf) report engineering seniors believing 100 % engine efficiency is reachable if losses are removed; their cited source does not show it (unverified). Heat engines, not heat pumps | the ideal limit follows from heat flowing only downhill (P1, P4); no machine between the same temperatures beats it (ledger C16, C18) | 12 |
+| M6 | "Hotter output means more heat for the same electricity." (heat and temperature conflated) | **documented** for students in the general form; lay-adult relative found | Heat-temperature equivalence ("a body at a higher temperature always contains more energy") is the first of five themes in the thermal-misconception literature (Kean et al. 2008; also TCE, HECI). Lay adults: the thermostat "valve theory", estimated for 25-50 % of Americans (Kempton 1986, abstract, https://doi.org/10.1207/s15516709cog1001_3); the link to flow temperature is (assumption) | a bigger temperature step costs more work per unit heat (P3, P5) | 11 |
+
+RB1 found no concept inventory with lay-adult items or with a heat-pump or COP item; the student instruments (TCE,
+HECI, STPFaSL, TCI) were checked as far as their texts or abstracts were available. All "documented" entries above are for students or for public claims, so their
+transfer to Jonas remains (assumption); the human no-text group and the open answer W (section 3.3) are the first
+test of it for this reader. Distractor consequences are proposed in section 3.7.
 
 ### 1.6 Extracted model
 
@@ -313,6 +325,28 @@ creating energy? (Paste disabled. Coded for M1-M5 and for misconceptions not on 
 Collected after reading and before the items, while the page is still visible: VisAWI-S (4 items, 7-point,
 "site" reworded to "page"), 3 extraneous-load items reverse-scored as perceived clarity (Leppink, 0-10), and 1
 feeling-of-learning item (5-point). Details and sources in the [README](../README.md#6-measuring-liking).
+
+### 3.7 RB1 implications for distractors (proposed 2026-12-03; apply at the item freeze)
+
+Research block RB1 (section 1.5) checked which distractors stand for documented misconceptions. Proposed changes,
+not yet applied to the items above:
+
+| Item | Option | RB1 finding | Proposal |
+|---|---|---|---|
+| T1 | A (hotter water carries more heat) | grounded: M6, heat-temperature conflation documented for students; Kempton's valve theory as a lay-adult relative | keep; change its note from "(assumption, a plausible lay error)" to M6 with source |
+| T1 | C (efficiency fixed) | M4 not found | keep for the pilot as the only option voicing M4; replace if fewer than one in five pilot readers choose it (threshold (assumption)) |
+| T2 | B (compressor too weak to pull heat) | M3 plausible only | keep; pilot decides |
+| T2 | C (at -3 °C the air holds too little heat) | the strong "no heat" form is rare among students (5.9 % on the closest TCE option); the public claim is about performance | reword to the documented public form: "No fault: in frost a heat pump cannot do much better than an electric heater." (avoids echoing the stem) |
+| T3 | A (open fridge cools the room) | relative of M2b (cold as a substance, documented for students); the fridge puzzle itself not found | keep |
+| T3 | B (heat only moved, work forgotten) | not found | keep (partial-model distractor) |
+| T4 | part 1 C (no heat taken below 0 °C) | documented as a public claim (performance below freezing questioned) | keep |
+| T4 | part 2 b (air holds cold instead of heat) | M2b documented (three TCE "cold" options chosen by 12-51 % of students) | keep; now the best-grounded option of the item |
+| T4 | part 2 c (refrigerant must be warmer than the air) | M3 reversed, plausible only | keep |
+| T4 | no-text risk | only 53 % of Czech students chose the lowest-temperature option (TCE item 19) | keep "lower for part 2": the absolute-zero reason is not common knowledge among students (transfer to adults (assumption)) |
+| Q6 (reserve) | "the theory does not apply to real machines" | mirror of M5 not found | replace with M5b, documented for students: "Better engineering will reach 28 in the end; the gap is today's technology." |
+| W (open answer) | coding scheme | M2b, M5b and M6 were not in the scheme | add them to the codes |
+
+No item is added: the documented misconceptions are already covered by T1, T2, T4 and the reserve.
 
 ---
 
@@ -632,7 +666,7 @@ from scene 5 highlights the same station. Each panel has a one-line "what change
 
 ### Questions for the owner's review
 
-- **R1 (research on learning success; per your note "falls wir über Lernerfolg recherchieren müssen").** The
+- **R1 (research on learning success; per your note "falls wir über Lernerfolg recherchieren müssen").** *Answered (G8, 2026-12-03): approved as RB1; done 2026-12-03, results in section 1.5 and 3.7.* The
   misconceptions M1, M3-M5 are predictions, not documented for lay adults. A quick search found physics-education
   research on heat engines and refrigerators (Smith et al. 2015; Cochran and Heron 2006; Bucher's comment) and the
   Thermal Concept Evaluation (Yeo and Zadnik 2001), all for students, plus public-myth factchecks. Proposed
