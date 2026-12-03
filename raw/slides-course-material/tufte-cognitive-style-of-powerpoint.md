@@ -1,20 +1,24 @@
 ---
-title: The Cognitive Style of PowerPoint (Tufte) and the Columbia report
+title: The Cognitive Style of PowerPoint (Tufte) - the Wired essay "PowerPoint Is Evil" read; the pamphlet itself not read
 author: Edward Tufte
 year: 2003
-url: https://www.edwardtufte.com/notebook/the-columbia-evidence/
+url: https://www.wired.com/2003/09/ppt2/
 type: article
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
 ## Summary
-edwardtufte.com unreachable; one search result summarising the pamphlet through secondary coverage (Nature review, press).
+Read: Tufte's own condensed essay "PowerPoint Is Evil" in Wired 11.09 (September 2003), which the article's byline says draws on his monograph *The Cognitive Style of PowerPoint* (Graphics Press). Parts of the web page text came through garbled (some paragraph openings lost), so only the intact passages are used. NOT read: the pamphlet (edwardtufte.com and its mirrors returned a Cloudflare block or 403), the Columbia Accident Investigation Board report, *Beautiful Evidence* (2006). The "faux-analytical" bullet argument and the Columbia material are therefore still secondhand.
+
 ## Key points
-- Bullets are "faux analytical": they dodge tying information together; lists express only sequence, priority or set membership, leaving relationships unspecified.
-- Columbia Accident Investigation Board report cited the analysis; a crucial engineering caveat sat in small type under a bullet on a crowded slide.
-- Nature column (M. Kemp, Nature 442:140, 2006, on Tufte's Beautiful Evidence; a commentary rather than a formal review): reported hostile to PowerPoint presentations. The claims about "hopeless typography for science" and a Microsoft product manager's reply could not be confirmed in the fact-check (unverified).
-- 2026-12-02 check: "faux-analytical" is Tufte's own term in the essay (hyphenated); essay first appeared 2003 and was reissued in an October 2003 edition adding Columbia material, and as pp. 156-185 of Beautiful Evidence (2006). Secondary sources give the bullet limit as "sequence, priority or membership in a set" and the buried caveat as small type on a crowded slide with six bullets.
+- Claims in the Wired essay: slideware "elevates format over content"; PowerPoint's design sets up a speaker's dominance over the audience; schools teach children pitch-style slides instead of writing reports in sentences.
+- Density argument, with his figures (not sourced to an experiment): a typical business slide shows about 40 words, "about eight seconds' worth of silent reading", so many slides are needed; information "stacked in time" makes context and relationships hard to evaluate, while visual reasoning "usually works more effectively when relevant information is shown side by side"; for statistics "the fundamental analytical act is to make comparisons".
+- Worked example: a table of cancer survival rates (he says 196 numbers and 57 words, 24 cancers) was split by PowerPoint templates into six slides consuming 2.9 times the area of the table; he judges the result "an analytical disaster". The numbers are his description of one example.
+- Conclusion: PowerPoint is "a competent slide manager and projector", but has become a substitute for a presentation; boring audiences are "usually a content failure, not a decoration failure". Offers no experiment; the evidence is examples and judgment.
+- From earlier note (secondary, unchanged): bullets are "faux-analytical" and express only sequence, priority or set membership; the Columbia accident board report cited a buried caveat on a crowded slide; a Nature column by M. Kemp (442:140, 2006) discussed his attack. Not confirmed here.
+
 ## Short quotes (optional, each < 40 words)
-None.
+- "Audience boredom is usually a content failure, not a decoration failure."
+
 ## Why it matters for this wiki
-Strongest argument that structure and relations (causal, comparative) must be stated explicitly; counterweight to the minimalism camp since Tufte wants density and prose/tables.
+Primary statement of the dense-evidence counterposition to minimal slides: relationships and comparisons need side-by-side presentation and detail. Note that his target is the default PowerPoint style (about 40-word bullet slides), and that his argument is not an empirical test; it neither confirms nor refutes the assertion-evidence results.

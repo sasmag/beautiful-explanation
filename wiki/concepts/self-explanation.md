@@ -2,8 +2,8 @@
 title: Self-explanation (make the reader explain a step)
 type: concept
 tags: [learning-science, self-explanation, generative-learning, prompts, chi, constructive]
-sources: [raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/chi-wylie-2014-icap-framework.md]
-updated: 2026-12-02
+sources: [raw/learning-science/fiorella-2023-making-sense-of-generative-learning.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/chi-wylie-2014-icap-framework.md]
+updated: 2026-12-03
 ---
 # Self-explanation
 
@@ -19,6 +19,10 @@ read the same material, even twice.
   model, many others did not. Small sample.
 - **Meta-analysis** (Bisra et al. 2018): 69 effect sizes from 64 reports, g = 0.55; the authors
   rank it with mastery learning and peer tutoring.
+- **Second estimate** (Fiorella & Mayer 2015, as printed in Mayer 2023, read): self-explaining
+  d = 0.61 over 54 tests, next to teaching 0.77 (19), imagining 0.65 (22), mapping 0.62 (39),
+  self-testing 0.57 (76), enacting 0.51 (49), summarizing 0.50 (30), drawing 0.40 (28). These are
+  Mayer-group medians (Cohen's d), larger than Bisra's pooled g.
 - **Utility rating** (Dunlosky et al. 2013): moderate - promising but, at the time, not shown
   across enough conditions.
 - In the [ICAP framework](icap-framework.md) it is the prototype of a *constructive* activity.
@@ -28,6 +32,10 @@ effect.
 
 ## Boundary conditions and open disagreement
 
+- Fiorella (2023, read in part) states that prompts targeting specific relationships or principles
+  work better than open or generic prompts (Berthold et al. 2009), that partially completed
+  explanations or representations help, and that learners often fail to self-explain from feedback
+  without prompting.
 - **Prompt format** (per a clearinghouse summary of Bisra et al.; table not verified):
   interrogative prompts g = 0.56, imperative "explain..." prompts 0.40, pre-structured prompts
   0.70. Structure helps.

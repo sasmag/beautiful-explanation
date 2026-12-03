@@ -2,8 +2,8 @@
 title: Refutation text and conceptual change (prior knowledge that is wrong)
 type: concept
 tags: [learning-science, misconceptions, refutation, conceptual-change, prior-knowledge, chi]
-sources: [raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md]
-updated: 2026-12-02
+sources: [raw/learning-science/schroeder-kucera-2022-refutation-text-meta-analysis.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md]
+updated: 2026-12-03
 ---
 # Refutation text and conceptual change
 
@@ -24,16 +24,26 @@ gives the research base for the practitioner rule
 (The example is ours.)
 
 **Evidence.**
-- Meta-analysis (Schroeder & Kucera 2022): 44 comparisons, n = 3,869, g = 0.41 over
-  non-refutational conditions, consistent across contexts.
+- Meta-analysis (Schroeder & Kucera 2022, read in full): 44 comparisons from 33 studies, n = 3,869,
+  g = 0.41 [0.30, 0.51] over other conditions (expository, narrative and others did not differ),
+  heterogeneity I2 about 61%. **Correcting for possible publication bias (trim and fill) lowers it
+  to g = 0.28 [0.16, 0.39]**; the authors judge bias not a substantial concern, but the lower figure
+  is the safer planning number. The studies are mostly science topics read as text with university
+  students; no moderator was significant (domain, age, length, reading level, test timing, media,
+  prior knowledge - rarely reported), and **adding images made no detectable difference** (the
+  authors expected one from the multimedia principle). Only two studies tested after more than a
+  month; both still found an advantage.
 - Pre-registered meta-analysis (Danielson et al. 2024): 76 studies, 294 effect sizes including
   unpublished ones; a consistent significant advantage; none of the tested moderators changed it.
 - Muller's video experiments (other strand): videos that voiced and refuted misconceptions
   produced more learning *and* were rated more confusing than clean expositions, whose viewers
   became more confident without improving (second-hand; see that raw note).
 
-Strength: good and unusually uniform - two meta-analyses, one pre-registered, no known strong
-moderators.
+Strength: good and unusually uniform at the level of one read meta-analysis plus a second
+(pre-registered; snippet-level) one. Caveats from the read paper: moderate heterogeneity, small
+bias-adjusted size, text-only and science-heavy base, little evidence on delayed retention.
+Refutation texts differ from "conceptual change texts" only in that the latter open with a question
+(a prediction); no test here separates the two.
 
 **Why it works** (proposed): the wrong and the right idea must be active in mind together for
 the conflict to be noticed; a correct-only text lets the reader assimilate the new words to the

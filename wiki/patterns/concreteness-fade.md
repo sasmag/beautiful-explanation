@@ -2,8 +2,8 @@
 title: Concreteness fade
 type: pattern
 tags: [strategy, representation, concrete-to-abstract, adept, all-formats]
-sources: [raw/learning-science/fyfe-2014-concreteness-fading.md, raw/visual-math-craft/azad-adept-method.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/interactive-articles/setosa-explained-visually.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md]
-updated: 2026-12-02
+sources: [raw/learning-science/fyfe-nathan-2018-making-concreteness-fading-concrete.md, raw/learning-science/fyfe-2014-concreteness-fading.md, raw/visual-math-craft/azad-adept-method.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/interactive-articles/setosa-explained-visually.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md]
+updated: 2026-12-03
 ---
 # Concreteness fade
 
@@ -44,8 +44,11 @@ in matrix form.
 
 ## Evidence
 - Fyfe, McNeil, Son and Goldstone 2014: a systematic review (no pooled size) favours concrete-to-abstract
-  fading over either alone; rich concrete examples without fading can bind learning to surface features
-  ([concreteness fading](../concepts/concreteness-fading.md); snippet-level).
+  fading over either alone (review not opened; abstract-level). Per Fyfe and Nathan 2018 (read): two-stage and
+  three-stage fading beat single representations in Goldstone and Son 2005 and McNeil and Fyfe 2012, and
+  concrete-first beat the reverse order in Fyfe et al. 2015; but Kaminski et al. 2008 found generic-only
+  representations transferred better than a two-stage fading group, and no study compares three stages with two.
+  The authors call the theory "underspecified" ([concreteness fading](../concepts/concreteness-fading.md)).
 - ADEPT is practitioner method, read at source ([ADEPT method](../concepts/adept-method.md)); it conflicts
   with Sanderson's instance-first opening on whether analogy comes first.
 - Two-pass treatment is observed practice ([progressive construction](../concepts/progressive-construction.md)).

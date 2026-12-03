@@ -2,8 +2,8 @@
 title: Key-frame panels
 type: pattern
 tags: [visual-form, process, animation, comics, motion, reduced-motion, all-formats]
-sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/webdev-prefers-reduced-motion.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/tooling/manim-ce-readme.md]
-updated: 2026-12-02
+sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/aesthetics/heer-robertson-2007-animated-transitions.md, raw/aesthetics/webdev-prefers-reduced-motion.md, raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md, raw/tooling/manim-ce-readme.md]
+updated: 2026-12-03
 ---
 # Key-frame panels
 
@@ -42,11 +42,15 @@ then as a reader-driven, eased, staged transition with a static twin.
 - [Manim](../entities/manim.md)'s animation vocabulary (https://github.com/ManimCommunity/manim).
 
 ## Evidence
-- Tversky, Morrison and Betrancourt 2002: early pro-animation results came from non-equivalent conditions;
-  congruence and apprehension principles; stills allow side-by-side comparison
-  ([animation versus static graphics](../concepts/animation-versus-static-graphics.md)).
-- Meta-analyses: small benefits for animation (d = 0.37; g = 0.23), larger when motion is the content (same
-  page; snippet-level).
+- Tversky, Morrison and Betrancourt 2002 (read in full 2026-12-03): the early pro-animation results came from
+  non-equivalent conditions (more information, or interactivity or prediction only in the animated arm);
+  congruence and apprehension principles; continuous events are often conceived as discrete steps, and stills
+  allow side-by-side comparison and re-inspection ([animation versus static graphics](../concepts/animation-versus-static-graphics.md)).
+  The paper is a narrative review with no pooled effects; it says whether animation beats statics for
+  microsteps and timing "is unknown".
+- Meta-analyses: small benefit for animation, g = 0.23 [0.12, 0.33] (Berney and Betrancourt 2016); meaningful
+  animation g = 0.40 but decorative animation g = -0.05 (Hoffler and Leutner 2007), both as quoted in Noetel et al.
+  2022 (read in full). The reviews were not opened; moderator figures on the concept page remain snippet-level.
 - Heer and Robertson 2007: simple staging helps; heavy staging hurts; about a second per stage
   ([motion and transition design](../concepts/motion-and-transition-design.md)).
 - Comics grammar via secondary sources ([comics grammar](../concepts/comics-grammar-closure-and-transitions.md)).

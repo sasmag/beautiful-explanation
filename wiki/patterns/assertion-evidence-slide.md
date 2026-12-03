@@ -2,8 +2,8 @@
 title: Assertion-evidence slide
 type: pattern
 tags: [slides, headline, claim, accessibility, markdown-slides]
-sources: [raw/slides-course-material/alley-assertion-evidence-guidelines.md, raw/slides-course-material/garner-alley-2013-slide-design-study.md, raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md, raw/slides-course-material/reynolds-presentation-zen.md, raw/slides-course-material/doumont-trees-maps-theorems.md, raw/accessible-and-inclusive-explanations/microsoft-accessible-powerpoint.md, raw/tooling/slide-tools-readmes.md]
-updated: 2026-12-02
+sources: [raw/slides-course-material/alley-assertion-evidence-guidelines.md, raw/slides-course-material/garner-alley-2013-slide-design-study.md, raw/slides-course-material/garner-2011-asee-assertion-evidence.md, raw/slides-course-material/alley-2006-sentence-headlines.md, raw/slides-course-material/kosslyn-2012-powerpoint-flaws.md, raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md, raw/slides-course-material/reynolds-presentation-zen.md, raw/slides-course-material/doumont-trees-maps-theorems.md, raw/slides-course-material/mayer-slides-redundancy-segmenting.md, raw/accessible-and-inclusive-explanations/microsoft-accessible-powerpoint.md, raw/tooling/slide-tools-readmes.md]
+updated: 2026-12-03
 ---
 # Assertion-evidence slide
 
@@ -18,6 +18,8 @@ as evidence for it; read in order, the headlines alone tell the argument.
 - Use for projected and read decks that make an argument or explain a mechanism.
 - Definitions, procedures and reference tables do not always have a claim; use a slidedoc page, a step list
   or a table there.
+- The tests used narrated causal-process lessons; benefits for isolated facts, read-alone decks or non-process
+  topics are not shown, and listeners rated the text-light slides as having less appropriate text (2013).
 - Tufte argues for dense, prose-like evidence rather than one picture per slide; density is unresolved.
 
 ## How it works
@@ -32,20 +34,30 @@ as evidence for it; read in order, the headlines alone tell the argument.
    Quarto), one assertion per slide.
 
 ## Exemplars
-- Alley's assertion-evidence guidelines (https://course.ccs.neu.edu/cs7976f19/Materials/Slide-guidelines.html;
-  snippet-level).
+- Alley's assertion-evidence site (https://www.assertion-evidence.com/; home page read, rules checked against his
+  ASEE papers) and Doumont's slide checklist (https://www.principiae.be/pdfs/TM&Th-3.3-checklist.pdf; read).
 - Quarto presentations (https://quarto.org/docs/presentations/).
 
 ## Evidence
-- Garner and Alley 2013, 110 engineering students: better comprehension, fewer misconceptions, lower perceived
-  load; an earlier study found conventional slides better for immediate recall of simple statistics; authors
-  are proponents, samples small ([assertion-evidence slide](../concepts/assertion-evidence-slide.md);
-  snippet-level).
+- Garner and Alley 2013 (read in full; 59 vs 51 students, one 8-minute narrated MRI lesson): essay score d = 0.81,
+  misconceptions d = 0.47, delayed test d = 0.89, lower perceived effort; the slide sets differed in several features
+  at once (21 vs 42 words, cued graphics), so the bundle is tested, not the headline alone. The 2011 version found
+  no loss on facts shown on both slide sets, but details printed only on the topic-subtopic slides were recalled
+  better by that group (69% vs 39%). Alley et al. 2006: 79% vs 69% on 15 assertion questions, mixed per question,
+  different semesters. All by the approach's proponents; one process-type topic; see
+  [assertion-evidence slide](../concepts/assertion-evidence-slide.md).
+- Kosslyn et al. 2012 (140 web slideshows): dense, long-bullet, item-per-list rule violations in more than 90%;
+  heuristic rules (two lines per bullet, at most four items) not tested against learning there
+  ([note](../../raw/slides-course-material/kosslyn-2012-powerpoint-flaws.md)).
 - Lists hide relations ([bullets and the cost of the list](../concepts/bullets-and-the-cost-of-the-list.md)).
 - Unique descriptive titles ([accessible slides and documents](../concepts/accessible-slides-and-documents.md)).
 - Markdown slide tools ([slide markdown tools](../entities/slide-markdown-tools.md)).
-- Redundant on-screen text harms narrated multimedia but showed no significant effect in one slideshow study
-  ([strand: slides and course material](../syntheses/strand-slides-course-material.md)).
+- Mayer et al. 2018 (196 students, learner-paced GIS slideshow): revealing each step in turn instead of the whole
+  slide at once gave d = 0.34 on transfer, and adding narration that repeated the printed text made no significant
+  difference; the effect is for learner-paced coherent steps, not instructor-timed bullet builds
+  ([note](../../raw/slides-course-material/mayer-slides-redundancy-segmenting.md)).
+- Conflict: Tufte wants dense, side-by-side evidence; Doumont says text-heavy slides that double as reports "fall
+  short of both objectives"; neither is tested ([bullets and the cost of the list](../concepts/bullets-and-the-cost-of-the-list.md)).
 
 ## Generating it from text
 Emit the headline sequence first and check it reads as the argument ([but/therefore spine](but-therefore-spine.md));

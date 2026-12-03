@@ -2,8 +2,8 @@
 title: One new thing per step
 type: pattern
 tags: [structure, sequencing, segmenting, pre-training, layered-diagrams, all-formats]
-sources: [raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/principle-specific-meta-analyses.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md]
-updated: 2026-12-02
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/explorable-explanations/case-explorable-explanations-design-patterns-2014.md, raw/explorable-explanations/case-hart-parable-of-the-polygons.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/alammar-2018-illustrated-transformer.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/principle-specific-meta-analyses.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md]
+updated: 2026-12-03
 ---
 # One new thing per step
 
@@ -45,9 +45,12 @@ built so far.
   (https://jalammar.github.io/illustrated-transformer/).
 
 ## Evidence
-- Segmenting (learner-paced segments): Mayer medians d = 0.70-0.82; an independent meta-analysis of 88
-  comparisons finds a small-to-medium effect. Pre-training: d = 0.46-0.78 (Mayer only)
-  ([segmenting and pre-training](../concepts/segmenting-and-pre-training.md); snippet-level).
+- Segmenting: Mayer's 2021 median d = 0.67 over 7 of 7 tests (2023 chapter, read); independent g = 0.34
+  [0.30, 0.38] over 123 effects (Rey et al. 2019, quoted in Noetel et al. 2022, read in full). Segments set by the
+  instructor g = 0.41 against learner-created segments g = 0.20, so authored steps beat "let the reader chunk it".
+  Pre-training: d = 0.78 over 10 of 10 tests, Mayer only, with Mayer's caveat that it may not apply to high prior
+  knowledge, simple material or learner-paced lessons
+  ([segmenting and pre-training](../concepts/segmenting-and-pre-training.md)).
 - Element interactivity drives intrinsic load ([cognitive load theory](../concepts/cognitive-load-theory.md)).
 - Practitioner consensus: [progressive construction](../concepts/progressive-construction.md),
   [one diagram per concept](../concepts/one-diagram-per-concept.md) (layers), Case's isolate-then-combine

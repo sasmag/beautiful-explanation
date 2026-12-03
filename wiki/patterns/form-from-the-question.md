@@ -3,7 +3,7 @@ title: Form from the question
 type: pattern
 tags: [visual-form, selection, chart-choice, format-selection, slides, all-formats]
 sources: [raw/data-storytelling/ft-visual-vocabulary.md, raw/information-design/few-graph-selection-matrix.md, raw/information-design/holtz-from-data-to-viz.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/munzner-nested-model-and-vad.md, raw/information-design/meirelles-2013-design-for-information.md, raw/information-design/li-friends-dont-let-friends.md, raw/static-visual-formats/roam-back-of-the-napkin-secondary.md, raw/static-visual-formats/lengler-eppler-periodic-table-of-visualization-methods.md, raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md, raw/non-stem-and-professional-explanation/passera-2017-flowcharts-swimlanes-timelines.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Form from the question
 
@@ -28,7 +28,8 @@ constraints, and only then pick a form from that family. One diagram per reader 
    - Non-quantitative passages, by dominant question (Roam): who/what -> portrait, anatomy, cast; how much ->
      chart or unit chart; where -> map, context diagram; when -> timeline; how -> flow or swimlane; why ->
      causal or multi-variable picture.
-   - Lists (Tufte's critique): classify the hidden relation (steps, causes, comparison, parts) and render as
+   - Lists (Tufte's critique; his Wired essay read, the pamphlet not; Doumont adds: lists are for comparable items, five
+     or fewer): classify the hidden relation (steps, causes, comparison, parts) and render as
      flow, causal diagram or table.
 3. **Filters and defaults**:
    - Magnitudes on one aligned axis, sorted by value: bars from zero when ratios matter, dots when the axis

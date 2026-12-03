@@ -2,8 +2,8 @@
 title: Quality rubric for explanations (traceable criteria)
 type: process
 tags: [process, rubric, evaluation, critic, review, checklist]
-sources: [raw/production-processes/distill-review-process-and-worksheet.md, raw/interactive-articles/distill-reviewer-worksheet.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/learning-science/mayer-2017-using-multimedia-for-e-learning.md, raw/learning-science/mayer-2021-principle-tables-secondary.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/learning-science/sundararajan-adesope-2020-seductive-details.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/production-processes/corum-see-think-design-produce-3.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/static-visual-formats/brown-c4-model.md, raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md]
-updated: 2026-12-02
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/production-processes/distill-review-process-and-worksheet.md, raw/interactive-articles/distill-reviewer-worksheet.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/learning-science/mayer-2017-using-multimedia-for-e-learning.md, raw/learning-science/mayer-2021-principle-tables-secondary.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/learning-science/sundararajan-adesope-2020-seductive-details.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/production-processes/corum-see-think-design-produce-3.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/static-visual-formats/brown-c4-model.md, raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md]
+updated: 2026-12-03
 ---
 # Quality rubric for explanations
 
@@ -120,8 +120,9 @@ as a whole. It is meant both for human review and as a set of separate critic pr
   element carries the mechanism ([strand: learning science](../syntheses/strand-learning-science.md)).
 - **Minimal vs dense** (C2, D6 vs Tufte's "to clarify, add detail"): resolve by reader expertise
   ([expertise reversal effect](../concepts/expertise-reversal-effect.md)).
-- **Mayer effect sizes** are smaller in self-paced settings such as web pages; expect C4, C5, D1 to prevent damage
-  more than to produce gains ([cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)).
+- **Mayer effect sizes** are smaller in self-paced settings such as web pages (pooled g = 0.27 learner-paced vs 0.41
+  system-paced, Noetel et al. 2022) and larger for complex material (0.70 vs 0.20); expect C4, C5, D1 to prevent
+  damage more than to produce gains ([cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)).
 - **Rubric fit**: Distill's worksheet is for research articles; its fit to slides and school material is an (assumption).
 
 ## Format-specific additions

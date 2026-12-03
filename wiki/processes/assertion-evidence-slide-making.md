@@ -2,8 +2,8 @@
 title: Assertion-evidence slide making (Michael Alley)
 type: process
 tags: [process, slides, assertion-evidence, headline, presentation]
-sources: [raw/process-layer/alley-craftscicom-ae-tutorial.md, raw/slides-course-material/alley-assertion-evidence-guidelines.md, raw/slides-course-material/garner-alley-2013-slide-design-study.md, raw/accessible-and-inclusive-explanations/microsoft-accessible-powerpoint.md, raw/tooling/slide-tools-readmes.md]
-updated: 2026-12-02
+sources: [raw/process-layer/alley-craftscicom-ae-tutorial.md, raw/slides-course-material/alley-assertion-evidence-guidelines.md, raw/slides-course-material/garner-alley-2013-slide-design-study.md, raw/slides-course-material/alley-2006-sentence-headlines.md, raw/accessible-and-inclusive-explanations/microsoft-accessible-powerpoint.md, raw/tooling/slide-tools-readmes.md]
+updated: 2026-12-03
 ---
 # Assertion-evidence slide making
 
@@ -12,8 +12,9 @@ for technical talks. Included because slides and course material are a target fo
 slide-making *process* (as opposed to slide-design rules) the wiki has a source for.
 
 **Source quality: thin.** The approach's tutorial (craftscicom.org, linked from assertion-evidence.org) and
-landing pages were read only through a summarising fetch tool; the guideline numbers come from search snippets
-of university pages citing Alley's book. No first-person account of how a particular deck was made was found,
+landing pages were read only through a summarising fetch tool; the headline rules were re-checked on 2026-12-03
+against Alley's own ASEE papers (two-line sentence headline, bold sans serif, left-justified, visual evidence
+instead of bullets), but the 15-words-per-minute figure remains a snippet and Alley's book was not read. No first-person account of how a particular deck was made was found,
 and no team process. Treat this page as a documented recipe, not an observed practice.
 
 ## Steps and artefacts
@@ -22,7 +23,7 @@ and no team process. Treat this page as a documented recipe, not an observed pra
 |---|---|---|---|---|
 | 1 | Unlearn the default | Understand why the default bullet-list layout encourages too much text and shrinks graphics | - | [tutorial](../../raw/process-layer/alley-craftscicom-ae-tutorial.md) |
 | 2 | Write the messages | Write the talk's main messages as complete sentences that together tell a coherent story; the approach "calls on you to filter noise" by fixing the messages first | ordered list of assertions | tutorial; landing pages |
-| 3 | One message per slide | Each message becomes a slide headline: full sentence, flush left, at most two lines (snippet-level) | headline sequence | tutorial; [guidelines](../../raw/slides-course-material/alley-assertion-evidence-guidelines.md) |
+| 3 | One message per slide | Each message becomes a slide headline: full sentence, flush left, at most two lines (confirmed in Alley et al. 2006 and Garner and Alley 2013) | headline sequence | tutorial; [guidelines](../../raw/slides-course-material/alley-assertion-evidence-guidelines.md) |
 | 4 | Evidence | Support each headline with visual evidence (photo, drawing, graph, equation) "rather than bulleted lists"; words only where needed; a reading-pace guideline of no more than 15 words per minute is reported (snippet-level) | slide body | tutorial; guidelines |
 | 5 | Notes | Secondary detail moves into speaker notes | notes | tutorial |
 | 6 | Practise | Explain the evidence "by fashioning sentences on the spot (after planning and practice)" rather than reading text | rehearsed talk | tutorial (step heading via fetch tool) |
@@ -39,10 +40,10 @@ forces the author to decide what the slide asserts; the same "find the clear tho
 [Kurzgesagt](../entities/kurzgesagt.md) call hardest ([common shape](common-shape.md)).
 
 ## Evidence for the result
-Garner and Alley 2013 (110 engineering students): better comprehension, fewer misconceptions and lower perceived
-load with assertion-evidence slides; an earlier study found conventional slides better for immediate recall of
-simple statistics; small studies by the approach's proponents, read at abstract level
-([concept page](../concepts/assertion-evidence-slide.md)).
+Garner and Alley 2013 (110 engineering students, read in full): essay d = 0.81, misconceptions d = 0.47, delayed
+test d = 0.89, lower perceived effort; an earlier study found no loss on facts shown on both slide sets but
+worse recall of details that appeared only on the other group's slides; small studies by the approach's
+proponents on one causal-process topic ([concept page](../concepts/assertion-evidence-slide.md)).
 
 ## What transfers to generating explanations (assumption)
 - The order maps one-to-one onto a generator: emit the headline sequence, check it reads as the argument

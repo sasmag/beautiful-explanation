@@ -2,8 +2,8 @@
 title: Contrasting cases
 type: pattern
 tags: [strategy, comparison, concept-teaching, contrastive, all-formats]
-sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/non-stem-and-professional-explanation/spiro-1988-cognitive-flexibility-theory.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md]
-updated: 2026-12-02
+sources: [raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/explanation-structure/tennyson-park-1980-examples-nonexamples.md, raw/explanation-structure/miller-2019-explanation-social-sciences.md, raw/explanation-structure/gentner-1983-structure-mapping.md, raw/non-stem-and-professional-explanation/spiro-1988-cognitive-flexibility-theory.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md]
+updated: 2026-12-03
 ---
 # Contrasting cases
 
@@ -46,9 +46,12 @@ Variants:
 - Bansho boards place several solutions side by side ([zukai and bansho](../concepts/zukai-and-bansho.md)).
 
 ## Evidence
-- Schwartz and Bransford 1998 ("a time for telling"): analysing contrasting cases before a lecture beat
-  summary-then-lecture on a week-later prediction task; cases without telling also did worse. Alfieri et
-  al. 2013 meta-analysis: comparing cases about d = .50, with heterogeneity; excerpt-level details
+- Schwartz and Bransford 1998 ("a time for telling", full paper read): analysing contrasting cases before
+  a lecture or text beat summarising-then-lecture on a prediction task one to two weeks later; analysing the
+  cases twice with no telling also did worse. Samples of 18-36 college students; interaction statistics
+  only, no effect sizes. Schwartz et al. 2011: eighth-graders, inventing from cases before being told gave
+  d about .3 on deep-structure recall and transfer, none on word problems. Alfieri et al. 2013
+  meta-analysis: comparing cases about d = .50, with heterogeneity; abstract-level only
   ([contrasting cases](../concepts/contrasting-cases.md)).
 - Example/non-example sets prevent under- and over-generalisation (Tennyson and Park review, seen through
   later papers) ([examples and non-examples](../concepts/examples-and-non-examples.md)).
@@ -57,7 +60,9 @@ Variants:
 - Alignment highlights differences ([structure mapping and analogy](../concepts/structure-mapping-and-analogy.md)).
 - Cognitive flexibility theory recommends criss-crossing cases in ill-structured domains
   ([cognitive flexibility](../concepts/cognitive-flexibility-and-ill-structured-domains.md)).
-- All strand notes here are abstract or snippet level.
+- The Schwartz papers and Park & Tennyson (conference version) were read in full or in large part on
+  2026-12-03; the Alfieri meta-analysis, the Tennyson & Park review and Miller 2019 here are still abstract or
+  snippet level.
 
 ## Generating it from text
 Extract the principle and the variable it turns on; generate or select 2-6 cases that differ only in that

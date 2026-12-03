@@ -3,7 +3,7 @@ title: Richard E. Mayer
 type: entity
 tags: [learning-science, person, multimedia-learning, educational-psychology]
 sources: [raw/learning-science/mayer-2017-using-multimedia-for-e-learning.md, raw/learning-science/mayer-2021-principle-tables-secondary.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/learning-science/animation-meta-analyses-and-learner-control.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Richard E. Mayer
 
@@ -31,14 +31,15 @@ instruction.
 ## Method, and how to read his numbers
 
 Mayer's programme is a long series of small randomised experiments: a short lesson (how lightning
-forms, how a pump works, how brakes work - examples recalled, unverified), two versions differing
+forms, how a pump works, how brakes work - confirmed as examples in the 2023 chapter, which also names generators), two versions differing
 in one design feature, tests of retention and of transfer. He reports, per principle, how many
 tests came out positive and the **median** effect size, and treats d above 0.40 as educationally
 important.
 
 Three cautions:
 1. The medians differ between his own publications (redundancy 0.87 versus 0.10; pre-training
-   0.46 versus 0.78).
+   0.46 versus 0.78). His 2023 chapter (read) prints the 2021 values: redundancy 0.10, pre-training
+   0.78; the 0.87 and 0.46 are 2017 snippet figures, unverified.
 2. A meta-analysis of the studies he authored (181 studies, 1990-2022) pools them at g = 0.37
    with a decline over time; an overview of 29 reviews confirms the direction of most
    principles.

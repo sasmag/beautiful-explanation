@@ -2,8 +2,8 @@
 title: Expertise reversal effect (why no explanation fits everyone)
 type: concept
 tags: [learning-science, expertise-reversal, prior-knowledge, audience, adaptivity, cognitive-load]
-sources: [raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/barbieri-2023-worked-examples.md]
-updated: 2026-12-02
+sources: [raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/barbieri-2023-worked-examples.md]
+updated: 2026-12-03
 ---
 # Expertise reversal effect
 
@@ -17,11 +17,36 @@ reconcile it with what they know - pure extraneous load.
 
 ## Evidence
 
-A 2025 meta-analysis (Tetzlaff, Simonsmeier, Peters & Brod; 60 studies, 176 effect sizes, about
+Read in full or in part on 2026-12-03:
+
+- **Kalyuga 2007** (narrative review, not a meta-analysis): the effect is framed as redundancy -
+  information that is essential for novices becomes redundant for people with the schemas.
+  Longitudinal studies that trained the *same* learners from novice to expert show the reversals
+  directly: the advantage of integrated or diagram-plus-narration formats disappeared and reversed;
+  worked examples beat problem solving early and lost to it later (for more complex circuits);
+  exploratory learning eventually overtook worked examples. Added pictures helped low-knowledge
+  learners and were redundant for high-knowledge ones, but only for material with manageable
+  intrinsic load (two parameters at a time). For static versus animated pictures, lower-prerequisite
+  learners did better with static pictures on questions needing mental simulation; high-prerequisite
+  learners were equal.
+- **Pooled evidence for multimedia-design principles is mixed** (Noetel et al. 2022, overview of
+  29 reviews): some reviews found larger benefits for low-prior-knowledge learners
+  (Sundararajan & Adesope 2020; Kaushal & Panda 2019), others the reverse (Rey et al. 2019; Richter
+  et al. 2016); the pooled prior-knowledge moderator was not significant (30 pooled effects,
+  p = 0.14). The authors say the narrative reviews' expertise reversal "was not robust across
+  meta-analyses" and warn of type-I error from many moderator tests.
+- **Sequencing studies**: He, Fiorella & Lemons (2025) found problem-first better for *lower*
+  prior-knowledge biology students and instruction-first better for higher-knowledge biochemistry
+  students on near transfer, the opposite of the simple expertise-reversal prediction, with small
+  effects and population confounded with prior knowledge
+  (raw/learning-science/he-fiorella-lemons-2025-instruction-first-or-problem-first.md).
+
+Not read: the 2025 meta-analysis below. (Tetzlaff, Simonsmeier, Peters & Brod; 60 studies, 176 effect sizes, about
 6,000 participants) finds the effect robust across contexts and of medium size, stronger in
 higher education, weaker in language and humanities content. Important asymmetry: **the benefit
 of giving novices support is larger than the benefit of withholding it from experts.** Known here
-only through blog summaries (raw/learning-science/kalyuga-expertise-reversal-effect.md).
+only through blog summaries (raw/learning-science/kalyuga-expertise-reversal-effect.md); not
+confirmed in a primary text.
 
 Strength: well replicated as an interaction; the size for any one technique is less certain.
 
@@ -29,11 +54,11 @@ Strength: well replicated as an interaction; the size for any one technique is l
 
 | Helps novices | For experts becomes | Status in this wiki |
 |---|---|---|
-| Worked examples instead of problems | slower than just solving | [worked examples](worked-examples-and-fading.md); specifics unverified |
-| Explanatory text integrated into the diagram | redundant clutter | [signaling and contiguity](signaling-and-contiguity.md); unverified |
+| Worked examples instead of problems | slower than just solving | [worked examples](worked-examples-and-fading.md); confirmed in Kalyuga 2007 (longitudinal studies, electrical-circuit tasks) |
+| Explanatory text integrated into the diagram | redundant clutter | [signaling and contiguity](signaling-and-contiguity.md); confirmed in Kalyuga 2007 for integrated diagram-plus-text formats after training |
 | Step-by-step segmentation, pre-taught vocabulary | tedious | assumption |
 | Fixed linear path | constraint; experts profit from control over pace, order, selection | learner-control chapter, see [interactivity evidence](learner-control-and-interactivity-evidence.md) |
-| Concrete instances before the general statement | detour | assumption |
+| Concrete instances before the general statement | detour | partly confirmed: added iconic pictures redundant for high-knowledge learners (Kalyuga 2007); the specific "concrete before general" case is assumption |
 
 "Expert" here means *relative to this content*: a physicist is a novice for a page on immunology.
 
@@ -58,8 +83,10 @@ Strength: well replicated as an interaction; the size for any one technique is l
 4. **Offer a fast path**: a one-paragraph statement plus the key figure at the top, for readers
    who only need the delta.
 5. **A one-question diagnostic** at the start ("which of these would you predict?") can route
-   readers, and doubles as a [prediction prompt](prediction-before-reveal.md) (assumption: not
-   tested in the sources).
+   readers, and doubles as a [prediction prompt](prediction-before-reveal.md). Precedent: Kalyuga
+   (2007) describes a rapid diagnostic in which a learner sees a task briefly and indicates the
+   first solution step, correlating with traditional knowledge tests; the use as a router on an
+   explanation page is untested (assumption).
 6. **Evaluation consequence**: test generated explanations on readers of the intended level. An
    expert reviewer's judgement of clarity is biased in both directions - they fill gaps a novice
    cannot, and are annoyed by scaffolding a novice needs.

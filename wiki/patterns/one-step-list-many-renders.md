@@ -3,7 +3,7 @@ title: One step list, many renders
 type: pattern
 tags: [structure, steps-as-data, scrollytelling, stepper, slides, accessibility, system]
 sources: [raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/reuters-graphics-components-scroller.md, raw/data-storytelling/pudding-svelte-starter-and-process-secondary.md, raw/data-storytelling/vallandingham-2015-so-you-want-to-build-a-scroller.md, raw/data-storytelling/bostock-2014-how-to-scroll.md, raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md, raw/data-storytelling/mckenna-2017-visual-narrative-flow.md, raw/data-storytelling/zhi-2019-linking-and-layout.md, raw/slides-course-material/duarte-slidedocs.md, raw/llm-generated-explanations/learn-your-way-google.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # One step list, many renders
 
@@ -53,7 +53,7 @@ stepper, a stack of static figures, a slide deck, a read-alone slidedoc or a no-
   (abstract-level) ([scroller vs stepper](../concepts/scroller-vs-stepper.md)). Kosara critiques
   scrollytelling as brittle ([critiques of the explainer canon](../concepts/critiques-of-the-explainer-canon.md)).
 - Deck types: [slidedocs and deck audience types](../concepts/slidedocs-and-deck-audience-types.md)
-  (synthesis; Duarte snippet-level). Redundancy rules apply to narrated slides, not to read documents.
+  (synthesis; Duarte's web pages read, the ebook not; Doumont independently argues for a companion document). Redundancy rules apply to narrated slides, not to read documents.
 - One grounded source for several representations: Learn Your Way (n = 60; 78% vs 67%)
   ([Learn Your Way](../entities/learn-your-way.md); search-snippet level).
 - Accessibility: stacked linear fallback and per-step descriptions

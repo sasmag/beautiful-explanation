@@ -2,8 +2,8 @@
 title: Predict, then reveal
 type: pattern
 tags: [strategy, interaction, prediction, retrieval, all-formats]
-sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md]
-updated: 2026-12-02
+sources: [raw/explorable-explanations/case-4-more-design-patterns.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/explorable-explanations/hohman-communicating-with-interactive-articles.md, raw/learning-science/bjork-2011-desirable-difficulties-and-testing-effect.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md, raw/other-traditions-and-critiques/wagenschein-aeschlimann-meschede-2021-socratic.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/explanation-structure/zemla-corral-2024-mechanistic-framing.md]
+updated: 2026-12-03
 ---
 # Predict, then reveal
 
@@ -53,7 +53,12 @@ answer, then show guess and truth together with one sentence explaining the gap.
   ([retrieval practice](../concepts/retrieval-practice-and-desirable-difficulties.md),
   [self-explanation](../concepts/self-explanation.md)); in [ICAP](../concepts/icap-framework.md) terms a
   prediction turns an active widget into a constructive one.
-- Illusion of explanatory depth: people overrate their understanding until asked to explain or predict
+- Illusion of explanatory depth (Rozenblit and Keil 2002, full paper read 2026-12-03): university students
+  rated their understanding of devices and natural phenomena lower after writing a step-by-step explanation
+  and did not drop further after a diagnostic question; independent raters agreed with the lower ratings.
+  No drop for procedures or narratives. Evidence that explaining deflates overconfidence, not that
+  prediction prompts raise learning (that is Hohman, Brod, retrieval literature above). Zemla and Corral
+  2024 add that mechanistic questions deflate the rating, functional ones do not
   ([illusion of explanatory depth](../concepts/illusion-of-explanatory-depth.md)).
 - Both the explorable and the newsroom camps endorse this one interaction type
   ([strand: data storytelling](../syntheses/strand-data-storytelling.md)).

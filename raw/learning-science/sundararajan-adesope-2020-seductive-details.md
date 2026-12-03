@@ -4,9 +4,22 @@ author: Sundararajan & Adesope
 year: 2020
 url: https://doi.org/10.1007/s10648-020-09522-4
 type: paper
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: search-snippets-only
 ---
+## Update 2026-12-03
+The paper was still not obtainable. Its pooled results are now quoted from Noetel et al. 2022
+(read in full): removing seductive details g = 0.33 [0.18, 0.48], k = 68; persistent details
+g = 0.43 [0.29, 0.57], k = 47; transient details g = 0.12 [-0.33, 0.57], k = 18 (not significant).
+This confirms the press-release statement that constant, on-screen details hurt more than passing
+ones. Noetel also lists S&A among reviews where low-prior-knowledge learners gained more. The
+press-release claims "worse on paper than on screen" and "worse next to relevant diagrams", and the
+unit of k (68 effects vs 58 studies), remain unverified. Mayer's 2023 chapter cites it for coherence
+boundary conditions (strongest for low working memory, system-paced, highly interesting detail).
+A 2023 primary study (Kienitz, Krebs and colleagues, "Seductive details hamper learning even when they do not disrupt", Instructional Science, PMC10176302; introduction and discussion read) calls
+the aggregated effect "of small to moderate size" and finds a diversion mechanism (details that
+students think relevant lengthen processing time and hurt learning).
+
 ## Summary
 Educational Psychology Review 32(3), 707-734. Not opened. Built from the catalogue abstract and
 the Washington State University press release

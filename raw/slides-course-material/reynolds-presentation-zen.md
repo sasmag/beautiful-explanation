@@ -16,5 +16,8 @@ Only search-result summaries of the book (TOC pages, reviews). First edition 200
 - Separate the slide (visual support) from the handout/document that carries detail (assumption: from general knowledge of the book, unverified).
 ## Short quotes (optional, each < 40 words)
 None.
+## Retry log
+2026-12-03: attempts to read presentationzen.com and its blog hosts failed (Cloudflare block, 404 on a guessed archive URL). No primary text read; everything above stays snippet-level.
+
 ## Why it matters for this wiki
 Aesthetic stance for projected decks; pairs with Duarte's slidedoc split.

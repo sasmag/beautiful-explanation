@@ -2,8 +2,8 @@
 title: Attempt before instruction
 type: pattern
 tags: [strategy, productive-failure, bansho, lesson, interactive, slides]
-sources: [raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/kapur-2014-productive-failure.md, raw/other-traditions-and-critiques/bansho-takahashi-kamoda-slides.md, raw/other-traditions-and-critiques/bansho-oct-professionally-speaking-2010.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/learning-science/barbieri-2023-worked-examples.md]
-updated: 2026-12-02
+sources: [raw/learning-science/he-fiorella-lemons-2025-instruction-first-or-problem-first.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/kapur-2014-productive-failure.md, raw/other-traditions-and-critiques/bansho-takahashi-kamoda-slides.md, raw/other-traditions-and-critiques/bansho-oct-professionally-speaking-2010.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/explanation-structure/schwartz-et-al-2011-practicing-vs-inventing.md]
+updated: 2026-12-03
 ---
 # Attempt before instruction
 
@@ -45,8 +45,19 @@ the method as the repair of those naive attempts.
 - Productive failure: Sanderson's recollection of Kapur's study (equal procedural, better conceptual and
   transfer for problem-first) is unverified and conflicts in details with Kapur's own 2015 review; the basic
   design and direction agree ([problem before instruction](../concepts/problem-before-instruction.md)).
-- Schwartz and Bransford 1998: analyse cases, then lecture, beat summary-then-lecture and cases without
-  lecture; the telling is still needed ([contrasting cases](../concepts/contrasting-cases.md)).
+- He, Fiorella and Lemons 2025 (read 2026-12-03; two classroom experiments, same biochemistry lesson):
+  problem-first beat instruction-first on near transfer for lower-knowledge biology students (n = 367) but lost for
+  higher-knowledge biochemistry students (n = 138); no far-transfer effect either time; effects small
+  ([problem before instruction](../concepts/problem-before-instruction.md)).
+- Schwartz and Bransford 1998 (full paper read 2026-12-03; three classroom experiments, 18-36 college
+  students each): analyse cases, then lecture or text, beat summarising a text then lecture, and beat
+  analysing the cases twice with no lecture; the telling is still needed. Students scored near ceiling
+  on true/false verification either way, so the gain is in use (predicting a new experiment), not
+  recognition ([contrasting cases](../concepts/contrasting-cases.md)).
+- Schwartz et al. 2011 (manuscript read): 248 eighth-graders in two experiments; inventing an index from
+  contrasting cases before being told beat tell-and-practice on deep-structure recall (d = .30, .28) and on
+  transfer (d = .33 delayed, .31) with equal word-problem scores and slightly lower in-lesson accuracy.
+  Small-to-moderate effects, physics ratio concepts only.
 - Tension with worked-example research (g = 0.48 for mathematics) and cognitive load theory
   ([worked examples and fading](../concepts/worked-examples-and-fading.md),
   [cognitive load theory](../concepts/cognitive-load-theory.md)); recorded as unresolved in

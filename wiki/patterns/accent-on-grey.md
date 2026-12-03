@@ -2,8 +2,8 @@
 title: Accent on grey
 type: pattern
 tags: [visual-form, colour, emphasis, signaling, layering, all-formats]
-sources: [raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/tufte-principles-secondary.md, raw/information-design/preattentive-and-gestalt-secondary.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/aesthetics/wilke-color-in-dataviz.md, raw/learning-science/principle-specific-meta-analyses.md]
-updated: 2026-12-02
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/tufte-principles-secondary.md, raw/information-design/preattentive-and-gestalt-secondary.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/aesthetics/wilke-color-in-dataviz.md, raw/learning-science/principle-specific-meta-analyses.md]
+updated: 2026-12-03
 ---
 # Accent on grey
 
@@ -38,7 +38,9 @@ stays available. Rank all ink: focus, labels, context, scaffolding.
 - Wilke's accent colour scales in "Fundamentals of Data Visualization" (https://clauswilke.com/dataviz/color-pitfalls.html).
 
 ## Evidence
-- Signaling: d 0.38-0.70, one of the best-supported multimedia principles
+- Signaling: independent pooled g = 0.43 over 209 effects (Schneider et al. 2018, quoted in Noetel et al. 2022,
+  read in full); Mayer's own median d = 0.70 over 26 of 28 tests (2023 chapter, read). Mayer advises using cues
+  "sparingly"; effects may be larger for novices and complex material, though reviews disagree on prior knowledge
   ([signaling and contiguity](../concepts/signaling-and-contiguity.md)).
 - Pre-attentive pop-out of a single distinct hue ([preattentive pop-out and Gestalt grouping](../concepts/preattentive-pop-out-and-gestalt-grouping.md); secondary sources).
 - Tufte's layering and separation, via a secondary distillation ([layering and separation](../concepts/layering-and-separation.md)).

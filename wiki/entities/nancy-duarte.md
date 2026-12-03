@@ -3,7 +3,7 @@ title: Nancy Duarte
 type: entity
 tags: [slides, storytelling, slidedocs, presentation-design]
 sources: [raw/slides-course-material/duarte-sparkline-structure.md, raw/slides-course-material/duarte-slidedocs.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Nancy Duarte
 
@@ -15,7 +15,7 @@ Two ideas matter here:
 - [Slidedocs](../concepts/slidedocs-and-deck-audience-types.md): documents built in slide software to be
   read, not projected, one point per page.
 
-Sourcing: search snippets only, no duarte.com page could be opened
-([sparkline note](../../raw/slides-course-material/duarte-sparkline-structure.md),
-[slidedocs note](../../raw/slides-course-material/duarte-slidedocs.md)). Claims about slide:ology
-(for example diagram methods) were not verified at all.
+Sourcing (2026-12-03): the sparkline claims were checked against the full transcript of her TEDxEast talk (November 2011)
+([sparkline note](../../raw/slides-course-material/duarte-sparkline-structure.md)); the slidedocs claims against three duarte.com pages,
+not the ebook ([slidedocs note](../../raw/slides-course-material/duarte-slidedocs.md)). *Resonate* and *slide:ology* were not read; claims about
+slide:ology (for example diagram methods) were not verified at all.

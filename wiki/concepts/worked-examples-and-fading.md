@@ -2,8 +2,8 @@
 title: Worked examples and fading
 type: concept
 tags: [learning-science, worked-examples, fading, completion-problems, procedural, cognitive-load]
-sources: [raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md]
-updated: 2026-12-02
+sources: [raw/learning-science/renkl-2023-worked-examples-for-ill-structured-content.md, raw/learning-science/fiorella-2023-making-sense-of-generative-learning.md, raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md]
+updated: 2026-12-03
 ---
 # Worked examples and fading
 
@@ -23,8 +23,23 @@ uses up working memory on search, leaving little for noticing the structure of t
   the principle behind each step, combined with fading, helped. Unresolved; plausible moderators
   are prompt format and time on task (assumption).
 
-Strength: strong for well-structured domains (mathematics, physics, programming); evidence for
-ill-structured topics is thinner (assumption - not checked).
+- Mechanism and sequence from Renkl (2023, read): novices solving problems overload working memory
+  and fall back on superficial strategies (copying a solved problem and changing numbers);
+  examples let them grasp the principles first. The classical order is principles first
+  (about 10 minutes), then examples with prompts that relate example parts to principles, then
+  problems. Many learners do not self-explain spontaneously, so prompts are advised.
+- Fiorella (2023, partly read): benefit depends on learners producing principle-based
+  explanations; Atkinson et al. 2003 found prompts to name the probability principle raised transfer;
+  grouping steps by sub-goal (Catrambone 1996) improved explanations and transfer. Instructor
+  explanations can interfere with learner self-explanations.
+- Kalyuga (2007, partly read): the advantage over problem solving vanished and then reversed as
+  the same learners gained experience.
+
+Strength: strong for well-structured domains (mathematics, physics, programming). For ill-structured
+content Renkl reports that worked examples have been tried for arguing, proofs, diagnosis and
+writing, with the caution that the *example's own topic* must be easy or pre-taught, because low
+prior knowledge there hurt learning of the target principle (Hilbert et al.); effect sizes for this
+were not seen.
 
 ## Fading: from example to exercise
 

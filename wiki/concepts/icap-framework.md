@@ -2,8 +2,8 @@
 title: ICAP framework (interactive > constructive > active > passive)
 type: concept
 tags: [learning-science, icap, engagement, interactivity, chi, generative-learning]
-sources: [raw/learning-science/chi-wylie-2014-icap-framework.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md]
-updated: 2026-12-02
+sources: [raw/learning-science/chi-wylie-2014-icap-framework.md, raw/learning-science/noetel-2021-video-improves-learning-in-higher-education.md, raw/learning-science/bisra-2018-self-explanation-and-chi-1994.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/dunlosky-2013-effective-learning-techniques.md]
+updated: 2026-12-03
 ---
 # ICAP framework
 
@@ -11,7 +11,7 @@ updated: 2026-12-02
 learner overtly *does* with learning material, with a prediction attached: the more the activity
 makes the learner generate, the more is learned.
 
-Sourcing: abstract and secondary tables only
+Sourcing: the 2014 paper was read in full on 2026-12-03
 (raw/learning-science/chi-wylie-2014-icap-framework.md).
 
 ## The four modes
@@ -20,19 +20,29 @@ Sourcing: abstract and secondary tables only
 |---|---|---|---|
 | **Passive** | attends, produces nothing | stores | reads, watches |
 | **Active** | manipulates the material without adding to it | integrates | scrolls step by step, clicks "next", drags a slider, highlights, replays |
-| **Constructive** | produces something not contained in the material | infers (label from a Chi et al. 2018 excerpt; not checked in the 2014 text) | predicts an outcome, explains a step, sketches, sets up a case to test an idea |
-| **Interactive** | two people build on each other's constructive contributions | co-infers (confirmed in a secondary summary table; not checked in the 2014 text) | discusses a prompt with a peer; possibly a dialogue with a tutor that responds to the learner's own ideas |
+| **Constructive** | produces something not contained in the material | infers (confirmed in the 2014 paper) | predicts an outcome, explains a step, sketches, sets up a case to test an idea |
+| **Interactive** | two people build on each other's constructive contributions (a partner who only listens does not count) | co-infers (confirmed in the 2014 paper) | discusses a prompt with a peer; possibly a dialogue with a tutor that responds to the learner's own ideas |
 
-The page-specific column is our mapping (assumption), except "pausing a video = active", which
-secondary summaries give.
+The page-specific column is our mapping (assumption), except "pausing a video = active", and
+"highlighting = active", which the 2014 paper itself lists. The paper restricts *active* to motoric
+actions that focus attention on selected material; reading aloud in full is judged closer to
+passive, so a click that merely advances the page does not obviously qualify.
 
 **ICAP hypothesis:** learning increases I > C > A > P.
 
 ## Evidence and criticism
 
-- The 2014 paper supports the ordering by re-reading a large number of prior studies through the
-  four categories; this is a re-classification of existing evidence rather than one decisive
-  experiment (characterisation unverified).
+- The 2014 paper supports the ordering with (a) one new four-mode lab study (Menekse et al. 2013,
+  materials science: read, read-and-highlight, interpret a graph, interpret it with a peer), where
+  learning rose by roughly 8-10% per mode and easy multiple-choice items showed no differences;
+  (b) two earlier studies re-read as three-mode comparisons (Coleman et al. 1997; Gobert & Clement
+  1999); (c) pairwise comparisons for note-taking, concept mapping and self-explaining; and (d)
+  classroom studies. These were chosen by the authors; it is a re-reading of existing evidence plus
+  one experiment, not a pooled estimate.
+- The paper names its own **overriding factors**: shallow recall tests do not discriminate the modes;
+  rare domains (arbitrary-rule procedures such as English articles) show no engagement benefit;
+  and tasks inside one mode differ (pairs who *invented* a method learned more than pairs who
+  compared and contrasted cases, both interactive).
 - The best-quantified rung is constructive versus passive:
   [self-explanation](self-explanation.md) g = 0.55; practice testing g = 0.5-0.7
   ([retrieval practice](retrieval-practice-and-desirable-difficulties.md)).
@@ -41,7 +51,11 @@ secondary summaries give.
   ([interactivity evidence](learner-control-and-interactivity-evidence.md)).
 - Counter-findings: at least one experimental test reported the reverse ordering, with passive
   learners doing best; its authors suggest task complexity and learner preparedness as boundary
-  conditions.
+  conditions (reported by a search summary; the study was not identified or read).
+- A related pooled result: in Noetel et al. 2021 (105 randomised trials, read), video gave no
+  benefit when the comparison teaching was more interactive (g = -0.07) and a benefit of g = 0.33
+  when interactivity was equal; the authors read this as consistent with ICAP, but it is
+  correlational evidence about a different construct.
 - Conceptual critique: the classification uses overt behaviour, but a silent reader may be
   explaining to themselves, and a busy clicker may be thinking about nothing.
 

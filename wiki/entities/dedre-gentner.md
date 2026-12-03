@@ -3,11 +3,11 @@ title: Dedre Gentner
 type: entity
 tags: [explanation-structure, analogy, cognitive-science, structure-mapping]
 sources: [raw/explanation-structure/gentner-1983-structure-mapping.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Dedre Gentner
 
-Cognitive scientist; author of the **structure-mapping theory** of analogy (Cognitive Science, 1983) and co-builder, with Ken Forbus, of the Structure-Mapping Engine (1986), still in use per a 2025 retrospective ([note](../../raw/explanation-structure/gentner-1983-structure-mapping.md); seen via excerpts and secondary summaries only).
+Cognitive scientist; author of the **structure-mapping theory** of analogy (Cognitive Science, 1983) and co-builder, with Ken Forbus, of the Structure-Mapping Engine (1986), still in use per a 2025 retrospective ([note](../../raw/explanation-structure/gentner-1983-structure-mapping.md); the 1983 paper was read in full on 2026-12-03; the SME date and the 2025 retrospective are from secondary excerpts).
 
 ## What to take from her work
 

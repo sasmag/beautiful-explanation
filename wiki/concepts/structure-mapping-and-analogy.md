@@ -3,7 +3,7 @@ title: Structure-mapping and explanatory analogy
 type: concept
 tags: [explanation-structure, analogy, structure-mapping, gentner, side-by-side]
 sources: [raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/glynn-twa-and-richland-2007-analogy-supports.md, raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Structure-mapping and explanatory analogy
 
@@ -11,7 +11,8 @@ updated: 2026-12-02
 precisely enough to build and test one. An analogy maps a familiar **base** domain onto the
 **target** being explained; what is carried over is the base's **system of relations**, not the
 properties of its objects ([note](../../raw/explanation-structure/gentner-1983-structure-mapping.md)).
-All sources for this page were seen as excerpts only.
+The 1983 paper was read in full on 2026-12-03 (scan, read page by page); Glynn and Richland et al. are still excerpt level.
+The paper is a theory paper with informal observations, not a test of whether analogies built this way teach better.
 
 ## The theory in four statements
 
@@ -35,12 +36,16 @@ All sources for this page were seen as excerpts only.
 | Abstraction | (base has few) | many | "the atom is a central-force system" | the principle itself; where the explanation should end |
 | Anomaly | few | few | "coffee is like the solar system" | none |
 
-A fifth case appears in Gentner's later work: **mere appearance** - attributes shared, relations not
-(unverified, recalled). It is the dangerous one for visual explanation, because a picture that
-*looks* like the target invites the reader to transfer behaviour that is not there.
+Gentner's paper also names a fifth case, **mere appearance** - attributes shared, relations not ("a
+sunflower looks like the sun"; "the symbol for infinity is a sidewise 8"). Such matches can be
+appealing and locally useful but their explanatory power is "sharply limited" (confirmed in the 1983
+text, Table 1 and p. 161). It is the dangerous one for visual explanation, because a picture that
+*looks* like the target invites the reader to transfer behaviour that is not there. The paper also says
+the contrast between analogy and literal similarity is "a continuum, not a dichotomy".
 
-The "analogical shift" conjecture orders these as a learning path: similar instance -> analogy ->
-abstraction. That is the same direction as [concrete before abstract](concrete-before-abstract.md)
+The "analogical shift" conjecture (an informal observation in the paper, not a tested result; water
+flowing through a pipe: hose, then train, then colliding balls, then Bernoulli) orders these as a learning
+path: similar instance -> analogy -> abstraction. That is the same direction as [concrete before abstract](concrete-before-abstract.md)
 and [concreteness fading](concreteness-fading.md).
 
 ## Building an analogy that passes the test
@@ -84,9 +89,9 @@ For a page or slide this gives a layout (assumption, derived from those supports
 ## Analogy and comparison are the same mechanism
 
 Comparing two cases aligns their structures and makes "alignable differences" - different values in
-the same role - stand out. That is why [contrasting cases](contrasting-cases.md) and
+the same role - stand out (the alignable-difference claim is from later work, not the 1983 paper, and was not rechecked). That is why [contrasting cases](contrasting-cases.md) and
 [examples and non-examples](examples-and-non-examples.md) work, and why the case-comparison
-literature reports sizeable effects (about d = 0.5 in Alfieri et al. 2013, 57 experiments;
+literature reports sizeable effects (about d = 0.5 in Alfieri et al. 2013, 57 experiments, abstract-level only;
 [note](../../raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md)).
 
 ## Tension with other pages

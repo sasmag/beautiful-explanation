@@ -4,9 +4,26 @@ author: Richard E. Mayer (with L. Fiorella on the handbook chapters)
 year: 2021
 url: https://www.cambridge.org/core/books/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning/F29A19FCD34C542806F736E0661C05F5
 type: book
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: search-snippets-only
 ---
+## Update 2026-12-03 (corrections after reading)
+- The PMC article PMC7940870 named below is **not a Mayer review**: it is Castro-Alonso, de Koning,
+  Fiorella & Paas (2021), "Five strategies for optimizing instructional materials: instructor- and
+  learner-managed cognitive load", Educational Psychology Review 33, 1379-1407 (title and authors
+  read on the PMC page). The earlier "PMC review table" figures (coherence 18 of 19 at 0.86;
+  signaling 26 of 28 at 0.70; redundancy 8 of 12 at 0.10) are in fact Mayer's own Table 2 in his
+  2023 handout chapter, now read in full: see mayer-2023-research-based-principles-handout.md.
+- That handout also gives, as Mayer (2021) medians: spatial contiguity 9 of 9, 0.82; temporal
+  contiguity 8 of 8, 1.31; segmenting 7 of 7, 0.67; pre-training 10 of 10, 0.78; modality 18 of 19,
+  1.00; voice 6 of 7, 0.74; multimedia 13 comparisons, 1.35.
+- Still unverified (not in the handout): the Handbook chapter figures coherence 23 of 23 at 0.86,
+  signaling 24 of 28 at 0.41, segmenting 0.82 over nine experiments, voice 0.78 and multimedia
+  1.39 over 11 comparisons (Mayer 2009), and the instructional-video article's 14 principles.
+  Treat these as snippet-level; the Handbook, 2009 book and JARMAC article were not opened.
+- Fetch status of the note remains search-snippets-only for the sources named in the Summary;
+  the fully read chapter has its own note.
+
 ## Summary
 A collecting note for figures from Mayer's later tallies, none of which could be opened (Cambridge,
 PMC and the handout host were unreachable). Everything here is from search-result excerpts of:

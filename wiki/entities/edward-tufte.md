@@ -2,8 +2,8 @@
 title: Edward Tufte
 type: entity
 tags: [information-design, person, statistics, book-design, minimalism]
-sources: [raw/information-design/tufte-principles-secondary.md, raw/information-design/tufte-css.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/bateman-2010-useful-junk-and-few-2011.md]
-updated: 2026-12-02
+sources: [raw/information-design/tufte-principles-secondary.md, raw/information-design/tufte-css.md, raw/information-design/wilke-2019-fundamentals-of-data-visualization.md, raw/information-design/bateman-2010-useful-junk-and-few-2011.md, raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md]
+updated: 2026-12-03
 ---
 # Edward Tufte
 
@@ -61,4 +61,4 @@ wordings are as given there.
 Tufte's pamphlet on PowerPoint argues bullets are "faux analytical" and leave relationships between
 items unstated; the Columbia accident board's report cited his analysis. Details and the contrast with
 assertion-evidence: [Bullets and the cost of the list](../concepts/bullets-and-the-cost-of-the-list.md).
-Sourced from search snippets only ([note](../../raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md)).
+His own Wired essay "PowerPoint Is Evil" (2003) was read on 2026-12-03 (about 40 words per business slide, "about eight seconds' worth of silent reading"; one table split into six slides using 2.9 times the area); the pamphlet and the "faux analytical" passage remain secondhand ([note](../../raw/slides-course-material/tufte-cognitive-style-of-powerpoint.md)).

@@ -2,8 +2,8 @@
 title: Animation versus static graphics (congruence and apprehension)
 type: concept
 tags: [learning-science, animation, static-graphics, small-multiples, tversky, congruence, apprehension]
-sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md]
-updated: 2026-12-02
+sources: [raw/learning-science/tversky-2002-animation-can-it-facilitate.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/animation-meta-analyses-and-learner-control.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md]
+updated: 2026-12-03
 ---
 # Animation versus static graphics
 
@@ -13,7 +13,8 @@ says we give up, and what replaces it.
 ## Tversky, Morrison & Betrancourt (2002): "Animation: can it facilitate?"
 
 [Barbara Tversky](../entities/barbara-tversky.md) and colleagues reviewed the studies claiming
-that animated graphics teach better than static ones and found the claim unsupported at the time:
+that animated graphics teach better than static ones and found the claim unsupported at the time (read in full on 2026-12-03; a narrative review with no
+pooled effect sizes):
 
 - Where animation won, the two conditions were **not informationally equivalent** - the animation
   showed more (e.g. intermediate states the static version omitted), or the animated condition
@@ -28,21 +29,34 @@ that animated graphics teach better than static ones and found the claim unsuppo
   animation makes impossible because the earlier state has vanished.
 - **Interactivity** - stopping, replaying, controlling speed, zooming, changing viewpoint - may
   overcome animation's problems.
-- Animation remains useful for other jobs, such as keeping the viewer oriented during a
-  transition or reorientation.
+- Animation remains useful for other jobs, such as real-time reorientation in time and space (the
+  abstract's wording); they also suggest it may suit qualitative aspects of motion and "microsteps"
+  (exact sequence and timing), while saying whether it beats statics there "is unknown".
+- Concrete studies behind the verdict (see the raw note): Baek & Layne's dashed-line speed animation
+  beat a static *table*, so nothing follows about animation; Byrne et al. found algorithm animation
+  no better than making predictions with static graphics; Palmiter & Elkerton found animation users
+  faster in training but slower at test and worse after a week than text users.
+- Design advice from the paper: animations should "lean toward the schematic and away from the
+  realistic", be annotated (arrows, highlighting), and be learner-controllable. They add that arrows
+  on a static diagram can indicate sequence and direction of motion, so clever statics "may be just
+  as effective".
+- The authors flag one counter-case to the discrete-steps claim: for atomic analog substeps such
+  as turning gears, mental animation may itself be analog (Schwartz & Black 1996).
 
-(Definitions paraphrased from excerpts; see the raw note.)
+(Definitions are now taken from the paper's own text, not excerpts.)
 
 ## What later meta-analyses found
 
 | Study | Scope | Result |
 |---|---|---|
-| Hoffler & Leutner 2007 | 26 studies, 76 comparisons | d = 0.37 for animation; 0.40 when representational; 0.76 for realistic video-based |
-| Berney & Betrancourt 2016 | 140 comparisons | g = 0.226; larger with audio commentary (0.336), system pacing (0.309), no accompanying text (0.883) |
+| Hoffler & Leutner 2007 | 26 studies, 76 comparisons | d = 0.37 for animation; 0.40 when representational (g = 0.40, k = 59, confirmed in Noetel et al. 2022); **g = -0.05 (k = 17) when merely decorational**; 0.76 for realistic video-based (snippet) |
+| Berney & Betrancourt 2016 | 61 studies (Noetel) / 140 comparisons (snippet) | g = 0.23 [0.12, 0.33] (confirmed in Noetel et al. 2022); moderators 0.336 (audio), 0.309 (system pacing), 0.883 (no accompanying text) are snippet-level |
 | Castro-Alonso et al. 2019 | 82 effect sizes | g = 0.23 |
 | Ploetzner et al. 2021 | - | animation better when the *specifics of change* must be learned: simple features g = 0.340, complex g = 0.647 |
 
-So the 2002 scepticism was partly overturned: there is a small average advantage, concentrated
+Noetel et al. (2022) summarise the three animation reviews (Berney & Betrancourt 2016, Hoffler &
+Leutner 2007, Kaushal & Panda 2019) as "small benefits from adding animations ... and only if they
+communicated meaning". So the 2002 scepticism was partly overturned: there is a small average advantage, concentrated
 where **motion itself is the content** (how a mechanism moves, a trajectory, a procedure of
 hand movements). Whether these comparisons meet Tversky's equivalence standard could not be
 checked (unverified). Tversky's "interactivity fixes it" remains a hypothesis: see

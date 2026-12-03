@@ -4,9 +4,23 @@ author: various
 year: 2018
 url: https://www.doi.org/10.1007/S10648-018-9456-4
 type: paper
-accessed: 2026-12-02
+accessed: 2026-12-03
 fetched: search-snippets-only
 ---
+## Update 2026-12-03
+None of the five reviews was opened, but their pooled figures are now quoted from a document that
+was read in full, Noetel et al. 2022 (noetel-2022-multimedia-design-overview-of-reviews.md):
+- Segmenting (Rey et al. 2019): g = 0.34 [0.30, 0.38], k = 123 effect sizes - the "0.36" below
+  from a secondary source is not what Noetel quotes; instructor-set segmentation g = 0.41, learner-
+  set g = 0.20.
+- Signaling (Schneider et al. 2018): g = 0.43 [0.35, 0.50], k = 209 (the 0.38 figure is Alpizar et
+  al. 2020, listed but not quoted by Noetel).
+- Spatial contiguity (Schroeder & Cenkci 2018): g = 0.63 [0.55, 0.71], k = 58 - confirmed.
+- Modality: Reinwein 2012 g = 0.38 (k = 86), 0.20 after publication-bias adjustment; Wang/Xie/Li
+  d = 0.43-0.44 below remains snippet-level. Noetel and Mayer both say the benefit shrinks when
+  self-paced.
+- The reversed modality effect in self-paced settings (Tabbers et al. 2004) is still unverified.
+
 ## Summary
 A collecting note for meta-analyses on single multimedia principles. None was opened; figures are
 from abstracts shown in search results. The URL above is the DOI of the segmenting meta-analysis

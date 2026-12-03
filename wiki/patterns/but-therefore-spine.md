@@ -3,7 +3,7 @@ title: But/therefore spine
 type: pattern
 tags: [structure, narrative, sequencing, transitions, all-formats]
 sources: [raw/explanation-structure/olson-abt-and-parker-stone.md, raw/explanation-structure/loewenstein-1994-information-gap.md, raw/explorable-explanations/case-how-i-make-explorable-explanations.md, raw/explorable-explanations/case-evolution-of-trust.md, raw/slides-course-material/duarte-sparkline-structure.md, raw/production-processes/storybench-pudding-structures-stories.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # But/therefore spine
 
@@ -33,8 +33,8 @@ Join every step of an explanation causally, as problem -> therefore solution -> 
   cliffhanger transitions (https://ncase.me/trust/).
 - [Distill](../entities/distill-pub.md) momentum: gradient descent works, but fails in badly scaled valleys, therefore momentum
   (https://distill.pub/2017/momentum/).
-- Duarte's sparkline analysis of great talks (https://www.duarte.com/resources/secret-structure-great-talks/;
-  snippet-level).
+- Duarte's sparkline analysis of great talks (https://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks;
+  full transcript read 2026-12-03; analysis of MLK and Jobs, not a test).
 
 ## Evidence
 - Craft frameworks, not experiments: Olson's ABT and the Parker/Stone "therefore or but" rule

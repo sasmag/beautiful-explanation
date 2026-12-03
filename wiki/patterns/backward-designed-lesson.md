@@ -3,7 +3,7 @@ title: Backward-designed lesson
 type: pattern
 tags: [slides, course-material, lesson, instructional-design, uniform-template]
 sources: [raw/slides-course-material/wiggins-mctighe-backward-design.md, raw/slides-course-material/gagne-nine-events.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md, raw/interactive-articles/seeing-theory.md, raw/interactive-articles/setosa-explained-visually.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Backward-designed lesson
 
@@ -20,12 +20,14 @@ shape so readers learn the interface once and each unit stands alone.
 - A uniform template is easier to generate and navigate; a narrative arc may be more memorable (assumption);
   use templates for reference-like grids, arcs for single big ideas.
 - Gagné (present then practise) vs Merrill and 4C/ID (task first) disagree on order inside a lesson.
+- Wiggins and McTighe say backward design is meant for units, not isolated lessons (their 2012 overview); a single lesson
+  deck is applying it below its stated scale.
 
 ## How it works
 1. **Backward design**: desired results -> acceptable evidence (write the check questions) -> activities.
 2. **Spine**: a whole task or problem ([attempt before instruction](attempt-before-instruction.md)).
 3. **Per lesson (Gagné order as a checklist)**: gain attention ([concrete hook](concrete-hook.md)), state the
-   objective, recall prior knowledge, present content as [assertion-evidence slides](assertion-evidence-slide.md),
+   objective (or, per Merrill, show the whole task as a worked demonstration), recall prior knowledge, present content as [assertion-evidence slides](assertion-evidence-slide.md),
    guidance, elicit performance (prediction or exercise), feedback, assess, support retention
    ([self-explanation and recall prompts](self-explanation-and-recall-prompts.md)).
 4. **Uniform unit**: two or three sentences, one experiment-style visual, one instruction, formula last.
@@ -38,9 +40,12 @@ shape so readers learn the interface once and each unit stands alone.
 - Setosa's short pages, each about six beats ending in a playground (https://setosa.io/ev/).
 
 ## Evidence
-- Frameworks known only through snippets of teaching-centre and wiki pages
-  ([instructional design models for course sequencing](../concepts/instructional-design-models-for-course-sequencing.md));
-  no evidence that these sequencing models beat ad hoc order for generated decks (open,
+- Merrill 2002 and the 2012 backward-design overview were read first-hand; Gagné through an open secondary paper;
+  4C/ID through a related conference paper
+  ([instructional design models for course sequencing](../concepts/instructional-design-models-for-course-sequencing.md)).
+  None reports outcome evidence for the sequence: Merrill states his principles are a synthesis with no empirical
+  review, the Gagné secondary paper reports a perception study, and the 4C/ID adaptive studies are small. No evidence
+  that these sequencing models beat ad hoc order for generated decks (open,
   [strand: slides and course material](../syntheses/strand-slides-course-material.md)).
 - Uniform template vs narrative arc: observed variation, no evidence ([anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)).
 - Andragogy as justification is weak ([andragogy and its critiques](../concepts/andragogy-and-its-critiques.md)).

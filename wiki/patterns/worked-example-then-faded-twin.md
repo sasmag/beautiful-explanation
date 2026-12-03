@@ -2,8 +2,8 @@
 title: Worked example, then faded twin
 type: pattern
 tags: [structure, procedure, worked-examples, fading, lesson, all-formats]
-sources: [raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md]
-updated: 2026-12-02
+sources: [raw/learning-science/renkl-2023-worked-examples-for-ill-structured-content.md, raw/learning-science/fiorella-2023-making-sense-of-generative-learning.md, raw/learning-science/kalyuga-2007-expertise-reversal-effect-review.md, raw/learning-science/barbieri-2023-worked-examples.md, raw/learning-science/sweller-2019-cognitive-load-theory.md, raw/learning-science/kalyuga-expertise-reversal-effect.md, raw/slides-course-material/merrill-first-principles.md, raw/slides-course-material/van-merrienboer-4cid.md]
+updated: 2026-12-03
 ---
 # Worked example, then faded twin
 
@@ -39,10 +39,17 @@ feedback; across a course, early lessons give full solutions and later ones with
   near transfer (Renkl, Atkinson) ([worked examples and fading](../concepts/worked-examples-and-fading.md);
   snippet-level).
 - Disagreement: adding self-explanation prompts lowered the benefit in Barbieri et al., but helped combined
-  with fading in Atkinson, Renkl and Merrill 2003 (same page).
+  with fading in Atkinson, Renkl and Merrill 2003 (same page). Renkl 2023 and Fiorella 2023 (read) both say
+  learners rarely self-explain unprompted and that principle-based prompts help; the Barbieri conflict is
+  therefore unresolved, not settled in either direction.
+- Kalyuga 2007 (read): the worked-example advantage disappeared and then reversed after intensive training of the
+  same learners - hence the fade.
 - Reverses for experts ([expertise reversal effect](../concepts/expertise-reversal-effect.md)).
-- Course sequencing: Merrill's first principles and 4C/ID ([instructional design models](../concepts/instructional-design-models-for-course-sequencing.md);
-  Wikipedia-level summaries).
+- Course sequencing: Merrill 2002 (read in full) recommends a worked demonstration of the whole task first and
+  "diminishing coaching"; the 4C/ID group's paper (read) describes worked example, then completion task, then
+  conventional task, with small adaptive-support studies (n of 8 to 11 per group; transfer .55 vs .39 vs .33 in one).
+  Merrill states his principles are a synthesis without an empirical review
+  ([instructional design models](../concepts/instructional-design-models-for-course-sequencing.md)).
 
 ## Generating it from text
 From a procedure in the input, generate a worked case with a reason per step (computed, not guessed), an

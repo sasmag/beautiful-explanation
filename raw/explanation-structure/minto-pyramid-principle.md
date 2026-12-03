@@ -11,6 +11,10 @@ fetched: search-snippets-only
 Book not read (first circulated at McKinsey in the 1970s, unverified). Re-check 2026-12-03: a McKinsey alumni page and Wikipedia give 1985 as first publication and say Pearson mass-produced it in 1987; other sites say 1978, so the `year` field is the edition date commonly cited and the first-publication year is contested. Note from search excerpts of practitioner summaries: lethain.com (URL above),
 strategyu.co, thinkinsights.net, think-cell's guide, several consulting-interview sites.
 
+Update 2026-12-03: an attempt to read a Wikipedia article on the Minto Pyramid Principle found that no article with
+that exact title exists (the Barbara Minto article, which an earlier check used for the publication year, was not re-read). No primary or secondary text on Minto was obtained in this pass, so
+the note remains snippet-level.
+
 ## Key points
 - A document is a pyramid of ideas under a single governing thought. The reader gets the answer
   first, then the supporting arguments, then the evidence under each.

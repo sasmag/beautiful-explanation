@@ -2,7 +2,7 @@
 title: Problem before instruction (productive failure, pause and ponder)
 type: concept
 tags: [visual-math-craft, learning-science, productive-failure, sequencing, sanderson]
-sources: [raw/visual-math-craft/kapur-2014-productive-failure.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md]
+sources: [raw/learning-science/he-fiorella-lemons-2025-instruction-first-or-problem-first.md, raw/visual-math-craft/kapur-2014-productive-failure.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2016-essence-of-linear-algebra-preview.md, raw/visual-math-craft/strogatz-2015-physics-today-qa.md]
 updated: 2026-12-03
 ---
 # Problem before instruction
@@ -35,6 +35,22 @@ A search excerpt of a 2021 meta-analysis reports a moderate average advantage fo
 problem-solving-first (Hedges' g 0.36, larger after bias correction; not confirmed on 2026-12-03, only the meta-analysis's existence and size, 53 studies, were) and a *reversed* trend for
 second-to-fifth graders and for domain-general skills (raw/visual-math-craft/kapur-2014-productive-failure.md;
 unverified).
+
+## Newer controlled test: prior knowledge did not behave as predicted (2026-12-03)
+
+He, Fiorella & Lemons (2025, Educational Psychology Review 37:18; read) ran the same biochemistry
+lesson in two courses. With lower-knowledge introductory biology students (n = 367) problem-first
+beat instruction-first on near transfer (means 6.34 vs 5.07, small effect, partial eta-squared
+.019) although they had performed worse and generated fewer ideas while solving. With
+higher-knowledge biochemistry students (n = 138) instruction-first won (10.72 vs 9.47). Neither
+experiment found a far-transfer difference. This is the opposite of the simple cognitive-load
+prediction by prior knowledge, and it also fails productive failure's claim of an advantage at both
+levels; the authors say the picture is "not as straightforward as existing theories suggest", and
+the groups differ in course as well as knowledge (confound). They cite Sinha & Kapur (2021) only
+as support for problem-first helping conceptual understanding, and Ashman et al. (2020) for
+instruction-first winning on high element-interactivity material
+(raw/learning-science/he-fiorella-lemons-2025-instruction-first-or-problem-first.md). Sinha & Kapur's
+own pooled figures remain unverified here.
 
 ## What makes the prompt work
 Sanderson stresses that this cannot be done with any problem. Features of the basketball task

@@ -4,11 +4,18 @@ author: Schroeder & Kucera; Danielson and colleagues; Michelene T. H. Chi
 year: 2022
 url: https://link.springer.com/article/10.1007/s10648-021-09656-z
 type: paper
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
+## Update 2026-12-03
+Schroeder & Kucera 2022 was read in full (open access on PMC); see
+schroeder-kucera-2022-refutation-text-meta-analysis.md. Its g = 0.41 [0.30, 0.51] is confirmed,
+with a trim-and-fill adjusted g = 0.28, mostly science topics, and no significant moderators
+(including images). Danielson et al. 2024 and Chi 2008 were not opened and stay snippet-level.
+
 ## Summary
-Collecting note on misconceptions and how explanations dislodge them; nothing opened. Schroeder &
+Collecting note on misconceptions and how explanations dislodge them; the Schroeder & Kucera part
+has now been read, the rest not. Schroeder &
 Kucera: Educational Psychology Review (2022; URL above). Danielson et al.: "The effectiveness of
 refutation text in confronting scientific misconceptions", Educational Psychologist (2024;
 https://par.nsf.gov/biblio/10629626). Chi: chapter in Vosniadou (ed.), Handbook of Research on

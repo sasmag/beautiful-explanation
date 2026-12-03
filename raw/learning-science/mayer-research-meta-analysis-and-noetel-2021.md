@@ -4,9 +4,20 @@ author: (a) Noetel and colleagues; (b) authors not captured in this session
 year: 2021
 url: https://doi.org/10.3102/00346543211052329
 type: paper
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
+## Update 2026-12-03
+- Part (a) was **read in full** (prepublication manuscript on OSF) and has its own note:
+  noetel-2022-multimedia-design-overview-of-reviews.md. It contains per-principle pooled effects
+  (e.g. signaling g 0.43, segmenting 0.34, spatial contiguity 0.63, coherence 0.33), which the
+  snippets lacked.
+- Correction: the "companion review by the same group" figures (video swap g = 0.28; adding video
+  0.80 in its abstract, 0.88 in its results) belong to a different paper, Noetel et al. 2021 (video
+  in higher education), now read: noetel-2021-video-improves-learning-in-higher-education.md.
+- Part (b), the meta-analysis of Mayer-authored studies (92 articles, 181 studies, g = 0.37), was
+  **not opened**; its figures remain snippet-level, and the authors are still not identified.
+
 ## Summary
 Two syntheses that pool the multimedia-design literature with meta-analytic weights rather than
 Mayer's medians. (a) appeared online 23 October 2021, Review of Educational Research 92(3),

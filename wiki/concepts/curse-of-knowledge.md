@@ -2,8 +2,8 @@
 title: Curse of knowledge
 type: concept
 tags: [explanation-structure, audience, jargon, pinker, heath, failure-modes]
-sources: [raw/explanation-structure/pinker-2014-curse-of-knowledge.md, raw/explanation-structure/heath-2007-made-to-stick.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md]
-updated: 2026-12-02
+sources: [raw/explanation-structure/pinker-2014-curse-of-knowledge.md, raw/explanation-structure/curse-of-knowledge-camerer-newton-birch.md, raw/explanation-structure/heath-2007-made-to-stick.md, raw/explanation-structure/rozenblit-keil-2002-illusion-of-explanatory-depth.md]
+updated: 2026-12-03
 ---
 # Curse of knowledge
 
@@ -21,7 +21,21 @@ through summaries and reports.
 Elizabeth Newton's 1990 tapping study, as retold by the Heaths: one person taps the rhythm of a
 well-known song on a table, another names the song. Listeners got 3 of 120 (2.5%). Tappers had
 predicted about half. The tapper hears the melody in their head while tapping; the listener hears
-knocking. (Summaries vary on the numbers; this is the commonest version, found only in secondary sources; Newton's dissertation was not checked, unverified.)
+knocking. These figures come only from secondary retellings. On 2026-12-03 Wikipedia's account
+(also secondary) confirmed the design and the overestimate but gave no numbers; Newton's Stanford
+dissertation (1990) could not be fetched, so the numbers remain unverified.
+
+## Origin and evidence base
+
+The term comes from economics: Camerer, Loewenstein and Weber (Journal of Political Economy 1989)
+showed in experimental markets that better-informed agents could not ignore their extra information
+when predicting less-informed agents (description from Wikipedia; the paper itself was not obtained).
+The best-known adult perspective-taking demonstration in psychology, Birch and Bloom's 2007 false-belief
+task, was re-estimated in seven large-sample experiments by Ryskin and Brown-Schmidt (2014): the effect
+was in the same direction but "less than half" the original size
+([note](../../raw/explanation-structure/curse-of-knowledge-camerer-newton-birch.md)). So the
+concept is secure but the size of any single laboratory effect is not; advice here rests on the concept
+and on Pinker's craft account, not on measured effect sizes.
 
 ## Two mechanisms (Pinker)
 

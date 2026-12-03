@@ -2,20 +2,23 @@
 title: Slidedocs (Duarte): documents built in slide software, meant to be read
 author: Nancy Duarte
 year: 2014
-url: https://www.duarte.com/slidedocs/
+url: https://www.duarte.com/resources/books/slidedocs/
 type: docs
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
 ## Summary
-Only search snippets (Duarte ebook overview, Fast Company, a Duarte pre-read post). Pages not opened.
+Read: three Duarte web pages (Slidedocs book page, the ebook landing page, and the guide "How to improve dense slides with Slidedocs"). NOT read: the free ebook itself (download is behind a sign-up form) or *slide:ology*. The ebook year 2014 is carried over from the earlier note and was not confirmed on the pages read.
+
 ## Key points
-- Definition (Duarte): document made in presentation software where visuals and words unite to illustrate one clear point per page.
-- Intended to be read and referenced, not projected; often a pre-read so the meeting time goes to consensus.
-- Page = heading stating the main idea, short full-sentence text, generous white space; re-chunk message into key points each illustrated with picture or diagram.
-- Suggests reading Resonate and slide:ology first.
+- Duarte's own current description: Slidedocs "are visual documents that deliver information to help teams digest ideas at their own pace", "ideal for sharing important pre-read material or creating presentation leave behinds"; the page says presentations "are not always the right vehicle to deliver information", and that a Slidedoc draws "from the best of slide design principles". The dense-slides guide says they "are handed out and read, as opposed to being projected", pair words and images "to make information easily digestible", keep text skimmable, and can be used alongside a presentation.
+- Ebook contents as listed: the case for Slidedocs; writing, designing and delivering a Slidedoc; the book is itself a Slidedoc released in PowerPoint "so that you can deconstruct it".
+- The earlier quoted definition ("a visual document, developed in presentation software, that is intended to be read and referenced instead of projected") does not appear on the pages read; it stays attributed to secondary sources only.
+- Page anatomy (heading with main idea, short full sentences, white space, one picture or diagram per key point) and "one clear point per page" are from secondary sources (earlier snippets) and were not found on these pages.
 - Nothing found on a "glance test" or three-second rule: not claimed.
+
 ## Short quotes (optional, each < 40 words)
-- Duarte's definition as quoted in secondary sources (2026-12-02 search): "a visual document, developed in presentation software, that is intended to be read and referenced instead of projected." The earlier quote ("meant to be read, not presented") could not be found and was removed.
+- "visual documents that deliver information to help teams digest ideas at their own pace" (Duarte slidedocs page).
+
 ## Why it matters for this wiki
-Names the self-study deck as a distinct format from the projected deck; same one-point-per-page discipline, higher text density allowed.
+Names the self-study / pre-read deck as a distinct format from the projected deck. Marketing pages, no evidence of effect; the same split is argued independently by Doumont (companion document instead of crowded slides).

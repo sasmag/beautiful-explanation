@@ -4,9 +4,16 @@ author: Slava Kalyuga and colleagues; Tetzlaff and colleagues
 year: 2007
 url: https://link.springer.com/article/10.1007/s10648-007-9054-3
 type: paper
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
+## Update 2026-12-03
+Kalyuga 2007 was read (partial, see kalyuga-2007-expertise-reversal-effect-review.md): it confirms
+the redundancy-based mechanism, the worked-example reversal over training, and the iconic-picture
+and animation examples. The 2003 naming paper and the Tetzlaff et al. 2025 meta-analysis were not
+opened; the 2025 figures remain blog-summary level. Noetel et al. 2022 report that prior knowledge
+did not significantly moderate pooled multimedia-design effects.
+
 ## Summary
 Three sources on one effect, none opened: the naming paper (Educational Psychologist 38(1), 23-31,
 2003), Kalyuga's review (Educational Psychology Review, 2007; URL above) and a 2025 meta-analysis

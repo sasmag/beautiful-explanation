@@ -4,14 +4,21 @@ author: Chip Heath, Dan Heath
 year: 2007
 url: https://en.wikipedia.org/wiki/Made_to_Stick
 type: book
-accessed: 2026-12-02
-fetched: search-snippets-only
+accessed: 2026-12-03
+fetched: partial
 ---
 ## Summary
 Book not read. Built from search excerpts of several book summaries
 (https://www.shaunabram.com/book-summary-made-to-stick-chip-dan-heath/ ,
 https://businessbookclub.substack.com/p/free-book-summary-made-to-stick-by) and a teacher guide.
 Six properties of ideas that are understood, remembered and acted on, spelling SUCCESs.
+
+Update 2026-12-03: the Wikipedia article on the book (secondary, read in full; it is short) confirms the
+publisher and date (Random House, 2 January 2007), the authors' affiliations as of the article, and the
+six SUCCES(s) properties with one-line glosses (Simple: find the core; Unexpected: surprise to grab
+attention; Concrete: can be grasped and remembered; Credible; Emotional; Stories). It adds no studies and
+no numbers. The book itself and Newton's dissertation were not read. See also
+raw/explanation-structure/curse-of-knowledge-camerer-newton-birch.md for the tapping study.
 
 ## Key points
 - **Simple**: find the core and say it compactly; prioritise, do not dumb down. The book's device

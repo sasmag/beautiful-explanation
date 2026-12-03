@@ -2,8 +2,8 @@
 title: Coherence principle and the seductive details effect
 type: concept
 tags: [learning-science, coherence, seductive-details, decoration, editing, mayer]
-sources: [raw/learning-science/sundararajan-adesope-2020-seductive-details.md, raw/learning-science/mayer-2017-using-multimedia-for-e-learning.md, raw/learning-science/mayer-2021-principle-tables-secondary.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/learning-science/animation-meta-analyses-and-learner-control.md]
-updated: 2026-12-02
+sources: [raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/sundararajan-adesope-2020-seductive-details.md, raw/learning-science/mayer-2017-using-multimedia-for-e-learning.md, raw/learning-science/mayer-2021-principle-tables-secondary.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/learning-science/animation-meta-analyses-and-learner-control.md]
+updated: 2026-12-03
 ---
 # Coherence principle and the seductive details effect
 
@@ -13,32 +13,46 @@ striking photo, the fun fact, background music, the decorative illustration.
 
 ## Evidence
 
-- Mayer's coherence principle: median d = 0.70 (2017 review) or 0.86 with 23 of 23 (or 18 of 19)
-  tests positive in later tallies
-  (raw/learning-science/mayer-2021-principle-tables-secondary.md).
-- Independent meta-analysis (Sundararajan & Adesope 2020): 58 studies, more than 7,500 learners -
-  those given seductive details scored lower. The pooled effect size could not be read in this
-  session. A 2026 meta-analysis over 50 studies (about 20,900 students; Educational Psychology Review, per a EurekAlert release and a conference abstract, not the paper) reports a significant but small negative effect, Hedges g = -0.16, with extraneous load as the main mediator.
+- Mayer's coherence principle: median d = 0.86 with 18 of 19 tests positive (Mayer 2021 as
+  printed in his 2023 chapter; raw/learning-science/mayer-2023-research-based-principles-handout.md).
+  The 2017 review's 0.70 and the "23 of 23" Handbook figure are snippet-level.
+- Independent meta-analysis (Sundararajan & Adesope 2020): 58 studies, more than 7,500 learners per
+  its abstract/press release - those given seductive details scored lower. The pooled effect, as
+  quoted in Noetel et al. 2022 (read in full): removing seductive details g = 0.33 [0.18, 0.48],
+  k = 68; the paper itself was not obtained. Noetel's overview groups the older Rey (2012)
+  meta-analysis with it. A 2026 meta-analysis over 50 studies (about 20,900 students; Educational Psychology Review, per a EurekAlert release and a conference abstract, not the paper) reports a significant but small negative effect, Hedges g = -0.16, with extraneous load as the main mediator.
 - Coherence / removal of seductive details is among the robust principles in the overview of 29
-  reviews (Noetel et al.).
+  reviews (Noetel et al. 2022), with an effect comparable to signaling and segmenting
+  (the authors note that strategies directing attention all showed "similar effect sizes").
+- A 2023 primary study (Kienitz, Krebs, Eitel; introduction read) describes the aggregated effect
+  as "small to moderate" and finds the harm comes from diversion (details that readers consider
+  relevant lengthen processing and hurt learning) rather than from disruption.
 - Parallel result for pictures in motion: animation helped when it was *representational*
-  (d = 0.40) rather than decorational (Hoffler & Leutner 2007).
+  (g = 0.40, k = 59) and not when it was decorational (g = -0.05, k = 17) (Hoffler & Leutner 2007,
+  via Noetel et al. 2022).
 
 Strength: direction well established; size contested (large in Mayer's lab studies, small in the
 broadest pooling).
 
 ## Boundary conditions
 
-From the press summary of the 2020 meta-analysis
-(raw/learning-science/sundararajan-adesope-2020-seductive-details.md):
+Confirmed in a read source:
+- Worse when the detail is persistent on screen (g = 0.43, k = 47) than when it is transient
+  (g = 0.12, 95% CI -0.33 to 0.57, k = 18; not significant) (Noetel et al. 2022 quoting Sundararajan
+  & Adesope).
+- Mayer (2023): strongest for learners with low working-memory capacity, in system-paced lessons,
+  and when the extraneous material is highly interesting rather than neutral.
+- The meta-analysis is listed among reviews where low-prior-knowledge learners gained more, but the
+  pooled prior-knowledge moderator across reviews was not significant.
 
+From the press summary of the 2020 meta-analysis only (not confirmed in a read source;
+raw/learning-science/sundararajan-adesope-2020-seductive-details.md):
 - Worse on paper than on screen.
 - Worse when the detail is placed next to a relevant, informative diagram.
-- Worse when the detail is static and constantly present (an image or joke that stays on the
-  page) than when it passes.
-- Varies by subject; prior knowledge is an open moderator.
+- Varies by subject.
 
-Mechanisms on offer: the detail diverts attention; or, placed early, it primes the wrong
+Mechanisms on offer: the detail diverts attention (supported by the 2023 Kienitz et al. study and
+by eye-tracking work cited in Noetel et al. 2022); or, placed early, it primes the wrong
 organising idea for what follows (the second is recalled from Harp & Mayer 1998 - unverified).
 Either way the *position* matters: an irrelevant hook at the top or beside the core figure is the
 worst case.

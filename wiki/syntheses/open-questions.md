@@ -103,14 +103,15 @@ building the [text-to-explanation pipeline](../processes/text-to-explanation-pip
 | Explanation taxonomies | Keil: by causal pattern | [Diataxis](../entities/diataxis.md): by reader need | [explanation types and strategy selection](../concepts/explanation-types-and-strategy-selection.md) |
 
 ## 4. Known gaps in the evidence base
-- Many learning-science numbers, all slide-strand notes and most LLM-paper figures are **search-snippet level**; see the
+- Many learning-science numbers and most LLM-paper figures are **search-snippet level** (the slide strand was upgraded on 2026-12-03: 16 of its 17 notes now rest on full or partial reading of primary or open secondary texts; only the Reynolds note is still snippet-level, see [strand: slides](strand-slides-course-material.md)); see the
   `fetched:` fields and the evidence warnings on [cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)
   and [strand: LLM-generated](strand-llm-generated-explanations.md).
 - **Exemplars were read, not looked at**: no Ciechanowski figure operated, no NYT story stepped through, no 3Blue1Brown or
   Kurzgesagt video watched frame by frame, SoME non-video entries not located.
 - **Processes not documented**: Ciechanowski, Quanta's illustration desk, SAM / course-design teams, Vox; Kurzgesagt's
   script and metaphor design; 3Blue1Brown's own written process ([common shape](../processes/common-shape.md)).
-- **Slide making** rests on one tutorial read through a summarising tool and snippet-level guidelines
+- **Slide making** rests on one tutorial read through a summarising tool; the headline rules were rechecked against Alley's ASEE
+  papers in the 2026-12-03 pass, the 15-words-per-minute figure was not
   ([assertion-evidence slide making](../processes/assertion-evidence-slide-making.md)).
 - **Not covered at all**: emotional design and aesthetics-learning research; data comics research; MathML speech; mind
   maps; sequence and state diagrams.

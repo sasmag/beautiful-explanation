@@ -3,7 +3,7 @@ title: Bounded analogy
 type: pattern
 tags: [strategy, analogy, metaphor, all-formats]
 sources: [raw/explanation-structure/gentner-1983-structure-mapping.md, raw/explanation-structure/glynn-twa-and-richland-2007-analogy-supports.md, raw/explanation-structure/lakoff-johnson-1980-metaphors-we-live-by.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/static-visual-formats/lengler-eppler-periodic-table-of-visualization-methods.md, raw/visual-math-craft/azad-adept-method.md, raw/accessible-and-inclusive-explanations/w3c-coga-making-content-usable.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Bounded analogy
 
@@ -38,9 +38,12 @@ relations do not transfer, and leave it behind once its one point is made.
 - ADEPT puts the analogy first among five representations (https://betterexplained.com/articles/adept-method/).
 
 ## Evidence
-- Structure-mapping theory: good analogies share relational structure, not surface attributes; teaching
-  analogies work better with explicit mapping supports (Gentner; Glynn's teaching-with-analogies; Richland
-  et al. 2007) ([structure mapping and analogy](../concepts/structure-mapping-and-analogy.md); snippet-level).
+- Structure-mapping theory (Gentner 1983, full paper read 2026-12-03): analogy maps relations, not object
+  attributes, and prefers connected systems of relations governed by higher-order relations such as cause;
+  attribute-only matches are "mere appearance" with sharply limited explanatory power. It is a theory
+  paper with informal observations and no learning experiment. That teaching analogies work better with
+  explicit mapping supports (Glynn's teaching-with-analogies; Richland et al. 2007) is still snippet-level
+  ([structure mapping and analogy](../concepts/structure-mapping-and-analogy.md)).
 - Metaphors carry entailments the author did not intend ([conceptual metaphor](../concepts/conceptual-metaphor.md)).
 - Practitioner rules: [limited analogy and visual metaphor](../concepts/limited-analogy-and-visual-metaphor.md);
   Lengler and Eppler's "dual function" of visual metaphors.

@@ -342,25 +342,25 @@ Strand overviews:
 
 ## Raw notes by strand
 
-| Strand | Notes |
-|---|---|
-| `raw/accessible-and-inclusive-explanations/` | 15 |
-| `raw/aesthetics/` | 13 |
-| `raw/data-storytelling/` | 21 |
-| `raw/explanation-structure/` | 18 |
-| `raw/explorable-explanations/` | 19 |
-| `raw/information-design/` | 16 |
-| `raw/interactive-articles/` | 18 |
-| `raw/learning-science/` | 17 |
-| `raw/llm-generated-explanations/` | 14 |
-| `raw/non-stem-and-professional-explanation/` | 22 |
-| `raw/other-traditions-and-critiques/` | 23 |
-| `raw/process-layer/` | 1 |
-| `raw/production-processes/` | 17 |
-| `raw/slides-course-material/` | 12 |
-| `raw/static-visual-formats/` | 19 |
-| `raw/tooling/` | 15 |
-| `raw/visual-math-craft/` | 16 |
-| **Total** | **276** |
+| Strand | Notes | full | partial | search-snippets-only |
+|---|---|---|---|---|
+| `raw/accessible-and-inclusive-explanations/` | 15 | 4 | 9 | 2 |
+| `raw/aesthetics/` | 13 | 1 | 12 | 0 |
+| `raw/data-storytelling/` | 21 | 8 | 12 | 1 |
+| `raw/explanation-structure/` | 21 | 3 | 5 | 13 |
+| `raw/explorable-explanations/` | 19 | 11 | 8 | 0 |
+| `raw/information-design/` | 16 | 1 | 6 | 9 |
+| `raw/interactive-articles/` | 18 | 9 | 9 | 0 |
+| `raw/learning-science/` | 26 | 8 | 6 | 12 |
+| `raw/llm-generated-explanations/` | 14 | 2 | 4 | 8 |
+| `raw/non-stem-and-professional-explanation/` | 22 | 12 | 9 | 1 |
+| `raw/other-traditions-and-critiques/` | 23 | 8 | 12 | 3 |
+| `raw/process-layer/` | 1 | 0 | 1 | 0 |
+| `raw/production-processes/` | 17 | 11 | 5 | 1 |
+| `raw/slides-course-material/` | 17 | 9 | 7 | 1 |
+| `raw/static-visual-formats/` | 19 | 7 | 12 | 0 |
+| `raw/tooling/` | 15 | 2 | 12 | 1 |
+| `raw/visual-math-craft/` | 16 | 5 | 10 | 1 |
+| **Total** | **293** | **101** | **139** | **53** |
 
 The pattern catalogue page (patterns/README.md, type synthesis) is listed under Start here and not counted above.

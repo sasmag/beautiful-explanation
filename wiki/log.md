@@ -68,3 +68,24 @@ Left as is:
 - Overlapping chooser pages (format selection by question, visual form decision rules, chart choice by relationship) and rubric pages (explanation quality rubrics, evaluating generated explanations, quality rubric) are not merged; candidates for a later consolidation.
 - 4 entity mentions remain unlinked because they occur only in headings or inside existing link text.
 - Unsourced-claim audit was not done page by page; three strands (learning science, explanation structure, slides) rest wholly on search snippets.
+
+## [2026-12-03] ingest | Deepening: primary sources for the three snippet-only strands
+The first pass left learning science, explanation structure and slides resting wholly on search snippets. One agent
+per strand re-read primary sources (full-text PDFs via direct download) and upgraded raw notes, concept pages and the
+Evidence sections of the affected patterns. Snippet-only notes now: learning science 12/26, explanation structure
+13/21, slides and course material 1/17.
+Main corrections:
+- Mayer 2021 median effect sizes confirmed from his 2023 chapter; several earlier figures (coherence 23/23, signaling
+  24/28 at 0.41, segmenting 0.82) are not in it and stay unverified. PMC7940870 is Castro-Alonso et al. 2021, not Mayer.
+- Independent meta-analyses give smaller effects than Mayer's own: signaling g 0.43, segmenting g 0.34, seductive-detail
+  removal g 0.33, modality g 0.38 (0.20 after bias adjustment); verbal redundancy mildly positive, against the CTML
+  prediction.
+- Refutation text g 0.41, 0.28 after trim-and-fill. Tversky et al. 2002 is a methodological critique, not a verdict
+  against animation. ICAP rests on one new lab study plus re-readings.
+- Concreteness fading: Kaminski et al. 2008 counter-result confirmed. Problem-first vs instruction-first depends on prior
+  knowledge in the opposite direction to the simple prediction (He, Fiorella & Lemons 2025).
+- Slides: Garner & Alley 2013, Mayer et al. 2018 slideshow study, Kosslyn et al. 2012 and Merrill 2002 read in full.
+Still unreachable (paywalled): Sweller et al. 2019, Fyfe et al. 2014, several principle-level meta-analyses, Kapur.
+
+## [2026-12-03] lint | Link and source-path check after deepening
+Mechanical check over 611 markdown files: relative links, `sources:` paths, front matter. Fixed what was broken.

@@ -2,8 +2,8 @@
 title: Wrong model made to fail
 type: pattern
 tags: [strategy, misconceptions, refutation, conceptual-change, all-formats]
-sources: [raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/visual-math-craft/sanderson-2022-some2-results.md]
-updated: 2026-12-02
+sources: [raw/learning-science/schroeder-kucera-2022-refutation-text-meta-analysis.md, raw/visual-math-craft/muller-2008-misconceptions-in-multimedia.md, raw/learning-science/refutation-text-meta-analyses-and-conceptual-change.md, raw/interactive-articles/goh-2017-why-momentum-really-works.md, raw/interactive-articles/setosa-explained-visually.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/other-traditions-and-critiques/gapminder-dollar-street.md, raw/visual-math-craft/sanderson-2022-some2-results.md]
+updated: 2026-12-03
 ---
 # Wrong model made to fail
 
@@ -54,9 +54,10 @@ look like real weather; ask the reader to spot the difference before naming the 
   effect sizes 0.79 and 0.83 against plain exposition; the clear exposition raised confidence but barely
   moved answers, and the misconception videos were rated more confusing
   ([misconceptions first](../concepts/misconceptions-first.md)).
-- Refutation-text meta-analyses: g = 0.41 over 44 comparisons; a pre-registered analysis of 76 studies
-  with a consistent advantage ([refutation text and conceptual change](../concepts/refutation-text-and-conceptual-change.md);
-  learning-science notes are search-snippet level).
+- Refutation-text meta-analysis (Schroeder and Kucera 2022, read in full): g = 0.41 [0.30, 0.51] over 44
+  comparisons, g = 0.28 after trim-and-fill; text-based, mostly science topics, no significant moderator (adding
+  images did not help); only two studies tested after more than a month. A pre-registered analysis of 76 studies
+  reported a consistent advantage (snippet-level) ([refutation text and conceptual change](../concepts/refutation-text-and-conceptual-change.md)).
 - Chi: misconceptions differ in kind; only false beliefs yield to simple refutation; flawed mental models
   and category mistakes need more (same page).
 - Felt clarity is not learning ([critiques of the explainer canon](../concepts/critiques-of-the-explainer-canon.md)).

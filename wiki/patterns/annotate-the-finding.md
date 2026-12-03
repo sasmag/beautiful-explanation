@@ -2,8 +2,8 @@
 title: Annotate the finding
 type: pattern
 tags: [visual-form, annotation, headline, direct-labels, contiguity, all-formats]
-sources: [raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/ft-visual-vocabulary.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/learning-science/principle-specific-meta-analyses.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/llm-generated-explanations/notebooklm-nano-banana-overviews.md]
-updated: 2026-12-02
+sources: [raw/learning-science/noetel-2022-multimedia-design-overview-of-reviews.md, raw/learning-science/mayer-2023-research-based-principles-handout.md, raw/data-storytelling/pearce-2016-chart-diary-and-tools.md, raw/data-storytelling/propublica-data-style-guide.md, raw/data-storytelling/nyt-ai2html-and-archieml.md, raw/data-storytelling/tse-2016-why-we-are-doing-fewer-interactives.md, raw/data-storytelling/ft-visual-vocabulary.md, raw/data-storytelling/rosling-presentation-technique-secondary.md, raw/learning-science/principle-specific-meta-analyses.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/accessible-and-inclusive-explanations/highcharts-accessibility-and-sonification.md, raw/llm-generated-explanations/notebooklm-nano-banana-overviews.md]
+updated: 2026-12-03
 ---
 # Annotate the finding
 
@@ -50,8 +50,10 @@ instruction when the encoding is new, and a few lines of top matter, all as real
   (https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary).
 
 ## Evidence
-- Spatial contiguity: g = 0.63 over 58 comparisons; signaling d 0.38-0.70
-  ([signaling and contiguity](../concepts/signaling-and-contiguity.md); snippet-level).
+- Spatial contiguity: g = 0.63 [0.55, 0.71] over 58 comparisons (Schroeder and Cenkci 2018) and 0.74 over 46 for
+  contiguity generally (Ginns 2006); signaling g = 0.43 over 209 effects (Schneider et al. 2018) - quoted in Noetel
+  et al. 2022, read in full; Mayer's 2021 medians 0.82 and 0.70 (2023 chapter, read). The primary reviews were not
+  opened ([signaling and contiguity](../concepts/signaling-and-contiguity.md)).
 - Sarma and Kay: authored messaging plus order raised recall about 10 points
   ([explanatory narrative vs exploratory interactivity](../concepts/explanatory-narrative-vs-exploratory-interactivity.md)).
 - Newsroom practice: [annotation layer](../concepts/annotation-layer.md),
