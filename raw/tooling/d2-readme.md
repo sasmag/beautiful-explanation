@@ -12,7 +12,7 @@ README (first ~3.5 kB) and tour intro page. The tour page itself returned little
 
 ## Key points
 - "A modern diagram scripting language that turns text to diagrams." D2 = Declarative Diagramming; CLI with watch mode, playground, npm package.
-- README showcase lists render modes: Normal, Sketch, Animated, Terminal, Dark mode, ASCII. Sketch mode = hand-drawn look.
+- README showcase lists render modes: Normal, Sketch, Animated, Terminal, Dark mode, ASCII. Sketch mode = hand-drawn look, rendered via rough-go, a Go port of Rough.js 4.6.6 (README, confirmed 2026-12-03). License: Mozilla Public License 2.0 (README).
 - Links a comparison site (text-to-diagram.com) vs Mermaid/Graphviz etc. (not read).
 - Layout engines, themes, containers, SQL tables, icons: from my background knowledge, not verified in this fetch (unverified).
 

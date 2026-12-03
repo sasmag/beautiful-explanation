@@ -16,7 +16,7 @@ follows. Both were seen through summaries only.
 The news structure: the conclusion or most important fact first, then supporting detail in
 decreasing order of importance. Nielsen Norman Group recommend it for web writing: readers get the
 point from the first lines, can stop at any time with the essentials, and the piece can be cut from
-the bottom. Their test users said conclusions up front were useful and saved time
+the bottom. Their test users said conclusions up front were useful and saved time (unverified)
 ([note](../../raw/explanation-structure/nng-inverted-pyramid-and-progressive-disclosure.md)).
 
 It orders by *importance* only. It says nothing about how the later parts relate to each other.

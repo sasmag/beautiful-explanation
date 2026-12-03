@@ -5,11 +5,11 @@ year: 2021
 url: https://jvns.ca/blog/confusing-explanations/
 type: article
 accessed: 2026-12-02
-fetched: partial
+fetched: full
 ---
 ## Summary
-Long post (about 4,300 words). Read in full: the framing, patterns 1-6, 7-9 and 12; for patterns 10,
-11 and 13 only the heading and the "instead" remedy were read. Evans lists 13 patterns that make
+Long post (about 4,300 words). Read in full (re-read in the fact-check pass, 2026-12-03, all 13
+patterns including 10, 11 and 13; blog post dated 2021-08-19 in the page metadata). Evans lists 13 patterns that make
 explanations hard for her to follow and gives a remedy for each. She frames them negatively on
 purpose: positive rules ("avoid unnecessary jargon") sound so obvious that a writer assumes she is
 already following them.

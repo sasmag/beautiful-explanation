@@ -14,7 +14,10 @@ labelling, on Tufte and audience, on pacing, and on depicting people; the rest w
 keyword. Biographical facts are from the Wikipedia article on Holmes
 (https://en.wikipedia.org/wiki/Nigel_Holmes): Royal College of Art graduate, joined Time magazine's
 map and chart department in 1977 and became graphics director, later ran his own explanation-graphics
-practice. flowingdata.com's Holmes interview was blocked (Cloudflare).
+practice. flowingdata.com's Holmes interview (https://flowingdata.com/2012/08/01/nigel-holmes-on-explanation-graphics-and-how-he-got-started/)
+was blocked by Cloudflare, also on re-try 2026-12-03. Transcript passages re-read 2026-12-03 and quotes
+confirmed ("smile of recognition", "mess with the purity of the data", "too much liberty", "ashamed",
+"cop out", Alberto Cairo as editor and source of the "Joyful" title).
 
 ## Key points
 - "Joyful" was the editor's (Alberto Cairo's) title. Holmes: it is an approach, not telling jokes

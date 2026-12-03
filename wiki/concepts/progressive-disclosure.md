@@ -13,12 +13,12 @@ used features to a secondary screen so that the primary one is easier to learn a
 ([note](../../raw/explanation-structure/nng-inverted-pyramid-and-progressive-disclosure.md);
 secondary sources only).
 
-## The rules attributed to NN/g (unverified against the article)
+## The rules attributed to NN/g (rule 3 confirmed against an excerpt of the article; rules 1 and 2 unverified)
 
 1. **Get the split right.** The first level must contain what most people need most of the time.
    If readers routinely have to open the second level, the split is wrong.
 2. **Make the next level obvious.** A clearly labelled control that says what is behind it.
-3. **Two levels, rarely more.** Deeper nesting loses people.
+3. **Two levels, rarely more.** NN/g: beyond two levels designs typically have low usability because users get lost; with three or more levels needed, simplify the design.
 4. **Staged disclosure is different**: a fixed linear sequence of steps (a wizard). In explanation
    terms that is a stepper or [progressive construction](progressive-construction.md), where
    everyone sees everything, in order.

@@ -3,7 +3,7 @@ title: One-page explainer formats (single comic, curated list, cheat sheet, zine
 type: concept
 tags: [static-visual-formats, one-pager, cheat-sheet, zine, sketchnote, summary, constraint]
 sources: [raw/static-visual-formats/evans-2020-how-i-write-useful-programming-comics.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/evans-2016-zines-and-cute-drawings.md, raw/static-visual-formats/wang-2020-cheat-sheets-for-data-visualization-techniques.md, raw/static-visual-formats/sketchnoting-rohde-and-wikipedia.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # One-page explainer formats
 
@@ -67,7 +67,7 @@ any "thing with parts that must be read correctly"
 | Visual patterns | What do typical configurations mean? |
 | Pitfalls | How is it commonly misread? |
 | Well-known relative | What familiar thing is it like? |
-| False friends | What looks similar but is different? (definition not read; assumption) |
+| False friends | What looks similar but is different? (site examples: boxplot vs candlestick chart; parallel coordinates vs line chart) |
 | Variations | What versions exist? |
 
 The project reports design iterations with teachers and students and subjective feedback; the text

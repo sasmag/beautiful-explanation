@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: partial (story/data and process-design sections read in full, tech section skimmed)
 ---
 ## Summary
-Step-by-step account of a scroll-driven explainer about 7,185 arrests.
+Step-by-step account of a scroll-driven explainer about 7,185 arrests (Chicago police records covering 2004-08-05 to 2015-06-30; the count is arrests, not unique people; interactive published 2015-10-19, credited to Spencer Ackerman, Zach Stafford and the Guardian US interactive team; figure checked against press coverage in the fact-check).
 
 ## Key points
 - Sequence: data analysis for a first story -> editors decide on a bigger explanatory interactive -> shared

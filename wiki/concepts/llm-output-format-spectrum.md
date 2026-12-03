@@ -18,7 +18,7 @@ Choose the output format by how much the model must decide about geometry.
 | Coordinate-level | raw SVG, TikZ, Canvas | positions, sizes, paths | looping, wrong spatial relations |
 
 ## Evidence
-- Text2Vis (matplotlib-style code): top closed model executes 87% of the time but passes only 26% (abstract: GPT-4o 26%, up to 42% with an actor-critic loop). Running is not correctness.
+- Text2Vis (matplotlib-style code): GPT-4o executes 87% of the time but passes only 26% (automatic-evaluation table; EMNLP 2025) (abstract: GPT-4o 26%, up to 42% with an actor-critic loop). Running is not correctness.
 - VegaChat: declarative Vega-Lite plus validation gives "near-zero" invalid/empty charts; declarative formats cannot express arbitrary transforms.
 - Wang et al. 2024: large variance by model, prompt strategy and chart type.
 - TikZ papers: SFT-only models loop, add irrelevant content and get "incorrect spatial relations"; GPT-4 and Claude 2 produced "more simplistic figures" than humans (2024 models; may be outdated).

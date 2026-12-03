@@ -2,13 +2,13 @@
 title: "Structure-Mapping: A Theoretical Framework for Analogy"
 author: Dedre Gentner
 year: 1983
-url: http://matt.colorado.edu/teaching/highcog/readings/g83.pdf
+url: https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf
 type: paper
 accessed: 2026-12-02
 fetched: search-snippets-only
 ---
 ## Summary
-Cognitive Science 7 (1983). Could not be fetched (host blocked in this session); this note rests on
+Cognitive Science 7, 155-170 (1983; pages confirmed in a search excerpt of the paper PDF). The url above is the Gentner-lab copy that appeared in search results; it was not fetched (the previous url, matt.colorado.edu, was not re-checked). The paper itself could not be fetched; this note rests on
 search-result excerpts of the paper, of the Wikipedia article "Structure-mapping theory"
 (https://en.wikipedia.org/wiki/Structure-mapping_theory), of a third-party summary
 (http://www.jimdavies.org/summaries/gentner1983.html) and of Gentner & Forbus's 2025 retrospective on
@@ -33,8 +33,9 @@ attributes.
   attributes, many relations: atom / solar system); abstraction (base is an abstract relational
   structure with few attributes: "the atom is a central-force system"); anomaly (few of either:
   "coffee is like the solar system").
-- "Mere appearance" matches (attributes shared, relations not) are a later addition to the taxonomy
-  in Gentner's work, not confirmed for the 1983 paper (unverified, recalled).
+- "Mere appearance" matches (attributes shared, relations not) appear in Gentner's work (search excerpts
+  from later Gentner papers describe them as matches driven by object attributes), but whether the
+  1983 paper itself has this category was not confirmed (unverified).
 - "Analogical shift conjecture" (per the third-party summary): learning in a domain moves from
   literal similarity, to analogy, to abstraction of general principles.
 - Differences in attributes do not weaken an analogy; they are irrelevant to it.

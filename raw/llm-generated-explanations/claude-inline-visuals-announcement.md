@@ -13,7 +13,7 @@ Announcement (2026-03-12) of inline visuals in Claude chat; update of 2026-04-22
 ## Key points
 - Visuals appear inline in the answer, are temporary and change as the conversation moves; artifacts are permanent, side-panel, shareable.
 - Claude decides when a visual helps, or the user asks ("draw this as a diagram"); visuals can be edited conversationally.
-- Follows a November preview called "Imagine with Claude".
+- Follows a preview called "Imagine with Claude", which the post places "last fall" (re-read 2026-12-02); the earlier month "November" is unverified.
 - Examples: compound-interest curve the user can manipulate; clickable periodic table.
 - Beta; on by default.
 - Search snippets of Anthropic use-case pages: build the visual around what a pasted textbook passage fails to explain; sliders, draggable points, buttons (unverified beyond snippets).

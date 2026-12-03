@@ -61,7 +61,7 @@ and [concreteness fading](concreteness-fading.md).
 Steps 3, 4 and 6 are the middle of Glynn's Teaching-With-Analogies sequence: introduce target, recall
 analog, identify features, **map similarities, say where it breaks down**, draw conclusions. A
 textbook survey associated with the model reported that only about 6% of analogies said where they
-stop working (unverified)
+stop working (unverified; not found in a later re-check, though other textbook analyses also report that limits are rarely stated)
 ([note](../../raw/explanation-structure/glynn-twa-and-richland-2007-analogy-supports.md)).
 
 ## Showing it
@@ -86,7 +86,7 @@ For a page or slide this gives a layout (assumption, derived from those supports
 Comparing two cases aligns their structures and makes "alignable differences" - different values in
 the same role - stand out. That is why [contrasting cases](contrasting-cases.md) and
 [examples and non-examples](examples-and-non-examples.md) work, and why the case-comparison
-literature reports sizeable effects (about d = 0.5 in one meta-analysis, unverified;
+literature reports sizeable effects (about d = 0.5 in Alfieri et al. 2013, 57 experiments;
 [note](../../raw/explanation-structure/schwartz-bransford-1998-time-for-telling.md)).
 
 ## Tension with other pages

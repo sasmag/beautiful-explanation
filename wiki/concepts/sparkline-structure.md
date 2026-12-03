@@ -10,7 +10,7 @@ updated: 2026-12-02
 [Nancy Duarte](../entities/nancy-duarte.md)'s description of the macro-shape of persuasive talks: the
 speaker alternates between "what is" (current reality) and "what could be" (the better state), the gap
 between them being the first turning point (call to adventure, per a course text citing *Resonate*),
-and ends at a "new bliss". Derived by her from famous speeches; the secondary source that names King and
+and ends at a "new bliss" (*Resonate*, 2010; the label appears in secondary diagrams, wording not checked against the book). Derived by her from famous speeches; the secondary source that names King and
 Jobs is low-reliability.
 
 **Using it for explanation.** The shape is for motivation and change, not neutral exposition. For an

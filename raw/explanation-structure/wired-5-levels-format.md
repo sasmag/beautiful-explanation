@@ -17,7 +17,7 @@ Storythings article as about 600 days old).
   undergraduate, a graduate student and a fellow expert.
 - Titles follow one pattern: "A Mathematician Explains Infinity in 5 Levels of Difficulty", "A
   Computer Scientist Explains Machine Learning in 5 Levels of Difficulty".
-- Episodes average about 25 minutes; one had about 14 million views at the time of the analysis.
+- Episodes average about 25 minutes; one had about 14 million views at the time of the analysis (both figures unverified: a re-check on 2026-12-03 found no confirming source).
 - Storythings' explanation of why it works: every viewer finds a level that fits, and watching the
   levels above and below is itself interesting.
 - Observation from the format (assumption, not from the sources): the levels are not the same

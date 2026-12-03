@@ -19,12 +19,15 @@ therefore second-hand; quotes below are from the secondary texts, not from McClo
   by sequences of images.
 - *Closure*: the reader's work of filling the gap between two panels. The gap is the *gutter*.
   MediaSmarts calls closure the fundamental narrative technique of comics.
-- Six panel-to-panel transitions attributed to McCloud (MediaSmarts' grouping):
+- Six panel-to-panel transitions attributed to McCloud (MediaSmarts' grouping; it cites Understanding
+  Comics (1993) for the six types and McCloud's later book Making Comics (2006) for the descriptions
+  of what each does - checked 2026-12-03):
   - action-to-action (one subject, successive actions) and subject-to-subject (cut between subjects in
-    one scene): efficient, linear time; said to be most frequent in Western comics;
+    one scene): efficient, linear time; MediaSmarts says these are "frequent in Western comics" (that
+    frequency claim is cited there to a MediaSmarts guest lecture, Weiser 2020, not to McCloud);
   - moment-to-moment (very small change) and aspect-to-aspect (different views of one place or mood,
-    letting the eye wander): both slow time down; aspect-to-aspect is said to be more common in
-    Japanese comics;
+    letting the eye wander): both slow time down; aspect-to-aspect is said (uncited in the passage) to be
+    more common in Japanese comics;
   - scene-to-scene: jumps across time or space; compresses a story;
   - non-sequitur: no evident connection; risks breaking the reader's ability to make meaning.
 - Iconic versus realistic drawing (Wikipedia): McCloud contrasts cartoon-like "iconic" figures with
@@ -39,14 +42,17 @@ therefore second-hand; quotes below are from the secondary texts, not from McClo
 - Larry Gonick, as quoted by MediaSmarts: the unit of information in comics is the page or spread,
   organised as a small story that reaches its climax at the lower right corner.
 - Criticism recorded on Wikipedia: the book has been criticised for stressing control over
-  experimentation. A web search summary (not opened) reports that Neil Cohn argues linear
-  panel-to-panel analysis is inadequate for explaining how image sequences are understood, and that
-  Abel and Madden added a "symbolic" transition (both unverified).
+  experimentation. Cohn: a web search (2026-12-03) surfaced Neil Cohn's 2010 paper "The limits of time and transitions:
+  challenges to theories of sequential image comprehension" (Tilburg University research portal
+  record, https://research.tilburguniversity.edu/en/publications/the-limits-of-time-and-transitions-challenges-to-theories-of-sequ/)
+  whose abstract snippet says linear panel-to-panel analyses such as McCloud's are inadequate - snippet
+  only, paper not opened. Abel and Madden adding a "symbolic" transition rests on one blog post
+  describing their book "Drawing Words and Writing Pictures" (unverified).
 
 ## Short quotes (optional, each < 40 words)
 - MediaSmarts on closure: the mind "fills in the gaps" between juxtaposed panels.
-- MediaSmarts on non-sequitur cuts: they "run the risk of breaking the reader's ability to create
-  meaning."
+- MediaSmarts on non-sequitur cuts (cited there to the Weiser lecture): they "run the risk of breaking
+  the reader's ability to create meaning."
 
 ## Why it matters for this wiki
 Gives a vocabulary for what may be left out between two steps of a static sequence, and a typed list

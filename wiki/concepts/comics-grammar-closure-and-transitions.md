@@ -3,7 +3,7 @@ title: Comics grammar - panels, closure and transitions
 type: concept
 tags: [static-visual-formats, comics, sequence, mccloud, closure, panels, pacing]
 sources: [raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Comics grammar: panels, closure and transitions
 
@@ -35,9 +35,12 @@ is this wiki's reading (assumption)):
 | aspect-to-aspect | same moment, different view | several views of one state: code, memory, output |
 | non-sequitur | no logical relation | avoid |
 
-The secondary source says action-to-action and subject-to-subject create efficient linear time, that
-moment-to-moment and aspect-to-aspect slow time, and that non-sequitur cuts risk breaking the
-reader's ability to make meaning.
+The secondary source (MediaSmarts) says action-to-action and subject-to-subject create efficient
+linear time and are frequent in Western comics, that moment-to-moment and aspect-to-aspect slow time
+(aspect-to-aspect being more used in Japanese comics), and that non-sequitur cuts risk breaking the
+reader's ability to make meaning. It cites McCloud's 1993 book for the six types and his 2006 "Making
+Comics" for the descriptions; the Western/Japanese frequency claim and the non-sequitur warning are
+cited there to a MediaSmarts guest lecture, not to McCloud (checked in the fact-check pass).
 
 **Sizing the gap** is the craft. A gap the reader closes easily goes unnoticed; a gap that is too wide
 is a skipped step (assumption). For teaching, the rule that follows (assumption) is: spend
@@ -83,9 +86,10 @@ Limits:
 
 ## Disagreement
 
-A web-search summary reports criticism of McCloud's scheme: Neil Cohn is said to argue that readers
-do not understand sequences by linking panel pairs, and Abel and Madden to have added a "symbolic"
-transition (unverified; sources not opened). The six types are used here as an authoring vocabulary,
+Neil Cohn's 2010 paper "The limits of time and transitions: challenges to theories of sequential image
+comprehension" argues that linear panel-to-panel analyses such as McCloud's are inadequate (seen as a
+search-result abstract; the paper itself was not opened). Abel and Madden are said to have added a
+"symbolic" transition (unverified; one blog post is the only source found). The six types are used here as an authoring vocabulary,
 not as a theory of comprehension.
 
 ## Generating a strip from text

@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: full
 ---
 ## Summary
-README of the hand-drawn graphics library underlying Excalidraw's look (the Excalidraw link is background knowledge, unverified here).
+README of the hand-drawn graphics library underlying Excalidraw's look (README shows Excalidraw as a sponsor logo only; secondary sources say Excalidraw uses Rough.js for rendering; not confirmed in Excalidraw docs).
 
 ## Key points
 - "Create graphics with a hand-drawn, sketchy, appearance." Under 9 kB. MIT.

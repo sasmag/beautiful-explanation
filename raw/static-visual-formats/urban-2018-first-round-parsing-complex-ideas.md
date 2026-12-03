@@ -8,7 +8,9 @@ accessed: 2026-12-02
 fetched: partial
 ---
 ## Summary
-Interview-based article (about 5,000 words), fetched as the site's markdown version. Read: the
+Interview-based article (about 5,000 words; dated 12 March 2018 on the page), fetched as the site's markdown version.
+Re-read in full on 2026-12-03: the scale wording (6 = "intelligent opinions", 7 = "independent thoughts"), the
+"at least 50%" Neuralink figure, "step one of 20", "80% of the work" and the napkin quote were all confirmed. Read: the
 sections on kinds of complexity, the 1-10 understanding scale, the "helicopter" account of learning,
 and the presentation tips on visuals, humour and narrator. Skimmed: the middle parts on the third
 kind of complexity and on writing for the layman. The Wait But Why site was reachable but its About
@@ -36,8 +38,8 @@ page contains no process description.
   him without orientation.
 - Visuals:
   - "Ground the fireworks": test a graphic by pulling its numbers into a plain table; if little is
-    there, the polish is hiding emptiness. His 100-blocks-a-day post is plain blocks whose layout
-    makes the point; the article also shows his block grid "The Life of a Typical American".
+    there, the polish is hiding emptiness. His "100 Blocks a Day" post (waitbutwhy.com/2016/10/100-blocks-day.html, 21 Oct 2016; page
+    opened 2026-12-03 to confirm it exists) is plain blocks whose layout makes the point; the article also shows his block grid "The Life of a Typical American".
   - He draws the way a tutor would on a napkin or whiteboard: simple lines, a few colours, a
     hand-drawn arrow.
   - Stick-figure people and animals when a concept involves characters; delight (a smile, a laugh)

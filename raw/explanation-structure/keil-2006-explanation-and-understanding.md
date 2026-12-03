@@ -8,12 +8,12 @@ accessed: 2026-12-02
 fetched: search-snippets-only
 ---
 ## Summary
-Annual Review of Psychology 57, 227-254 (PMCID PMC3034737). Only the abstract, via search excerpts,
-was seen.
+Annual Review of Psychology 57, 227-254 (PMCID PMC3034737). Only search excerpts were seen. Re-check 2026-12-03: the author-manuscript abstract reads "This review considers the varieties of explanations, their components and structure, and their uses"; the three-way typology in the first key point below could not be matched to an abstract and is unverified.
 
 ## Key points
 - Explanations are ubiquitous and come in distinct types that correspond to (a) patterns of
-  causation, (b) content domains, and (c) explanatory stances; each has cognitive consequences.
+  causation, (b) content domains, and (c) explanatory stances; each has cognitive consequences
+  (unverified: abstract wording not confirmed).
 - The patterns of causation usually described for this review are common cause, common effect,
   linear chain and homeostatic (mutually sustaining) clusters; the stances are the mechanical /
   physical, design and intentional stances after Dennett (both lists recalled, unverified).

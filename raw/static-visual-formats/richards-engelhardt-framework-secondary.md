@@ -21,11 +21,16 @@ universal building blocks for all diagrams and information graphics.
 - Modes mentioned in the application paper: mode of correspondence (literal vs non-literal), mode of
   depiction (realistic/precise vs schematic), mode of visual encoding (picturing vs mapping).
 - Encoding types the paper discusses by name: scaling, ordering, grouping, linking (the fifth type is
-  presumably depicting (assumption - the paper treats "depicting" separately)).
+  "depicting": the paper refers to "visual encoding: depicting" and to "picturing" as its key principle
+  there - checked 2026-12-03 in the ar5iv text).
+- Caution on one finding: the "symbol in the caption does not match the diagram" case is a single
+  diagram (a "++" symbol used unconventionally), not a recurring pattern; the paper also asks whether a
+  caption counts as part of the diagram.
 - Principles are of the form "type by means", e.g. grouping by colour, by alignment, by proximity, by
   boundary, by nesting; emphasis by colour; ordering by gradient; scaling by proportion.
-- Findings when applied to system diagrams from a 2019 NLP conference (a collection of over 150 is
-  mentioned):
+- Findings when applied to four example system diagrams from scholarly NLP proceedings (ACL 2019 for
+  the vector forms; the authors separately sampled over 150 diagrams from top NLP proceedings as
+  background and found none used UML or block-diagram standards; re-checked 2026-12-03):
   - the same grouping is often encoded several times at once (nesting, colour, proximity, alignment,
     boundary, label and caption);
   - visual techniques are used without meaning what they normally mean (a colour gradient that is not

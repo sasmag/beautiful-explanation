@@ -58,7 +58,7 @@ Reliability: H/M/L are my estimates (assumption) unless a source is cited. Porta
 D3, Graphviz, tldraw, Excalidraw internals, p5, Three.js, GSAP, Motion Canvas, Typst slides were only touched via READMEs or home pages; their rows are mostly background knowledge.
 
 ## Disagreements and tensions
-- **Declarative vs code.** VegaChat and the NL2VIS line favor Vega-Lite for validation; Text2Vis chose Python code because grammars "restrict flexibility". Both are right for different goals: reliability vs expressiveness.
+- **Declarative vs code.** VegaChat and the NL2VIS line favor Vega-Lite for validation; Text2Vis chose Python code because grammars restrict flexibility (paraphrase). Both are right for different goals: reliability vs expressiveness.
 - **Layout automation vs authorial control.** Mermaid/D2/Penrose solve layout for you; explanation craft often wants deliberate placement (see [draw it from the inside out](../concepts/draw-it-from-the-inside-out.md)).
 - **Tufte's caveat**: the Tufte CSS authors say it is a sketch, not a design goal.
 

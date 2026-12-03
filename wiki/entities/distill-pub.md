@@ -91,7 +91,7 @@ needed to call these universal (assumption):
 - [Strand overview](../syntheses/strand-interactive-articles.md)
 
 ## Editorial process and worksheet (strand: production-processes)
-Complete submissions, GitHub-issue review, three review stages, "100+ hours" per article, and the 1-5
+Complete submissions, GitHub-issue review, three review stages, "100+ hours" per article (unverified), and the 1-5
 Reviewer Worksheet are summarised in [explanation-quality-rubrics](../concepts/explanation-quality-rubrics.md)
 ([note](../../raw/production-processes/distill-review-process-and-worksheet.md)).
 

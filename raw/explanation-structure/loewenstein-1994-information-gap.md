@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: search-snippets-only
 ---
 ## Summary
-Psychological Bulletin 116(1), 1994. Not read. Note from search excerpts of a PBS NOVA article on
+Psychological Bulletin 116(1), 1994. Not read (the full text is at https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf, listed in search results, not fetched). The PBS-quoted wording was confirmed again on 2026-12-03. Note from search excerpts of a PBS NOVA article on
 the theory (URL above) and of Golman & Loewenstein's later information-gap papers (cmu.edu).
 
 ## Key points

@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Claude inline visuals and Artifacts
 
-Announced 2026-03-12 (Anthropic blog), following the November 2025 "Imagine with Claude" preview; Cowork support added 2026-04-22 ([raw note](raw/llm-generated-explanations/claude-inline-visuals-announcement.md)).
+Announced 2026-03-12 (Anthropic blog), following the "Imagine with Claude" preview, which the post places "last fall" (autumn 2025; the month is unverified); Cowork support added 2026-04-22 ([raw note](../../raw/llm-generated-explanations/claude-inline-visuals-announcement.md)).
 
 **Two tiers.** Inline visuals live in the answer, are temporary and change as the chat evolves. Artifacts are permanent, side-panel, shareable documents or tools. For a generation pipeline this is a useful split: a *thinking aid* tier (cheap, replaceable) and a *deliverable* tier (polished, verified).
 

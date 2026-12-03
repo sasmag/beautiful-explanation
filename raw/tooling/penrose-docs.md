@@ -1,6 +1,6 @@
 ---
 title: Penrose documentation overview
-author: Penrose contributors (CMU: Keenan Crane, Jonathan Aldrich, Ryan Kavanagh, Katherine Ye et al.; authors list unverified)
+author: Penrose contributors; research paper (Ye, Ni, Krieger, Ma'ayan, Wise, Aldrich, Sunshine, Crane; ACM TOG 39(4), SIGGRAPH 2020, per penrose.cs.cmu.edu/siggraph20 search result)
 year: 2026
 url: https://penrose.cs.cmu.edu/docs/ref
 type: docs
@@ -11,10 +11,10 @@ fetched: partial
 Overview page of Penrose docs.
 
 ## Key points
-- Argument: graphical specification "ties mathematical content to one specific visual representation"; Penrose "separate[s] content from representation".
+- Argument: graphical specification fixes mathematical content to a single visual form (exact wording of the docs sentence not re-confirmed; the docs say Penrose provides the abstraction needed to separate content from representation).
 - Three programs: Domain (types, predicates, functions of a field), Substance (objects and relations, often very short, e.g. `Set A, B, C, D, E` + `AutoLabel All`), Style (how to draw them).
-- Penrose "converts the three programs into an optimization problem that it solves using symbolic differentiation": layout by constraints/objectives, so adding a shape re-solves the diagram.
-- Ships ready Domain/Style libraries (sets, linear algebra, etc.); gallery. MIT license.
+- Penrose converts the three programs into an optimization problem solved with symbolic differentiation (wording from an older docs mirror per a 2026-12-03 search; absent from the current docs page, and not on the GitHub README): layout by constraints/objectives, so adding a shape re-solves the diagram.
+- Ships ready Domain/Style libraries (sets, linear algebra, etc.); gallery. MIT license (GitHub README, confirmed 2026-12-03). Fact-check 2026-12-03: docs host itself unreachable from the checking session; verified via search results and GitHub.
 
 ## Short quotes (optional, each < 40 words)
 - "separate content from representation"

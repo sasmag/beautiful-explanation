@@ -11,8 +11,8 @@ updated: 2026-12-02
 Replace the topic-title plus bullet-list slide with: (1) a headline written as a full sentence stating
 the slide's claim, flush left, at most two lines; (2) beneath it, visual evidence for that claim: photo,
 drawing, graph, diagram or equation. Bullets are avoided unless the links between items are obvious;
-words appear only where needed (one summary mentions about 20 words per minute of audience reading,
-unverified).
+words appear only where needed (the Penn State checklist, via search snippet, says design so the audience
+reads no more than 15 words per minute; an earlier version of this page said 20, which was wrong).
 
 **Why it should work.** Pairs verbal claim with an image ([dual coding](dual-coding-theory.md),
 [CTML](cognitive-theory-of-multimedia-learning.md)) and forces the author to know what each slide
@@ -20,7 +20,7 @@ asserts. A topic title ("MRI physics") lets the author avoid committing to a poi
 
 **Evidence.** Garner and Alley 2013, 110 engineering students: better comprehension, fewer
 misconceptions, lower perceived load, better delayed recall. Counter-finding in an earlier ASEE study:
-conventional slides gave better immediate recall of simple statistics. Authors are the approach's
+conventional slides gave better immediate recall of simple statistics (2011 ASEE paper, J. K. Garner; about 55 vs 56 viewers of a recorded talk). The one-week delay and MRI lesson sometimes attributed to the 2013 study could not be confirmed (unverified). Authors are the approach's
 proponents; samples small; one lesson topic. Not read in full.
 
 **Generating it from text.** For each paragraph or step, an LLM must (a) extract the one claim as a

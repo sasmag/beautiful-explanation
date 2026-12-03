@@ -12,7 +12,7 @@ Editorial process and quality rubric of a journal that rated communication as a 
 
 ## Key points
 - Reviews for three things: advancing dialogue, outstanding communication, scientific integrity.
-- Time: "often takes 100+ hours" to write and illustrate an outstanding article; needs at least one
+- Time (the 100+ hours figure could not be re-found in the fact-check (unverified); the hiatus date 2021-07-02 was confirmed): "often takes 100+ hours" to write and illustrate an outstanding article; needs at least one
   collaborator "very enthusiastic about explaining things well".
 - Only complete submissions; GitHub repository per article; reviews and edits handled as GitHub issues;
   stage 1-2 editor-led with external peer reviewers; stage 3 open reader issues, significant ones may be

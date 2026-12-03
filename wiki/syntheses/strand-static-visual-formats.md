@@ -3,7 +3,7 @@ title: "Strand overview: static and illustrated explanation formats"
 type: synthesis
 tags: [static-visual-formats, strand-overview, diagrams, comics, one-pager, illustration]
 sources: [raw/static-visual-formats/lengler-eppler-periodic-table-of-visualization-methods.md, raw/static-visual-formats/novak-canas-2008-theory-underlying-concept-maps.md, raw/static-visual-formats/evans-2016-zines-and-cute-drawings.md, raw/static-visual-formats/evans-2017-how-to-teach-technical-concepts-with-cartoons.md, raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md, raw/static-visual-formats/evans-2020-how-i-write-useful-programming-comics.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/static-visual-formats/brown-c4-model.md, raw/static-visual-formats/systems-thinker-causal-loop-diagrams.md, raw/static-visual-formats/mccloud-understanding-comics-secondary.md, raw/static-visual-formats/roam-back-of-the-napkin-secondary.md, raw/static-visual-formats/isotype-wikipedia.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/static-visual-formats/lupi-data-humanism-secondary.md, raw/static-visual-formats/holmes-2023-policyviz-joyful-infographics.md, raw/static-visual-formats/wang-2020-cheat-sheets-for-data-visualization-techniques.md, raw/static-visual-formats/richards-engelhardt-framework-secondary.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/static-visual-formats/sketchnoting-rohde-and-wikipedia.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Strand overview: static and illustrated explanation formats
 
@@ -17,8 +17,12 @@ that try to order them.
 posts, the C4 model site, Novak and Cañas's report, Lengler and Eppler's paper, the Systems Thinker
 articles, interviews with Tim Urban, Nigel Holmes and Randall Munroe, the cheat-sheets project site.
 Secondary only: McCloud's "Understanding Comics", Roam's "The Back of the Napkin", Rohde's
-"Sketchnote Handbook", Lupi's manifesto, the Richards-Engelhardt framework, Isotype (Wikipedia).
-Claims resting on the second group are marked on the pages.
+"Sketchnote Handbook", the Richards-Engelhardt framework, Isotype (Wikipedia); Lupi's manifesto text
+was read in the fact-check pass, but the list of her 13 principles rests on a research paper.
+Claims resting on the second group are marked on the pages. A fact-check pass on 2026-12-03 re-read
+the Evans posts, the C4 site, Novak and Cañas, Lengler and Eppler, the First Round interview, the
+PolicyViz transcript, Lupi's manifesto and the Wikipedia articles; the Systems Thinker pages could not
+be re-fetched (403), so the causal-loop claims were not re-checked.
 
 ## What this strand teaches
 
@@ -112,8 +116,8 @@ The removal test (Evans), the table test (Urban) and the subject-and-audience ru
   carries the mechanism. No source here tests it.
 - **Hierarchy in concept maps.** Novak and Cañas prescribe top-down hierarchy; Wikipedia's article
   reports that later users dropped strict hierarchy in favour of free-form maps.
-- **McCloud's transitions as theory.** Used widely as vocabulary; reportedly criticised by Cohn as a
-  model of comprehension (unverified).
+- **McCloud's transitions as theory.** Used widely as vocabulary; criticised by Cohn (2010) as a
+  model of comprehension (search-result abstract only; paper not opened).
 - **Taxonomies disagree on the cut.** Lengler/Eppler classify by content area and thinking mode,
   Roam by question, Richards/Engelhardt by encoding relation. They are complementary lenses, and the
   periodic table's own authors call its arrangement a homage, not a law.
@@ -124,7 +128,7 @@ The removal test (Evans), the table test (Urban) and the subject-and-audience ru
    of these formats improve comprehension or retention over plain text for which learners? Concept
    mapping has a research literature not reviewed here; comics, personification and one-pagers need a
    targeted evidence search (link to the learning-science strand).
-2. **Primary sources still to read**: McCloud (and "Making Comics"), Roam, Rohde, Lupi's manifesto,
+2. **Primary sources still to read**: McCloud (and "Making Comics"), Roam, Rohde,
    Engelhardt and Richards (2018) and Engelhardt's "The Language of Graphics", Neurath's
    "International picture language", Holmes's "Joyful Infographics", the cheat-sheets CHI paper.
 3. **Not covered at all**: infographic poster layout as such; visual-metaphor catalogues;

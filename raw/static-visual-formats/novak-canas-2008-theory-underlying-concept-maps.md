@@ -21,8 +21,8 @@ theory, working memory), CmapTools features, the "New Model for Education". Figu
   The right hierarchy depends on context, so a map is built in answer to a *focus question*.
 - *Cross-links* connect concepts in different segments of the map; the authors treat them as the
   place where creative leaps and real understanding show.
-- Specific examples of events or objects may be attached at the bottom and are not put in boxes
-  (unverified - from the part skimmed).
+- Specific examples of events or objects may be added to clarify a concept; "Normally these are not
+  included in ovals or boxes", since they are not concepts (checked in the fact-check pass).
 - Construction procedure:
   1. Pick a domain the mapper knows well and write a focus question that states the problem the map
      should resolve.

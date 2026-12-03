@@ -3,7 +3,7 @@ title: Tim Urban (Wait But Why)
 type: entity
 tags: [static-visual-formats, person, long-form, stick-figures, audience-level, humour]
 sources: [raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Tim Urban (Wait But Why)
 
@@ -52,7 +52,7 @@ of the work.
 ## Assessment
 
 Urban's claims about memory and delight are personal convictions, not tested findings. His format is
-long (posts of many thousands of words, by reputation (unverified)), so the drawings work as rest
+long (the interview says he pairs images with "an ambitious word count" and is lucky if a reader gives a post two hours), so the drawings work as rest
 points and anchors inside a text, not as stand-alone explanations. What transfers to ad hoc
 generation is the pre-work: classify the complexity, set start and target level, find the single
 reframing, and choose the narrator.

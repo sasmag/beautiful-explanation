@@ -9,7 +9,7 @@ fetched: search-snippets-only
 ---
 ## Summary
 Cognition and Instruction 16(4), 475-522. PDF host blocked; note built from the abstract as
-excerpted in search results and from citing papers. Also covered from excerpts: Schwartz, Chase,
+excerpted in search results and from citing papers. Re-check 2026-12-03 (search excerpts only): bibliographic data confirmed; a secondary review confirms analyse-then-lecture beat summary-then-lecture; the dependent measure (prediction of a new experiment) and the cases-twice-without-lecture condition were not confirmed (unverified). Also covered from excerpts: Schwartz, Chase,
 Oppezzo & Chin 2011, "Practicing versus inventing with contrasting cases", J. Educational Psychology
 103(4) (https://aaalab.stanford.edu/assets/papers/2011/Practicing_versus_inventing.pdf); Alfieri,
 Nokes-Malach & Schunn 2013, case-comparison meta-analysis, Educational Psychologist 48, 87-113.
@@ -26,11 +26,17 @@ Nokes-Malach & Schunn 2013, case-comparison meta-analysis, Educational Psycholog
   lecture (summarising instead of analysing), and analysing the cases twice without the lecture.
   Neither cases alone nor telling alone did it; the order cases -> telling did. Effect sizes not
   captured.
-- Schwartz et al. 2011 (8th-grade physics, density): inventing with contrasting cases vs tell and
-  practice. Better on deep structure (d = .30) and delayed transfer (d = .33); no difference on
-  surface features (d = .11) or word problems.
-- Alfieri et al. 2013: case comparison vs no comparison, average effect about d = 0.50, 15
-  moderators examined (figure from citing sources, unverified against the paper).
+- Schwartz et al. 2011 (J. Educational Psychology 103(4), 759-775; two experiments, N = 128 and 120,
+  adolescents, physics): inventing with contrasting cases vs tell and practice. Equal proficiency on word
+  problems is confirmed by the abstract. The grade (8th), topic (density) and effect sizes (deep structure
+  d = .30, delayed transfer d = .33, surface features d = .11) from the first draft could not be
+  confirmed (unverified).
+- Alfieri et al. 2013 (Educational Psychologist 48(2), 87-113): 336 tests from 57 experiments; overall
+  effect about d = .50 favouring case comparison, with significant heterogeneity (one auto-generated page
+  says .60; .50 is the figure in the abstract excerpts). Four of 15 moderators mattered reliably, including
+  the comparison's objective, whether a principle is presented, content, and the lag to test. Reported
+  there: giving the principle after the comparison worked better, and finding only similarities beat finding
+  similarities and differences (excerpt-level, unverified).
 
 ## Short quotes (optional, each < 40 words)
 None recorded.

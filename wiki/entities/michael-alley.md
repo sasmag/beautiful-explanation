@@ -16,6 +16,7 @@ co-author, with Jesse Garner, of the main experimental test of it.
   fewer misconceptions) and earlier ASEE papers. These are small studies by the approach's own authors,
   and immediate recall of simple statistics was better with conventional slides
   ([note](../../raw/slides-course-material/garner-alley-2013-slide-design-study.md)).
+- Fact-check 2026-12-02: n = 110, IJEE 29(6) 1564-1579 and the 2013 ASEE student-presenter study confirmed via snippets; Garner is at Old Dominion University.
 - Sourcing: only search snippets could be read; the book and papers were not opened.
 
 Related: [Richard Mayer](richard-mayer.md) (the dual-coding rationale),

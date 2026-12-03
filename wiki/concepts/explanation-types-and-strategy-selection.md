@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Explanation types and strategy selection
 
-A working taxonomy for an LLM that receives a text and must decide *what kind of explanation it is* and *which explanatory moves to use*. The sources supply the dimensions (Keil's types by causal pattern, domain and stance; Lombrozo's mechanistic/functional split; Miller's contrastive question; Diataxis's reader-need axes). The merged taxonomy and the move-to-type table are **my synthesis (assumption)**; they have not been tested.
+A working taxonomy for an LLM that receives a text and must decide *what kind of explanation it is* and *which explanatory moves to use*. The sources supply the dimensions (Keil's types by causal pattern, domain and stance - unverified against the paper; Lombrozo's mechanistic/functional split; Miller's contrastive question; Diataxis's reader-need axes). The merged taxonomy and the move-to-type table are **my synthesis (assumption)**; they have not been tested.
 
 ## Step 0: reader need (Diataxis cut)
 

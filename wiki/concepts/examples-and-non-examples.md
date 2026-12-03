@@ -43,8 +43,8 @@ A single prototypical example invites both.
    Pair it with the prototype or another matched positive.
 5. Add two or three positives that differ strongly from the prototype in the variable attributes.
 6. Order: prototype -> matched pairs -> divergent positives -> (optional) unlabelled items for the
-   reader to classify. Order affects what is noticed; Park & Tennyson found choosing the next item
-   from the learner's last error more efficient than a fixed order.
+   reader to classify. Order affects what is noticed; Park & Tennyson (1980) studied adaptive selection of the number and
+   order of examples, and a later paper (1986) tested response-sensitive sequencing - that choosing the next item from the learner's last error beats a fixed order is unverified here.
 7. Label every item with *which* attribute it has or lacks. An unlabelled non-example is a puzzle.
 
 Example for "prime number": critical attributes - whole number greater than 1; exactly two
@@ -57,8 +57,7 @@ illustration.)
 - **Grid**: rows = critical attributes, columns = "has it / lacks it", each cell a matched pair with
   the differing feature highlighted. Works as a static figure and as one slide.
 - **Sort it yourself**: interactive version where the reader drags unlabelled items into "is / is
-  not" and gets the attribute-level reason as feedback. This is the response-sensitive ordering in
-  miniature and a [retrieval](retrieval-practice-and-desirable-difficulties.md) step.
+  not" and gets the attribute-level reason as feedback. This approximates response-sensitive ordering (unverified as an evidence-backed gain) and is a [retrieval](retrieval-practice-and-desirable-difficulties.md) step.
 - Draw pairs identically apart from the critical feature ([small multiples](small-multiples.md),
   [contrasting cases](contrasting-cases.md)).
 

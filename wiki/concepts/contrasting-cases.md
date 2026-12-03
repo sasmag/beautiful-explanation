@@ -23,10 +23,8 @@ citing papers only).
   lecture*. The ingredients work only in combination and in that order.
 - Their explanation: a lecture or text presupposes distinctions the novice has not yet made. The
   cases supply the distinctions; the telling supplies their significance.
-- **Schwartz et al. 2011.** Eighth-graders learning density either invented a measure from
-  contrasting cases or were told the formula and practised. Inventing: better on deep structure
-  (d = .30) and delayed transfer (d = .33), equal on surface features and word problems.
-- **Alfieri et al. 2013** meta-analysis: comparing cases versus not, about d = 0.5 (unverified).
+- **Schwartz et al. 2011** (J. Educational Psychology 103(4); two experiments, N = 128 and 120). Adolescents learning physics either invented formulas from contrasting cases or were told and practised. Both groups were equally proficient on word problems (confirmed in the abstract). The first draft's details - eighth-graders, density, d = .30 for deep structure, d = .33 for delayed transfer - are unverified.
+- **Alfieri et al. 2013** meta-analysis (Educational Psychologist 48(2); 336 tests from 57 experiments): comparing cases versus not, about d = .50, significant heterogeneity. Reported in excerpts: presenting the principle after the comparison worked better (supports the order here), but finding only similarities beat finding similarities and differences, which sits uneasily with "find the difference" prompts (unverified; excerpt-level).
 
 This is a sibling of [problem before instruction](problem-before-instruction.md): there the
 preparation is an attempt at a problem, here it is a guided look at differences. Both contradict

@@ -13,7 +13,7 @@ A working explainer's documented learner-feedback loop for comic-style technical
 ## Key points
 - Feedback channels used on a zine: post single pages publicly; hire a person to find what is confusing; a
   technical reviewer; casual friend reads; partner; copy editor near the end.
-- 2020 process (5 steps): (1) email part of mailing list (300-600 people, about 5% reply, so 10-30 readers);
+- 2020 process (5 steps): (1) email part of mailing list (300-600 people, about 5% reply, so 10-30 readers; these numbers could not be re-found in the fact-check (unverified); the post itself is dated November 2020 and asked for 10-20 beta readers, and the stacking-contexts example is confirmed);
   (2) state exactly what feedback is wanted: things found confusing, questions, specific things learned;
   explicitly NOT wanted: guesses about what others might find confusing ("people aren't great at simulating
   what someone else might find confusing") and tech review; short deadline of about six days; (3)

@@ -8,8 +8,7 @@ accessed: 2026-12-02
 fetched: search-snippets-only
 ---
 ## Summary
-Book not read (first circulated at McKinsey in the 1970s; year above is a commonly cited edition,
-unverified). Note from search excerpts of practitioner summaries: lethain.com (URL above),
+Book not read (first circulated at McKinsey in the 1970s, unverified). Re-check 2026-12-03: a McKinsey alumni page and Wikipedia give 1985 as first publication and say Pearson mass-produced it in 1987; other sites say 1978, so the `year` field is the edition date commonly cited and the first-publication year is contested. Note from search excerpts of practitioner summaries: lethain.com (URL above),
 strategyu.co, thinkinsights.net, think-cell's guide, several consulting-interview sites.
 
 ## Key points

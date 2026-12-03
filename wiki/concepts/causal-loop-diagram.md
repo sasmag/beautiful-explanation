@@ -3,14 +3,15 @@ title: Causal loop diagram - explaining feedback
 type: concept
 tags: [static-visual-formats, diagram, systems-thinking, feedback, process, grammar]
 sources: [raw/static-visual-formats/systems-thinker-causal-loop-diagrams.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Causal loop diagram
 
 A causal loop diagram (CLD) shows variables connected by signed arrows that close into loops. It is
 a static format for explaining *why* a system grows, stalls or oscillates.
 Source for everything below: two practitioner articles from The Systems Thinker
-([note](../../raw/static-visual-formats/systems-thinker-causal-loop-diagrams.md)).
+([note](../../raw/static-visual-formats/systems-thinker-causal-loop-diagrams.md)). The site returned a
+403 when a fact-check pass tried to re-read them on 2026-12-03, so the grammar below was not re-checked.
 
 ## What it explains well
 

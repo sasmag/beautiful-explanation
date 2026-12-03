@@ -1,7 +1,7 @@
 ---
-title: How I Make Explorable Explanations (Nicky Case)
+title: How I Make Explorable Explanations (Nicky Case; page slug how-i-make-an-explorable-explanation)
 author: Nicky Case
-year: 2017
+year: 2017 (post dated 2017-09-20 per raw/explorable-explanations/case-how-i-make-explorable-explanations.md)
 url: https://blog.ncase.me/how-i-make-an-explorable-explanation/
 type: article
 accessed: 2026-12-02
@@ -23,7 +23,7 @@ as a process that "involves a lot of backtracking and wrong turns".
 - Honest note: process is not a plug-and-chug formula; the pattern is the output of backtracking.
 
 ## Short quotes (optional, each < 40 words)
-- "you've got to make your reader / viewer / player curious – you've got to make them love your question."
+- "you've got to make them love your question." (wording as recorded in raw/explorable-explanations/case-how-i-make-explorable-explanations.md; the longer version first written here, with "reader / viewer / player curious", could not be re-confirmed and was dropped)
 
 ## Why it matters for this wiki
 A ready-made generator outline: question -> concrete experience -> BUT chain -> sandbox. The linked

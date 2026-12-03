@@ -1,13 +1,14 @@
 ---
 title: Grant Sanderson (3Blue1Brown) on the Dwarkesh Podcast, section "How Grant makes videos"
 author: Dwarkesh Patel (host), Grant Sanderson (guest)
-year: 2024 (date of episode unverified)
+year: 2023 (episode "Past, present, & future of mathematics", listed as released 2023-10-12 in podcast listings; fact-check 2026-12-02 via search results only)
 url: https://www.dwarkesh.com/p/grant-sanderson
 type: interview
 accessed: 2026-12-02
 fetched: partial (read the transcript passages on why good explanations are scarce and on his production process and LLM tools; not the whole 2-hour transcript)
 ---
 ## Summary
+Fact-check note: the original "2024" year was wrong; podcast listings give 2023-10-12 for this episode. A later second Dwarkesh episode with Sanderson exists (dwarkesh.com/p/grant-sanderson-2); this note covers the first. The transcript passages were not re-read in the fact-check (network blocked).
 Sanderson explains why he does production himself and why LLMs do not help with his animation code. Also
 gives his account of why explanations are scarce.
 

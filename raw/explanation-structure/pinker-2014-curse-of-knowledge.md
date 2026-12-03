@@ -18,6 +18,7 @@ and SuperSummary's chapter guide.
 ## Key points
 - Definition (Gazette): the failure to understand that other people do not know what we know.
   Pinker calls it the single best explanation he knows of why good people write bad prose.
+- (Re-check 2026-12-03: the Gazette quote below, the 2012 Harvard Writers at Work lecture, the Arabidopsis example and the "chunking" mechanism (example: "quantitative easing") were confirmed in search excerpts; "functional fixity" was not found in any excerpt and stays unverified.)
 - Two mechanisms make the curse hard to see from inside: **chunking** (experts package many ideas
   into one named unit and forget the unit is opaque to others) and **functional fixity** (experts
   describe things by the role they play in their own work rather than by what a newcomer would see).

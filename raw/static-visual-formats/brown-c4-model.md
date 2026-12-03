@@ -15,8 +15,8 @@ abstractions plus one diagram type per zoom level, with rules that make each dia
 without its author.
 
 ## Key points
-- Motivating contrast: ask a building architect and you get site plans, floor plans, elevations,
-  sections; ask a developer and you get "a confused mess of boxes and lines".
+- Motivating contrast: ask somebody in the building industry to communicate a building's architecture
+  and you get site plans, floor plans, elevation views, cross-sections and detail drawings; ask a developer and you get "a confused mess of boxes and lines".
 - The site's list of common faults in ad hoc diagrams: unexplained or inconsistent notation (colour,
   shape, size, line style); ambiguous element meaning; missing relationships; unlabelled
   relationships; generic terms such as "business logic"; unexplained acronyms; missing technology

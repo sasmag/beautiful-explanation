@@ -10,9 +10,7 @@ updated: 2026-12-02
 [Edward Tufte](../entities/edward-tufte.md) argues bullets are "faux analytical": a list can state only
 sequence, priority or set membership, so causal, comparative and conditional relations vanish. The
 Columbia accident board cited this, noting a critical caveat buried in small type under one bullet on a
-crowded slide (via secondary coverage; the report itself was not read). A Nature reviewer found
-PowerPoint's pitch typography hopeless for science; Microsoft's product manager answered that Tufte just
-likes density.
+crowded slide (via secondary coverage; the report itself was not read). "Faux-analytical" is Tufte's own phrase in the essay (2003; reissued with Columbia material in October 2003 and in *Beautiful Evidence*, 2006). A Nature column (Kemp, 442:140, 2006) discussed his attack on PowerPoint; the earlier claims that it called the typography hopeless for science and that a Microsoft product manager replied that Tufte just likes density could not be confirmed (unverified).
 
 **Convergence and disagreement.** Alley and Reynolds also reject bullet lists, but remove words and add
 a picture; Tufte would keep or add detail and state relations in sentences or tables. Common ground:

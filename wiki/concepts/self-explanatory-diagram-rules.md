@@ -3,7 +3,7 @@ title: Self-explanatory diagram rules (title, key, typed boxes, labelled arrows,
 type: concept
 tags: [static-visual-formats, diagram-design, box-and-arrow, checklist, c4, consistency]
 sources: [raw/static-visual-formats/brown-c4-model.md, raw/static-visual-formats/richards-engelhardt-framework-secondary.md, raw/static-visual-formats/roam-back-of-the-napkin-secondary.md, raw/static-visual-formats/novak-canas-2008-theory-underlying-concept-maps.md, raw/static-visual-formats/lupi-data-humanism-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Self-explanatory diagram rules
 
@@ -56,7 +56,8 @@ recurring defects that rule 2 is meant to catch
 - the same grouping expressed five ways at once (enclosure, colour, proximity, alignment, label);
 - the same concept drawn differently in different places - nine graphical forms for "a vector"
   across papers;
-- symbols in the caption that do not match the figure.
+- a symbol whose caption meaning does not match its use in the figure (found in one diagram, not a
+  recurring pattern).
 
 Operational form: list the relations the diagram shows (grouping, ordering, linking, scaling) and the
 visual means used for each. Each means should carry exactly one relation, and anything that varies

@@ -37,8 +37,8 @@ Two cautions:
   data have exceptions (unverified against the 2016 text). An explainer who knows the story is
   messier should give the simple version *and* flag it
   ([flagged simplification](flagged-simplification.md)).
-- **The simplicity preference is contested.** Zemla et al. (2017) found people preferring more
-  complex explanations in some naturalistic settings. Recorded as an open disagreement.
+- **The simplicity preference is contested.** Zemla et al. (2017, "Evaluating everyday explanations", Psychonomic Bulletin & Review 24(5); explanations collected from Reddit's ELI5 forum) found people preferring more
+  complex explanations, which the authors attribute to wanting enough causes to make the effect seem inevitable. Recorded as an open disagreement.
 
 Design reading (assumption): aim for one organising cause that many observations hang from - a hub -
 rather than a flat list of causes. That is simultaneously simple and broad, and it is the same shape
@@ -61,10 +61,10 @@ Findings:
 
 - **Lombrozo & Gwynne 2014**: a property explained functionally was generalised to other things
   with the same function; mechanistic explanation tied to generalisation by shared parts more
-  weakly. This held although everyone received both kinds of information - which one was *used as
+  weakly (direction of each result unverified; the abstract confirms only that explanation type guided generalisation to novel species and artifacts). This held (as reported) although everyone received both kinds of information - which one was *used as
   the explanation* mattered.
-- **Lombrozo 2009**: in categorisation, mechanistic explainers gave causally earlier features more
-  weight; functional explainers did not.
+- **Lombrozo 2009** (Cognition 110(2)): in categorisation, mechanistic explainers gave causally earlier features more
+  weight; functional explanations reversed this "causal status" effect (per the published abstract).
 
 So choosing the type is choosing what the reader will carry to new cases.
 

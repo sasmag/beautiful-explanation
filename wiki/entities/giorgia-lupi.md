@@ -3,14 +3,16 @@ title: Giorgia Lupi (Data Humanism, Dear Data)
 type: entity
 tags: [static-visual-formats, person, data-humanism, hand-drawn, bespoke-notation, legend]
 sources: [raw/static-visual-formats/lupi-data-humanism-secondary.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Giorgia Lupi
 
 Information designer, author of the "Data Humanism" manifesto and, with Stefanie Posavec, of Dear
-Data. **Her own texts were not read**: the manifesto page could not be fetched. This page rests on a
-2025 research paper that characterises the manifesto's principles (and reports checking its reading
-with Lupi) and on the Wikipedia article on Dear Data
+Data. Her manifesto article (2017, originally on PrintMag; https://giorgialupi.com/data-humanism-my-manifesto-for-a-new-data-world)
+was read in the fact-check pass; the first pass failed on a typo in the URL as printed in the paper.
+The 13-principle poster is an image and was not read, so the list of 13 rests on a 2025 research paper
+that characterises the principles (and reports checking its reading with Lupi), together with the
+Wikipedia article on Dear Data
 ([note](../../raw/static-visual-formats/lupi-data-humanism-secondary.md)).
 
 ## Data Humanism
@@ -22,7 +24,9 @@ A human-centred stance on data visualisation. Four overarching principles, as na
 3. Sneak context in.
 4. Remember that data is imperfect.
 
-The manifesto lists 13 principles in all, including small data, subjective data, data drawing
+In her own text, "move beyond standards" is a critique of picking from a tool's out-of-the-box chart
+suggestions, and her alternative is to start away from the screen and draw by hand. The manifesto lists
+13 principles in all, including small data, subjective data, data drawing
 ("sketch to see and think through data"), spend time with data, and data is people.
 
 ## Dear Data as a format
@@ -39,7 +43,7 @@ encode an attribute - and the legend teaches it.
 
 Lupi's practice is the counter-position to the chart-chooser tradition
 ([chart choice by relationship](../concepts/chart-choice-by-relationship.md),
-[format selection by question](../concepts/format-selection-by-question.md))). The
+[format selection by question](../concepts/format-selection-by-question.md)). The
 comparison below is this wiki's reading (assumption):
 
 | | Standard forms | Bespoke notation |

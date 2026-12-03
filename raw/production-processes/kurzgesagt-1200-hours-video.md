@@ -8,6 +8,7 @@ accessed: 2026-12-02
 fetched: full
 ---
 ## Summary
+Fact-check 2026-12-02: upload date 2020-02-16, the 1,200-hour headline, "writing is the bottleneck" and "every single thing ... moved manually" were re-found in third-party listings/snippets (kottke.org 2020-02, transcript pages). Per-role weeks and head counts were not.
 Behind-the-scenes video (published 2020-02-16 per the transcript page; original on YouTube, not opened).
 I read an auto-generated caption transcript hosted by a third party, so wording may contain transcription
 errors. Numbers below are the team's self-reported figures, not independently verified.
@@ -19,7 +20,7 @@ errors. Numbers below are the team's self-reported figures, not independently ve
   experts fact-check. Script takes "a few weeks and literally years".
 - Writing is named as **the bottleneck**, "very hard to speed up".
 - Sketching: visual metaphors, transitions between ideas, deciding which scenes need most attention.
-- Illustration: on average about 200 panels in Adobe Illustrator; a library exists but most is drawn from
+- Illustration (the crew sizes, week counts and panel count in this and the next bullet are from the third-party caption transcript; the fact-check could not re-find them in other sources, so they are (unverified)): on average about 200 panels in Adobe Illustrator; a library exists but most is drawn from
   scratch for a unique look; principle: find the right image for the words "to explain as clearly as possible
   while also having interesting things to look at"; visual Easter eggs added here. 2-3 illustrators, 8-12 weeks.
 - Narration recorded after full illustration; keep flow by doing one complete take then re-taking passages.

@@ -11,7 +11,7 @@ updated: 2026-12-02
 
 ## Why it matters for LLM pipelines
 - JSON with a published schema is checkable before rendering. VegaChat (JetBrains, 2026) reports "near-zero rates of invalid or empty visualizations" with a validate-and-repair framework, though that is the framework, not the bare model.
-- It is the standard target of NL2VIS research. Wang et al. (2024) found "substantial performance disparities across prompt strategies, chart types, and LLMs" (abstract only read), so examples and validation matter.
+- It is the standard target of NL2VIS research. Wang et al. (2024; six LLMs x eight prompt strategies on nvBench, v2 revised 2025) report substantial performance disparities across prompt strategies, chart types and LLMs (abstract only; exact wording unverified); the 2024 v1 used GPT-3.5 only and found few-shot clearly better than zero-shot, so examples and validation matter.
 - Built-in selections give [linked representations](../concepts/linked-representations.md) and tooltips cheaply.
 
 ## Limits

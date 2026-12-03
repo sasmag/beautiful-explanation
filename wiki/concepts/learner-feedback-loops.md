@@ -12,7 +12,7 @@ understand it.
 
 ## Method 1: beta readers with a constrained ask (Julia Evans)
 Five steps ([source](../../raw/production-processes/evans-zine-beta-readers-and-feedback-site.md)):
-recruit (300-600 emails gave 10-30 readers) -> say exactly what feedback is wanted (confusions,
+recruit (300-600 emails gave 10-30 readers (unverified numbers); the post itself asked for 10-20 beta readers) -> say exactly what feedback is wanted (confusions,
 questions, things learned; not guesses about others, not tech review; about six days) -> consolidate per
 page -> look for patterns (same-place confusion by several readers is "a clear sign") -> change.
 Disagreements are settled by who is closer to the target audience. The 2023 feedback site adds five

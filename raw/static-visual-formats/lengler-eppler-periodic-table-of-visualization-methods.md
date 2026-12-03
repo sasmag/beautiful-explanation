@@ -1,7 +1,7 @@
 ---
 title: "Towards A Periodic Table of Visualization Methods for Management"
 author: Ralph Lengler, Martin J. Eppler (University of Lugano)
-year: 2007 (unverified - the PDF carries no date; its latest references are dated November 2006)
+year: 2007 (IASTED GVE conference proceedings, Clearwater, per a University of Lugano catalogue record seen in a web search; one catalogue gives 2006; the PDF itself shows no date, its metadata was created Oct 2006 and its latest references are Nov 2006)
 url: https://www.visual-literacy.org/periodic_table/periodic_table.pdf
 type: paper
 accessed: 2026-12-02

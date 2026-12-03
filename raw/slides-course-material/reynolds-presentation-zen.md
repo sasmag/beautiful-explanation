@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: search-snippets-only
 ---
 ## Summary
-Only search-result summaries of the book (TOC pages, reviews). Year of first edition 2008 (unverified).
+Only search-result summaries of the book (TOC pages, reviews). First edition 2008 confirmed (New Riders; O'Reilly lists Dec 2007 release, 2008 copyright). Note: the url above (ISBN 9780132901529) is the 2nd edition (2012), not the 2008 first edition (ISBN 9780321550163).
 ## Key points
 - Three guiding ideas: restraint, simplicity, naturalness; also "simplicity, clarity, brevity".
 - Signal-to-noise ratio borrowed from communications: ratio of relevant to irrelevant elements on a slide; remove unneeded charts, labels, shapes.

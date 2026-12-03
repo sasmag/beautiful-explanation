@@ -3,7 +3,7 @@ title: Limited analogy and visual metaphor
 type: concept
 tags: [static-visual-formats, metaphor, analogy, illustration, failure-modes]
 sources: [raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/static-visual-formats/lengler-eppler-periodic-table-of-visualization-methods.md, raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md, raw/static-visual-formats/munroe-what-if-and-thing-explainer.md, raw/static-visual-formats/wang-2020-cheat-sheets-for-data-visualization-techniques.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Limited analogy and visual metaphor
 
@@ -26,7 +26,7 @@ know which ones the author intends.
 [Julia Evans](../entities/julia-evans.md)'s pattern 3
 ([note](../../raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md)): an
 extended comparison - her parody maps an event system onto the Mississippi, with fish, dams and
-settlers - makes the reader spend effort working out where the comparison holds instead of learning
+people living along the river - makes the reader spend effort working out where the comparison holds instead of learning
 the facts. Her remedy:
 
 - **Keep an analogy to a single idea.** State it in a sentence or two, make the one point, "and then

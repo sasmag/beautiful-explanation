@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: partial
 ---
 ## Summary
-JSXGraph home page (v1.14.3) and Idyll docs intro (idyll-lang.org). The JSXGraph "AI best practices" page returned only the home page text, so its content is unread. Mafs README (github.com/stevenpetryk/mafs) also checked: "opinionated React components for creating math visualizations"; visual regression tests screenshot every doc example.
+JSXGraph home page (v1.14.3) and Idyll docs intro (idyll-lang.org). The JSXGraph "AI best practices" page returned only the home page text, so its content is unread. Mafs README (github.com/stevenpetryk/mafs) also checked (GitHub description now "React components for interactive math"; the earlier "opinionated" wording was not re-confirmed); README confirms visual regression tests that screenshot every documentation example.
 
 ## Key points
 - JSXGraph: standalone JS library, no server-side processing, SVG or canvas; Euclidean/projective geometry, 2D and 3D, curves, vector fields, ODEs, charts; MathJax/KaTeX support; ARIA accessibility; dual LGPL/MIT; has an "Authoring with AI" section (unread) which signals AI-assisted authoring is a design target.

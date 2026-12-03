@@ -14,7 +14,7 @@ the abstract, the Wikipedia article (https://en.wikipedia.org/wiki/Illusion_of_e
 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11276545).
 
 ## Key points
-- People believe they understand how things work in far more detail than they do.
+- People believe they understand how things work in far more detail than they do. (Re-check 2026-12-03, search excerpt of the abstract: twelve studies - 1-6 demonstrate the illusion, 7-10 compare knowledge domains, 11-12 test mechanisms; illusion much stronger for explanatory knowledge than for facts, procedures or narratives; most robust where the environment supports real-time explanation with visible mechanisms. The T1-T5 scheme and the device vs natural-phenomenon difference below were not confirmed.)
 - Paradigm (twelve studies): rate your understanding of items such as a zipper, a flush toilet or a
   cylinder lock (T1); write a step-by-step causal explanation of some and re-rate (T2); answer a
   diagnostic question (e.g. how to pick the lock) and re-rate (T3); read an expert explanation and

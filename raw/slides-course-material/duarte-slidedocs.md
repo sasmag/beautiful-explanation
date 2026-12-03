@@ -16,6 +16,6 @@ Only search snippets (Duarte ebook overview, Fast Company, a Duarte pre-read pos
 - Suggests reading Resonate and slide:ology first.
 - Nothing found on a "glance test" or three-second rule: not claimed.
 ## Short quotes (optional, each < 40 words)
-- "give people a document that's meant to be read, not presented" (via snippet).
+- Duarte's definition as quoted in secondary sources (2026-12-02 search): "a visual document, developed in presentation software, that is intended to be read and referenced instead of projected." The earlier quote ("meant to be read, not presented") could not be found and was removed.
 ## Why it matters for this wiki
 Names the self-study deck as a distinct format from the projected deck; same one-point-per-page discipline, higher text density allowed.

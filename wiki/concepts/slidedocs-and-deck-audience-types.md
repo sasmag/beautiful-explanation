@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 [Duarte](../entities/nancy-duarte.md) defines a slidedoc as a document made in presentation software
 where visuals and words together make one clear point per page, to be read and referenced rather than
-projected, often as a pre-read. Page anatomy: a heading stating the main idea, short full sentences,
+projected (matches the definition quoted in secondary sources), often as a pre-read. Page anatomy: a heading stating the main idea, short full sentences,
 white space, key points each with a picture or diagram.
 
 **Three deck types an explainer generator should distinguish (our synthesis, assumption):**

@@ -7,8 +7,8 @@ updated: 2026-12-02
 ---
 # Strand overview: slides and course material
 
-**Sourcing warning.** In this run every web fetch failed (DNS errors for all hosts), so all 12 raw
-notes rest on search-result snippets, not on the primary books and papers. Treat every detail here as
+**Sourcing warning.** In the original run every web fetch failed (DNS errors for all hosts); a fact-check on
+2026-12-02 could still fetch no host, only search, so all 12 raw notes rest on search-result snippets, not on the primary books and papers. Treat every detail here as
 secondhand and re-check before relying on it. Wikipedia-level model descriptions (Gagné, Merrill, 4C/ID,
 backward design) are consistent across several snippets and the most reliable part.
 
@@ -42,7 +42,7 @@ backward design) are consistent across several snippets and the most reliable pa
 
 ## Open questions
 
-- Primary-source check of Alley's numbers (20 words per minute, two-line limit), Doumont's laws, Duarte's slide:ology methods.
+- Primary-source check of Alley's numbers (15 words per minute per the Penn State checklist snippet, corrected from 20; two-line limit confirmed by snippets), Doumont's laws, Duarte's slide:ology methods.
 - Independent (non-proponent) replications of assertion-evidence.
 - Are the sequencing models empirically better than ad hoc order for generated decks?
 - Not covered for lack of access: progressive build/reveal in slides, worked-example sequencing in decks, visual handouts.

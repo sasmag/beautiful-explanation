@@ -8,6 +8,7 @@ accessed: 2026-12-02
 fetched: full
 ---
 ## Summary
+Fact-check: the quote below is the page title/heading on nngroup.com; the 2012 date is supported by a March 2012 UXmatters citation.
 Defines and defends think-aloud testing; applies directly to testing explanations as well as interfaces.
 
 ## Key points

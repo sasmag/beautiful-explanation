@@ -1,6 +1,6 @@
 ---
 title: "The Back of the Napkin (via Mark Baker's review)"
-author: Dan Roam (book, 2008 (unverified)); Mark Baker (review)
+author: Dan Roam (book, 2008; expanded edition 2009); Mark Baker (review)
 year: 2011 (review)
 url: https://everypageispageone.com/2011/12/18/book-review-back-of-the-napkin/
 type: book
@@ -8,7 +8,8 @@ accessed: 2026-12-02
 fetched: partial
 ---
 ## Summary
-The book was NOT read. Source is a technical writer's review, read in full, plus the home page of
+The book was NOT read (first published 2008 by Portfolio per Open Library catalogue data, expanded
+edition 2009 - checked 2026-12-03). Source is a technical writer's review, read in full, plus the home page of
 danroam.com (read; it is promotional and contains no description of the method). Web-search
 summaries of other reviews were seen but not opened. The review lays out the book's two frameworks.
 
@@ -23,7 +24,9 @@ summaries of other reviews were seen but not opened. The review lays out the boo
 - SQVID: five contrasts used to tune a picture - Simple vs elaborate, Quality vs quantity, Vision vs
   execution, Individual vs comparison, Delta (change) vs as-is.
 - Crossing the two gives a grid the review calls the "Visual Thinking Codex", described there as
-  sixty graphic types (6 questions x 5 contrasts x 2 poles (assumption about how sixty arises)).
+  sixty graphic types (6 questions x 5 contrasts x 2 poles (assumption about how sixty arises)); several
+  other reviews seen as search results in the fact-check pass also say "sixty graphic types", so the
+  number is Roam's, only the arithmetic is unexplained.
   A search summary mentions a "6 by 6" label for Roam's model; not reconciled (unverified).
 - Roam's claim, as the reviewer reports it: these pictures rest on how human vision works, so viewers
   need no training, unlike UML.

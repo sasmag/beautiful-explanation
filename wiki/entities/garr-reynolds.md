@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Garr Reynolds
 
-Author of *Presentation Zen* and *Presentation Zen Design*. Stance: restraint, simplicity, naturalness
+Author of *Presentation Zen* (first edition 2008, New Riders) and *Presentation Zen Design*. Stance: restraint, simplicity, naturalness
 (also "simplicity, clarity, brevity"); borrows signal-to-noise ratio from communications to judge a slide:
 the share of relevant elements. Lists the picture superiority effect as a core principle, but its
 treatment could not be read.

@@ -3,7 +3,7 @@ title: Randall Munroe (xkcd, What If?, Thing Explainer)
 type: entity
 tags: [static-visual-formats, person, stick-figures, hypotheticals, labelled-diagram, plain-language]
 sources: [raw/static-visual-formats/munroe-what-if-and-thing-explainer.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Randall Munroe
 
@@ -17,7 +17,8 @@ read as a specimen ([note](../../raw/static-visual-formats/munroe-what-if-and-th
 Munroe's stated reasoning: "the equations are the same whether you're talking about something deadly
 serious or something ridiculous", so apply them to a problem whose answer the learner wants. A ball
 on an inclined plane and "Could Indiana Jones really have outrun that boulder?" are the same
-exercise. This is a clean case of [problem before instruction](../concepts/problem-before-instruction.md)
+exercise (he added that he had not himself done the Indiana Jones calculation; the example illustrates
+the method). This is a clean case of [problem before instruction](../concepts/problem-before-instruction.md)
 and of macro-level [motivation](../concepts/motivation-macro-and-micro.md): the question creates the
 need for each piece of physics before it arrives.
 

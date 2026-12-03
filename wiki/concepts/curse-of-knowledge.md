@@ -21,14 +21,14 @@ through summaries and reports.
 Elizabeth Newton's 1990 tapping study, as retold by the Heaths: one person taps the rhythm of a
 well-known song on a table, another names the song. Listeners got 3 of 120 (2.5%). Tappers had
 predicted about half. The tapper hears the melody in their head while tapping; the listener hears
-knocking. (Summaries vary on the numbers; this is the commonest version.)
+knocking. (Summaries vary on the numbers; this is the commonest version, found only in secondary sources; Newton's dissertation was not checked, unverified.)
 
 ## Two mechanisms (Pinker)
 
 - **Chunking.** Expertise packs many ideas into one named unit. The name then feels like a simple
   word to the expert and is opaque to everyone else. Chunks include terms, abbreviations, symbols,
   and conventional diagrams.
-- **Functional fixity.** Experts refer to things by the role they play in the expert's work ("the
+- **Functional fixity** (Pinker's use of this term was not confirmed in a re-check, unverified). Experts refer to things by the role they play in the expert's work ("the
   stimulus", "the upstream service", "the control") rather than by what they concretely are ("a
   picture of a face", "the login server", "the group that got sugar pills").
 

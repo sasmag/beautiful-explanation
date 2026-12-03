@@ -15,14 +15,14 @@ FAQ entries on the toolchain and on advice to would-be math explainers.
   his Stanford studies (his words).
 - Manim is "a tool for making individual clips to be edited together later"; use traditional video editing
   for as much as possible; he worries about people trying to sync narration inside Manim.
-- Advice: "Be visual. Always ask what picture or visual you could use"; avoid pointless animations: every
-  movement should be deliberate and "communicate the same point that the narration is" so they reinforce
-  rather than compete.
+- Advice (paraphrase; the exact wording of the quotes first recorded here, "Be visual..." and "communicate the
+  same point that the narration is", could not be re-confirmed in the fact-check, so the quote marks were removed (unverified)): be visual, ask what picture could be used; avoid pointless animation; each movement
+  should have a purpose that reinforces the narration rather than competing with it.
 - A search snippet (not verified against the video) says the script is drafted first and revised after
   seeing the animation.
 
 ## Short quotes (optional, each < 40 words)
-- "Every movement on the screen should be deliberate, with an identifiable purpose."
+(Quote removed: "Every movement on the screen should be deliberate, with an identifiable purpose" could not be confirmed against the FAQ in the fact-check; treat as paraphrase, unverified.)
 
 ## Why it matters for this wiki
 Gives a clean statement of the coherence rule for motion (applies equally to interaction) and shows the

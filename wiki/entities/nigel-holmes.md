@@ -3,7 +3,7 @@ title: Nigel Holmes
 type: entity
 tags: [static-visual-formats, person, infographics, illustration, humour, chartjunk-debate]
 sources: [raw/static-visual-formats/holmes-2023-policyviz-joyful-infographics.md]
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Nigel Holmes
 
@@ -45,8 +45,11 @@ and suits the audience is fine, and overload is a real failure". That is the lin
 ## Gaps
 
 "Joyful Infographics" was not read; an interview on his term "explanation graphics" (FlowingData,
-2012) could not be fetched. A search summary says he defines explanation graphics as words and
-pictures so joined that neither is understood without the other (unverified).
+1 August 2012) could not be fetched (Cloudflare block, re-tried). A search result quotes an excerpt of
+a Harvard Management Communication Letter piece (August 2002) in which he describes explanation
+graphics as a mixture of words and pictures wedded together so that one cannot be understood without
+the other; the excerpt was seen only as a search snippet on a university lecture page and was not
+checked against the original (unverified).
 
 ## Related
 

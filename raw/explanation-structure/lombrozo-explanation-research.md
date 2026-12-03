@@ -12,7 +12,7 @@ Collecting note; only abstracts and excerpts in search results were seen (author
 Papers: Trends in Cognitive Sciences 2006; TiCS 20(10), 748-759, 2016, doi
 10.1016/j.tics.2016.08.001; "Explanation and categorization: how 'why?' informs 'what?'", Cognition
 2009; Lombrozo & Gwynne, "Explanation and inference: mechanistic and functional explanations guide
-property generalization", 2014 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4160962/).
+property generalization", 2014, Frontiers in Human Neuroscience 8:700, doi 10.3389/fnhum.2014.00700 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4160962/). Re-check 2026-12-03 by search excerpts: Cognition 110(2), 248-253 confirmed; the 2009 abstract says functional explanations reversed the causal status effect; the 2014 abstract says two experiments with novel species and artifacts found that explanations guide generalisation; the 2016 abstract text on simplicity and breadth was confirmed.
 
 ## Key points
 - 2006: explanations do two jobs - they fit new information into prior beliefs and they do so in a
@@ -28,9 +28,10 @@ property generalization", 2014 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4160962
 - Mechanistic vs functional: the same property can be explained by the parts and processes that
   produce it (mechanistic) or by what it is for (functional / teleological).
   - 2014: properties explained functionally were generalised to other items sharing the function;
-    the link between mechanistic explanation and generalisation by shared parts was weaker.
+    the link between mechanistic explanation and generalisation by shared parts was weaker
+    (direction of each result unverified; only "explanations guide generalisation" was confirmed).
   - 2009: people who explained mechanistically weighted causally prior features more in
-    categorisation ("causal status effect"); functional explainers did not, or reversed it.
+    categorisation ("causal status effect"); functional explanations reversed it (per the published abstract).
 - So the type of explanation chosen changes what the audience will later infer.
 
 ## Short quotes (optional, each < 40 words)

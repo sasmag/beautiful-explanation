@@ -1,7 +1,7 @@
 ---
 title: "See, Think, Design, Produce 3" (Jonathan Corum, NYT, talk transcript)
 author: Jonathan Corum
-year: 2015 (talk 2015-02-11; transcript posted 2016-03-28)
+year: 2015 (talk date 2015-02-11 and transcript post date 2016-03-28 as recorded by the first pass; not re-confirmed, unverified)
 url: https://style.org/stdp3/
 type: talk
 accessed: 2026-12-02

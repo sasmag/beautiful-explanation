@@ -8,7 +8,7 @@ accessed: 2026-12-02
 fetched: full
 ---
 ## Summary
-Current version of the skill (fetched via GitHub; content summarised by the fetch tool, not read verbatim). Differs from the Nov 2025 blog description: it is now a plan-review-build-critique process with an explicit "tells" table.
+Current version of the skill (fetched via GitHub; content summarised by the fetch tool, not read verbatim). Re-read 2026-12-02: wireframes ("one-sentence prose descriptions and ASCII wireframes"), "4-6 named hex values", numbered 01/02/03 markers, fade-and-slide-up entrances, #D97757 cream/terracotta item, "Spend your boldness in one place" and Chanel "remove one accessory" all confirmed. The tells appear as numbered clusters plus a typography bullet list, not a literal table; the phrase "defaults, not choices" and the heading "Writing is design" are paraphrases, not quotes. Differs from the Nov 2025 blog description: it is now a plan-review-build-critique process with an explicit "tells" table.
 
 ## Key points
 - Persona: design lead who gives each client a distinct identity; "take aesthetic risk if justified".

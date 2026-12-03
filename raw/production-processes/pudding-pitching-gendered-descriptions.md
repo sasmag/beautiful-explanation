@@ -1,13 +1,14 @@
 ---
 title: "The Courage (and Disappointment) of Pitching a Visual Essay" (Erin Davis, The Pudding process)
 author: Erin Davis
-year: 2020
+year: 2020 (inferred from an embedded tweet of 2020-07-16, per raw/data-storytelling/davis-2020-pitching-a-visual-essay.md; the post carries no date) (assumption)
 url: https://pudding.cool/process/pitching-gendered-descriptions/
 type: article
 accessed: 2026-12-02
 fetched: full
 ---
 ## Summary
+Fact-check: the byline, the 40 hours, the quotes and the one-year timeline were independently confirmed by the data-storytelling strand note raw/data-storytelling/davis-2020-pitching-a-visual-essay.md (page re-read 2026-12-03). The "couple of weeks" reply time and the CoreNLP/spaCy detail were not independently confirmed.
 A freelancer's account of two pitches to The Pudding: a rejected one (Trader Joe's parking lots) and an
 accepted one (gendered descriptions of bodies in literature, 2020). Shows what editors look for and the
 author's own sequence of work.

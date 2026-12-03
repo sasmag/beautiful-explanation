@@ -9,11 +9,11 @@ fetched: search-snippets-only
 ---
 ## Summary
 Two sources on how analogies are *delivered* in teaching, seen only as search excerpts. Glynn's
-Teaching-With-Analogies (TWA) model originates in a 1991 chapter based on a task analysis of 43
-science textbooks (secondary pages: https://theexplanationlab.com/lessons/twa/ ,
+Teaching-With-Analogies (TWA) model originates in a 1991 chapter based on a task analysis of science
+textbooks (a "43 textbooks" figure in the first draft of this note could not be confirmed in a re-check, unverified; secondary pages: https://theexplanationlab.com/lessons/twa/ ,
 http://www.csun.edu/science/ref/analogy/analogy.htm , ERIC ED373306). Richland et al., Science
 316(5828):1128-1129, 25 May 2007, doi 10.1126/science.1142103, coded lessons from the TIMSS 1999
-video study.
+video study (confirmed by a 2007 MAA news item; PubMed lists the Science piece with no abstract). Re-check 2026-12-03: a search found no source for the 6% figure below; a different textbook analysis (Orgill & Bodner 2006) cites Glynn 1991 for the point that analogies are rarely mentioned in textbook introductions.
 
 ## Key points
 - TWA, six operations: (1) introduce the target concept; (2) cue retrieval of / review the analog

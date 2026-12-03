@@ -11,6 +11,8 @@ updated: 2026-12-02
 Distill and the NYT/Guardian pieces were read in full or substantial part; 3Blue1Brown, Red Blob Games and
 Corum are partial; the Mom Test and ADDIE are thin (see the `fetched:` fields).
 
+Fact-check 2026-12-02: web fetch was still blocked (DNS), so checks used search snippets and cross-strand raw notes only; the primary sources were not re-read. Corrections are recorded in the affected raw notes (Dwarkesh year, Nicky Case quote, 3Blue1Brown FAQ quotes) and unconfirmed figures are marked (unverified).
+
 ## The common spine
 Across media (video, data essay, zine, interactive tutorial, journal article) the sequence is similar:
 

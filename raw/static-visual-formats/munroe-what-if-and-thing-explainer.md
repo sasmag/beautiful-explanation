@@ -16,8 +16,9 @@ What If? article, "Comet Ice" (https://what-if.xkcd.com/), read in part as an ex
 ## Key points
 - Method of What If?: apply real equations to an absurd, vivid question. Munroe's argument: the
   equations are the same for a serious and a ridiculous problem, so choose the one whose answer the
-  learner wants. His example: a ball on an inclined plane is boring; "Could Indiana Jones really have
-  outrun that boulder?" is the same problem.
+  learner wants. His example (his own, re-checked in the Gazette text 2026-12-03): a ball on an inclined plane is boring;
+  "Could Indiana Jones really have outrun that boulder?" is the same problem. Asked whether he had done
+  the Indiana Jones calculation, he said he had not - it is an illustration, not a What If? article.
 - Research process: driven by wanting the answer; he tries everything he can think of, asks what he
   already knows that bears on it and which intermediate steps would get closer, and contacts an
   expert only when stuck.

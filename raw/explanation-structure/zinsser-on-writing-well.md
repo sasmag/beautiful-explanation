@@ -24,7 +24,7 @@ book-note pages (grahammann.net, ryandelaney.co) and excerpts of the book text s
 
 ## Short quotes (optional, each < 40 words)
 - "clear thinking becomes clear writing; one can't exist without the other" (as surfaced from the
-  book text in the search excerpt)
+  book text in the search excerpt; re-confirmed 2026-12-03 in several excerpts, punctuation varies)
 
 ## Why it matters for this wiki
 Sentence-level discipline for the text layer of any visual explanation, and - if the recalled

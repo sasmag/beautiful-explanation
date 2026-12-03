@@ -28,7 +28,11 @@ Six properties of ideas that are understood, remembered and acted on, spelling S
 - The villain is the **curse of knowledge**, illustrated with Elizabeth Newton's 1990 tapping
   study: "tappers" tapped well-known songs; listeners named 3 of 120 (2.5%), while tappers had
   predicted about 50%. Summaries disagree on details (one says "less than 3%", another "2%", one
-  speaks of 25 songs); the 120 / 2.5% / 50% version is the most common.
+  speaks of 25 songs); the 120 / 2.5% / 50% version is the most common. Re-check 2026-12-03: the
+  120 / 3 / 50% figures were found again only in secondary sources (a Temple University blog); the
+  dissertation (Newton, Stanford 1990) was not seen, and its title is disputed (one source: "The rocky road
+  from actions to intentions"; another: "Overconfidence in the communication of intent: Heard and unheard
+  melodies") (unverified).
 
 ## Short quotes (optional, each < 40 words)
 None recorded.

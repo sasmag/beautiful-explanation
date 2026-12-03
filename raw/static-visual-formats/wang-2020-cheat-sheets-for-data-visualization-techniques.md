@@ -27,8 +27,10 @@ time curves, confluence graphs) and derives a component model for such sheets.
     picture.
   - *Pitfalls*: possible misreadings.
   - *Well-known relative*: relates the unfamiliar technique to a familiar one showing the same data.
-  - *False friends*: named but not defined in the text read (presumably look-alikes that mean
-    something different (assumption)).
+  - *False friends*: techniques that are visually similar but functionally different (site text,
+    re-read 2026-12-03; examples given: boxplots vs candlestick charts and error bars on bar charts;
+    parallel coordinates vs line charts; time curves vs connected scatter plots).
+  - *Variations*: listed in the abstract; no definition appears in the site text.
 - Method: iterative design with data-science and visualization teachers, designers and students; a
   qualitative study gathered subjective feedback on readability and usefulness. No learning-outcome
   measurement is claimed in the text read.

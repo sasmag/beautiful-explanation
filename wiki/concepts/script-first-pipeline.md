@@ -23,7 +23,7 @@ against that text. Several sources also say the script is the hardest and slowes
   the designers had built
   ([note](../../raw/production-processes/guardian-homan-square-how-we-made.md)).
 - **3Blue1Brown.** Sanderson lays animations on a timeline, records the voiceover, then edits in about a day;
-  a search summary says he revises the script after seeing animation (unverified)
+  a search summary says he revises the script after seeing animation (unverified; the 3Blue1Brown FAQ and Dwarkesh transcript as read do not state it)
   ([note](../../raw/production-processes/sanderson-dwarkesh-interview-making-videos.md)).
 - **The Pudding.** Tap/step formats help "organize your thoughts into bite-sized chunks when storyboarding"
   ([note](../../raw/production-processes/pudding-how-to-make-dope-shit-part-3.md)).

@@ -11,6 +11,8 @@ fetched: partial
 Two short practitioner articles from The Systems Thinker, noted together. Lannon's article was read in
 full. Kim's (https://thesystemsthinker.com/guidelines-for-drawing-causal-loop-diagrams-2/) was read
 in full as text, but its one-page "toolbox" table of drawing rules is an image and was not read.
+Re-fetch attempted 2026-12-03 for the fact-check pass: thesystemsthinker.com now answers 403 (Cloudflare),
+so the claims below were NOT re-checked against the pages and stand as the first pass recorded them.
 Together they give the grammar of a causal loop diagram (CLD) and the scoping decisions that come
 before drawing.
 

@@ -23,7 +23,7 @@ writing rule.
   follow). DHY label comes from a low-authority reference card.
 - The reference card dates the template to 2012; Olson's earlier book "Connection" (2013) is usually
   given as its first book appearance (unverified).
-- Related origin: Parker and Stone told an NYU class in 2011 that the beats of an outline should be
+- Related origin: Parker and Stone told an NYU class (year contested: one source says 2011, others point to 2014 or 2017, unverified) that the beats of an outline should be
   linked by "therefore" or "but", never "and then". Olson is usually said to credit this rule
   (unverified in this search).
 - Olson, a marine biologist turned filmmaker, presents ABT as the compressed form of

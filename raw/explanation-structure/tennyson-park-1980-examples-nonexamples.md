@@ -8,10 +8,10 @@ accessed: 2026-12-02
 fetched: search-snippets-only
 ---
 ## Summary
-Review of Educational Research 50(1), 55-70. Not read. Note built from search excerpts of later
+Review of Educational Research 50(1), 55-70. Not read (title and Review of Educational Research 50(1), 55-70 confirmed 2026-12-03). Note built from search excerpts of later
 papers that describe this tradition ("Creating the Components for Teaching Concepts", URL above;
 "The Evidence is in the Design", https://pmc.ncbi.nlm.nih.gov/articles/PMC8476665/), ERIC
-reports by Tennyson, and the abstract of Park & Tennyson 1980 (J. Educational Psychology 72(3)).
+reports by Tennyson, and the reference-list citations of Park & Tennyson 1980 (J. Educational Psychology 72(3)).
 
 ## Key points
 - A concept is defined by critical attributes (must be present) and variable attributes (may vary).
@@ -24,9 +24,12 @@ reports by Tennyson, and the abstract of Park & Tennyson 1980 (J. Educational Ps
   one per critical attribute; how many more are needed is an empirical question.
 - **Divergent examples**: examples that differ from each other as much as possible in variable
   attributes, so the learner does not mistake an incidental feature for a defining one.
-- Presentation order changes what learners notice; Park & Tennyson 1980 found a response-sensitive
-  order (next item chosen from the learner's last error) better than a fixed one, with fewer
-  examples and less time.
+- Presentation order changes what learners notice. Park & Tennyson 1980 (J. Educational Psychology
+  72(3), 362-370; the title is "Adaptive design strategies for selecting number and presentation order of
+  examples in coordinate concept acquisition") studied adaptive selection of the number and order of
+  examples. The first draft's claim that choosing the next item from the learner's last error beat a
+  fixed order, with fewer examples and less time, could not be confirmed (unverified); the term
+  "response-sensitive" belongs to a later Park & Tennyson paper (J. Educational Psychology 78(2), 1986).
 
 ## Short quotes (optional, each < 40 words)
 None recorded.

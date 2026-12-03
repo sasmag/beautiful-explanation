@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Strand overview: explanation structure
 
-**Caveat on evidence.** All 18 raw notes in this strand were built from search excerpts, abstracts and secondary summaries; none is a full read of a primary source (each says `fetched: search-snippets-only`). The network was restricted when the strand was completed. Treat specific numbers as provisional and re-verify before relying on them.
+**Caveat on evidence.** All 18 raw notes in this strand were built from search excerpts, abstracts and secondary summaries; none is a full read of a primary source (each says `fetched: search-snippets-only`). The network was restricted when the strand was completed. Treat specific numbers as provisional and re-verify before relying on them. A fact-check pass on 2026-12-03 could still not fetch diataxis.fr, pmc.ncbi.nlm.nih.gov or arxiv.org (DNS did not resolve) and so used search excerpts only; it corrected or marked unverified: Park & Tennyson 1980 title and claim, Schwartz 2011 effect sizes and setting, Alfieri 2013 details, Minto's publication year, NN/g user-research claim, WIRED figures, Pinker's functional fixity, Lombrozo 2009/2014 details, the Glynn 43-textbook figure, the Parker/Stone NYU year; it confirmed the Pinker quote, the Loewenstein quote, the Rozenblit & Keil twelve-study structure, the NN/g two-level rule and the Diataxis axis labels.
 
 ## What the strand teaches
 
