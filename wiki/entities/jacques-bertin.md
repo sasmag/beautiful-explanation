@@ -25,7 +25,7 @@ on [Visual encoding channels](../concepts/visual-encoding-channels.md).
 ## Influence
 
 - Mackinlay's APT (1986) turned the matching into an algorithm with expressiveness and effectiveness
-  criteria; the line continues through Vega-Lite's channels to [Draco](draco.md)
+  criteria; the line continues through [Vega-Lite](vega-lite.md)'s channels to [Draco](draco.md)
   ([Design knowledge as constraints](../concepts/design-knowledge-as-constraints.md)).
 - The secondary tables of his variable properties disagree with each other in several cells; anyone
   building rules on them should go to the original table.

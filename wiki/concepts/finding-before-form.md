@@ -70,11 +70,11 @@ The input text plays the role of the dataset. Before choosing any pattern:
 
 ## The same gate in illustrated formats
 
-Makers of static illustrated explainers state the same rule independently. Julia Evans: working out
+Makers of static illustrated explainers state the same rule independently. [Julia Evans](../entities/julia-evans.md): working out
 what information to convey is "80%" of the time spent on a comic, and "The information is the main
 thing, not the art!"
 ([note](../../raw/static-visual-formats/evans-2018-how-do-you-document-a-tech-project-with-comics.md)).
-Tim Urban: understanding the topic and conceiving the presentation is "80% of the work", done before
+[Tim Urban](../entities/tim-urban-wait-but-why.md): understanding the topic and conceiving the presentation is "80% of the work", done before
 any word or drawing
 ([note](../../raw/static-visual-formats/urban-2018-first-round-parsing-complex-ideas.md)). The
 Isotype team of the 1920s gave the step a job title, the *transformer*, who turned source material

@@ -18,7 +18,7 @@ differ in the input that advances the sequence:
 
 - **Tse (NYT)**: steppers are first on his list of things the desk does less. Readers "weren't getting to
   all of the content".
-- **Goldenberg (The Pudding)**: does not recommend steppers. The move to scrollytelling was "to get away
+- **Goldenberg ([The Pudding](../entities/the-pudding.md))**: does not recommend steppers. The move to scrollytelling was "to get away
   from forcing the user to click to reveal content"; scrolling "doesn't hide content". He also advises
   against swipe/tap because it overrides default browser behaviour.
 - **Bostock**: rule one of "How To Scroll" is "Prefer scrolling to clicking"; clicking a tab or stepper

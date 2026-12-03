@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Visual information-seeking mantra
 
-"Overview first, zoom and filter, then details-on-demand." Ben Shneiderman offered this in 1996 as a
+"Overview first, zoom and filter, then details-on-demand." [Ben Shneiderman](../entities/ben-shneiderman.md) offered this in 1996 as a
 starting point for designing interfaces to large information collections
 ([note](../../raw/information-design/shneiderman-1996-the-eyes-have-it.md); paper read only through its
 abstract and summaries). The third clause already has its own page:

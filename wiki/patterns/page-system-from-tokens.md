@@ -22,7 +22,7 @@ line, a figure-width ladder with a margin column, one register and one deliberat
 - Do not hand-style element by element; do not let the model pick fonts and colours per element.
 
 ## How it works
-1. **Measure first**: target characters per line (about 45-90; Red Blob Games uses 66), derive font size,
+1. **Measure first**: target characters per line (about 45-90; [Red Blob Games](../entities/red-blob-games.md) uses 66), derive font size,
    leading (sites use about 1.5-1.6; Butterick advises 1.2-1.45) and block spacing (one line height) from it.
 2. **Width ladder**: text column plus margin; each figure takes the smallest of margin / column / wide /
    full-bleed its content needs; sidenotes at the height of their referent, collapsing inline on narrow
@@ -33,14 +33,14 @@ line, a figure-width ladder with a margin column, one register and one deliberat
    vector for measurements; one register per page.
 5. **One variation axis per topic** (hue, type pairing or ground); name the model's convergent defaults and
    ban them; rotate the list because bans become new defaults.
-6. **Content/style split**: semantic markup plus a human-made theme (Tufte CSS, a Marp theme).
-7. **Portability**: render heavy tools (D2, TikZ, Manim stills) offline and inline the SVG into a single
+6. **Content/style split**: semantic markup plus a human-made theme ([Tufte CSS](../entities/tufte-css.md), a Marp theme).
+7. **Portability**: render heavy tools (D2, TikZ, [Manim](../entities/manim.md) stills) offline and inline the SVG into a single
    dependency-light HTML file.
 8. **Localisation**: all figure text in a swappable layer, label boxes sized for 2-3x English width for short
    labels, `lang` set, German hyphenated, numbers via `Intl.NumberFormat`.
 
 ## Exemplars
-- Tufte CSS (https://edwardtufte.github.io/tufte-css/), Distill template grid (https://github.com/distillpub/template),
+- Tufte CSS (https://edwardtufte.github.io/tufte-css/), [Distill](../entities/distill-pub.md) template grid (https://github.com/distillpub/template),
   Red Blob Games stylesheet (https://www.redblobgames.com/pathfinding/a-star/introduction.html), Ciechanowski's
   44rem column (https://ciechanow.ski/mechanical-watch/).
 - Anthropic's frontend-design skill on naming and banning defaults

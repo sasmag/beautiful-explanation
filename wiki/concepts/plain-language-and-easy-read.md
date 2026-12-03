@@ -40,7 +40,7 @@ strength and some contradict explanation craft.
 Formulas count word and sentence length, not comprehension. AHRQ: they "do not measure comprehension"; lowering the score
 by rewriting reportedly does not raise comprehension, and bullets and white space can worsen the score (secondary
 sources; see [raw note](../../raw/accessible-and-inclusive-explanations/readability-formulas-limits.md)). Use as a cheap
-flag; Chartability's critical test uses "above grade 9". Gate on structure instead, and note the rulebook's own
+flag; [Chartability](../entities/chartability.md)'s critical test uses "above grade 9". Gate on structure instead, and note the rulebook's own
 requirement: Leichte Sprache is validated by the target readers (P1); an LLM judge is a proxy.
 
 ## German note

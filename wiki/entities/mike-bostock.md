@@ -42,7 +42,7 @@ Main points:
 - Jim Vallandingham calls it "a wonderful set of best practices" and builds his scroller tutorial on it.
 - Robert Kosara, arguing against scrollytelling in 2016, still tells readers who must scroll: "read - and
   heed - Mike Bostock's How to Scroll. But even better: don't." (checked against the post).
-- The Pudding's definition of scrollytelling ("does not alter scroll behavior, but simply monitors it") and
+- [The Pudding](the-pudding.md)'s definition of scrollytelling ("does not alter scroll behavior, but simply monitors it") and
   Scrollama's design are consistent with the rules ([Scrollama](scrollama.md)).
 
 ## Why he matters here

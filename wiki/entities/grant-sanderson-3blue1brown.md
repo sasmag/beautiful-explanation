@@ -11,7 +11,7 @@ Maker of the YouTube channel 3Blue1Brown: mathematics lessons in which, as far a
 every statement is accompanied by a programmatically generated diagram or animation. Per the
 introduction to his 2023 award lecture: Stanford graduate in mathematics and computer science
 (2015), then content work at Khan Academy, then the channel full time; recipient of a JPBM
-Communications Award. He wrote the animation library Manim and released it as open source; a
+Communications Award. He wrote the animation library [Manim](manim.md) and released it as open source; a
 community fork (Manim Community) exists. With James Schloss he ran the
 [Summer of Math Exposition](summer-of-math-exposition.md).
 

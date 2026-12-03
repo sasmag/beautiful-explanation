@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Parable of the Polygons
 
-"A playable post on the shape of society" by Vi Hart and [Nicky Case](nicky-case.md)
+"A playable post on the shape of society" by [Vi Hart](vi-hart.md) and [Nicky Case](nicky-case.md)
 (https://ncase.me/polygons/, source https://github.com/ncase/polygons). Released December 2014 (Wikipedia via a
 search summary; a MetaFilter post of December 8, 2014 links to it). It turns Thomas Schelling's
 1971 segregation model into a sequence of small interactive boards. Hohman et al. call it a

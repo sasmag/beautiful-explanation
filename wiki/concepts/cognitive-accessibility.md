@@ -26,7 +26,7 @@ support adaptation. Most patterns coincide with explanation craft already in thi
   explicitly beside the figure ([limited analogy](limited-analogy-and-visual-metaphor.md)).
 - **Coined terms.** COGA: do not invent words or give words new meanings. Explanations name new things. Rule: define at first
   use, one click away, and keep the name constant.
-- **Density.** Chartability has "data density inappropriate" as a critical failure and "numbers not human-readable". The
+- **Density.** [Chartability](../entities/chartability.md) has "data density inappropriate" as a critical failure and "numbers not human-readable". The
   cognitive-load literature agrees on removing extraneous material ([coherence](coherence-and-seductive-details.md)); but
   for experts, segmenting and scaffolds can become a cost ([expertise reversal](expertise-reversal-effect.md)). Therefore
   offer density as a user control (detail level) rather than one fixed setting (assumption).

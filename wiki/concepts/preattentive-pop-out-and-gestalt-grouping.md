@@ -43,7 +43,7 @@ Viewers see marks as belonging together when they are:
 
 | Principle | Use in a graphic or page |
 |---|---|
-| **Proximity** (near each other) | Put a label next to its mark, a caption next to its figure, bars of one group adjacent ("grouped barplots must be grouped", From Data to Viz) |
+| **Proximity** (near each other) | Put a label next to its mark, a caption next to its figure, bars of one group adjacent ("grouped barplots must be grouped", [From Data to Viz](../entities/from-data-to-viz.md)) |
 | **Similarity** (same colour, shape, size) | One colour = one category everywhere in the piece; consistency across figures |
 | **Enclosure / common region** (inside one boundary or tint) | Panel backgrounds, a tinted band for a time period, a box around a sub-system |
 | **Connection** (joined by a line) | Lines between points that form a series ("connect your dots" when x is ordered); arrows in a process diagram |

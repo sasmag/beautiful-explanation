@@ -13,7 +13,7 @@ The mapping below is this wiki's own analysis (assumption) on top of the documen
 |---|---|---|---|
 | Assess story and "visual potential" (NYT desk) | opportunity list | scan the input text for claims that need a diagram: trends, locations, processes, comparisons | high |
 | Choose question and finding (Pudding) | one-line question + answer | extract question, thesis, audience from the text; stop if no finding | high |
-| Research with sourcesheet (Kurzgesagt) | sourcesheet | claims ledger tied to input passages | high for provided text; low for new facts (needs experts) |
+| Research with sourcesheet ([Kurzgesagt](../entities/kurzgesagt.md)) | sourcesheet | claims ledger tied to input passages | high for provided text; low for new facts (needs experts) |
 | Script in about 12 drafts (Kurzgesagt) | script | outline then compress/rewrite passes | medium |
 | Scene list / sketching (Kurzgesagt, Corum) | scenes with visual idea | structured scene plan reviewed before render | high |
 | Pick shape and format by cost (Pudding) | format decision | rule-based chooser | medium |
@@ -32,5 +32,5 @@ The mapping below is this wiki's own analysis (assumption) on top of the documen
 - Human teams iterate on cheap artefacts first; a pipeline should have review gates after plan and
   scene list, not only after final render ([sketch-before-build](sketch-before-build.md)).
 
-Related: [plan-then-render](plan-then-render.md), [render-validate-repair-loop](render-validate-repair-loop.md),
+Related: [plan-then-render](plan-then-render.md), [render-validate-repair-loop](render-look-fix-loops.md),
 [learner-feedback-loops](learner-feedback-loops.md), [source-sheets-and-method-sections](source-sheets-and-method-sections.md).

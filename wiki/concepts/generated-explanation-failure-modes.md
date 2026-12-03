@@ -10,7 +10,7 @@ updated: 2026-12-02
 A checklist assembled from the sources, grouped by where the failure arises. Items marked (assumption) are my inference.
 
 **1. Does not run / does not render**
-- API hallucination, syntax errors, inconsistent object references in generated Manim (attribution of this list to ANVIL is unverified; Code2Video's Coder has auto-fix for it) ([Code2Video lineage](../../raw/llm-generated-explanations/code2video-manim-lineage.md)).
+- API hallucination, syntax errors, inconsistent object references in generated [Manim](../entities/manim.md) (attribution of this list to ANVIL is unverified; Code2Video's Coder has auto-fix for it) ([Code2Video lineage](../../raw/llm-generated-explanations/code2video-manim-lineage.md)).
 - Invalid renders must be scored zero or the critic is gamed ([ReLook](../../raw/llm-generated-explanations/screenshot-feedback-loops-web-coding.md)).
 
 **2. Runs but looks wrong**

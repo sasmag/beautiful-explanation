@@ -20,7 +20,7 @@ effort. It is a vocabulary, not the pattern catalogue; whether to interact at al
 | 2 | Stepper / segmented sequence | next, back, scrub | processes with discrete states; pacing | cited by Hohman et al. (segmenting; stepper vs scroller studies); Alammar's numbered steps are the static form |
 | 3 | Run once / run many | presses "flip" or "flip 100 times" | anything stochastic: mechanism, then law | Seeing Theory |
 | 4 | Parameter slider | drags a slider bound to one variable | how output depends on one quantity | Momentum (step-size, momentum); Setosa matrix cells; Patel's first drafts |
-| 5 | Scrubbable number in prose | drags a number inside a sentence | tying a sentence to a figure | Patel line drawing (after Tangle) |
+| 5 | Scrubbable number in prose | drags a number inside a sentence | tying a sentence to a figure | Patel line drawing (after [Tangle](../entities/tangle.md)) |
 | 6 | Direct manipulation | drags the object itself (endpoint, centre, radius handle) | geometric inputs: positions, sizes | Patel; reported for Ciechanowski (unverified) |
 | 7 | Choose a preset / case | dropdown or buttons | comparing named cases; safe starting points | Setosa kernel dropdown and playground presets |
 | 8 | Hover / tap to inspect | points at an element | details on demand; linking two views | Setosa pixel inspection and matrix-to-arrow highlight |
@@ -36,7 +36,7 @@ length in [explorable narrative structure](explorable-narrative-structure.md).
 
 Amit Patel: "What I most often do for interaction is let the reader change the inputs to the algorithm
 and then I show the outputs." This covers items 4 to 7 and is the backbone of Red Blob Games, Setosa,
-Seeing Theory and the Distill momentum figures. To design one, decide:
+Seeing Theory and the [Distill](../entities/distill-pub.md) momentum figures. To design one, decide:
 
 - **What varies and what is fixed.** Few inputs. Patel's diagrams expose two or three. (His 2021 redesign
   posts reportedly make this choice the centre of diagram design; unverified. His Diagram Design page of 3 Nov 2022 does show him trying many variants of one diagram.)
@@ -63,7 +63,7 @@ From Patel's finishing checklist
 - Keep the control's size stable as its content changes (number of digits).
 - On touch: capture the pointer, stop the page from scrolling while dragging.
 - State the instruction in the prose above the figure (Setosa, Seeing Theory).
-- (unverified) Pause simulations that are off-screen (Sam Rose).
+- (unverified) Pause simulations that are off-screen ([Sam Rose](../entities/sam-rose-samwho.md)).
 
 ## Sequencing interactions within a piece
 

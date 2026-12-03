@@ -42,7 +42,7 @@ sentence against the source.
 5. Read each triple back as a sentence; walk each loop aloud as a story.
 
 ## Exemplars
-- C4 model (https://c4model.com/).
+- [C4 model](../entities/c4-model.md) (https://c4model.com/).
 - Novak and Cañas's technical report on concept maps (https://cmap.ihmc.us/docs/theory-of-concept-maps).
 - The Systems Thinker on causal loop construction (https://thesystemsthinker.com/causal-loop-construction-the-basics/;
   not re-checked, returned 403).
@@ -62,7 +62,7 @@ sentence against the source.
 ## Generating it from text
 Triples are the intermediate representation: emit them as a table with a source sentence per triple, a sign
 (loops) or support/objection type (arguments). A finished map shows everything at once, so present it by
-[one new thing per step](one-new-thing-per-step.md) or with a marked reading path. Render via Mermaid, D2 or
+[one new thing per step](one-new-thing-per-step.md) or with a marked reading path. Render via [Mermaid](../entities/mermaid.md), D2 or
 Graphviz (layout automated) and check the output against the checklist.
 
 ## Fits

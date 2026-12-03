@@ -18,7 +18,7 @@ university and personal sites, none of which could be opened. So the strand has 
 
 - **Read from primary files** (in full or substantial part): Wilke's "Fundamentals of Data Visualization"
   (book source), the UW visualization curriculum notebooks, Draco's constraint and weight files, the From
-  Data to Viz repository (decision-tree labels and caveat texts), the Tufte CSS page, Li's "Friends Don't
+  Data to Viz repository (decision-tree labels and caveat texts), the [Tufte CSS](../entities/tufte-css.md) page, Li's "Friends Don't
   Let Friends Make Bad Graphs", and a third-party distillation of Tufte's principles.
 - **Known only from search summaries**: Tufte's books, Bertin, Cleveland and McGill 1984, Heer and Bostock
   2010, Mackinlay 1986, Munzner 2009 and 2014, Shneiderman 1996, Few's matrix and articles, Cairo's books,

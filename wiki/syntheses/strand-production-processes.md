@@ -7,11 +7,11 @@ updated: 2026-12-02
 ---
 # Strand overview: production processes
 
-17 raw notes cover documented end-to-end processes. Depth varies: Kurzgesagt, Pudding, Evans, Nielsen,
-Distill and the NYT/Guardian pieces were read in full or substantial part; 3Blue1Brown, Red Blob Games and
+17 raw notes cover documented end-to-end processes. Depth varies: [Kurzgesagt](../entities/kurzgesagt.md), Pudding, Evans, Nielsen,
+[Distill](../entities/distill-pub.md) and the NYT/Guardian pieces were read in full or substantial part; 3Blue1Brown, Red Blob Games and
 Corum are partial; the Mom Test and ADDIE are thin (see the `fetched:` fields).
 
-Fact-check 2026-12-02: web fetch was still blocked (DNS), so checks used search snippets and cross-strand raw notes only; the primary sources were not re-read. Corrections are recorded in the affected raw notes (Dwarkesh year, Nicky Case quote, 3Blue1Brown FAQ quotes) and unconfirmed figures are marked (unverified).
+Fact-check 2026-12-02: web fetch was still blocked (DNS), so checks used search snippets and cross-strand raw notes only; the primary sources were not re-read. Corrections are recorded in the affected raw notes (Dwarkesh year, [Nicky Case](../entities/nicky-case.md) quote, 3Blue1Brown FAQ quotes) and unconfirmed figures are marked (unverified).
 
 ## The common spine
 Across media (video, data essay, zine, interactive tutorial, journal article) the sequence is similar:
@@ -45,7 +45,7 @@ Across media (video, data essay, zine, interactive tutorial, journal article) th
   Resolution suggested here: scenes are the stable unit, text stays editable.
 - **Explore data or start from a question?** Blinderman favours question-first; the failed Pudding pitch
   shows the cost of data-first, yet the successful author also says she often starts by collecting data
-  ("figure the story out later") and calls it a trap only when no finding emerged. The Pudding's editors
+  ("figure the story out later") and calls it a trap only when no finding emerged. [The Pudding](../entities/the-pudding.md)'s editors
   themselves explore data to find insights before shaping a story.
 - **Team versus solo.** Sanderson does production alone because the detail work is how he thinks;
   Kurzgesagt and Guardian run specialised teams with review rituals. Tooling for an LLM pipeline looks

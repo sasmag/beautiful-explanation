@@ -39,7 +39,7 @@ better comprehension with slideshow (stepper) than vertical scroll. Both were de
 
 **Making systems playful.** The pattern the survey highlights is the sandbox simulation in
 which readers change parameters with no setup (the survey says this works when a system can be modelled in real time "without setup"; "stand-out" is our wording). The article's list of exemplars is long (Boids, t-SNE,
-UMAP, particle physics). Nicky Case adds the caveat the survey lacks: a rich unguided sandbox (the Neural Network
+UMAP, particle physics). [Nicky Case](../entities/nicky-case.md) adds the caveat the survey lacks: a rich unguided sandbox (the Neural Network
 Playground) was "information overload" for Case as a newcomer to the topic; a sandbox belongs at the end
 or must be very simple
 ([four more patterns](../../raw/interactive-articles/case-2018-four-more-design-patterns.md)).

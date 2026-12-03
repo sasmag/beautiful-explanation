@@ -36,9 +36,9 @@ always step back down.
 ## Exemplars
 - Victor, "Up and Down the Ladder of Abstraction": a car-steering algorithm abstracted over time, turning
   rate and road bend (https://worrydream.com/LadderOfAbstraction/).
-- Parable of the Polygons: board, automatic run with a segregation-over-time graph, bias slider
+- [Parable of the Polygons](../entities/parable-of-the-polygons.md): board, automatic run with a segregation-over-time graph, bias slider
   (https://ncase.me/polygons/).
-- Seeing Theory: flip once / flip many against the expected value (https://seeing-theory.brown.edu/).
+- [Seeing Theory](../entities/seeing-theory.md): flip once / flip many against the expected value (https://seeing-theory.brown.edu/).
 
 ## Evidence
 - Verified against Victor's essay in the fact-check pass ([ladder of abstraction](../concepts/ladder-of-abstraction.md));

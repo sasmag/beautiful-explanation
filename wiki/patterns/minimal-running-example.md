@@ -30,11 +30,11 @@ instance on screen through the whole piece so every general statement is made ov
 5. Later, at most one realistic example to show transfer.
 
 ## Exemplars
-- Distill momentum article: the convex quadratic, "rich enough ... yet simple enough to be understood in
+- [Distill](../entities/distill-pub.md) momentum article: the convex quadratic, "rich enough ... yet simple enough to be understood in
   closed form" (https://distill.pub/2017/momentum/).
 - The Illustrated Transformer: a two-word input sentence (https://jalammar.github.io/illustrated-transformer/).
 - Setosa Markov chains: a two-state chain (https://setosa.io/ev/).
-- Seeing Theory: a coin and a die (https://seeing-theory.brown.edu/).
+- [Seeing Theory](../entities/seeing-theory.md): a coin and a die (https://seeing-theory.brown.edu/).
 - Rosling-style data talks follow single countries across the chart
   ([Hans Rosling](../entities/hans-rosling.md); secondary source).
 

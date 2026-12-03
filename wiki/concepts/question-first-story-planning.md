@@ -20,7 +20,7 @@ form. Data or topic alone is not a story.
   is a good signal ([note](../../raw/production-processes/pudding-how-to-make-dope-shit-part-3.md)).
 - Blinderman via Storybench: visual stories "need clear, hard, underlying conclusions"
   ([note](../../raw/production-processes/storybench-pudding-structures-stories.md)).
-- Nicky Case: start by making the reader "love your question"; end with a sandbox of their own questions
+- [Nicky Case](../entities/nicky-case.md): start by making the reader "love your question"; end with a sandbox of their own questions
   ([note](../../raw/production-processes/nicky-case-how-i-make-explorable-explanations.md)).
 
 ## Story shape

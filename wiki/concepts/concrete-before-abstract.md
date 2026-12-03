@@ -55,7 +55,7 @@ Image: building "from the top floor down".
 - [ADEPT](adept-method.md) puts the technical definition last of five representations.
 - [Nicky Case](../entities/nicky-case.md): "Show, then tell" - picture, example or analogy before
   the definition.
-- [Ladder of abstraction](ladder-of-abstraction.md) (Bret Victor) is the interactive form: start
+- [Ladder of abstraction](ladder-of-abstraction.md) ([Bret Victor](../entities/bret-victor.md)) is the interactive form: start
   with one concrete instance and climb by turning what varies into a view of all values.
 
 ## Evidence

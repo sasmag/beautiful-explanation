@@ -155,7 +155,7 @@ Our synthesis (assumption), to be tested in a later stage:
    mechanism or an argument from text with no numbers? Annotation, stepped reveal and steps-as-data should
    transfer; chart choice does not (assumption).
 7. **Missing voices.** Amanda Cox's and Hannah Fairfield's talks, Tony Chu on pacing, Reuters' and the
-   Washington Post's process writing, Alberto Cairo, Lisa Charlotte Muth and Datawrapper's annotation
+   Washington Post's process writing, [Alberto Cairo](../entities/alberto-cairo.md), Lisa Charlotte Muth and Datawrapper's annotation
    guidance, the paper "Scrolling into the Newsroom: A vocabulary for scrollytelling
    techniques in visual online articles" (Information Design Journal; seen as a search result title only).
 8. **LLM-specific.** Can a model reliably produce complete per-step states and data-bound annotations from

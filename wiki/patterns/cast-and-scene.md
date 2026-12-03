@@ -34,8 +34,8 @@ Speech and thought bubbles state what each component is trying to do, and only s
    ([key-frame panels](key-frame-panels.md)).
 
 ## Exemplars
-- Julia Evans's zines and comics, e.g. the mutex comic (https://jvns.ca/teach-tech-with-cartoons/).
-- Tim Urban's characters for procrastination in Wait But Why (https://waitbutwhy.com).
+- [Julia Evans](../entities/julia-evans.md)'s zines and comics, e.g. the mutex comic (https://jvns.ca/teach-tech-with-cartoons/).
+- [Tim Urban](../entities/tim-urban-wait-but-why.md)'s characters for procrastination in Wait But Why (https://waitbutwhy.com).
 - C'est pas sorcier's split between a field reporter and an explainer with models
   ([raw note](../../raw/other-traditions-and-critiques/french-tv-explainers-wikipedia-fr.md); Wikipedia only).
 - Muller's "dialogue" treatment: one speaker voices misconceptions, both work through them.

@@ -41,9 +41,9 @@ every control has a stated goal; the prose above says exactly what to do.
 8. **Review gate**: does this figure merely show the output or show why?
 
 ## Exemplars
-- Distill momentum hero figure with two sliders, opening at a setting where the behaviour is on screen
+- [Distill](../entities/distill-pub.md) momentum hero figure with two sliders, opening at a setting where the behaviour is on screen
   (https://distill.pub/2017/momentum/).
-- Red Blob Games diagrams; Patel's checklist and diagram structure (https://www.redblobgames.com/making-of/diagram-structure/).
+- [Red Blob Games](../entities/red-blob-games.md) diagrams; Patel's checklist and diagram structure (https://www.redblobgames.com/making-of/diagram-structure/).
 - Setosa: invalid matrix input turns red instead of failing (https://setosa.io/ev/).
 
 ## Evidence

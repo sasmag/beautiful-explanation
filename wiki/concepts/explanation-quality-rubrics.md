@@ -8,7 +8,7 @@ updated: 2026-12-02
 # Explanation quality rubrics
 
 ## Distill Reviewer Worksheet v0.3
-Distill reviewed for advancing dialogue, **outstanding communication** and scientific integrity
+[Distill](../entities/distill-pub.md) reviewed for advancing dialogue, **outstanding communication** and scientific integrity
 ([source](../../raw/production-processes/distill-review-process-and-worksheet.md)). The communication
 block, each scored 1-5: article structure (organised, focused); writing style (needless jargon); diagram
 and interface style; *impact of diagrams / interfaces / tools for thought* ("visual way of thinking, new

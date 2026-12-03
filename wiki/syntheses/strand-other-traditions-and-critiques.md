@@ -20,7 +20,7 @@ Two parts: explanation traditions outside the Anglo-American online canon (Germa
 | Zukai, Manga Guide | One business-book excerpt (first page), search snippets | Series pages, genre conventions |
 | Perelman, Indian/Chinese explainer channels, Il était une fois... la vie | Nothing usable | Everything |
 | Localisation | W3C and MDN pages | Browser tests, CJK/RTL rules |
-| Critiques | Kosara, Matuschak, Matuschak and Nielsen, Doshi and Hauser (full text), chartjunk PDFs, Kurzgesagt via summary | Carpenter et al. paper itself, Bastani paper, meta-analyses, newer explainer-video studies |
+| Critiques | Kosara, Matuschak, Matuschak and Nielsen, Doshi and Hauser (full text), chartjunk PDFs, [Kurzgesagt](../entities/kurzgesagt.md) via summary | Carpenter et al. paper itself, Bastani paper, meta-analyses, newer explainer-video studies |
 
 ## What this strand teaches
 

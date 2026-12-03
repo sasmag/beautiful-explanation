@@ -13,7 +13,7 @@ an explanation as something the reader plays. All six process posts/talks listed
 full from Case's public source repositories.
 
 ## Works examined here
-- [Parable of the Polygons](parable-of-the-polygons.md) (with Vi Hart) - Schelling's segregation model as a "playable post".
+- [Parable of the Polygons](parable-of-the-polygons.md) (with [Vi Hart](vi-hart.md)) - Schelling's segregation model as a "playable post".
 - [The Evolution of Trust](evolution-of-trust.md) (2017) - iterated prisoner's dilemma as a 30-minute guided game.
 - Others named in the posts but not examined: Neurotic Neurons, The Wisdom and/or Madness of
   Crowds, To Build a Better Ballot, Fireflies, Emoji Simulator, LOOPY, Joy.js, Nutshell.

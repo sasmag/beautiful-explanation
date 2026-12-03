@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 The same small graphic repeated in a grid, one panel per category, time step or condition, with identical
 design and scales. The reader learns to read one panel and then only has to look for what differs. The
-term is [Tufte](../entities/edward-tufte.md)'s; statistics calls it a trellis plot, Vega-Lite and ggplot2
+term is [Tufte](../entities/edward-tufte.md)'s; statistics calls it a trellis plot, [Vega-Lite](../entities/vega-lite.md) and ggplot2
 call it faceting ([UW note](../../raw/information-design/uw-visualization-curriculum-marks-encoding.md)).
 Tufte ties it to the question behind all quantitative reasoning, "Compared to what?" (quote via a
 secondary source, [note](../../raw/information-design/tufte-principles-secondary.md)).
@@ -33,7 +33,7 @@ secondary source, [note](../../raw/information-design/tufte-principles-secondary
 
 - The reader must compare **exact values across panels**. Cross-panel comparison is "position on
   identical non-aligned scales", one step below a shared axis in the
-  [graphical perception ranking](graphical-perception-ranking.md). Draco's version: "Prefer not to use row
+  [graphical perception ranking](graphical-perception-ranking.md). [Draco](../entities/draco.md)'s version: "Prefer not to use row
   and column for summary tasks as it makes it difficult to compare"
   ([note](../../raw/information-design/draco-soft-constraints.md)). Overlay the two or three series that
   must be compared instead.

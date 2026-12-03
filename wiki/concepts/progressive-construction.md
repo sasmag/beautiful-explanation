@@ -21,7 +21,7 @@ Repeat.
   pushes the crank only once (the ball is gone after a partial turn), and replaces the ball with a piston and
   rod so the push can repeat. Mechanical Watch starts with the mainspring (section "Power") and adds gears,
   escapement and balance in functional order.
-- **Momentum (Distill)**: gradient descent is analysed first; its failure in badly scaled valleys is shown;
+- **Momentum ([Distill](../entities/distill-pub.md))**: gradient descent is analysed first; its failure in badly scaled valleys is shown;
   momentum is then introduced as a small tweak ("We give gradient descent a short-term memory").
 - **Setosa, Markov Chains**: two states before the general matrix; independent draws fail to imitate the
   weather; the chain is the fix.

@@ -20,7 +20,7 @@ the text: a sentence such as "the function has a derivative everywhere" does not
 that means in the picture has been shown (there: angles between grid lines are preserved).
 
 Making the diagram a condition of "done" matters because the effort otherwise gets skipped. His
-anecdote: Michael Nielsen drafted text freely and his co-author marked each place that needed a
+anecdote: [Michael Nielsen](../entities/michael-nielsen.md) drafted text freely and his co-author marked each place that needed a
 figure and supplied it - separating the two roles removed the temptation to avoid sections that
 would be laborious to illustrate. For a generation pipeline this suggests a separate
 "needs-a-diagram" pass over the draft (assumption).

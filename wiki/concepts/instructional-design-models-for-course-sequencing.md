@@ -39,6 +39,6 @@ task-first. Not resolved here.
 
 ## Addendum: action mapping
 
-Cathy Moore's action mapping starts from a business goal and the behaviours needed, builds practice
+[Cathy Moore](../entities/cathy-moore.md)'s action mapping starts from a business goal and the behaviours needed, builds practice
 scenarios, and adds information last ([scenario-based learning](scenario-based-learning.md)); evidence
 is practitioner-level.

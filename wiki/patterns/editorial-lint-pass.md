@@ -17,7 +17,7 @@ quality has no natural "done" state and authors (and models) stop at "correct".
 ## When to use / when not
 - Use on every draft, after the plan and again after rendering.
 - Each pass should be a separate critic prompt; a combined "is this good?" judge is less useful (assumption,
-  following Distill's separate scores for structure, prose and diagrams).
+  following [Distill](../entities/distill-pub.md)'s separate scores for structure, prose and diagrams).
 
 ## How it works
 Passes (yes/no per section or figure):

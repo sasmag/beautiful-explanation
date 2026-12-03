@@ -19,7 +19,7 @@ expensive build.
 - NYT graphics desk: read the draft, brainstorm, sketch "what that graphic might become", then try to do
   it; "some ideas materialize and some die along the way"
   ([note](../../raw/production-processes/storybench-nyt-graphics-ebola.md)).
-- Kurzgesagt: a sketching phase decides visual metaphors per scene before illustration
+- [Kurzgesagt](../entities/kurzgesagt.md): a sketching phase decides visual metaphors per scene before illustration
   ([note](../../raw/production-processes/kurzgesagt-our-video-process.md)).
 - Guardian: four people "sketched out the bones", restraint imposed on "out there" ideas
   ([note](../../raw/production-processes/guardian-homan-square-how-we-made.md)).

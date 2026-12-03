@@ -46,7 +46,7 @@ instruction when the encoding is new, and a few lines of top matter, all as real
 - NYT ai2html: artwork as image, labels as HTML text, one artboard per width (http://ai2html.org/).
 - Randall Munroe's Thing Explainer (function-first labels in the ten hundred most common words)
   ([Randall Munroe](../entities/randall-munroe-xkcd.md)).
-- FT Visual Vocabulary: "Don't be afraid to highlight the points of interest"
+- [FT Visual Vocabulary](../entities/ft-visual-vocabulary.md): "Don't be afraid to highlight the points of interest"
   (https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary).
 
 ## Evidence

@@ -41,7 +41,7 @@ Tag each step with its operation type (filter, re-sort, value change, re-encode,
   Meeting it: avoid, offer a control, or honour the OS setting (`prefers-reduced-motion`, technique C39, or SCR40 in script).
   **2.2.2 Pause, Stop, Hide (A)** covers automatic motion lasting over 5 s. One animation can fail both
   ([note](../../raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md)).
-- **Chartability** adds practical bounds: data changes should animate for object constancy but not faster than 250 ms nor
+- **[Chartability](../entities/chartability.md)** adds practical bounds: data changes should animate for object constancy but not faster than 250 ms nor
   longer than 2 s, be announced to screen readers, and animations over 2 s or looping must be pausable
   ([note](../../raw/accessible-and-inclusive-explanations/chartability-workbook.md)). This is consistent with the transition
   durations above (about 1 s per stage) but stricter on the 2 s ceiling.

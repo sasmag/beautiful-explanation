@@ -35,7 +35,7 @@ then give the correct model tied to that point of failure.
 4. Say plainly that the common idea is wrong, and why it is tempting.
 5. Give the right model, anchored on the failure case; the explanation is the repair.
 
-Variants: **familiar story and its gap** (Distill momentum: the heavy-ball picture "isn't wrong" but
+Variants: **familiar story and its gap** ([Distill](../entities/distill-pub.md) momentum: the heavy-ball picture "isn't wrong" but
 cannot explain what follows); **naive model beside real data** (Setosa: independent coin flips fail to
 look like real weather; ask the reader to spot the difference before naming the Markov chain);
 **expectation, then data** (Rosling asks the audience what they believe before showing the data);

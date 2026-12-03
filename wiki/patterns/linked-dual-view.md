@@ -33,7 +33,7 @@ at any output element and see exactly which inputs and operations produced it.
 ## Exemplars
 - Setosa Markov chains: matrix cell lights its arrow; Setosa Image Kernels: hover a pixel to see the nine
   products and the sum (https://setosa.io/ev/).
-- Seeing Theory: counts, formula value and picture update together (https://seeing-theory.brown.edu/).
+- [Seeing Theory](../entities/seeing-theory.md): counts, formula value and picture update together (https://seeing-theory.brown.edu/).
 
 ## Evidence
 - Multiple linked representations are a common device in interactive articles, with the multimedia

@@ -61,7 +61,7 @@ Sources agree on the direction, not on the strictness:
   them at the same time is needed to understand" the graphic; every hover needs a touch equivalent; hovers
   in text need a visible marker
   ([note](../../raw/data-storytelling/propublica-data-style-guide.md)).
-- **The Pudding (Goldenberg):** on mobile, remove hover events and replace them with fixed text or
+- **[The Pudding](../entities/the-pudding.md) (Goldenberg):** on mobile, remove hover events and replace them with fixed text or
   annotation; stray touches happen while scrolling
   ([note](../../raw/data-storytelling/goldenberg-2017-responsive-scrollytelling.md)).
 - **Gregor Aisch (post of 31 March 2017, read directly):** knowing most readers do not click buttons "means

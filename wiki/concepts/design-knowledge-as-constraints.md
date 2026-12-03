@@ -17,7 +17,7 @@ it. It matters here because this repository wants the same thing for explanation
 2. **Mackinlay's APT (1986)**: generate candidate designs, filter by *expressiveness*, rank by
    *effectiveness*, present the best first
    ([note](../../raw/information-design/bertin-1967-and-mackinlay-1986-secondary.md); secondary).
-3. **Grammar of graphics tools** (ggplot2, Vega-Lite): a chart is a small declarative specification of
+3. **Grammar of graphics tools** (ggplot2, [Vega-Lite](../entities/vega-lite.md)): a chart is a small declarative specification of
    data type, mark, channel and composition, so "choosing a chart" becomes filling in a few fields
    ([UW note](../../raw/information-design/uw-visualization-curriculum-marks-encoding.md)).
 4. **[Draco](../entities/draco.md) (2018; year unverified)**: design guidelines as **hard constraints** (never violate)
@@ -61,7 +61,7 @@ Each item is checkable on a chart specification. Sources in brackets.
 - Shape, hue or line type bound to an ordered or quantitative field; size or lightness bound to a
   nominal field [UW, Draco]
 - More than one non-positional channel in use; non-positional channel used while x or y is free [Draco]
-- Nominal colour with more categories than can be told apart (From Data to Viz worries at 14; a stricter
+- Nominal colour with more categories than can be told apart ([From Data to Viz](../entities/from-data-to-viz.md) worries at 14; a stricter
   default of about 7 is our choice, assumption) [From Data to Viz, Draco]
 - More than about 5 overlaid lines without a highlight [From Data to Viz]
 - Legend present where direct labels would fit [Wilke]

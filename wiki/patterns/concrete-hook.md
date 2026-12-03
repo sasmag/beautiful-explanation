@@ -41,12 +41,12 @@ Variants:
   [predict, then reveal](predict-then-reveal.md).
 
 ## Exemplars
-- Distill, "Why Momentum Really Works": a live figure with two sliders above the first paragraph, caption
+- [Distill](../entities/distill-pub.md), "Why Momentum Really Works": a live figure with two sliders above the first paragraph, caption
   ending "What is going on?" (https://distill.pub/2017/momentum/).
-- The Evolution of Trust opens with a story (a WWI truce) (https://ncase.me/trust/).
-- Parable of the Polygons opens with a game (https://ncase.me/polygons/).
-- Randall Munroe's What If? answers absurd reader questions seriously (https://what-if.xkcd.com/).
-- Sanderson's catalogue of hook types from Summer of Math Exposition entries, e.g. the falling pitch of an
+- [The Evolution of Trust](../entities/evolution-of-trust.md) opens with a story (a WWI truce) (https://ncase.me/trust/).
+- [Parable of the Polygons](../entities/parable-of-the-polygons.md) opens with a game (https://ncase.me/polygons/).
+- [Randall Munroe](../entities/randall-munroe-xkcd.md)'s What If? answers absurd reader questions seriously (https://what-if.xkcd.com/).
+- Sanderson's catalogue of hook types from [Summer of Math Exposition](../entities/summer-of-math-exposition.md) entries, e.g. the falling pitch of an
   approaching plane that is not the Doppler effect, and Wordle as a way into information theory.
 
 ## Evidence

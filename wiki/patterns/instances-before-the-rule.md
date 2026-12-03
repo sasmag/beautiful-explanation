@@ -37,7 +37,7 @@ reader has already noticed.
 - Sanderson's difference-of-squares lesson: factor 35, 143, then 3,599; notice 36 - 1 and 144 - 1; a 6 x 6
   grid with a corner removed rearranged into 5 x 7; only then (x + y)(x - y)
   ([raw note](../../raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md)).
-- Nicky Case's talk "How to explain things real good": "Concrete, then abstract. Familiar, then
+- [Nicky Case](../entities/nicky-case.md)'s talk "How to explain things real good": "Concrete, then abstract. Familiar, then
   unfamiliar." (https://ncase.me/StanfordTalk/transcript.html).
 - Die Sendung mit der Maus: pictures of an everyday object before words
   ([Sendung mit der Maus](../entities/sendung-mit-der-maus.md)).

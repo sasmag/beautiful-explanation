@@ -39,7 +39,7 @@ in each panel to restore cross-panel comparison.
 ## Evidence
 - Design canon and perception ranking: cross-panel comparison is position on identical non-aligned scales,
   one step below a shared axis ([small multiples](../concepts/small-multiples.md),
-  [graphical perception ranking](../concepts/graphical-perception-ranking.md)); Draco encodes a soft
+  [graphical perception ranking](../concepts/graphical-perception-ranking.md)); [Draco](../entities/draco.md) encodes a soft
   constraint against facets for summary tasks.
 - Identical scales across panels as an integrity rule ([graphical integrity and proportional ink](../concepts/graphical-integrity-and-proportional-ink.md)).
 - Static stills can match animation for many purposes ([animation versus static graphics](../concepts/animation-versus-static-graphics.md)).
@@ -47,7 +47,7 @@ in each panel to restore cross-panel comparison.
   ([strand: information design](../syntheses/strand-information-design.md)).
 
 ## Generating it from text
-In a channel-mapping spec (Vega-Lite, Observable Plot) small multiples are a facet channel: emit the facet
+In a channel-mapping spec ([Vega-Lite](../entities/vega-lite.md), [Observable Plot](../entities/observable-plot.md)) small multiples are a facet channel: emit the facet
 field and a sort order, fix the scales, and let the renderer lay out the grid. For non-data panels (states of
 a process, cases), emit a panel list sharing one base scene.
 

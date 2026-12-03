@@ -134,6 +134,6 @@ Interactive HTML: native. Slides: each step becomes a build of one slide. Static
   [Mike Bostock](../entities/mike-bostock.md)
 
 ## Accessibility (accessibility strand)
-Chartability fails scroll-driven experiences that cannot be altered (must be optional, with a "next" control for keyboard
+[Chartability](../entities/chartability.md) fails scroll-driven experiences that cannot be altered (must be optional, with a "next" control for keyboard
 users); WCAG 2.3.3 allows scrolling but not added scroll-linked motion such as parallax unless disableable. No empirical
 study of scrollytelling with screen readers was found. Rules and the stacked fallback: [accessible interactive figures](accessible-interactive-figures.md).

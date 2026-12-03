@@ -23,7 +23,7 @@ The research sandbox could reach only raw GitHub content and web search. This sh
   worksheet; Patel's "little things" and retrospective posts; Sam Rose's interviews.
 - **Fact-check pass 2026-12-03** (network unrestricted): distill.pub articles and journal page, the reviewer
   worksheet, the three Ciechanowski articles and archive, three Red Blob Games pages and the ten-year post,
-  setosa.io, seeing-theory.brown.edu, jalammar.github.io, ncase.me pages, explorabl.es FAQ and one Sam Rose
+  setosa.io, seeing-theory.brown.edu, jalammar.github.io, ncase.me pages, [explorabl.es](../entities/explorabl-es.md) FAQ and one Sam Rose
   interview were re-read; corrections are marked on the pages and raw notes. Still unchecked: the Brown Daily Herald
   article (host not reachable), most Sam Rose posts.
 - **Not seen at all**: any rendered figure. Statements about how figures look or behave are inferred from

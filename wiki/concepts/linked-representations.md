@@ -39,7 +39,7 @@ it stands for.
    Hohman et al.).
 4. **Shared live state.** All views read the same variables, so changing one changes all. Patel binds two
    sliders and a drag handle to one radius and they stay in sync; his captions are generated from the same
-   state. Seeing Theory shows counts, the formula's current value and the picture updating together.
+   state. [Seeing Theory](../entities/seeing-theory.md) shows counts, the formula's current value and the picture updating together.
 5. **Editable from either side.** The reader can change the matrix cell or drag the diagram; edit the
    number in the sentence or the handle in the figure (Patel's scrubbable numbers; see
    [Tangle](../entities/tangle.md) and [reactive document](reactive-document.md)).

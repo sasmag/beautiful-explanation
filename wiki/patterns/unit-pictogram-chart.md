@@ -29,7 +29,7 @@ decoration.
 ## Exemplars
 - Isotype (Vienna, from the mid-1920s, Otto Neurath, Marie Neurath as "transformer", Gerd Arntz's
   pictograms) (https://en.wikipedia.org/wiki/Isotype_(picture_language)).
-- Nigel Holmes's friendly infographics (https://policyviz.com/podcast/episode-243-nigel-holmes/).
+- [Nigel Holmes](../entities/nigel-holmes.md)'s friendly infographics (https://policyviz.com/podcast/episode-243-nigel-holmes/).
 
 ## Evidence
 - Isotype's rules and motto ("To remember simplified pictures is better than to forget accurate figures")

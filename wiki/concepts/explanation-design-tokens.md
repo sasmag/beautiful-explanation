@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Explanation design tokens
 
-**Why.** The admired sites are not hand-styled element by element; each reduces to a handful of variables (Red Blob Games literally: measure, hue, line-height). An LLM that emits *tokens plus semantic markup* gets consistency for free, and the token set is the place to be deliberately non-generic ([distributional convergence](distributional-convergence-and-the-ai-look.md)).
+**Why.** The admired sites are not hand-styled element by element; each reduces to a handful of variables ([Red Blob Games](../entities/red-blob-games.md) literally: measure, hue, line-height). An LLM that emits *tokens plus semantic markup* gets consistency for free, and the token set is the place to be deliberately non-generic ([distributional convergence](distributional-convergence-and-the-ai-look.md)).
 
 ## A starter token set (synthesised from the sources; values are our synthesis, assumption where not quoted)
 ```css
@@ -29,7 +29,7 @@ updated: 2026-12-02
   --dur-micro: 150ms; --dur-step: 1000ms; --ease: ease-in-out;  /* Heer & Robertson ~1s/stage */
 }
 @media (prefers-color-scheme: dark) {
-  :root { --ground: #151515; --ink: #ddd; }   /* Tufte CSS dark values */
+  :root { --ground: #151515; --ink: #ddd; }   /* [Tufte CSS](../entities/tufte-css.md) dark values */
 }
 @media (prefers-reduced-motion: reduce) { :root { --dur-step: 0ms; } }
 ```
@@ -39,7 +39,7 @@ Contrast-check `--ink` on `--ground` and each `--c*` on the ground (4.5:1 text, 
 Width classes `column | wide | full | margin` ([layout page](page-layout-and-figure-width-ladder.md)); caption style one rule; one image frame treatment.
 
 ## Per-topic variation (to avoid sameness)
-Red Blob Games varies a single `--hue` per page; Seeing Theory tints each chapter ([teardowns](../syntheses/explanation-site-design-teardowns.md)). Choose *one* variation axis (hue, typeface pairing or ground) per topic, keep the rest fixed. Spend personality in one place (see the "one bold choice" advice in [AI look](distributional-convergence-and-the-ai-look.md)).
+Red Blob Games varies a single `--hue` per page; [Seeing Theory](../entities/seeing-theory.md) tints each chapter ([teardowns](../syntheses/explanation-site-design-teardowns.md)). Choose *one* variation axis (hue, typeface pairing or ground) per topic, keep the rest fixed. Spend personality in one place (see the "one bold choice" advice in [AI look](distributional-convergence-and-the-ai-look.md)).
 
 ## Hand-drawn vs precise register
 Pick one register per page and keep illustration style consistent (stroke width, corner radius, palette). Nicky Case-style handwriting suits models and games; precise vector suits measurements ([hand-drawn style](hand-drawn-style.md)).

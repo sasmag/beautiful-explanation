@@ -9,7 +9,7 @@ updated: 2026-12-02
 
 **Principle.** Every interaction an explanation offers must work with keyboard and single pointer, announce its result as
 text, and degrade to a static reading of the same content. Most of this is achieved by using native or standard
-controls rather than custom ones (Chartability lists "custom controls override assistive-technology controls" as critical).
+controls rather than custom ones ([Chartability](../entities/chartability.md) lists "custom controls override assistive-technology controls" as critical).
 
 ## Contracts for the three common controls
 1. **Slider** ([ARIA APG slider pattern](../../raw/accessible-and-inclusive-explanations/wai-specs-for-interactive-and-moving-content.md)):

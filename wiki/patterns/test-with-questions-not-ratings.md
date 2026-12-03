@@ -30,7 +30,7 @@ places.
 5. Automated proxy: a model quizzed after "reading" (TeachQuiz-style); treat as a proxy only.
 
 ## Exemplars
-- Julia Evans's beta readers and zine feedback site (https://jvns.ca/blog/2020/11/07/a-new-way-i-m-getting-feedback-on-my-zines--beta-readers-/).
+- [Julia Evans](../entities/julia-evans.md)'s beta readers and zine feedback site (https://jvns.ca/blog/2020/11/07/a-new-way-i-m-getting-feedback-on-my-zines--beta-readers-/).
 - Learn Your Way's retention check 3-5 days later ([Learn Your Way](../entities/learn-your-way.md)).
 - Code2Video's TeachQuiz ([Code2Video](../entities/code2video.md)).
 

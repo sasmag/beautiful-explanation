@@ -38,9 +38,9 @@ levels instead of one compromise.
    easy-read) with easy-read output flagged for human testing.
 
 ## Exemplars
-- Tufte CSS sidenotes and margin notes, collapsing to toggles under 760px
+- [Tufte CSS](../entities/tufte-css.md) sidenotes and margin notes, collapsing to toggles under 760px
   (https://edwardtufte.github.io/tufte-css/).
-- Distill notes and Case's hover footnotes and nutshell explanations
+- [Distill](../entities/distill-pub.md) notes and Case's hover footnotes and nutshell explanations
   ([anatomy of an interactive explainer](../concepts/interactive-article-anatomy.md)).
 - WIRED 5 Levels ([WIRED 5 Levels](../entities/wired-5-levels.md)).
 - GOV.UK step-by-step collapses steps by default ([process and procedure diagrams](../concepts/process-and-procedure-diagrams.md)).

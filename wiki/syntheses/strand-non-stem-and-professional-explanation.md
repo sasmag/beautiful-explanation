@@ -51,7 +51,7 @@ what rules can an LLM apply when the source text is such content?
 
 - Does *playing* a branching scenario beat well-written prose on judgement transfer? No measured result found.
 - Do chronographs improve comprehension of overlap? None found.
-- Sources not obtained: Wardley book chapters, Shostack 1984, Bitner et al. 2008, Rosenberg and Grafton, Clark's book, Kialo help pages, Cathy Moore's other posts, BPMN, value-stream maps, RACI, business model canvas, Nicky Case's WBWWB itself (only post-mortem), NYT *You Draw It*, The Pudding culture pieces, Our World in Data, Vox cards, history video makers. Teardowns done: *Adventures with Anxiety*, *WBWWB* (via post-mortem), *Crowds* (outline), GOV.UK learn to drive, JYSE Visual Guide, comic contracts, Priestley's chart.
+- Sources not obtained: Wardley book chapters, Shostack 1984, Bitner et al. 2008, Rosenberg and Grafton, Clark's book, Kialo help pages, Cathy Moore's other posts, BPMN, value-stream maps, RACI, business model canvas, [Nicky Case](../entities/nicky-case.md)'s WBWWB itself (only post-mortem), NYT *You Draw It*, [The Pudding](../entities/the-pudding.md) culture pieces, Our World in Data, Vox cards, history video makers. Teardowns done: *Adventures with Anxiety*, *WBWWB* (via post-mortem), *Crowds* (outline), GOV.UK learn to drive, JYSE Visual Guide, comic contracts, Priestley's chart.
 - A strand follow-up should read those and play the exemplars.
 
 ## Pages from this strand

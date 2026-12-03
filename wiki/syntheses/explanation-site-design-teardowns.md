@@ -16,7 +16,7 @@ Method: read each site's served CSS (regex summaries; no rendering or screenshot
 | [Tufte CSS](../entities/tufte-css.md) | ET Book serif, 15px root | `#fffff8` / `#111` (dark `#151515`/`#ddd`) | none | text 55%, margin notes | sidenotes hang in margin |
 | [Red Blob Games](../entities/red-blob-games.md) | serif body, sans headings | white / black | one `--hue` per page; blue #406abf, red #bf4040, green #478547 | 66-char measure, font from width | everything derived from 3 variables |
 | [3Blue1Brown](../entities/grant-sanderson-3blue1brown.md) | site: Source Serif 4 + Figtree; video: manim defaults | video bg `#333333` | A-E shades of BLUE/TEAL/GREEN/YELLOW/GOLD/RED/MAROON/PURPLE | n/a (video) | shade ladders; pastel on dark grey |
-| Setosa / MLU-Explain / Seeing Theory / Nicky Case / The Pudding | Lato / Amazon Ember / Assistant / handwritten / Atlas Grotesk + Tiempos | varies | flat-UI reds/blues; chapter tints; bright accents | varies | one typeface decision each ([survey](../../raw/aesthetics/explanation-site-css-survey.md)) |
+| Setosa / MLU-Explain / [Seeing Theory](../entities/seeing-theory.md) / [Nicky Case](../entities/nicky-case.md) / [The Pudding](../entities/the-pudding.md) | Lato / Amazon Ember / Assistant / handwritten / Atlas Grotesk + Tiempos | varies | flat-UI reds/blues; chapter tints; bright accents | varies | one typeface decision each ([survey](../../raw/aesthetics/explanation-site-css-survey.md)) |
 
 ## What recurs
 - A **neutral off-white or dark grey ground**, not saturated backgrounds.

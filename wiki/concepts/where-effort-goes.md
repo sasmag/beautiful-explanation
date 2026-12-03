@@ -11,11 +11,11 @@ Self-reported figures (not independently verified) for what top explainers inves
 
 | Source | Effort |
 |---|---|
-| Kurzgesagt video | about 1200 hours total; script weeks to years; 2-3 illustrators 8-12 weeks (about 200 panels); 2-3 animators 8-10 weeks (crew sizes, weeks and panel count from a third-party caption transcript, not re-confirmed: unverified) |
-| Distill article | "often 100+ hours" (unverified in fact-check re-read) |
+| [Kurzgesagt](../entities/kurzgesagt.md) video | about 1200 hours total; script weeks to years; 2-3 illustrators 8-12 weeks (about 200 panels); 2-3 animators 8-10 weeks (crew sizes, weeks and panel count from a third-party caption transcript, not re-confirmed: unverified) |
+| [Distill](../entities/distill-pub.md) article | "often 100+ hours" (unverified in fact-check re-read) |
 | NYT Ebola package | 7 people on and off; animation about a week plus a day for mobile; maps about 2 weeks; script about 2 weeks |
 | Guardian Homan Square | about four weeks, half up front on data and design, half on build |
-| The Pudding | "a couple of days to a couple of months"; pitched piece took a year from idea to publication |
+| [The Pudding](../entities/the-pudding.md) | "a couple of days to a couple of months"; pitched piece took a year from idea to publication |
 
 Sources: [Kurzgesagt](../../raw/production-processes/kurzgesagt-1200-hours-video.md),
 [Distill](../../raw/production-processes/distill-review-process-and-worksheet.md),

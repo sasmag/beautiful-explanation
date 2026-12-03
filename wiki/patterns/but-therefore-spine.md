@@ -29,9 +29,9 @@ Join every step of an explanation causally, as problem -> therefore solution -> 
 5. Lint: any adjacent pair joinable only by "and then" is merged, reordered or cut.
 
 ## Exemplars
-- The Evolution of Trust: built to deliver a new counter-intuitive idea every few minutes, with
+- [The Evolution of Trust](../entities/evolution-of-trust.md): built to deliver a new counter-intuitive idea every few minutes, with
   cliffhanger transitions (https://ncase.me/trust/).
-- Distill momentum: gradient descent works, but fails in badly scaled valleys, therefore momentum
+- [Distill](../entities/distill-pub.md) momentum: gradient descent works, but fails in badly scaled valleys, therefore momentum
   (https://distill.pub/2017/momentum/).
 - Duarte's sparkline analysis of great talks (https://www.duarte.com/resources/secret-structure-great-talks/;
   snippet-level).

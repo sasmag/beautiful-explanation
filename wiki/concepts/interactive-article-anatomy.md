@@ -106,7 +106,7 @@ lecturers use it; the course use itself is stated on the page).
   Setosa fill a template. Templates are easier to generate and easier for readers to navigate; arguments
   are more memorable (assumption) and need the but/therefore chaining Case describes.
 - **Voice.** Alammar and Patel write in the first person and admit confusion or mistakes; Seeing Theory is
-  impersonal. Sam Rose's playful framing drew mixed reactions (unverified).
+  impersonal. [Sam Rose](../entities/sam-rose-samwho.md)'s playful framing drew mixed reactions (unverified).
 - **Amount of text.** From Seeing Theory's two sentences per figure to Momentum's full mathematical
   derivations.
 

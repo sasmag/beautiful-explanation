@@ -36,8 +36,8 @@ answer, then show guess and truth together with one sentence explaining the gap.
 ## Exemplars
 - NYT Upshot "You Draw It": readers draw a trend line before the data appears (described via Case and
   Hohman et al.; story pages not opened).
-- The Evolution of Trust: bet on which strategy wins (https://ncase.me/trust/).
-- Parable of the Polygons: "run this simulation a few times. what happens?" (https://ncase.me/polygons/).
+- [The Evolution of Trust](../entities/evolution-of-trust.md): bet on which strategy wins (https://ncase.me/trust/).
+- [Parable of the Polygons](../entities/parable-of-the-polygons.md): "run this simulation a few times. what happens?" (https://ncase.me/polygons/).
 - Sanderson's praised entries: which path does a ball take when the rope is released? (three-way choice;
   [motivation](../concepts/motivation-macro-and-micro.md)).
 - Wagenschein classrooms collect pupils' own spoken expectations before the experiment

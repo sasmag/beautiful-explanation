@@ -25,7 +25,7 @@ fails when it answers questions the student has not thought to ask).
   Upshot "You Draw It" series).
 - **Pick the winner**: bet on which strategy wins a tournament; the result text refers back to the
   bet ([The Evolution of Trust](../entities/evolution-of-trust.md)).
-- **Estimate a number**, then compare (The Pudding's Birthday Paradox, as cited by Case).
+- **Estimate a number**, then compare ([The Pudding](../entities/the-pudding.md)'s Birthday Paradox, as cited by Case).
 - **Low-stakes quiz with feedback** after a section (Hohman et al., under the testing effect).
 - **Run it and see**: "run this simulation a few times. what happens?" - an implicit prediction
   ([Parable of the Polygons](../entities/parable-of-the-polygons.md)).

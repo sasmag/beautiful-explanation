@@ -11,7 +11,7 @@ Every chart, and most diagrams, can be described as **marks** (points, lines, ba
 visual attributes, the **channels**, carry data: position, length, size, lightness, hue, shape,
 orientation, texture. Choosing a visual form is choosing which piece of content goes on which channel.
 The idea starts with [Jacques Bertin](../entities/jacques-bertin.md)'s "visual variables" (1967) and is
-the grammar underneath ggplot2 ("aesthetics", Wilke) and Vega-Lite ("encoding channels", UW curriculum)
+the grammar underneath ggplot2 ("aesthetics", Wilke) and [Vega-Lite](../entities/vega-lite.md) ("encoding channels", UW curriculum)
 ([Bertin note](../../raw/information-design/bertin-1967-and-mackinlay-1986-secondary.md),
 [Wilke note](../../raw/information-design/wilke-2019-fundamentals-of-data-visualization.md),
 [UW note](../../raw/information-design/uw-visualization-curriculum-marks-encoding.md)).

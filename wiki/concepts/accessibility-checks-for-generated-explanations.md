@@ -7,9 +7,9 @@ updated: 2026-12-02
 ---
 # Accessibility checks for generated explanations
 
-A checklist for the [render-validate-repair loop](render-validate-repair-loop.md). Thresholds are quoted from the cited
+A checklist for the [render-validate-repair loop](render-look-fix-loops.md). Thresholds are quoted from the cited
 sources; the split into automatic and judged checks is this wiki's (assumption). axe-core, WAVE, HTML CodeSniffer and
-Accessibility Insights are named in Chartability as tools; their rule sets were not read in this strand, so "axe-core
+Accessibility Insights are named in [Chartability](../entities/chartability.md) as tools; their rule sets were not read in this strand, so "axe-core
 catches X" is stated only where the check is standard (contrast, names, roles) and should be confirmed by running it.
 
 ## A. Automatic (run in a headless browser after render)
@@ -47,7 +47,7 @@ catches X" is stated only where the check is standard (contrast, names, roles) a
 7. **Step descriptions** in scrollytelling state what changed.
 8. **Static twin:** each animated step is understandable from before/after stills ([motion](motion-and-transition-design.md)).
 9. **Easy-read only:** figurative language, percentages, questions in text, cross-references (Leichte W12, Z3, T3, T4).
-Known limit: judge models correlate only moderately with humans in the [loop page](render-validate-repair-loop.md); and
+Known limit: judge models correlate only moderately with humans in the [loop page](render-look-fix-loops.md); and
 ISO 24495-1 and Leichte Sprache require reader testing, which no judge replaces. Chartability also warns it cannot be
 "passed 100%": report failures and risks, not a score.
 

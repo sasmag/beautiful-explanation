@@ -34,15 +34,15 @@ with declarative specs.
 6. **Scene list**: ordered scenes, each {claim, visual idea, new element, emphasis, transition word}.
 7. **Sketch**: a cheap, ugly low-fidelity version of the one clear thought per graphic with the smallest data
    that shows it; critique before building.
-8. **Specs, not coordinates**: charts as channel mappings (Vega-Lite, Observable Plot); diagrams as semantic
+8. **Specs, not coordinates**: charts as channel mappings ([Vega-Lite](../entities/vega-lite.md), [Observable Plot](../entities/observable-plot.md)); diagrams as semantic
    relations (align, group, enclose, label) for a layout engine; lint the spec against hard and soft rules.
 9. **Candidates**: optionally render two or three forms from the same plan and let a judge or human pick.
 
 ## Exemplars
-- DiagrammerGPT: entities, relations and boxes audited in a loop before rendering (https://github.com/aszala/DiagrammerGPT).
-- GenUI: requirement spec and structured interface representation before code (https://github.com/SALT-NLP/GenUI).
+- [DiagrammerGPT](../entities/diagrammergpt.md): entities, relations and boxes audited in a loop before rendering (https://github.com/aszala/DiagrammerGPT).
+- [GenUI](../entities/genui-salt-nlp.md): requirement spec and structured interface representation before code (https://github.com/SALT-NLP/GenUI).
 - NYT graphics desk reads a draft "looking for opportunities" ([raw note](../../raw/production-processes/storybench-nyt-graphics-ebola.md)).
-- Jonathan Corum, "See, think, design, produce" (https://style.org/stdp3/).
+- [Jonathan Corum](../entities/jonathan-corum.md), "See, think, design, produce" (https://style.org/stdp3/).
 
 ## Evidence
 - Every serious generation system plans first; no ablation of planning alone was read
@@ -51,7 +51,7 @@ with declarative specs.
   [sketch before build](../concepts/sketch-before-build.md), [where effort goes](../concepts/where-effort-goes.md)).
 - Editorial gate: [finding before form](../concepts/finding-before-form.md), [question-first story planning](../concepts/question-first-story-planning.md).
 - Munzner: errors at a higher level of the nested model cannot be repaired lower down
-  ([nested model](../concepts/nested-model-of-visualization-design.md)); Draco's constraints
+  ([nested model](../concepts/nested-model-of-visualization-design.md)); [Draco](../entities/draco.md)'s constraints
   ([design knowledge as constraints](../concepts/design-knowledge-as-constraints.md)).
 - Declarative formats are safer for LLMs ([LLM output format spectrum](../concepts/llm-output-format-spectrum.md));
   relations-first renderers: [Bluefish](../entities/bluefish.md), [Penrose](../entities/penrose.md).

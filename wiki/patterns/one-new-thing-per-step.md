@@ -37,10 +37,10 @@ built so far.
 8. **Reader paces** the steps where the medium allows (next button, scroll, slide advance).
 
 ## Exemplars
-- Red Blob Games line drawing: interpolate numbers, then points, then the number of steps, then snap to the
+- [Red Blob Games](../entities/red-blob-games.md) line drawing: interpolate numbers, then points, then the number of steps, then snap to the
   grid; each diagram keeps the previous layers
   (https://www.redblobgames.com/making-of/line-drawing/).
-- Parable of the Polygons: each panel adds exactly one element (https://ncase.me/polygons/).
+- [Parable of the Polygons](../entities/parable-of-the-polygons.md): each panel adds exactly one element (https://ncase.me/polygons/).
 - The Illustrated Transformer: one picture per step of self-attention, then a consolidation picture
   (https://jalammar.github.io/illustrated-transformer/).
 

@@ -32,11 +32,11 @@ sources-and-method block that maps claims to evidence.
    simplifications; opinion marked as opinion.
 
 ## Exemplars
-- Kurzgesagt publishes a source document with each video (https://kurzgesagt.org/youtube/).
-- The Pudding's method sections (https://pudding.cool/process/how-to-make-dope-shit-part-3/).
+- [Kurzgesagt](../entities/kurzgesagt.md) publishes a source document with each video (https://kurzgesagt.org/youtube/).
+- [The Pudding](../entities/the-pudding.md)'s method sections (https://pudding.cool/process/how-to-make-dope-shit-part-3/).
 - Le Dessous des cartes ends every episode with sources and further reading
   ([Le Dessous des cartes](../entities/le-dessous-des-cartes.md); Wikipedia only).
-- Parable of the Polygons names its source model and says "real life is more nuanced" (https://ncase.me/polygons/).
+- [Parable of the Polygons](../entities/parable-of-the-polygons.md) names its source model and says "real life is more nuanced" (https://ncase.me/polygons/).
 
 ## Evidence
 - Practitioner consensus: [flagged simplification](../concepts/flagged-simplification.md),

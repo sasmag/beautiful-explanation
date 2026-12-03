@@ -20,4 +20,4 @@ updated: 2026-12-02
 - Default look is analytic; see [Observable Plot](observable-plot.md) for a comparable declarative alternative.
 - Single file: yes, via vega-embed from a CDN (background knowledge, unverified here).
 
-Related: [render-validate-repair loop](../concepts/render-validate-repair-loop.md), [chart choice by relationship](../concepts/chart-choice-by-relationship.md).
+Related: [render-validate-repair loop](../concepts/render-look-fix-loops.md), [chart choice by relationship](../concepts/chart-choice-by-relationship.md).

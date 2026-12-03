@@ -1,0 +1,131 @@
+---
+title: Quality rubric for explanations (traceable criteria)
+type: process
+tags: [process, rubric, evaluation, critic, review, checklist]
+sources: [raw/production-processes/distill-review-process-and-worksheet.md, raw/interactive-articles/distill-reviewer-worksheet.md, raw/visual-math-craft/sanderson-2023-maths-pedagogical-curse.md, raw/visual-math-craft/sanderson-2022-some2-results.md, raw/visual-math-craft/sanderson-2023-some3-results.md, raw/learning-science/mayer-2017-using-multimedia-for-e-learning.md, raw/learning-science/mayer-2021-principle-tables-secondary.md, raw/learning-science/mayer-research-meta-analysis-and-noetel-2021.md, raw/learning-science/sundararajan-adesope-2020-seductive-details.md, raw/static-visual-formats/evans-2021-patterns-in-confusing-explanations.md, raw/explorable-explanations/case-how-to-explain-things-real-good.md, raw/explorable-explanations/case-neurotic-neurons-design-patterns.md, raw/interactive-articles/patel-2017-making-of-line-drawing.md, raw/interactive-articles/patel-2022-making-of-circle-drawing.md, raw/production-processes/corum-see-think-design-produce-3.md, raw/production-processes/evans-zine-beta-readers-and-feedback-site.md, raw/accessible-and-inclusive-explanations/chartability-workbook.md, raw/static-visual-formats/brown-c4-model.md, raw/other-traditions-and-critiques/carpenter-2013-fluency-illusion.md]
+updated: 2026-12-02
+---
+# Quality rubric for explanations
+
+A rubric for judging one explanation (an HTML page, a static figure set or a deck), assembled from the sourced
+criteria elsewhere in this wiki. Every criterion names the wiki page it comes from; the pages carry the sources.
+**The assembly, grouping, gates and weights are this wiki's proposal (assumption)**; no source validates the rubric
+as a whole. It is meant both for human review and as a set of separate critic prompts in the
+[text-to-explanation pipeline](text-to-explanation-pipeline.md).
+
+## Where the criteria come from
+- **[Distill](../entities/distill-pub.md) Reviewer Worksheet v0.3**: separate 1-5 scores for structure, writing, diagram/interface style, impact of
+  diagrams, readability; integrity block ([Distill process](distill-article-and-review-process.md),
+  [explanation quality rubrics](../concepts/explanation-quality-rubrics.md)).
+- **SoME** (Sanderson): motivation and clarity weighted most, then novelty and memorability, judged for a named
+  audience ([Summer of Math Exposition](../entities/summer-of-math-exposition.md)); and his binary
+  [pedagogical clarity checklist](../concepts/pedagogical-clarity-checklist.md).
+- **Mayer's multimedia principles** (coherence, signaling, contiguity, segmenting, pre-training, multimedia,
+  personalization) ([cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)).
+- **Practitioner checklists**: Evans's 13 confusing patterns, Case's tricks and playtest lessons, Patel's
+  one-concept-per-diagram, Corum's clear thought, C4 diagram rules, [Chartability](../entities/chartability.md) and WCAG thresholds.
+- **Evaluation research**: felt clarity is not learning ([test with questions, not ratings](../patterns/test-with-questions-not-ratings.md)).
+
+## How to apply
+- **Unit of judgement**: section, step or figure, not the whole piece, where the item allows; answer yes/no and point
+  to the location (Sanderson's binary test; the [editorial lint pass](../patterns/editorial-lint-pass.md) schema
+  {location, check, pass/fail, fix}).
+- **Gates** (marked G) block shipping. **Scored** items use 1-5 like Distill. Do not sum preference-type scores
+  with outcome scores (group H).
+- **Named reader**: every item is judged for the reader stated in the plan (SoME3; [audience-specific explanation](../concepts/audience-specific-explanation.md)).
+- **Check method**: A = automatic in a headless browser; J = LLM/VLM judge with screenshot and DOM text;
+  H = human reviewer; R = reader test. Judges align only moderately with humans
+  ([render, look, fix loops](../concepts/render-look-fix-loops.md)); treat J as triage.
+- **Evidence column**: *research* = controlled studies (strength varies, see page); *practice* = documented
+  practitioner rule; *assumption* = this wiki's inference.
+
+## A. Point and reader
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| A1 (G) | A finding worth showing | Can the main point be stated as one sentence with a verb, and is it more than a restatement of the topic? | J, H | practice | [finding before form](../concepts/finding-before-form.md), [pedagogical clarity checklist](../concepts/pedagogical-clarity-checklist.md) (zeroth law), [The Pudding process](the-pudding-visual-essay-process.md) |
+| A2 | Named reader who would care | Is the reader's prior knowledge stated, and is there a reason this reader cares? | J | practice | [audience-specific explanation](../concepts/audience-specific-explanation.md), checklist #7 |
+| A3 | Form matches reader need | Is understanding-content kept apart from how-to, reference and tutorial content? | J | practice | [explanation types and strategy selection](../concepts/explanation-types-and-strategy-selection.md), [Diataxis](../entities/diataxis.md) |
+| A4 | Novelty of substance | Is there a perspective or treatment hard to find elsewhere? (SoME; Distill "advancing the dialogue") | H | practice | [Summer of Math Exposition](../entities/summer-of-math-exposition.md), [Distill process](distill-article-and-review-process.md) |
+
+## B. Motivation and structure
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| B1 | Motivating opening | Does it open with a question, puzzle or concrete phenomenon rather than a promise of importance? | J | practice; research on problem-first is mixed | [motivation, macro and micro](../concepts/motivation-macro-and-micro.md), [concrete hook](../patterns/concrete-hook.md), [problem before instruction](../concepts/problem-before-instruction.md) |
+| B2 | Micro-motivation | Does each new idea have a stated reason to be there? | J | practice | [motivation, macro and micro](../concepts/motivation-macro-and-micro.md) |
+| B3 | Causal spine | Are steps joined by "but"/"therefore", not "and then"? | J | practice | [but/therefore spine](../patterns/but-therefore-spine.md), [and-but-therefore](../concepts/and-but-therefore.md) |
+| B4 | Concrete before abstract | Is every definition, rule or formula preceded by an example or picture? | J | research + practice | [concrete before abstract](../concepts/concrete-before-abstract.md), [instances before the rule](../patterns/instances-before-the-rule.md), checklist #2-3, Evans pattern 9 |
+| B5 | One new thing per step | How many new concepts per step for this reader? Are key terms pre-trained? | J | research (segmenting, pre-training) | [segmenting and pre-training](../concepts/segmenting-and-pre-training.md), [one new thing per step](../patterns/one-new-thing-per-step.md) |
+| B6 | Misconception confronted | If the reader likely holds a wrong model, is it stated fairly and shown to fail? | J, R | research | [misconceptions first](../concepts/misconceptions-first.md), [refutation text](../concepts/refutation-text-and-conceptual-change.md), [wrong model made to fail](../patterns/wrong-model-made-to-fail.md) |
+| B7 | Focused structure | Organised and focused, no rambling (Distill "article structure") | J, H | practice | [explanation quality rubrics](../concepts/explanation-quality-rubrics.md) |
+| B8 | Rediscoverable steps | Do derivations or mechanisms feel like moves the reader could have made? | H | practice | [rediscovery path](../concepts/rediscovery-path.md), checklist #5 |
+
+## C. Visual form
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| C1 | Core ideas have figures | Does each core idea have a diagram (words plus pictures, not words alone)? | J | research (multimedia) | [cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md), checklist #4 |
+| C2 | Each figure carries one idea | Name the one concept per figure; would removing the figure lose anything (removal test)? Distill "impact of diagrams" | J, H | practice + research (coherence) | [explanatory versus decorative illustration](../concepts/explanatory-versus-decorative-illustration.md), [one diagram per concept](../concepts/one-diagram-per-concept.md), [Red Blob Games process](red-blob-games-interactive-tutorial-process.md) |
+| C3 | Form fits the relation | Is the form chosen from the question or relationship (comparison, change, part-whole, process, structure)? | J | practice; perception research for charts | [form from the question](../patterns/form-from-the-question.md), [visual form decision rules](../concepts/visual-form-decision-rules.md), [graphical perception ranking](../concepts/graphical-perception-ranking.md) |
+| C4 | Emphasis on the point | Does the strongest visual weight sit on what the sentence is about, with context muted? | J | research (signaling) | [signaling and contiguity](../concepts/signaling-and-contiguity.md), [accent on grey](../patterns/accent-on-grey.md) |
+| C5 | Words at the parts | Direct labels and annotations next to the marks they describe; finding stated in the title? | A (label distance), J | research (spatial contiguity) | [annotate the finding](../patterns/annotate-the-finding.md), [text-figure integration](../concepts/text-figure-integration.md) |
+| C6 (G) | Graphical integrity | Proportional ink, honest baselines, uncertainty shown, causal language only where causal | J, H | practice | [graphical integrity and proportional ink](../concepts/graphical-integrity-and-proportional-ink.md) |
+| C7 | Diagram stands alone | Typed title, legend for every visual variable, labelled one-directional arrows, one abstraction level | J | practice | [self-explanatory diagram rules](../concepts/self-explanatory-diagram-rules.md) |
+| C8 | Consistent colour vocabulary | One entity, one colour across prose, figure, formula and control; colour never the only cue | A, J | practice | [colour-coded vocabulary](../patterns/colour-coded-vocabulary.md), [semantic colour binding](../concepts/semantic-colour-binding.md), [colour for explanation](../concepts/colour-for-explanation.md) |
+
+## D. Coherence and language
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| D1 | No seductive details | Is there anything interesting but irrelevant, especially at the top or beside the core figure (ornament, fun facts, music, gratuitous motion)? | J | research (coherence; size contested) | [coherence and seductive details](../concepts/coherence-and-seductive-details.md), SoME "clarity" |
+| D2 | Jargon handled | Every term defined at first use or avoided; same word for the same thing | J | practice | Distill "writing style"; [cognitive accessibility](../concepts/cognitive-accessibility.md), [plain language and easy read](../concepts/plain-language-and-easy-read.md) |
+| D3 | Bounded analogy | Is each analogy limited to one property with its breaking point stated? | J | research (structure mapping) + practice | [bounded analogy](../patterns/bounded-analogy.md), [structure mapping and analogy](../concepts/structure-mapping-and-analogy.md), Evans pattern 3 |
+| D4 | Realistic examples, why with what | Are examples from real use; does each feature come with why it matters? | J | practice | Evans patterns 5, 13 ([Julia Evans process](julia-evans-zine-process.md)) |
+| D5 | Personal voice | Conversational, a person speaking | J | research (personalization) + practice | [cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md), checklist #6 |
+| D6 | Concise | Could 10% be cut without loss? "more clarity =/= more exposition" (Case) | J | practice | [Nicky Case process](nicky-case-explorable-process.md), [editorial lint pass](../patterns/editorial-lint-pass.md) |
+
+## E. Interaction, motion, active processing (when present)
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| E1 | Interaction buys thinking | Does each control serve a prediction, a goal, a personal look-up or a simulation? Does the untouched default state show the point? No click-to-continue without a choice | J, A (default-state screenshot) | practice; research equivocal on learner control | [input-output figure](../patterns/input-output-figure.md), [interaction as a cost](../concepts/interaction-as-a-cost.md), [learner control and interactivity evidence](../concepts/learner-control-and-interactivity-evidence.md) |
+| E2 | Explanation, not just output | Does the live figure show why, or only the algorithm's result? | J | practice | [Red Blob Games process](red-blob-games-interactive-tutorial-process.md) |
+| E3 | Motion only for change | Is motion used only where change is the content; is there a static twin and a reduced-motion path? | A, J | research (mixed for animation) | [animation versus static graphics](../concepts/animation-versus-static-graphics.md), [motion and transition design](../concepts/motion-and-transition-design.md), [key-frame panels](../patterns/key-frame-panels.md) |
+| E4 | Generative activity | Is there at least one prediction, self-explanation or recall prompt at a key point? | J | research | [predict, then reveal](../patterns/predict-then-reveal.md), [self-explanation and recall prompts](../patterns/self-explanation-and-recall-prompts.md), [ICAP framework](../concepts/icap-framework.md) |
+
+## F. Integrity
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| F1 (G) | Claims traceable | Is every factual claim tied to a source passage (claims ledger); are numbers in figures equal to numbers in the source? | A (number match), J | practice | [source sheets and method sections](../concepts/source-sheets-and-method-sections.md), [flagged simplifications and sources](../patterns/flagged-simplifications-and-sources.md), Distill integrity block |
+| F2 | Simplifications flagged | Are simplifications and conjecture labelled where they occur; are "obviously"/"clearly" absent? | J | practice | [flagged simplification](../concepts/flagged-simplification.md), checklist #8 |
+| F3 | Limits stated | Are limitations of the explanation or evidence stated? | J | practice | Distill "limitations critically evaluated" |
+
+## G. Craft and accessibility
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| G1 (G) | It works | Renders without console errors; no overlap or clipping at phone and desktop widths; controls do something | A, J | practice | [render, look, fix loop](../patterns/render-look-fix-loop.md), [generated explanation failure modes](../concepts/generated-explanation-failure-modes.md) |
+| G2 (G) | Accessibility floor | Contrast 4.5:1 text / 3:1 marks; keyboard operable; figures named; reduced motion respected; reflow at 200% | A | standards | [accessibility checks for generated explanations](../concepts/accessibility-checks-for-generated-explanations.md) |
+| G3 | Figure description | Short alt, visible long description in fixed order, data table for charts, claim separate | A, J | practice + user studies | [layered figure description](../patterns/layered-figure-description.md), [describing explanatory figures](../concepts/describing-explanatory-figures.md) |
+| G4 | Reading system | Measure, leading, figure-width ladder, a few tokens applied consistently | A, J | practice | [page system from tokens](../patterns/page-system-from-tokens.md), [typography for long-form reading](../concepts/typography-for-long-form-reading.md) |
+| G5 | Not the default look | One register, one deliberate variation axis; no banned convergent defaults | J, H | practice | [distributional convergence and the AI look](../concepts/distributional-convergence-and-the-ai-look.md) |
+
+## H. Outcome (outranks everything above)
+| ID | Criterion | Check question | Method | Evidence | Pages |
+|---|---|---|---|---|---|
+| H1 | Readers can answer | Do readers answer questions that separate the target model from the common wrong one, without the page, ideally after a delay? | R (proxy: model quiz) | research | [test with questions, not ratings](../patterns/test-with-questions-not-ratings.md), [evaluating generated explanations](../concepts/evaluating-generated-explanations.md) |
+| H2 | Confusion hotspots | Where do several readers report "I'm confused" or a question at the same place? | R (proxy: simulated reader) | practice | [learner feedback loops](../concepts/learner-feedback-loops.md), [Julia Evans process](julia-evans-zine-process.md) |
+| H3 | Memorability | Is there a question or aha that stays? (SoME; subjective) | H, R | practice | [Summer of Math Exposition](../entities/summer-of-math-exposition.md) |
+
+## Known tensions inside the rubric
+- **Clarity felt vs learning**: a fluent explanation can raise confidence, not scores (Carpenter 2013 digest; Muller).
+  So H outranks B-D, and judges should not reward ease for its own sake
+  ([critiques of the explainer canon](../concepts/critiques-of-the-explainer-canon.md)).
+- **Coherence vs charm** (D1 vs memorability, Case's characters, Evans's cute drawings): pass D1 when the charming
+  element carries the mechanism ([strand: learning science](../syntheses/strand-learning-science.md)).
+- **Minimal vs dense** (C2, D6 vs Tufte's "to clarify, add detail"): resolve by reader expertise
+  ([expertise reversal effect](../concepts/expertise-reversal-effect.md)).
+- **Mayer effect sizes** are smaller in self-paced settings such as web pages; expect C4, C5, D1 to prevent damage
+  more than to produce gains ([cognitive theory of multimedia learning](../concepts/cognitive-theory-of-multimedia-learning.md)).
+- **Rubric fit**: Distill's worksheet is for research articles; its fit to slides and school material is an (assumption).
+
+## Format-specific additions
+- **Slides**: headlines alone tell the argument; one claim per slide; titles unique
+  ([assertion-evidence slide making](assertion-evidence-slide-making.md)).
+- **Static one-pagers**: one surprising fact or a curated list under a hard budget ([one-page explainer](../patterns/one-page-explainer.md)).
+- **Scroll stories**: each step states what changed; every step reachable by keyboard ([scrollytelling](../concepts/scrollytelling.md)).

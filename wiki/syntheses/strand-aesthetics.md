@@ -11,7 +11,7 @@ updated: 2026-12-02
 Beauty in the admired explanation sites is mostly **restraint expressed as a few reusable numbers**, not ornament. Reading their stylesheets shows the same skeleton: neutral ground, one reading column with a measure of roughly 45-90 characters, leading 1.45-1.6, 3-7 muted hues each with a role, one typographic personality, quiet controls, and figure widths chosen by content. All of it can be expressed as [design tokens](../concepts/explanation-design-tokens.md) that an LLM emits once and applies consistently.
 
 ## Strongest transferable techniques
-1. **Derive the system from measure**: font size from a target characters-per-line, leading as a multiple, block spacing as one line ([typography](../concepts/typography-for-long-form-reading.md); Red Blob Games).
+1. **Derive the system from measure**: font size from a target characters-per-line, leading as a multiple, block spacing as one line ([typography](../concepts/typography-for-long-form-reading.md); [Red Blob Games](../entities/red-blob-games.md)).
 2. **Figure-width ladder** with a margin column for notes ([layout](../concepts/page-layout-and-figure-width-ladder.md)).
 3. **Semantic colour binding**: one concept, one hue, across prose, figure, equation and control ([binding](../concepts/semantic-colour-binding.md)).
 4. **Safe, small palettes** plus redundancy (shape, label) and contrast gating ([colour](../concepts/colour-for-explanation.md); [Okabe-Ito](../entities/okabe-ito-palette.md)).
@@ -19,7 +19,7 @@ Beauty in the admired explanation sites is mostly **restraint expressed as a few
 6. **One register and one variation axis per page** to avoid the AI look ([hand-drawn style](../concepts/hand-drawn-style.md), [AI look](../concepts/distributional-convergence-and-the-ai-look.md)).
 
 ## Responsive figures and dark mode (what the sources give)
-- Tufte CSS: under 760px sidenotes hide behind a toggle and show inline; figures go to 90-100% width. Distill: column widths step at 768/1000/1180px. Red Blob Games: font and column scale fluidly with viewport. Rule: *reflow, don't shrink*; keep text at least about 15px.
+- [Tufte CSS](../entities/tufte-css.md): under 760px sidenotes hide behind a toggle and show inline; figures go to 90-100% width. [Distill](../entities/distill-pub.md): column widths step at 768/1000/1180px. Red Blob Games: font and column scale fluidly with viewport. Rule: *reflow, don't shrink*; keep text at least about 15px.
 - Dark mode: Tufte CSS swaps to `#151515`/`#ddd` via `prefers-color-scheme`; 3b1b's `#333333` ground with A-E shade ladders shows the dark-ground palette. No source here tests dark-mode legibility or learning effects.
 
 ## Disagreements and tensions
@@ -27,7 +27,7 @@ Beauty in the admired explanation sites is mostly **restraint expressed as a few
 - **System fonts vs professional fonts**: Butterick advises against system fonts, Distill uses them. Single-file output favours system stacks (assumption).
 - **Staging**: Heer and Robertson find simple staging helps, but heavy staging hurts and in scatter plots staging increased tracking error; "do one thing at a time" is not uniformly good.
 - **Colour for identity vs accessibility**: Ciechanowski's red/green/blue inline hues are unsafe for CVD on hue alone; Okabe-Ito is safe but less "pretty" (assumption). Reconcile with redundant cues.
-- **Hand-drawn vs precise**: sites split by register (Nicky Case vs Ciechanowski); no effect on trust or learning measured in the sources read.
+- **Hand-drawn vs precise**: sites split by register ([Nicky Case](../entities/nicky-case.md) vs Ciechanowski); no effect on trust or learning measured in the sources read.
 
 ## Open questions
 - Does matching text colour to figure colour measurably improve comprehension beyond signaling studies? (see [signaling and contiguity](../concepts/signaling-and-contiguity.md))

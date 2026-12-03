@@ -25,4 +25,4 @@ Choose the output format by how much the model must decide about geometry.
 - No head-to-head benchmark across Vega-Lite, SVG and D3 was found (a search summary said the same). Ranking above is therefore partly (assumption).
 
 ## Rule of thumb
-Prefer the highest level that can express the explanation; drop a level only for the one figure that needs it, and then inline the result as SVG. Always [render, look, repair](render-validate-repair-loop.md). Context: [format selection by question](format-selection-by-question.md).
+Prefer the highest level that can express the explanation; drop a level only for the one figure that needs it, and then inline the result as SVG. Always [render, look, repair](render-look-fix-loops.md). Context: [format selection by question](format-selection-by-question.md).

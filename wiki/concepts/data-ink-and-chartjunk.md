@@ -40,7 +40,7 @@ gridlines drawn over bars help length reading (he cites Haroz et al. 2015) but m
 are falling apart.
 
 **2. Embellishment can help memory (Bateman et al. 2010).** In a small experiment (reported as 14 charts,
-20 participants) Nigel Holmes's illustrated charts were read as accurately as plain versions and
+20 participants) [Nigel Holmes](../entities/nigel-holmes.md)'s illustrated charts were read as accurately as plain versions and
 remembered better after two to three weeks. The authors do not recommend the style for all charts
 ([note](../../raw/information-design/bateman-2010-useful-junk-and-few-2011.md)). Replies: Gelman, that
 the plain charts were poor, so nothing follows about good plain charts; Few, that being remembered

@@ -34,7 +34,7 @@ Pick a template:
 Then: plain register, real text, a link to the long form.
 
 ## Exemplars
-- Julia Evans's zines and comics (https://wizardzines.com; process posts at https://jvns.ca/blog/2016/08/29/how-i-made-a-zine/).
+- [Julia Evans](../entities/julia-evans.md)'s zines and comics (https://wizardzines.com; process posts at https://jvns.ca/blog/2016/08/29/how-i-made-a-zine/).
 - Visualization cheat sheets (https://visualizationcheatsheets.github.io/).
 - Munroe's Thing Explainer anatomies ([Randall Munroe](../entities/randall-munroe-xkcd.md)).
 
@@ -42,7 +42,7 @@ Then: plain register, real text, a link to the long form.
 - Practitioner documentation only: [one-page explainer formats](../concepts/one-page-explainer-formats.md).
   Evans reports a 1200-word post taking 15 minutes versus 30 seconds for the comic of its main ideas, enough
   to decide whether to read on; budgets (about 50-60 words, under ten items) are one practitioner's examples.
-- Selection under a budget as the mechanism recurs across Isotype's transformer, Urban and Rohde
+- Selection under a budget as the mechanism recurs across [Isotype](../entities/isotype.md)'s transformer, Urban and Rohde
   ([strand: static visual formats](../syntheses/strand-static-visual-formats.md)).
 - Overview first ([visual information-seeking mantra](../concepts/visual-information-seeking-mantra.md)).
 - No measured comprehension evidence for one-pagers was found (open).

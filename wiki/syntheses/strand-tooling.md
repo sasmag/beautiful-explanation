@@ -12,7 +12,7 @@ Sources were mostly official docs/READMEs (15 notes, many only partly read) plus
 ## What the strand teaches
 1. **Tools only decide the floor and the ceiling; the explanation decides the rest.** Every tool here draws; none chooses what to show. Pair a tool with the wiki's structure and form rules ([visual form decision rules](../concepts/visual-form-decision-rules.md)).
 2. **Higher-level, declarative formats are safer for LLMs**, coordinate-level ones riskier ([format spectrum](../concepts/llm-output-format-spectrum.md)).
-3. **Validate by rendering** ([loop](../concepts/render-validate-repair-loop.md)); running code is not correct code (87% executed vs 26% passed in Text2Vis).
+3. **Validate by rendering** ([loop](../concepts/render-look-fix-loops.md)); running code is not correct code (87% executed vs 26% passed in Text2Vis).
 4. **Separate content from style** so a human-made theme carries beauty ([content-style separation](../concepts/content-style-separation.md)).
 5. **Portability matters**: prefer CDN-loadable libraries; compile the heavy ones offline ([single-file portability](../concepts/single-file-portability.md)).
 

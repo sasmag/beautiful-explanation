@@ -63,7 +63,7 @@ The taxonomy is ours (assumption), assembled from the practices in the sources.
   well" for "diagrams or maps in which labels are placed organically around the artwork".
 - **Per-width layouts.** The same tool takes one artboard per screen width: annotation layout is redone for
   narrow screens, not scaled.
-- **Collision handling.** The Pudding's starter ships a `checkOverlap` action that hides overlapping labels
+- **Collision handling.** [The Pudding](../entities/the-pudding.md)'s starter ships a `checkOverlap` action that hides overlapping labels
   and `keepWithinBox` to keep floating elements inside their parent.
 - **Say what readers will wrongly assume.** FT, on correlation charts: unless told otherwise, many readers
   will assume the relationship is causal. An annotation is the place to tell them.

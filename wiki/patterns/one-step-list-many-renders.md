@@ -40,9 +40,9 @@ stepper, a stack of static figures, a slide deck, a read-alone slidedoc or a no-
 ## Exemplars
 - Reuters graphics Scroller component: steps array with background, foreground and altText
   (https://github.com/reuters-graphics/graphics-components).
-- NYT ArchieML (http://archieml.org/) and The Pudding's starter with a Google Doc per page
+- NYT ArchieML (http://archieml.org/) and [The Pudding](../entities/the-pudding.md)'s starter with a Google Doc per page
   (https://github.com/the-pudding/svelte-starter).
-- Scrollama (https://github.com/russellsamora/scrollama).
+- [Scrollama](../entities/scrollama.md) (https://github.com/russellsamora/scrollama).
 - Bostock, "How To Scroll" (https://bost.ocks.org/mike/scroll/).
 
 ## Evidence

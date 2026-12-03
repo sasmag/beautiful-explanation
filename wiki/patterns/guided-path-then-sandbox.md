@@ -35,7 +35,7 @@ already introduced, never blank, followed by explicit takeaways.
 
 ## Exemplars
 - Setosa Explained Visually pages end in playgrounds with presets (https://setosa.io/ev/).
-- Nicky Case's explorables end in a sandbox after all parts are introduced (https://ncase.me/trust/).
+- [Nicky Case](../entities/nicky-case.md)'s explorables end in a sandbox after all parts are introduced (https://ncase.me/trust/).
 - SoME3 "Matrix Arcade", as described by Sanderson (entry not seen).
 - Hans Rosling's talks impose a stem on a fully explorable tool ([Hans Rosling](../entities/hans-rosling.md)).
 

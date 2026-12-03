@@ -14,7 +14,7 @@ updated: 2026-12-02
 |---|---|---|
 | [DiagrammerGPT](../entities/diagrammergpt.md) | entities, relations, bounding boxes, audited in a loop | layout-guided image model, labels drawn as text; or PowerPoint/Inkscape |
 | [GenUI](../entities/genui-salt-nlp.md) | requirement spec + structured interface representation | HTML/CSS/JS from a code model |
-| [Code2Video](../entities/code2video.md) | storyboard with retrieved assets | Manim code, then critic |
+| [Code2Video](../entities/code2video.md) | storyboard with retrieved assets | [Manim](../entities/manim.md) code, then critic |
 | [frontend-design skill](../entities/anthropic-skills-for-visual-output.md) | 4-6 named colours, type roles, ASCII wireframe, principles; reviewed for generic parts | code |
 | [Learn Your Way](../entities/learn-your-way.md) | personalised text | many representations |
 

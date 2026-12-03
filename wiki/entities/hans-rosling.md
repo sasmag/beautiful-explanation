@@ -60,7 +60,7 @@ Animation and voice are not target formats for this wiki, but the sequence maps 
 
 ## Caveat from the wider literature
 
-The FT Visual Vocabulary files animation under its own reading list rather than treating it as a default,
+The [FT Visual Vocabulary](ft-visual-vocabulary.md) files animation under its own reading list rather than treating it as a default,
 and Hohman et al. (see [affordances](../concepts/affordances-of-interactive-articles.md)) note animation is
 contested in general. Rosling's animation worked with a narrator directing attention; without narration the
 steps above are the safer rendering (assumption).

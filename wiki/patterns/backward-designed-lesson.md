@@ -33,7 +33,7 @@ shape so readers learn the interface once and each unit stands alone.
    ([worked example, then faded twin](worked-example-then-faded-twin.md)).
 
 ## Exemplars
-- Seeing Theory's uniform units: two to three sentences plus one visualisation per section
+- [Seeing Theory](../entities/seeing-theory.md)'s uniform units: two to three sentences plus one visualisation per section
   (https://seeing-theory.brown.edu/).
 - Setosa's short pages, each about six beats ending in a playground (https://setosa.io/ev/).
 

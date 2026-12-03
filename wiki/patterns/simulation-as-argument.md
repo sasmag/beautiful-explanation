@@ -35,7 +35,7 @@ result; state the model's limits at the end.
 ## Exemplars
 - Parable of the Polygons (https://ncase.me/polygons/): drag unhappy shapes, then automatic runs and a bias
   slider ([Parable of the Polygons](../entities/parable-of-the-polygons.md)).
-- The Evolution of Trust (https://ncase.me/trust/).
+- [The Evolution of Trust](../entities/evolution-of-trust.md) (https://ncase.me/trust/).
 - We Become What We Behold (https://ncase.itch.io/wbwwb), discussed in Case's post-mortem.
 
 ## Evidence

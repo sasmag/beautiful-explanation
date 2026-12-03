@@ -40,7 +40,7 @@ absence ("first give them the headache, then give them the aspirin").
 ## Exemplars
 - Ciechanowski, Internal Combustion Engine: a crank, a cannon that pushes it only once, then piston and rod
   (https://ciechanow.ski/internal-combustion-engine/; figures not operated).
-- Distill momentum: gradient descent fails in badly scaled valleys; momentum is the small fix
+- [Distill](../entities/distill-pub.md) momentum: gradient descent fails in badly scaled valleys; momentum is the small fix
   (https://distill.pub/2017/momentum/).
 - Sanderson, Essence of Calculus ch. 1: "you could have invented calculus yourself"
   ([raw note](../../raw/visual-math-craft/sanderson-2017-essence-of-calculus-ch1.md)).

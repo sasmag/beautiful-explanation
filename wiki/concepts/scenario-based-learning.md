@@ -42,7 +42,7 @@ data, guidance, feedback, reflection ([note](../../raw/non-stem-and-professional
 | Feedback | Show consequences, not "Incorrect!" | Practitioner |
 | Draft testing | Let typical learners play an early draft; designers overestimate how easy it is | Practitioner |
 
-**Feedback by consequence and category.** Nicky Case's *Adventures with Anxiety* ([note](../../raw/non-stem-and-professional-explanation/ncase-adventures-with-anxiety.md))
+**Feedback by consequence and category.** [Nicky Case](../entities/nicky-case.md)'s *Adventures with Anxiety* ([note](../../raw/non-stem-and-professional-explanation/ncase-adventures-with-anxiety.md))
 shows a variant: the player picks a typical anxious thought, and the game names the *category* it
 belonged to ("you used fear of being unloved") and applies a consequence. The player generates the
 instances; the taxonomy is delivered as feedback. The scenes are plain markdown files with choice links, i.e.

@@ -38,8 +38,8 @@ then as a reader-driven, eased, staged transition with a static twin.
 ## Exemplars
 - The Illustrated Transformer uses animation twice in 37 images; the rest are stills
   (https://jalammar.github.io/illustrated-transformer/).
-- Julia Evans's comics as stepwise panels (https://jvns.ca/teach-tech-with-cartoons/).
-- Manim's animation vocabulary (https://github.com/ManimCommunity/manim).
+- [Julia Evans](../entities/julia-evans.md)'s comics as stepwise panels (https://jvns.ca/teach-tech-with-cartoons/).
+- [Manim](../entities/manim.md)'s animation vocabulary (https://github.com/ManimCommunity/manim).
 
 ## Evidence
 - Tversky, Morrison and Betrancourt 2002: early pro-animation results came from non-equivalent conditions;
@@ -50,7 +50,7 @@ then as a reader-driven, eased, staged transition with a static twin.
 - Heer and Robertson 2007: simple staging helps; heavy staging hurts; about a second per stage
   ([motion and transition design](../concepts/motion-and-transition-design.md)).
 - Comics grammar via secondary sources ([comics grammar](../concepts/comics-grammar-closure-and-transitions.md)).
-- Chartability's 2 s motion ceiling is stricter than Heer-Robertson timings
+- [Chartability](../entities/chartability.md)'s 2 s motion ceiling is stricter than Heer-Robertson timings
   ([strand: accessible and inclusive explanations](../syntheses/strand-accessible-and-inclusive-explanations.md)).
 
 ## Generating it from text

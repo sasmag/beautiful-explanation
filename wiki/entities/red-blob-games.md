@@ -59,7 +59,7 @@ pages that rebuild a tutorial step by step:
 ## Signature techniques
 
 - Draggable handles on the inputs, with an invisible larger hit area.
-- Scrubbable numbers inside sentences (after Bret Victor's Tangle).
+- Scrubbable numbers inside sentences (after [Bret Victor](bret-victor.md)'s [Tangle](tangle.md)).
 - Layered diagrams with a "show layers" view.
 - Colour reserved for the concept in focus; grid lines drawn in the background colour.
 - Captions generated from the current state of the diagram.

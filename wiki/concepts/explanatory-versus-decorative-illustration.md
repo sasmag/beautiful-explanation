@@ -61,7 +61,7 @@ mode: at Time he gave himself "too much liberty" and produced overloaded graphic
 [Data-ink and chartjunk](data-ink-and-chartjunk.md) records the Tufte position and the
 Bateman et al. study in which Holmes-style embellished charts were recalled better. The practitioners
 here sharpen the question: the issue is not *whether* there is illustration but whether the
-illustration *is* the information. An illustration that encodes the point (Isotype's rows of
+illustration *is* the information. An illustration that encodes the point ([Isotype](../entities/isotype.md)'s rows of
 figures, Urban's blocks, Evans's characters saying what they do) passes the removal test and is not
 decoration at all. The learning-science counterpart is the
 [coherence principle and seductive details](coherence-and-seductive-details.md).

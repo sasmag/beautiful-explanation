@@ -33,7 +33,7 @@ stays available. Rank all ink: focus, labels, context, scaffolding.
 6. Optionally reveal the layers one at a time as a build.
 
 ## Exemplars
-- Red Blob Games circle drawing: red tile fill removed from the output, red reassigned to the radius measure
+- [Red Blob Games](../entities/red-blob-games.md) circle drawing: red tile fill removed from the output, red reassigned to the radius measure
   line, the concept being taught (https://www.redblobgames.com/making-of/circle-drawing/).
 - Wilke's accent colour scales in "Fundamentals of Data Visualization" (https://clauswilke.com/dataviz/color-pitfalls.html).
 

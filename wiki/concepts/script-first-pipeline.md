@@ -12,7 +12,7 @@ or at least stabilised, before illustration and build start; visuals are then ch
 against that text. Several sources also say the script is the hardest and slowest step.
 
 ## What the sources document
-- **Kurzgesagt.** Research and sourcesheet, then a script that "can take about a dozen drafts", then a
+- **[Kurzgesagt](../entities/kurzgesagt.md).** Research and sourcesheet, then a script that "can take about a dozen drafts", then a
   separate sketching phase for "visual metaphors and ideas for each scene", then illustration, then
   voiceover, which "provides the timing for the animation team"
   ([official page](../../raw/production-processes/kurzgesagt-our-video-process.md)). The team calls writing
@@ -25,7 +25,7 @@ against that text. Several sources also say the script is the hardest and slowes
 - **3Blue1Brown.** Sanderson lays animations on a timeline, records the voiceover, then edits in about a day;
   a search summary says he revises the script after seeing animation (unverified; the 3Blue1Brown FAQ and Dwarkesh transcript as read do not state it)
   ([note](../../raw/production-processes/sanderson-dwarkesh-interview-making-videos.md)).
-- **The Pudding.** Tap/step formats help "organize your thoughts into bite-sized chunks when storyboarding"
+- **[The Pudding](../entities/the-pudding.md).** Tap/step formats help "organize your thoughts into bite-sized chunks when storyboarding"
   ([note](../../raw/production-processes/pudding-how-to-make-dope-shit-part-3.md)).
 
 ## Disagreement / nuance

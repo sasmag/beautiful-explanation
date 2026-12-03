@@ -7,7 +7,7 @@ updated: 2026-12-02
 ---
 # Content-style separation
 
-Keep what is said (objects, relations, claims, steps) apart from how it looks (layout, color, type). Penrose makes it explicit: Substance holds objects and relations, Style holds drawing rules, and a solver bridges them; its docs argue that graphical specification fixes mathematical content to one visual form. Marp and Quarto do the same for slides (markdown plus theme); Tufte CSS does it for articles (semantic HTML plus one stylesheet).
+Keep what is said (objects, relations, claims, steps) apart from how it looks (layout, color, type). [Penrose](../entities/penrose.md) makes it explicit: Substance holds objects and relations, Style holds drawing rules, and a solver bridges them; its docs argue that graphical specification fixes mathematical content to one visual form. Marp and Quarto do the same for slides (markdown plus theme); [Tufte CSS](../entities/tufte-css.md) does it for articles (semantic HTML plus one stylesheet).
 
 ## Why it fits LLM generation
 - The model writes the cheap, checkable part (structure); a human-designed theme carries aesthetic quality and consistency (assumption: this is the main way to lift the aesthetic floor).

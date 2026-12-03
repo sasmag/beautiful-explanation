@@ -35,7 +35,7 @@ https://github.com/cmudig/draco2. The repository README and constraint files wer
 
 ## Limits
 
-- Covers single-view statistical charts in the Vega-Lite vocabulary. No annotation, no narrative, no
+- Covers single-view statistical charts in the [Vega-Lite](vega-lite.md) vocabulary. No annotation, no narrative, no
   diagrams, no layout beyond row/column facets.
 - The default weights are the authors' judgment; several are placeholders (zero).
 - That the weights are costs to be minimised is our reading of the files (assumption).

@@ -22,7 +22,7 @@ ladder-of-abstraction page.
 | Source group | How it was read | Trust |
 |---|---|---|
 | Nicky Case: six process posts/talk, text of two explorables | full text from Case's repositories | high |
-| Tangle docs; Nielsen "Thought as a Technology"; Hohman et al. (Distill) | full text from repositories (figures/demos unseen; Hohman citations stripped) | high for text |
+| [Tangle](../entities/tangle.md) docs; Nielsen "Thought as a Technology"; Hohman et al. ([Distill](../entities/distill-pub.md)) | full text from repositories (figures/demos unseen; Hohman citations stripped) | high for text |
 | Victor: *Explorable Explanations*, *Ladder of Abstraction*, *Learnable Programming*, *Tangle*, *Ten Brighter Ideas* | primary text re-read in the fact-check pass | high for text |
 | Victor: *Magic Ink* | primary text, key sections checked (not the long demonstrations) | medium-high |
 | Matuschak & Nielsen: mnemonic medium essay; Matuschak "Why books don't work" | primary text fetched, claims checked, not read cover to cover | medium |

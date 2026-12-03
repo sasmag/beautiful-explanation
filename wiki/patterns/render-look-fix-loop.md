@@ -22,7 +22,7 @@ the best version so far.
   upfront, a trade-off rather than a refutation.
 
 ## How it works
-1. **Validate the spec** (schema validity for Vega-Lite; compile for D2 or TikZ).
+1. **Validate the spec** (schema validity for [Vega-Lite](../entities/vega-lite.md); compile for D2 or TikZ).
 2. **Render** headless in a browser at several widths and with `prefers-reduced-motion`.
 3. **Automatic checks**: console errors, label overlap and clipping, contrast (4.5:1 text, 3:1 marks), keyboard
    reachability of controls, zoom/reflow, reduced-motion path, number of bound colours.
@@ -37,14 +37,14 @@ the best version so far.
 ## Exemplars
 - Anthropic webapp-testing recipe (Playwright: wait for network idle, screenshot, DOM dump, console) and
   frontend-design's screenshot review and "remove one accessory" pass (https://github.com/anthropics/skills).
-- Chartability heuristics as an accessibility checklist (https://chartability.fizz.studio/).
+- [Chartability](../entities/chartability.md) heuristics as an accessibility checklist (https://chartability.fizz.studio/).
 
 ## Evidence
 - Screenshot-feedback systems (ReLook, WebGen-Agent, vision-guided refinement) report gains over single passes;
   VLM judges align only moderately with human design preference ([render, look, fix loops](../concepts/render-look-fix-loops.md);
   mostly search-snippet level).
 - Running code is not correct code: in Text2Vis 87% executed vs 26% passed
-  ([strand: tooling](../syntheses/strand-tooling.md), [render validate repair loop](../concepts/render-validate-repair-loop.md)).
+  ([strand: tooling](../syntheses/strand-tooling.md), [render validate repair loop](../concepts/render-look-fix-loops.md)).
 - GenUI's per-query adaptive rubric ([GenUI](../entities/genui-salt-nlp.md), [evaluating generated explanations](../concepts/evaluating-generated-explanations.md)).
 - Accessibility checks that can run in the loop ([accessibility checks for generated explanations](../concepts/accessibility-checks-for-generated-explanations.md)).
 - Convergence and bans becoming defaults ([distributional convergence](../concepts/distributional-convergence-and-the-ai-look.md)).

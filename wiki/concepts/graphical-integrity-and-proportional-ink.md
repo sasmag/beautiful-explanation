@@ -30,7 +30,7 @@ same requirement, plus a wider list of ways a correct drawing can still mislead.
 | Bars, filled areas | axis starts at zero; no broken axis | Wilke; Li (non-zero bars showed about 3x for a true 1.6x) |
 | Dots, lines, boxplots | axis may be truncated or broken; position still reads correctly | Li; UW curriculum: zero baseline "essential for proportional comparisons of ratio values" but can be omitted for interval comparisons |
 | Truncated line chart | make the truncation visible (label the baseline) | secondary Tufte distillation (unverified) |
-| Circles, bubbles, icons | scale **area**, not radius or height, to the value | UW curriculum; From Data to Viz caveat |
+| Circles, bubbles, icons | scale **area**, not radius or height, to the value | UW curriculum; [From Data to Viz](../entities/from-data-to-viz.md) caveat |
 | Any chart | no 3D on 2D data: projection distorts sizes and the eye only partly corrects | Wilke ("Don't go 3D"); From Data to Viz |
 | Dual axes | avoid: the two scales can be slid to manufacture any apparent relation | From Data to Viz; reported for Cairo |
 | Radial bar charts | avoid or use a large inner radius: outer bars look bigger | From Data to Viz |

@@ -36,7 +36,7 @@ recompute; the sentence with nothing touched still states the author's case.
 ## Exemplars
 - Victor's cookie example and Tangle (https://worrydream.com/Tangle/), "Explorable Explanations"
   (https://worrydream.com/ExplorableExplanations/).
-- Red Blob Games scrubbable numbers and state-generated captions in line drawing
+- [Red Blob Games](../entities/red-blob-games.md) scrubbable numbers and state-generated captions in line drawing
   (https://www.redblobgames.com/making-of/line-drawing/).
 
 ## Evidence

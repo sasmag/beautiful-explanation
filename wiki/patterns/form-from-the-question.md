@@ -42,8 +42,8 @@ constraints, and only then pick a form from that family. One diagram per reader 
    policy text).
 
 ## Exemplars
-- FT Visual Vocabulary poster (https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary).
-- From Data to Viz decision tree (https://github.com/holtzy/data_to_viz).
+- [FT Visual Vocabulary](../entities/ft-visual-vocabulary.md) poster (https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary).
+- [From Data to Viz](../entities/from-data-to-viz.md) decision tree (https://github.com/holtzy/data_to_viz).
 - "Friends Don't Let Friends Make Bad Graphs" (https://github.com/cxli233/FriendsDontLetFriends).
 - Passera's JYSE Visual Guide: a contract re-laid as swimlanes for roles, flowcharts for consequences,
   timelines for endings ([process and procedure diagrams](../concepts/process-and-procedure-diagrams.md)).
