@@ -5,7 +5,9 @@ der den Prompt geschrieben hat, hat beide Seiten selbst geschrieben: die Beiträ
 (ordentlich, mit typischen Fehlern) und die Antworten der KI, so wie der Prompt sie verlangt. Zweck: prüfen, ob die
 Regeln des Prompts das gewünschte Verhalten erzeugen, und Lücken finden. 2026-12-04.
 
-Simuliert gegen Entwurf v1 des Prompts (gleiche Regeln wie v2, ohne die Änderungen unten). Die Namen sind bereits die
+Simuliert gegen Entwurf v1 des Prompts (gleiche Regeln wie v2, ohne die Änderungen unten). Ab v3 stimmen Fall und
+Zahlen mit der Lektion überein (neun von vierzehn Angeboten in vier Wochen, fünf Korrekturen, Sonderpreise statt
+Rabattstaffeln); dieser Testlauf zeigt noch die alten Zahlen und wurde nicht wiederholt. Die Namen sind bereits die
 des Kits (Jörg Albers, Herr Brenner). Kommentare zur Prüfung stehen eingerückt unter den Beiträgen (English).
 
 ## Einstellungen

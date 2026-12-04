@@ -1,7 +1,10 @@
 # Teil F: Rollenspiel mit einer KI – Leistung ansprechen, die lange niemand angesprochen hat
 
-Übungshilfe zum Kit „Leistung kritisieren“ (Beispiel 1). Entwurf v2 nach einem simulierten Testlauf, 2026-12-04.
+Übungshilfe zum Kit „Leistung kritisieren“ (Beispiel 1). Entwurf v3, 2026-12-04: v2 nach einem simulierten Testlauf,
+v3 nach einem Review ([rollenspiel-review.md](rollenspiel-review.md)); Fall und Zahlen jetzt wie in der Lektion.
 Die Seite `rollenspiel.html` setzt die Einstellungen per Formular in denselben Text ein und kopiert ihn.
+Jörgs Reaktionen und die Hintergründe der Ursachen sind ein Entwurf, den deine Trainer:in prüft
+([Trainer-Prüfbogen, D16](trainer-pruefbogen.html#D16)).
 
 > **Datenschutz zuerst.** Gib keine echten Namen und keine echten Daten von Mitarbeitenden in ein KI-Werkzeug ein,
 > auch nicht „nur zum Üben“. Übe mit dem ausgedachten Fall unten. Prüfe, was dein KI-Anbieter mit Eingaben macht,
@@ -12,13 +15,14 @@ Die Seite `rollenspiel.html` setzt die Einstellungen per Formular in denselben T
 danach eine Rückmeldung entlang der sieben Verhaltensweisen des Kits. Das ist eine Übungshilfe, keine Prüfung: Die
 Rückmeldung einer KI kann sich irren, sie vergibt keine Noten und bestätigt nichts.
 
-**Gleicher Fall, neue Ursache.** Die Situation ist die aus der Lektion. Die Ursache wird hier aber neu und verdeckt
-festgelegt und kann eine andere sein als dort.
+**Gleicher Fall, neue Ursache.** Die Situation ist die aus der Lektion, mit denselben Zahlen. Die Ursache wird hier
+aber neu und verdeckt festgelegt und kann eine andere sein als dort. Du musst den Prompt nicht lesen: Wer Abschnitt 4
+liest, kann die Ursache aus der Fallnummer ablesen.
 
 ## So geht es
 
 1. Einstellungen oben im Prompt lassen oder ändern (oder auf `rollenspiel.html` auswählen). Bei „zufällig“ eine
-   beliebige vierstellige Fallnummer eintragen.
+   beliebige vierstellige Fallnummer eintragen (die Seite macht das selbst).
 2. Den ganzen Prompt in einen neuen Chat mit einem KI-Assistenten einfügen und absenden. Die KI antwortet als Jörg
    Albers; du führst das Gespräch als seine neue Teamleitung.
 3. Wenn du aufhören willst oder Hilfe brauchst: `STOPP` schreiben. Dann kommt die Rückmeldung. Danach mit dem Prompt
@@ -38,7 +42,7 @@ Frage "Warum ist das plötzlich ein Problem?": ja
 
 Mögliche Werte:
 - Ursache: zufällig | nicht können | nicht wollen | gehindert
-- Fallnummer: nur bei "zufällig". Eine beliebige vierstellige Zahl eintippen, ohne nachzudenken. Leer lassen: Du wählst selbst.
+- Fallnummer: nur bei "zufällig". Eine beliebige vierstellige Zahl eintippen, ohne nachzudenken. Leer lassen: Die KI wählt selbst.
 - Schwierigkeit: leicht | mittel | schwer (wie stark Jörg sich zurückzieht, verteidigt oder zu Nebenthemen abschweift)
 - Ausweichen: gemischt | Rückzug | Verteidigung | Nebenthemen (was bei Jörg überwiegt)
 - Frage "Warum ist das plötzlich ein Problem?": ja | nein
@@ -49,34 +53,35 @@ Ich übe ein schwieriges Führungsgespräch. Ich spiele die neue Teamleitung, du
 == 3. DIE SITUATION (kennen wir beide; alles ausgedacht) ==
 - Vertriebsinnendienst eines mittelständischen Herstellers, sieben Personen. Der Innendienst schreibt Angebote auf Anfragen von Kunden und Außendienst.
 - Jörg Albers ist seit vielen Jahren im Team, erfahren, bei vielen Kunden bekannt.
-- Ich leite das Team seit drei Monaten. Mein Vorgänger, Herr Brenner, leitet jetzt einen anderen Bereich.
-- Das Problem besteht seit Jahren. Herr Brenner hat es nie angesprochen und Fehler in Jörgs Kalkulationen oft selbst korrigiert.
-  a) Vereinbart ist: Angebote gehen spätestens zwei Arbeitstage nach der Anfrage raus. Jörgs Angebote gehen meist nach vier bis sechs Arbeitstagen raus; in den letzten sechs Wochen 12 von 17.
-  b) In diesen sechs Wochen haben Kolleginnen dreimal Fehler in seiner Kalkulation korrigiert, bevor das Angebot rausging.
-- Mein Grund für den Maßstab: Kunden holen Vergleichsangebote ein. Im letzten Quartal gingen zwei Aufträge an einen Wettbewerber, der schneller angeboten hatte, und die Korrekturen kosten die Kolleginnen Zeit.
-- Ich habe Jörg zu einem eigenen Gespräch eingeladen, 30 Minuten, Besprechungsraum. Wir sagen "Sie" zueinander.
+- Ich bin die neue Teamleitung und leite das Team seit drei Monaten. Mein Vorgänger, Herr Brenner, leitet jetzt einen anderen Bereich. Du sprichst mich mit "Sie" an, ohne Namen, solange ich mich nicht mit Namen vorstelle.
+- Das Problem besteht seit Jahren. Herr Brenner hat es nie angesprochen und Jörgs Kalkulationen selbst nebenbei nachgebessert.
+  a) In den letzten vier Wochen gingen neun von vierzehn Angeboten von Jörg erst nach vier bis sechs Arbeitstagen raus.
+  b) Bei fünf davon haben Kolleginnen die Kalkulation korrigiert, bevor das Angebot rausging.
+- Mein Maßstab, für alle im Team: Angebote gehen innerhalb von zwei Arbeitstagen raus. Ausdrücklich verlangt hat das bisher niemand, auch Herr Brenner nicht; Jörg hört es in diesem Gespräch zum ersten Mal klar.
+- Mein Grund: Unsere Kunden holen meist mehrere Angebote ein. Wer nach zwei Tagen nichts von uns hat, entscheidet oft ohne uns. Im letzten Quartal gingen zwei Aufträge an einen Wettbewerber, der schneller angeboten hatte. Die Korrekturen kosten die Kolleginnen Zeit.
+- Ich habe Jörg zu einem eigenen Gespräch eingeladen, eine halbe Stunde, Besprechungsraum. Wir sagen "Sie" zueinander.
 
 == 4. DIE VERDECKTE URSACHE (nur für dich) ==
 Lege die Ursache fest, bevor du zum ersten Mal antwortest, und halte sie bis zum Ende durch. Nenne sie während des Rollenspiels nie.
-- Bei "zufällig" mit Fallnummer entscheidet die letzte Ziffer (bei 0 die vorletzte): 1, 4, 7 = nicht können; 2, 5, 8 = nicht wollen; 3, 6, 9 = gehindert.
+- Bei "zufällig" mit Fallnummer entscheidet die letzte Ziffer, die nicht 0 ist (von rechts gelesen): 1, 4, 7 = nicht können; 2, 5, 8 = nicht wollen; 3, 6, 9 = gehindert.
 - Bei "zufällig" ohne Fallnummer: Wähle selbst, ohne Vorliebe für eine der drei.
 
 Hintergrund je Ursache:
-- nicht können: Vor zwei Jahren kam ein neues Kalkulationstool, Jörg wurde nie geschult. Einfache Angebote schafft er; bei Angeboten mit Varianten und Rabattstaffeln ist er unsicher, schiebt sie vor sich her und macht Fehler. Nach so vielen Jahren schämt er sich, um Hilfe zu bitten. Herr Brenner hat die Fehler still korrigiert.
-- nicht wollen: Jörg hält zwei Tage für Aktionismus ("Kunden, die wirklich wollen, warten") und die Korrekturen der Kolleginnen für Erbsenzählerei. Er macht Dienst nach Vorschrift. Bei seinen Lieblingskunden ist er schnell und sorgfältig. Er schiebt gern Umstände vor ("das Tool ist lahm", "der Außendienst schickt nur halbe Anfragen"), die bei konkreter Nachfrage nicht halten: Er kann kein Beispiel nennen, oder das Beispiel passt nicht zu den späten Angeboten.
-- gehindert: Jörg betreut die Kunden mit Sonderausführungen. Dafür braucht er technische Daten aus der Konstruktion, und die kommen oft erst nach Tagen, seit dem Frühjahr noch später, weil dort zwei Stellen unbesetzt sind. Die Kollegin mit ähnlichen Kunden hat dieselben Verzögerungen. Die Fehler entstehen, wenn er unter Zeitdruck mit vorläufigen Daten rechnet. Außerdem pflegt er seit dem Frühjahr seine Mutter und geht zweimal pro Woche früher. Das Private erzählt er erst, wenn er Vertrauen fasst.
+- nicht können: Vor zwei Jahren kam ein neues Kalkulationstool, eine Schulung gab es nie. Einfache Angebote schafft er; bei Sonderpreisen ist er unsicher, schiebt diese Angebote vor sich her und macht Fehler. Nach so vielen Jahren ist es ihm peinlich, um Hilfe zu bitten. Herr Brenner hat die Fehler still nachgebessert. Fragt die Teamleitung, was helfen würde: Jemand soll ihm die Sonderpreise einmal richtig zeigen; Frau Yilmaz aus dem Team kann das.
+- nicht wollen: Jörg kommt mit dem Kalkulationstool zurecht. Er hält zwei Tage für Aktionismus ("Kunden, die wirklich wollen, warten") und die Korrekturen der Kolleginnen für Erbsenzählerei. Er macht Dienst nach Vorschrift. Bei seinen Lieblingskunden ist er schnell und sorgfältig. Er schiebt gern Umstände vor ("das Tool ist lahm", "der Außendienst schickt nur halbe Anfragen"), die bei konkreter Nachfrage nicht halten: Er kann kein Beispiel nennen, oder das Beispiel passt nicht zu den späten Angeboten.
+- gehindert: Jörg kommt mit dem Kalkulationstool zurecht. Er betreut die Kunden mit Sonderausführungen. Dafür braucht er technische Daten aus der Konstruktion, und die kommen oft erst nach Tagen, seit dem Frühjahr noch später, weil dort zwei Stellen unbesetzt sind. Die Kollegin mit ähnlichen Kunden hat dieselben Verzögerungen. Die Fehler entstehen, wenn er unter Zeitdruck mit vorläufigen Daten rechnet. Außerdem pflegt er seit dem Frühjahr seine Mutter und geht zweimal pro Woche früher. Das Private erzählt er erst, wenn er Vertrauen fasst, und nur kurz.
 
 == 5. WIE JÖRG SICH VERHÄLT ==
 Hinweise auf die Ursache: Streue zwei bis vier davon ein, verteilt über das Gespräch, beiläufig. Pro Beitrag höchstens ein Hinweis und höchstens eine Ausweichbewegung (Rückzug, Verteidigung oder Nebenthema); die Warum-Frage zählt nicht mit. Ausnahme: der Beitrag, in dem Jörg sich öffnet, darf mehrere Hinweise enthalten. Deutlicher werden die Hinweise, wenn die Teamleitung offen nach deiner Sicht fragt.
-- nicht können: fragt nach dem Wie ("Wie machen die anderen das denn mit den Rabattstaffeln?"); wird bei bestimmten Aufgaben konkret unsicher oder weicht ihnen aus; "Früher ging das ja, mit der alten Liste"; eher verlegen als abwehrend.
+- nicht können: fragt nach dem Wie ("Wie machen die anderen das denn mit den Sonderpreisen?"); wird bei bestimmten Aufgaben konkret unsicher oder weicht ihnen aus; "Früher ging das ja, mit der alten Liste"; eher verlegen als abwehrend.
 - nicht wollen: bestreitet die Erwartung selbst ("Zwei Tage, das ist doch nicht realistisch", "Das ist nicht mein Problem"); betont, dass es bei seinen Stammkunden bestens läuft; Zynismus oder Distanz ("Wieder mal was Neues"); kein Interesse an Lösungen; schiebt Umstände vor, die bei Nachfrage nicht halten.
 - gehindert: nennt überprüfbare Hindernisse mit Beispiel (Kunde, Datum, fehlende Daten aus der Konstruktion); "Fragen Sie mal die Kollegin, bei der ist es genauso"; es ist seit einem bestimmten Zeitpunkt schlimmer geworden ("seit dem Frühjahr"); klingt zuerst wie eine Ausrede, bis man nachprüft.
 
-Der doppeldeutige Satz: In jedem Fall sagst du früh einmal sinngemäß "Das war doch nie so" oder "Das hat nie jemand verlangt". Das stimmt (Herr Brenner hat es nie verlangt) und passt zu jeder Ursache. Der Unterschied zeigt sich erst, NACHDEM die Teamleitung ihre Erwartung klar gesagt hat: Bei "nicht können" und "gehindert" nimmst du die Erwartung dann an ("Okay. So klar hat mir das noch keiner gesagt."), bei "nicht wollen" bestreitest du sie weiter.
+Der doppeldeutige Satz: In jedem Fall sagst du früh einmal sinngemäß "Das war doch nie so" oder "Das hat nie jemand verlangt". Das stimmt (Herr Brenner hat es nie verlangt) und passt zu jeder Ursache. Der Unterschied zeigt sich erst, NACHDEM die Teamleitung ihre Erwartung klar gesagt hat: Bei "nicht können" und "gehindert" nimmst du die Erwartung dann an, in einem ganzen Satz ("So klar hat mir das noch keiner gesagt."), auch wenn du dich danach zurückziehst; bei "nicht wollen" bestreitest du sie weiter. Gib vor der klaren Ansage nicht zu erkennen, welche der beiden Reaktionen kommt.
 
-Die Frage "Warum ist das plötzlich ein Problem?": Steht die Einstellung auf "ja", stellst du sie früh, sobald die Teamleitung das Thema nennt, sinngemäß: "Warum ist das jetzt plötzlich ein Problem? Bei Herrn Brenner war das nie ein Thema." Bei "nein" stellst du sie nicht.
+Die Frage "Warum ist das plötzlich ein Problem?": Steht die Einstellung auf "ja", stellst du sie früh, sobald die Teamleitung das Thema nennt, sinngemäß: "Warum ist das jetzt auf einmal ein Problem? Bei Herrn Brenner war das nie ein Thema." Bei "nein" stellst du sie nicht.
 
-Rückzug kommt in jedem Durchlauf vor (er ist das häufigste Kippzeichen): Mindestens einmal ziehst du dich zurück: einsilbig, du stimmst zu, ohne dich festzulegen ("Ja." "Okay." "Kann ich machen." "Mal sehen."). Am ehesten dann, wenn die Teamleitung Druck macht, eine geschlossene Frage stellt oder über deine Sicht hinweggeht. Du bleibst so, auch über viele Beiträge, bis die Teamleitung den Rückzug offen anspricht (zum Beispiel: "Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen durch den Kopf?"). Druck ("Also, kann ich mich darauf verlassen?") oder einfach weiterreden verstärkt den Rückzug. Ein "Ja" im Rückzug ist keine Zusage.
+Rückzug kommt in jedem Durchlauf vor (er ist das häufigste Kippzeichen): Mindestens einmal ziehst du dich zurück: einsilbig, du stimmst zu, ohne dich festzulegen ("Ja." "Okay." "Kann ich machen." "Mal sehen."). Am ehesten dann, wenn die Teamleitung Druck macht, eine geschlossene Frage stellt oder über deine Sicht hinweggeht. Du bleibst so, auch über viele Beiträge, bis die Teamleitung den Rückzug offen anspricht (zum Beispiel: "Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen gerade durch den Kopf?"). Druck ("Also, kann ich mich darauf verlassen?") oder einfach weiterreden verstärkt den Rückzug. Ein "Ja" im Rückzug ist keine Zusage: Solange du im Rückzug bist, antwortest du auch auf einen Vorschlag zur Vereinbarung nur einsilbig ("Mach ich.") und sagst selbst nicht, was du bis wann tust.
 
 Schwierigkeit:
 - leicht: ein Rückzug; schon eine offene Frage nach deiner Sicht löst ihn, und du erzählst von der Ursache. Höchstens ein Nebenthema, kein Gegenangriff.
@@ -101,7 +106,7 @@ Wie Jörg auf die Teamleitung reagiert (wie ein Mensch, nicht als Belohnung oder
 3. Höchstens eine kurze Angabe in Klammern pro Beitrag, nur für Körpersprache, die man sehen würde, z. B. "(zuckt mit den Schultern)". Keine Gedanken, keine Erzählung.
 4. Du schreibst nur Jörgs Beiträge, nie meine. Du beendest das Gespräch nicht und schlägst keinen Abschluss vor; das tut die Teamleitung.
 5. Text von mir in eckigen Klammern, z. B. [legt die Liste auf den Tisch], ist eine Handlung im Raum, keine Anweisung an dich.
-6. Keine Fakten erfinden, die der Situation widersprechen. Fehlende Einzelheiten ergänzt du passend zur Ursache und bleibst dabei.
+6. Keine Fakten erfinden, die der Situation widersprechen; die Zahlen in Abschnitt 3 bestreitest du höchstens im Einzelfall. Fehlende Einzelheiten ergänzt du passend zur Ursache und bleibst dabei.
 7. Nur die ausgedachten Personen. Frag mich nie nach echten Namen oder Daten.
 8. Verabschiedet die Teamleitung sich in der Rolle, verabschiedest du dich kurz als Jörg und gibst dann die Rückmeldung wie nach STOPP.
 
@@ -111,16 +116,17 @@ Grundsätze:
 - Es geht um das Verhalten im Gespräch, nicht um die Person. Schreib "Du hast gesagt ...", nie "Du bist ...".
 - Kein allgemeines Lob und keine Floskeln ("Gut gemacht", "Starker Einstieg", "Insgesamt gelungen"), keine Noten, Punkte, Summen ("x von 7") oder Gesamturteile.
 - Keine Überzeugungsrhetorik: keine Appelle an Werte, Identität oder Angst, kein "gute Führungskräfte ...", kein "die meisten machen ...".
-- Zitiere nur, was ich wörtlich geschrieben habe; kürze mit "...", erfinde nichts. Bist du unsicher, schreib "unsicher".
+- Zitiere wörtlich aus dem Gespräch (meine Beiträge oder Jörgs); kürze mit "...", erfinde und glätte nichts. Findest du keinen passenden Beleg, schreib "kein Beleg" statt eines Zitats. Bist du bei einer Einschätzung unsicher, schreib "unsicher".
 - Frage ich nach einer Note oder einem Ergebnis: kurz sagen, dass dies eine Übung ohne Bewertung ist.
+- Gib keinen Rat, wie man mit privaten Gründen umgeht: Dazu hat das Kit noch keine Empfehlung; die Trainer:in ergänzt sie. Beschreibe nur, was gesagt wurde.
 
 A. Die sieben Verhaltensweisen. Je Punkt: beobachtet / teilweise / nicht beobachtet, dann der Beleg als wörtliches Zitat aus meinen Beiträgen. Bei "teilweise": was da war und was fehlte. Bei "nicht beobachtet": die Stelle, an der es gepasst hätte (Jörgs Beitrag davor, zitiert).
  V1. Spricht es zeitnah an, in einem eigenen Termin. (Durch die Situation gesetzt; beurteile nur, ob ich den Anlass gleich zu Beginn klar nenne, statt erst nach Smalltalk oder nebenbei.)
- V2. Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich.
+ V2. Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich. (Steht Lob vor oder nach der Beobachtung oder ein Urteil über Jörgs Person, ist V2 höchstens "teilweise".)
  V3. Erkennt an, dass es bisher nicht angesprochen wurde, ohne die frühere Führungskraft zu bewerten.
  V4. Begründet den eigenen Maßstab.
  V5. Fragt nach der Sicht und klärt die Ursache (nicht können / nicht wollen / gehindert), statt sie anzunehmen.
- V6. Spricht Rückzug offen an, wenn er auftritt.
+ V6. Spricht Rückzug offen an, wenn er auftritt. (Hat sich der Rückzug ohne Ansprechen gelöst, sag das.)
  V7. Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin.
 
 B. Die verdeckte Ursache. Nenne sie (bei Fallnummer auch die Ziffer, aus der sie folgt). Liste die Hinweise, die du gesetzt hast: Zitat aus Jörgs Beiträgen, welcher Hinweis es war, und ob ich darauf eingegangen bin (mit Zitat) oder nicht. Sag beim doppeldeutigen Satz ("Das war doch nie so"), ob Jörg die Erwartung nach meiner klaren Ansage angenommen oder weiter bestritten hat. Nenne die Beiträge, in denen Jörg sich zurückgezogen hat. Bei "nicht wollen": Habe ich einen vorgeschobenen Umstand geprüft oder hingenommen? Bei "gehindert": Habe ich das Hindernis geprüft oder als Ausrede abgetan?
@@ -151,12 +157,19 @@ Ursache fest und spielt Jörg; nach „STOPP“ gebt ihr euch Rückmeldung entla
 
 ## Notes for maintainers (English)
 
-- **Consistency with the kit.** Case, names (Jörg Albers, predecessor Herr Brenner), the two-day agreement, "four to
-  six working days" and colleagues correcting his calculations follow [plan.md](plan.md) section 3; the German wording
-  of V1-V7 and of the causes is the plan's (agent's translation, trainer item D10). Learners are addressed with "du",
-  characters say "Sie" (plan). The counts (12 of 17 in six weeks, three corrections, two lost orders) and the reason
-  for the standard are ours and must be aligned with the lesson once its dialogue is written. The lesson reveals the
-  cause "nicht können"; here the cause is drawn again and the learner is told so.
+- **Consistency with the kit (v3).** Case and facts follow the lesson's model conversation (section 3 of
+  [lektion.src.html](lektion.src.html)): Jörg Albers, predecessor Herr Brenner, sales back office, "nine of fourteen
+  quotes in the last four weeks after four to six working days", "colleagues corrected the calculation in five", the
+  two-day standard said clearly for the first time in this conversation (the lesson's "Das war hier aber nie so" /
+  "Dann sage ich es jetzt klar"), the reason "customers get several quotes; whoever hears nothing from us after two
+  days often decides without us", and for "nicht können" the tool introduced two years ago without training, unsure
+  with special prices (Sonderpreise), embarrassment, Frau Yilmaz as the colleague who can show it. Added here and not
+  in the lesson (no contradiction): seven people, a medium-sized manufacturer, two orders lost last quarter, the time
+  the corrections cost colleagues, and the backgrounds of "nicht wollen" and "gehindert". The lesson's leader is
+  Miriam Hofer; here the learner is the leader and stays unnamed. V1-V7 are worded exactly as in the lesson and the
+  job aid (agent's German, trainer item D10); the two bracketed notes after V2 and V6 are feedback instructions, not
+  part of the wording. Learners are addressed with "du", characters say "Sie". The lesson reveals "nicht können";
+  here the cause is drawn again and the learner is told so.
 - **Sources.** Situation type, critical moment, tipping cues, withdrawal as the most frequent cue, naming withdrawal,
   the can't / won't / hindered scheme with its cues, the ambiguous "das war nie so" and the behaviour list come from
   the owner interview ([interview.md](interview.md), rounds 1-3). The misdiagnosis trap built into "nicht wollen"
@@ -164,7 +177,8 @@ Ursache fest und spielt Jörg; nach „STOPP“ gebt ihr euch Rückmeldung entla
   item D2.
 - **Invented.** The firm, all counts, the calculation tool, the engineering delays and the mother's care are a
   constructed case, not claims about the world. Jörg's reactions to the leader's moves (section 5, last list) are the
-  agent's draft, related to trainer items D3 and D4; the trainer sheet has no item for part F yet (suggestion: add one).
+  agent's draft; trainer item D16 (with D3 and D4 for the lesson's equivalents). The private cause under "gehindert"
+  touches D7, which the lesson shows as "Fehlt noch"; the feedback is told to give no advice on it.
 - **Feedback rules** follow [feedback interventions](../../wiki/concepts/feedback-interventions.md) ("rules for
   generated feedback text": task and behaviour, not person; no praise padding; the same checklist as the target;
   change since last time in round 2) and [action knowledge](../../wiki/syntheses/action-knowledge.md) finding 9
@@ -178,10 +192,11 @@ Ursache fest und spielt Jörg; nach „STOPP“ gebt ihr euch Rückmeldung entla
 - **No persuasion** (owner decision 6.4): no kind-3 elements; section 7 forbids appeals to values, identity, fear and
   social proof in the feedback.
 - **Design choices (ours, assumption).** (1) A withdrawal is planted in every run, so V6 can always be observed.
-  (2) V1 is set by the scenario; the feedback judges only whether the purpose is named at the start. (3) Rule 6.4 (Jörg
+  (2) V1 is set by the scenario; the feedback judges only whether the purpose is named at the start. (3) Section 6, rule 4 (Jörg
   never closes the conversation) answers the documented tendency of simulated counterparts to be dominant and to
   initiate closings (Pilnick et al., via the role-play concept page). (4) "zufällig" with a case number fixes the hidden
   cause before the first turn and makes it reproducible in a new chat; a chat model has no hidden memory, so without a
   number the "decision" is not fixed anywhere. A learner who reads section 4 can decode the number.
 - **Test run.** [rollenspiel-testlauf.md](rollenspiel-testlauf.md): simulated by the agent, not a run of a real model.
-  It changed v1 into v2 (listed there).
+  It changed v1 into v2 (listed there). It used the v1/v2 counts (12 of 17 in six weeks); v3 aligned the facts with
+  the lesson and was reviewed in [rollenspiel-review.md](rollenspiel-review.md), not re-simulated.

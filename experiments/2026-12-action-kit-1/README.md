@@ -24,9 +24,9 @@ reviews are English. Version 3 (2026-12-04); earlier sources in [versions/v1/](v
 | C Key (build notes) | [pruefung-schluessel.md](pruefung-schluessel.md) | - | maintainer | English; the trainer reads it in German in the trainer key |
 | D Trainer sheet | [trainer-pruefbogen.html](trainer-pruefbogen.html) | `trainer-pruefbogen.md` | trainer; every learner badge links here | D1-D17 with exclusive status, answer fields, copy and download; no keys |
 | D Trainer key | [trainer-schluessel.html](trainer-schluessel.html) | `trainer-schluessel.md` + `DATA` in `pruefung.src.html` | trainer only; no page links to it or names its file | Teil A check keys (drafts), Teil B C5 rubric, Teil C drill resolutions |
-| Role play | [rollenspiel.html](rollenspiel.html) | `rollenspiel-prompt.md` (`build/build.py`) | learners | prompt for an AI counterpart; [test run](rollenspiel-testlauf.md) simulated by the agent, not run with a model |
+| F Role play | [rollenspiel.html](rollenspiel.html) | `rollenspiel-prompt.md` + `build/rollenspiel.template.html` (`build/build.py`) | learners; linked from the lesson's hand-over and the job aid's block 1 | prompt v3 for an AI counterpart (about 2,240 words) and a round-2 prompt; [test run](rollenspiel-testlauf.md) simulated by the agent against v1, not run with a model; [review](rollenspiel-review.md) |
 | E Contrast | [kontrast.md](kontrast.md) (German, owner) and [contrast.md](contrast.md) (English, full sources) | - | owner | what the kit adds to a plain unit plus check, with evidence and cost |
-| Reviews | [review-1.md](review-1.md), [review-2.md](review-2.md) | - | owner | independent reviews of v1 and v2, each with the fixes applied |
+| Reviews | [review-1.md](review-1.md), [review-2.md](review-2.md), [rollenspiel-review.md](rollenspiel-review.md) | - | owner | independent reviews of v1 and v2, each with the fixes applied; part F was written in parallel and reviewed separately |
 
 ## How to open
 
@@ -36,7 +36,9 @@ stores answers in the browser (`localStorage`); clear site data to start again. 
 The trainer sheet and the trainer key are meant to be sent to a trainer, not to learners.
 
 Build: `python3 -I build/build_pages.py` (lesson, job aid, check, trainer sheet and key; checks every local link and
-anchor, exits non-zero on a dead one) and `python3 -I build/build.py` (role play page). Never edit the generated
+anchor, exits non-zero on a dead one) and `python3 -I build/build.py` (role play page; run it before `build_pages.py` so
+the link check sees the current page). `node build/check.js` and `node build/paste.js` (Playwright) check the role
+play page's form, copy buttons, overflow and no-JS view; run them from a scratch directory (they write screenshots). Never edit the generated
 `.html` files by hand. Before sending the kit, fill `RETURN` in `build/build_pruefbogen.py` with the name, channel and
 date the trainer's answers go back to.
 
@@ -51,7 +53,7 @@ Everything the agent added to the interview carries a visible badge "Entwurf –
   tipping cues, next step per cause, transition length, phase order and German wording of V1-V7, errors' early cues,
   who follows up; **D6-D8** are content the interview does not have at all (emotional reactions, private causes, what
   follows if nothing changes) and are shown to learners as "Fehlt noch".
-- **D15** C5 rubric, **D16** role play reactions, **D17** the six drill resolutions.
+- **D15** C5 rubric, **D16** role play (Jörg's reactions, cause backgrounds, feedback rules), **D17** the six drill resolutions.
 - `RETURN` (name, channel, date for the answers) is blank: the agent cannot know it.
 
 ## Review results

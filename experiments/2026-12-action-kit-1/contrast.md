@@ -29,6 +29,8 @@ a rationale.
 - No source read tests a generated kit like this one.
 - Self-administered training is weaker than instructor-led training
   ([Lacerenza et al. 2017](../../raw/interpersonal-skills/lacerenza-2017-leadership-training-meta-analysis.md), secondary
-  summary). The kit has no rehearsal with feedback of its own; it hands over to the role play and to the trainer.
+  summary). The kit's only rehearsal of the conversation itself is the AI role play ([rollenspiel.html](rollenspiel.html), part F), whose
+  feedback is unvalidated ([open questions 6.9, 6.17](../../wiki/syntheses/open-questions.md#6-questions-opened-by-action-knowledge-2026-12-03));
+  feedback from a person is left to the trainer. Review of part F: [rollenspiel-review.md](rollenspiel-review.md).
 - The contrast above is argued, not measured. A pilot would have to compare the kit with the baseline on the check's
   open task and on behaviour in a real conversation (rubric group H, not checkable before a pilot).

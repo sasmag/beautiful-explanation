@@ -1,5 +1,13 @@
 # Plan: action kit 1, "criticising performance" in the inherited case
 
+> **Note added after the build (2026-12-04).** This plan is kept as written. Planned file names map to the real ones:
+> `lesson.html` / `lesson.src.html` = `lektion.html` / `lektion.src.html`; `job-aid.html` = `arbeitshilfe.html`;
+> `check.html` = `pruefung.html`; `check-key.md` = `pruefung-schluessel.md`; `trainer-sheet.html` =
+> `trainer-pruefbogen.html` (plus a trainer-only `trainer-schluessel.html`, added in review 2); `review.md` =
+> `review-1.md` and `review-2.md`; `contrast.md` exists, with a German owner version `kontrast.md`. Part F (role play)
+> was not planned; see "F. Role play (post-plan addition)" at the end of section 3. [README.md](README.md) has the
+> current file list.
+
 Status: DRAFT plan, 2026-12-04, before any rendering. Expert source: the owner interview
 ([interview.md](interview.md); cited below as R1-S2 = round 1, step 2; R3-S1 = round 3, step 1). Owner decisions
 6.1-6.4 ([owner decisions](../../wiki/syntheses/owner-decisions.md#action-knowledge-first-decisions-2026-12-04)).
@@ -163,6 +171,17 @@ rationale. What the rest adds, each with its source and its limit:
 Limits: no source tests a generated kit; self-administered training is weaker than instructor-led
 ([Lacerenza et al. 2017](../../raw/interpersonal-skills/lacerenza-2017-leadership-training-meta-analysis.md), secondary summary); the
 kit lacks rehearsal with feedback and hands over to it.
+
+### F. Role play (post-plan addition, `rollenspiel.html`)
+
+Not in this plan; written by a separate agent in parallel with parts A-E and reviewed afterwards
+([rollenspiel-review.md](rollenspiel-review.md)). Source: `rollenspiel-prompt.md` (German prompt for a general chat
+assistant, rounds 1 and 2, plus a colleague variant), page built by `build/build.py` from `build/rollenspiel.template.html`.
+The AI plays Jörg with a hidden cause (can't / won't / hindered, drawn by case number), plants a withdrawal in every
+run, and after "STOPP" gives feedback along V1-V7 with verbatim quotes, no grades and a fixed disclaimer. Facts follow
+the lesson's model conversation (v3). It is the kit's only rehearsal of the conversation itself and answers part of the
+limit noted under E (no rehearsal with feedback), with an unvalidated AI as the feedback source (open questions 6.9,
+6.17). Draft content goes to the trainer as item D16; test run simulated by the agent (`rollenspiel-testlauf.md`).
 
 ## 4. Claims ledger
 

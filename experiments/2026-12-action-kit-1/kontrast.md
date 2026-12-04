@@ -33,8 +33,9 @@ Annahme: unser Bild des üblichen Formats; kommerzielle Einheiten wurden nicht u
 | Trainer-Prüfbogen und -Schlüssel | trainer-pruefbogen.html (D1–D17), trainer-schluessel.html | Der aktive Auslöser aus 6.2: jede Lücke mit Frage, Adressat, Antwortfeld | [Expertenauslassung](../../wiki/concepts/cognitive-task-analysis-and-expert-omission.md): Experten ließen 73 % der Entscheidungsschritte aus (Sullivan et al., drei Chirurgen, Abstract); Training aus Aufgabenanalyse g = 0.87 (Tofel-Grehl & Feldon). Hier: drei Interviewrunden, die Schlüssel blieben trotzdem offen. | 17 Punkte für die Trainer:in; eigenes Build-Skript; Fassung 2 verriet über die Entwurf-Links die Schlüssel |
 | Prüfung: Begründung, Untergrenze, offene Aufgabe | pruefung.html: „Situation n: die Begründung“, Plattform-Regel, „Offene Aufgabe: Was sagst du als Nächstes?“ | Rückmeldung zur Sache; Lob-Sandwich und Kritik an der Person nie angerechnet; eine Probe des Könnens | [Festlegen, dann vergleichen](../../wiki/patterns/commit-then-compare-with-expert.md): Experten-Begründungen wurden als nützlicher erlebt (Reiser et al. 2026, nur Wahrnehmung gemessen). Lob schwächt Rückmeldung (.09 vs. .34, Aufgaben aller Art, keine Mitarbeitergespräche; [Feedback](../../wiki/concepts/feedback-interventions.md)): schwächer, nicht schädlich. Eine Aufgabe mit einer Bewertung ist eine Stichprobe, kein Wert ([Messen](../../wiki/concepts/measuring-action-knowledge.md)). | vier Begründungen und ein Raster, alle Entwurf (D1, D15) |
 
-Das Rollenspiel (rollenspiel.html) ist ein weiterer Übungsteil. Sein Testlauf wurde vom Agenten selbst geschrieben,
-nicht mit einem Modell geführt; ob ein KI-Gegenüber misst, was es messen soll, ist offen
+Das [Rollenspiel](rollenspiel.html) (Teil F) ist der einzige Teil, in dem das Gespräch selbst geübt wird; die Rückmeldung kommt von einer KI.
+Sein Testlauf wurde vom Agenten selbst geschrieben, nicht mit einem Modell geführt; Jörgs Reaktionen prüft die
+Trainer:in (D16); ob ein KI-Gegenüber misst, was es messen soll, ist offen
 ([offene Fragen 6.17](../../wiki/syntheses/open-questions.md#6-questions-opened-by-action-knowledge-2026-12-03)).
 
 ## Was das Paket mehr kostet
