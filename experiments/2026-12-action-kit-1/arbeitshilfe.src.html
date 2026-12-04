@@ -9,8 +9,9 @@
   Part B of action kit 1 (plan.md, section 3B). Source file: run
     python3 -I ../2026-12-first-four/shared/inline.py arbeitshilfe.src.html arbeitshilfe.html
   Tokens and font from experiments/2026-12-first-four/shared/ (inlined). Page rules below use tokens only.
-  Colour binding (kit-wide, see README of the kit when it exists): nicht können = c1 (blue),
-  nicht wollen = c4 (reddish purple), gehindert = c3 (bluish green). Nothing else carries a hue.
+  Colour binding as in lektion.src.html (kit-wide): nicht können = c1 (blue), nicht wollen = c2 (vermillion),
+  gehindert = c3 (bluish green); c4/c5 are the leader and employee voices in the lesson and do not occur here.
+  Phases, example sentences and next steps per cause follow the lesson's phase map (scene 2) and table (scene 7).
   "Entwurf" badges spend no hue (dashed border, like flag-assumption).
 -->
 <link rel="stylesheet" href="../2026-12-first-four/shared/fonts.css" data-inline>
@@ -42,7 +43,11 @@
 
   /* V-IDs, lesson pointers, example label: no hue */
   .v { font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
-  .lref { font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; }
+  .lref { font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; text-decoration: none; }
+  .lref::before { content: "\2192\00a0"; }
+  a.lref:hover { color: var(--ink-head); text-decoration: underline; }
+  a.entwurf { text-decoration: none; }
+  a.entwurf:hover { color: var(--ink-head); border-color: var(--ink-head); }
   .bsp {
     font-size: 0.78rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em;
     color: var(--ink-soft); font-style: normal; margin-right: 0.15em;
@@ -57,7 +62,7 @@
 
   /* Tables: phases and cue-to-move */
   table.route { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.42; }
-  table.route th, table.route td { text-align: left; vertical-align: top; padding: 0.4em 0.55em 0.45em 0; border-top: 1px solid var(--rule); }
+  table.route th, table.route td { text-align: left; vertical-align: top; padding: 0.4em 0.55em 0.45em 0; border-top: 1px solid var(--rule); border-bottom: 0; }
   table.route thead th {
     font-size: 0.78rem; font-weight: 400; color: var(--ink-soft); border-top: 0; padding-bottom: 0.2em;
     font-variant-caps: all-small-caps; letter-spacing: 0.05em;
@@ -79,7 +84,7 @@
   .causes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7em; font-size: 0.9rem; line-height: 1.42; }
   .cause { background: var(--tint); border-top: 4px solid var(--mark); padding: 0.45em 0.6em 0.55em; border-radius: 0 0 var(--radius) var(--radius); }
   .cause.k  { --tint: var(--c1-tint); --mark: var(--c1-mark); }
-  .cause.w  { --tint: var(--c4-tint); --mark: var(--c4-mark); }
+  .cause.w  { --tint: var(--c2-tint); --mark: var(--c2-mark); }
   .cause.g  { --tint: var(--c3-tint); --mark: var(--c3-mark); }
   .cause h3 { color: var(--ink-head); }
   .cause ul { list-style: none; padding: 0; margin: 0 0 0.35em; }
@@ -104,6 +109,8 @@
   ol.vlist .v { font-size: 1em; color: var(--ink-head); font-weight: 700; }
   ol.vlist input { width: 0.95em; height: 0.95em; margin: 0.2em 0 0; accent-color: var(--ink-head); }
 
+  .after { font-size: 0.9rem; line-height: 1.42; margin: 0.4em 0 0; }
+  @media print { .entwurf .long { display: none; } .after { font-size: 1em; line-height: 1.28; margin-top: 0.15em; } }
   .open {
     font-size: 0.85rem; line-height: 1.42; margin: 1.3em 0 0; padding: 0.45em 0.6em;
     border: 1px dashed var(--ink-soft); border-radius: var(--radius); background: var(--ground-raised);
@@ -128,41 +135,43 @@
   }
 
   /* ---------- print: one A4 page ---------- */
-  @page { size: A4; margin: 9mm 10mm 8mm; }
+  @page { size: A4; margin: 8mm 9mm 7mm; }
   @media print {
-    html { font-size: 9.6pt; }
-    body { background: #fff; color: #222; font-size: 1rem; line-height: 1.3;
+    html { font-size: 9.3pt; }
+    body { background: #fff; color: #222; font-size: 1rem; line-height: 1.28;
            -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .aid { max-width: none; padding: 0; }
     .tools { display: none !important; }
-    .aid h1 { font-size: 1.8em; margin: 0 0 0.12em; }
-    .trigger { font-size: 1.08em; line-height: 1.3; margin-bottom: 0.25em; }
-    .validity { font-size: 0.92em; line-height: 1.3; margin-bottom: 0.3em; }
-    /* two balanced columns; reading order stays 1 to 6 */
-    .flow { columns: 2; column-gap: 7mm; column-rule: 1px solid var(--rule); }
-    .flow > section, .pair > section { break-inside: auto; }
-    .aid h2 { font-size: 1.1em; margin: 0.55em 0 0.15em; padding-top: 0.15em; border-top-width: 1.5px; break-after: avoid; }
-    .flow > section:first-child h2 { margin-top: 0; }
-    .pair { display: block; }
-    .pair > section > h2 { margin-top: 0.55em; }
-    table.route, .causes, .checks, ul.check, .mix { font-size: 1em; line-height: 1.3; }
-    table.route tr { padding: 0.22em 0 0.25em; }
+    .aid h1 { font-size: 1.8em; margin: 0 0 0.1em; }
+    .trigger { font-size: 1.08em; line-height: 1.28; margin-bottom: 0.2em; }
+    .validity { font-size: 0.92em; line-height: 1.28; margin-bottom: 0; }
+    /* print grid: phases left, cue table right, the rest across the page */
+    .flow { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; align-items: start; }
+    .flow > * { grid-column: 1 / -1; }
+    .flow > #s-phasen { grid-column: 1; }
+    .flow > #s-kippen { grid-column: 2; }
+    .aid h2 { font-size: 1.1em; margin: 0.45em 0 0.1em; padding-top: 0.1em; border-top-width: 1.5px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+    .pair > section > h2 { margin-top: 0.5em; }
+    .checks { grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+    .causes { grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+    table.route, .causes, .checks, ul.check, .mix { font-size: 1em; line-height: 1.28; }
+    table.route tr { padding: 0.12em 0 0.16em; }
     table.route tr.key { padding-left: 0.45em; }
     table.route th, table.route td { padding: 0; }
-    .causes { gap: 0.3em; }
-    .cause { padding: 0.15em 0.45em 0.25em; border-top-width: 3px; }
-    .cause h3 { margin-bottom: 0.05em; }
-    .cause ul { margin-bottom: 0.15em; }
-    .cause li + li { margin-top: 0.05em; }
-    .cause .next { padding-top: 0.15em; }
-    .mix { margin-top: 0.3em; }
-    ul.check li { margin-bottom: 0.08em; }
+    .cause { padding: 0.12em 0.45em 0.22em; border-top-width: 3px; }
+    .cause h3 { margin-bottom: 0; }
+    .cause ul { margin-bottom: 0.12em; }
+    .cause li + li { margin-top: 0; }
+    .cause .next { padding-top: 0.12em; }
+    .mix { margin-top: 0.25em; }
+    ul.check li { margin-bottom: 0.05em; }
     ul.check li + li { margin-top: 0; }
-    .done { margin-top: 0.1em; font-size: 1em; }
-    ol.vlist { font-size: 1em; line-height: 1.28; }
-    ol.vlist li { margin-bottom: 0.08em; }
-    .open { font-size: 0.95em; line-height: 1.3; margin-top: 0.5em; padding: 0.25em 0.45em; }
-    .aid footer { font-size: 0.8em; margin-top: 0.3em; line-height: 1.3; }
+    .done { margin-top: 0.05em; font-size: 1em; }
+    ol.vlist { font-size: 1em; line-height: 1.26; columns: 2; column-gap: 6mm; }
+    ol.vlist li { margin-bottom: 0.05em; }
+    .open { font-size: 0.95em; line-height: 1.28; margin-top: 0.45em; padding: 0.2em 0.45em; }
+    .aid footer { font-size: 0.8em; margin-top: 0.25em; line-height: 1.28; }
     .aid footer p { margin: 0; }
     .v, .lref, .bsp, .entwurf, .tag { font-size: 0.82em; }
     table.route tr, .cause, ul.check li, ol.vlist li { break-inside: avoid; }
@@ -179,160 +188,145 @@
     <p class="trigger">Für das Gespräch über eine Leistung, die deine Vorgängerin oder dein Vorgänger lange hingenommen
       hat, und die Frage, die dann oft früh kommt: <q>Warum ist das plötzlich ein Problem?</q></p>
     <p class="validity"><strong>Beruht auf der Erfahrung einer erfahrenen Führungskraft (Interview), nicht auf
-      Studien. Felder mit „Entwurf“ prüft deine Trainer:in.</strong> Gedacht zum Vorbereiten und für direkt nach dem
-      Gespräch. Die Sätze mit „zum Beispiel“ zeigen die Richtung, sie sind kein Text zum Auswendiglernen.
-      <span class="lref">L1–L9</span> verweist auf die Abschnitte der Lektion.</p>
-    <p class="tools js-only"><button type="button" onclick="window.print()">Drucken (1 Seite A4)</button></p>
+      Studien. Felder mit „Entwurf“ prüft deine Trainer:in.</strong> Zum Vor- und Nachbereiten. Beispielsätze zeigen
+      die Richtung, kein Skript. <span class="lref"></span>Teil der Lektion, der es zeigt.</p>
+    <p class="tools js-only"><button type="button" onclick="window.print()">Drucken (eine Seite A4)</button></p>
   </header>
 
   <div class="flow">
 
-  <section aria-labelledby="h-vorher">
-    <h2 id="h-vorher"><span class="n">1</span>Vorher: prüfen, bevor du einlädst</h2>
+  <section id="s-vorher" aria-labelledby="h-vorher">
+    <h2 id="h-vorher"><span class="n">1</span>Vorher</h2>
     <div class="checks">
       <ul class="check">
-        <li><input type="checkbox" aria-label="erledigt"><span>Eigener Termin steht, innerhalb weniger Tage, nur für dieses Thema. <span class="v">V1</span> <span class="lref">L8</span></span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Zwei oder drei Beobachtungen mit Datum oder Zahl notiert, zum Verhalten, nicht zur Person. <span class="v">V2</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Eigener Termin in den nächsten Tagen, nur dafür. <span class="v">V1</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Zwei, drei Beobachtungen mit Datum oder Zahl. <span class="v">V2</span></span></li>
       </ul>
       <ul class="check">
-        <li><input type="checkbox" aria-label="erledigt"><span>Dein Grund für deinen Maßstab steht in einem Satz auf dem Zettel. <span class="v">V4</span> <span class="lref">L5</span></span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit entschieden: bis wann? <span class="v">V7</span> <span class="entwurf">Entwurf – Trainer:in prüft (D9)</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Dein Grund für den Maßstab, in einem Satz. <span class="v">V4</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit: bis wann? <span class="v">V7</span> <a class="entwurf" href="trainer-blatt.html#D9">Entwurf<span class="long"> – Trainer:in prüft</span> (D9)</a></span></li>
       </ul>
     </div>
   </section>
 
-  <section aria-labelledby="h-phasen">
-    <h2 id="h-phasen"><span class="n">2</span>Im Gespräch: fünf Phasen <span class="entwurf">Entwurf – Trainer:in prüft (D10)</span></h2>
+  <section id="s-phasen" aria-labelledby="h-phasen">
+    <h2 id="h-phasen"><span class="n">2</span>Ablauf in fünf Phasen <a class="lref" href="lektion.html#s2">Fünf Phasen</a> <a class="entwurf" href="trainer-blatt.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
     <table class="route phases">
       <colgroup><col class="c-name"><col class="c-say"><col class="c-care"></colgroup>
       <thead><tr><th scope="col">Phase</th><th scope="col">Zum Beispiel</th><th scope="col">Achte darauf</th></tr></thead>
       <tbody>
         <tr>
-          <th scope="row"><span class="num">1</span>Sagen, worum es geht <span class="v">V2</span> <span class="lref">L2, L8</span></th>
-          <td><span class="bsp">zum Beispiel</span><q>Von Ihren letzten zehn Angeboten gingen sieben erst nach vier bis sechs Arbeitstagen raus. Vereinbart sind zwei.</q></td>
-          <td class="care">Gleich zum Thema, ohne Lob davor und danach. Verhalten beschreiben, kein Urteil über die Person (<q>unzuverlässig</q>).</td>
+          <th scope="row"><span class="num">1</span>Der Termin steht <span class="v">V1</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Ich möchte mit Ihnen über die Angebote sprechen. Passt Donnerstag, eine halbe Stunde?</q></td>
+          <td class="care">Nicht im Flur, nicht am Ende eines anderen Termins, nicht erst im Jahresgespräch.</td>
         </tr>
         <tr>
-          <th scope="row"><span class="num">2</span>Anerkennen, dass es bisher niemand angesprochen hat <span class="v">V3</span> <span class="lref">L1, L5</span></th>
-          <td><span class="bsp">zum Beispiel</span><q>Sie haben recht: Das hat Ihnen bisher niemand so gesagt.</q></td>
-          <td class="care">Kein Urteil über die frühere Führungskraft, auch kein verstecktes (<q>… hat das eben laufen lassen</q>).</td>
+          <th scope="row"><span class="num">2</span>Die Beobachtung liegt auf dem Tisch <span class="v">V2</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>In den letzten vier Wochen gingen neun von vierzehn Angeboten erst nach vier bis sechs Tagen raus. Vereinbart sind zwei.</q></td>
+          <td class="care">Ohne Lob davor und danach. Kein Urteil über die Person (<q>unzuverlässig</q>).</td>
         </tr>
         <tr>
-          <th scope="row"><span class="num">3</span>Deinen Maßstab begründen <span class="v">V4</span> <span class="lref">L5</span></th>
-          <td><span class="bsp">zum Beispiel</span><q>Mir sind die zwei Tage wichtig, weil unsere Kunden Vergleichsangebote einholen.</q></td>
-          <td class="care">Ein Grund aus deinem Bereich, nicht <q>Das ist eben so</q> oder <q>Das kommt von oben</q>.</td>
+          <th scope="row"><span class="num">3</span>Der Maßstab ist begründet <span class="v">V3 V4</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Das ist bisher nicht angesprochen worden. Mir ist es wichtig, weil …</q></td>
+          <td class="care">Dich nicht rechtfertigen, nicht über die frühere Führungskraft urteilen.</td>
         </tr>
         <tr>
-          <th scope="row"><span class="num">4</span>Sicht hören, Ursache klären <span class="v">V5</span> <span class="lref">L6, L7</span></th>
-          <td><span class="bsp">zum Beispiel</span><q>Wie sehen Sie das? Was macht es schwer, die zwei Tage zu schaffen?</q></td>
-          <td class="care">Ursache nicht unterstellen: erst Hinweise hören, dann einordnen (Block 4).</td>
+          <th scope="row"><span class="num">4</span>Die Ursache ist geklärt <span class="v">V5</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Wie sehen Sie das? Woran liegt es aus Ihrer Sicht?</q></td>
+          <td class="care">Die Ursache nicht vorher festlegen (Block 4).</td>
         </tr>
         <tr>
-          <th scope="row"><span class="num">5</span>Vereinbarung festmachen <span class="v">V7</span> <span class="lref">L4</span></th>
-          <td><span class="bsp">zum Beispiel</span><q>Was nehmen Sie sich vor, und bis wann? Bis [Datum] gilt eine Übergangszeit. Am [Datum] setzen wir uns wieder zusammen.</q></td>
-          <td class="care">Die Vereinbarung spricht dein Gegenüber selbst aus, nicht du.</td>
+          <th scope="row"><span class="num">5</span>Die Vereinbarung ist ausgesprochen <span class="v">V7</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Was nehmen Sie sich vor, und bis wann?</q></td>
+          <td class="care">Dein Gegenüber formuliert sie, nicht du. Nicht ohne Folgetermin auseinandergehen.</td>
         </tr>
       </tbody>
     </table>
   </section>
 
-  <section aria-labelledby="h-kippen">
-    <h2 id="h-kippen"><span class="n">3</span>Wenn das Gespräch kippt: Zeichen und nächster Schritt</h2>
+  <section id="s-kippen" aria-labelledby="h-kippen">
+    <h2 id="h-kippen"><span class="n">3</span>Wenn das Gespräch kippt</h2>
     <table class="route cues">
       <colgroup><col class="c-cue"><col class="c-move"></colgroup>
       <thead><tr><th scope="col">Wenn du das merkst …</th><th scope="col">… dann</th></tr></thead>
       <tbody>
         <tr class="key">
-          <th scope="row">Rückzug: Dein Gegenüber wird einsilbig und stimmt zu, ohne sich festzulegen.
-            <span class="cue-ex"><q>Ja.</q> <q>Okay.</q> <q>Mal sehen.</q></span>
-            <span class="tag">bei neuen Führungskräften am häufigsten</span></th>
-          <td><b>Den Rückzug offen ansprechen</b>, statt gleich auf eine Zusage zu drängen. <span class="v">V6</span> <span class="lref">L4</span><br>
+          <th scope="row">Rückzug <span class="tag">bei neuen Führungskräften am häufigsten</span>
+            <span class="cue-ex">einsilbig, stimmt zu, ohne sich festzulegen: <q>Ja.</q> <q>Okay.</q></span></th>
+          <td><b>Den Rückzug offen ansprechen</b>, nicht gleich auf eine Zusage drängen. <span class="v">V6</span> <a class="lref" href="lektion.html#s4">Denkspur</a><br>
             <span class="bsp">zum Beispiel</span><q>Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen durch den Kopf?</q></td>
         </tr>
         <tr>
           <th scope="row"><q>Warum ist das plötzlich ein Problem?</q></th>
-          <td><b>Erst anerkennen</b>, dass es bisher niemand angesprochen hat, <b>dann deinen Maßstab begründen</b> und eine Übergangszeit anbieten (Phasen 2, 3, 5). <span class="v">V3 V4 V7</span> <span class="lref">L1, L5</span></td>
+          <td><b>Erst anerkennen, dann Maßstab begründen,</b> Übergangszeit anbieten. <span class="v">V3 V4 V7</span> <a class="lref" href="lektion.html#s5">Zwei Antworten</a></td>
         </tr>
         <tr>
           <th scope="row"><q>Das war doch nie so.</q></th>
-          <td><b>Erwartung klar und mit Grund sagen, dann beobachten:</b> Nimmt dein Gegenüber sie an, wusste er oder sie es nicht. Bestreitet er oder sie sie weiter, ist das ein Hinweis auf <span class="c4">nicht wollen</span>. <span class="v">V4 V5</span> <span class="lref">L4, L7</span></td>
+          <td><b>Die Erwartung klar und mit Grund sagen, dann beobachten:</b> angenommen: wusste es nicht; weiter bestritten: Hinweis auf <span class="c2">nicht wollen</span>. <span class="v">V4 V5</span> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
         </tr>
         <tr>
-          <th scope="row">Verteidigung oder Gegenangriff
+          <th scope="row">Verteidigung, Gegenangriff
             <span class="cue-ex"><q>Sie sind gerade mal drei Monate hier.</q></span></th>
-          <td><b>Einwand stehen lassen, zur Beobachtung zurück.</b> <span class="entwurf">Entwurf – Trainer:in prüft (D4)</span> <span class="lref">L5</span><br>
-            <span class="bsp">zum Beispiel</span><q>Das stimmt. Über die Angebotszeiten möchte ich trotzdem heute sprechen.</q></td>
+          <td><b>Den Einwand stehen lassen, zurück zur Beobachtung.</b> <a class="entwurf" href="trainer-blatt.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a> <a class="lref" href="lektion.html#s5">Zwei Antworten</a></td>
         </tr>
         <tr>
           <th scope="row">Nebenthemen
             <span class="cue-ex">Vertrieb, Abläufe, andere, die auch nicht liefern</span></th>
-          <td><b>Notieren, auf später legen, zurück zum Thema.</b> <span class="entwurf">Entwurf – Trainer:in prüft (D4)</span><br>
-            <span class="bsp">zum Beispiel</span><q>Das schreibe ich mir auf. Mit den anderen spreche ich selbst. Heute geht es um Ihre Angebote.</q></td>
+          <td><b>Notieren, zurück zum Thema.</b> <a class="entwurf" href="trainer-blatt.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a></td>
         </tr>
         <tr>
           <th scope="row">Du selbst rechtfertigst oder relativierst
-            <span class="cue-ex"><q>Ist ja nicht so schlimm.</q> <q>Ich muss das auch nur weitergeben.</q></span></th>
-          <td><b>Den Satz beenden und deinen Grund noch einmal in einem Satz sagen.</b> <span class="entwurf">Entwurf – Trainer:in prüft (D4)</span> <span class="lref">L4</span></td>
+            <span class="cue-ex"><q>Ist ja nicht so schlimm.</q> <q>Ich muss das nur weitergeben.</q></span></th>
+          <td><b>Anhalten und sagen, was du meinst: deinen Grund, in einem Satz.</b> <a class="entwurf" href="trainer-blatt.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
         </tr>
       </tbody>
     </table>
   </section>
 
-  <section aria-labelledby="h-ursache">
-    <h2 id="h-ursache"><span class="n">4</span>Ursache klären: <span class="c1">nicht können</span>, <span class="c4">nicht wollen</span>, <span class="c3">gehindert</span> <span class="lref">L6, L7</span></h2>
+  <section id="s-ursache" aria-labelledby="h-ursache">
+    <h2 id="h-ursache"><span class="n">4</span>Ursache klären: <span class="c1">nicht können</span>, <span class="c2">nicht wollen</span>, <span class="c3">gehindert</span> <a class="lref" href="lektion.html#s6">Drei Ursachen</a></h2>
     <div class="causes">
       <div class="cause k">
         <h3>nicht können</h3>
         <ul>
-          <li>Fragt dein Gegenüber nach dem Wie?</li>
-          <li>Ging es früher, bevor sich die Anforderungen geändert haben (neues Werkzeug, mehr Komplexität)?</li>
+          <li>Haben sich die Anforderungen geändert (neues Werkzeug, mehr Komplexität), und früher ging es?</li>
+          <li>Fragt er oder sie nach dem Wie, eher verlegen als abwehrend?</li>
         </ul>
-        <p class="next"><b>Dann:</b> Unterstützung beim Wie vereinbaren. <span class="entwurf">Entwurf – Trainer:in prüft (D5)</span></p>
+        <p class="next"><b>Dann:</b> unterstützen (zeigen lassen, üben, Hilfe vereinbaren). Die Erwartung bleibt. <a class="entwurf" href="trainer-blatt.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
       </div>
       <div class="cause w">
         <h3>nicht wollen</h3>
         <ul>
-          <li>Bestreitet dein Gegenüber die Erwartung weiter, nachdem du sie klar gesagt hast?</li>
+          <li>Bestreitet er oder sie die Erwartung, auch nachdem du sie klar gesagt hast?</li>
           <li>Liefert er oder sie gut bei Aufgaben, die er oder sie mag?</li>
         </ul>
-        <p class="next"><b>Dann:</b> die Erwartung halten. <span class="entwurf">Entwurf – Trainer:in prüft (D5)</span></p>
+        <p class="next"><b>Dann:</b> die Erwartung halten und wiederholen, was bis wann gilt. <a class="entwurf" href="trainer-blatt.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
       </div>
       <div class="cause g">
         <h3>gehindert</h3>
         <ul>
-          <li>Nennt dein Gegenüber Hindernisse, die du überprüfen kannst?</li>
-          <li>Haben andere in derselben Rolle dasselbe Problem?</li>
+          <li>Nennt er oder sie Hindernisse, die sich prüfen lassen?</li>
+          <li>Haben andere in derselben Rolle ähnliche Probleme?</li>
         </ul>
-        <p class="next"><b>Dann: erst prüfen</b>, denn es klingt anfangs oft wie eine Ausrede. Danach das Hindernis beseitigen. <span class="entwurf">Entwurf – Trainer:in prüft (D5)</span></p>
+        <p class="next"><b>Dann: erst prüfen</b> (sonst kaum von einer Ausrede zu unterscheiden); ist das Hindernis echt, beseitigen. <a class="entwurf" href="trainer-blatt.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
       </div>
     </div>
-    <p class="mix"><b>Leicht verwechselt:</b> vorgeschobene Umstände als <span class="c3">gehindert</span> hinnehmen ·
-      <span class="c4">nicht wollen</span> annehmen, wo jemand nicht kann · Schulung anbieten, wo jemand nicht will.
-      Welche Verwechslung am häufigsten ist: <span class="entwurf">Entwurf – Trainer:in prüft (D2)</span></p>
   </section>
 
-  <div class="pair">
-    <section aria-labelledby="h-ende">
-      <h2 id="h-ende"><span class="n">5</span>Vor dem Abschluss</h2>
+  <section id="s-ende" aria-labelledby="h-ende">
+    <h2 id="h-ende"><span class="n">5</span>Vor dem Abschluss</h2>
+    <div class="checks">
       <ul class="check">
         <li><input type="checkbox" aria-label="erledigt"><span>Dein Gegenüber hat die Vereinbarung selbst gesagt: was, bis wann. <span class="v">V7</span></span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Die Übergangszeit ist genannt, mit Datum.</span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Der Folgetermin steht, mit Datum.</span></li>
       </ul>
-      <p class="done">Erst dann das Gespräch beenden.</p>
-    </section>
-    <section aria-labelledby="h-danach">
-      <h2 id="h-danach"><span class="n">6</span>Danach</h2>
       <ul class="check">
-        <li><input type="checkbox" aria-label="erledigt"><span>V1 bis V7 unten abhaken: Was hast du getan?</span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Eine davon für das nächste Gespräch auswählen. <span class="lref">L9</span></span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Beim Folgetermin: Zusagen eingehalten? Wenn nicht: ein ehrliches zweites Gespräch über die Ursache.</span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit und Folgetermin sind genannt, jeweils mit Datum. <b>Erst dann beenden.</b></span></li>
       </ul>
-    </section>
-  </div>
+    </div>
+  </section>
 
-  <section aria-labelledby="h-v">
-    <h2 id="h-v">Die sieben Verhaltensweisen <span class="entwurf">Entwurf – Trainer:in prüft (D10)</span></h2>
+  <section id="s-danach" aria-labelledby="h-danach">
+    <h2 id="h-danach"><span class="n">6</span>Danach: abhaken, was du getan hast; eins fürs nächste Mal wählen <a class="lref" href="lektion.html#s9">Wenn-dann-Sätze</a> <a class="entwurf" href="trainer-blatt.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
     <ol class="vlist">
       <li><input type="checkbox" aria-label="V1 getan"><span class="v">V1</span><span>Spricht es zeitnah an, in einem eigenen Termin.</span></li>
       <li><input type="checkbox" aria-label="V2 getan"><span class="v">V2</span><span>Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich.</span></li>
@@ -342,18 +336,18 @@
       <li><input type="checkbox" aria-label="V6 getan"><span class="v">V6</span><span>Spricht Rückzug offen an, wenn er auftritt.</span></li>
       <li><input type="checkbox" aria-label="V7 getan"><span class="v">V7</span><span>Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin.</span></li>
     </ol>
+    <p class="after">Beim Folgetermin: Zusagen eingehalten? Wenn nicht: ein ehrliches zweites Gespräch über die Ursache.</p>
   </section>
 
   </div>
 
   <p class="open"><b>Noch nicht auf dieser Seite, deine Trainer:in ergänzt es:</b> Was tun, wenn dein Gegenüber
-    weint oder laut wird <span class="entwurf">D6</span>, wenn die Ursache privat ist <span class="entwurf">D7</span>,
-    wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts ändert <span class="entwurf">D8</span>?</p>
+    weint oder laut wird <a class="entwurf" href="trainer-blatt.html#D6">D6</a>, wenn die Ursache privat ist <a class="entwurf" href="trainer-blatt.html#D7">D7</a>,
+    wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts ändert <a class="entwurf" href="trainer-blatt.html#D8">D8</a>?</p>
 
   <footer>
-    <p>Arbeitshilfe zum Kit „Leistung kritisieren“ (Beispiel 1), Entwurf v1, 4. Dezember 2026. Beispielsätze und
-      Zahlen sind erfunden (Fall aus der Lektion). D-Nummern: Fragen auf dem Prüfbogen für Trainer:innen.
-      Schrift: Literata, SIL Open Font License 1.1.</p>
+    <p>Kit „Leistung kritisieren“, Beispiel 1 · Arbeitshilfe v1, 4.12.2026 · Beispiele erfunden (Fall der Lektion) ·
+      D-Nummern: Trainer-Blatt · Literata, SIL OFL</p>
   </footer>
 
 </main>
