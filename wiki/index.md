@@ -1,6 +1,6 @@
 # Index
 
-Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02; concepts, syntheses and raw-note table extended in the lint of 2026-12-03 (experiment); action-knowledge pages (15 patterns, 28 concepts, 5 entities, 8 syntheses) and seven strands added 2026-12-03.
+Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02; concepts, syntheses and raw-note table extended in the lint of 2026-12-03 (experiment); action-knowledge pages (15 patterns, 28 concepts, 5 entities, 8 syntheses) and seven strands added 2026-12-03; learning-harnesses strand (LearnHarness research) added 2026-12-04.
 
 ## Start here
 
@@ -93,11 +93,12 @@ Catalogue of every wiki page, grouped by type. Rebuilt in the lint of 2026-12-02
 - [Text-to-explanation pipeline (DRAFT proposal)](processes/text-to-explanation-pipeline.md) - Derived playbook: from a plain text (and optional reader and format) to a rendered, checked explanation; with the lessons of the first four-page build (2026-12) and step 0 for action knowledge.
 - [The Pudding visual essay process](processes/the-pudding-visual-essay-process.md) - How The Pudding gets from an idea to a published data-driven visual essay.
 
-## Syntheses (28)
+## Syntheses (29)
 
 - [Action knowledge: how the best explanations of how to do something work, and how to generate them from text](syntheses/action-knowledge.md) - Cross-cutting answer for action knowledge: ten findings, what transfers from concept patterns and what not, page vs practice, contradictions, measuring skills.
 - [Exemplar teardowns in a real browser - measured comparison](syntheses/exemplar-teardowns.md) - Browser measurements of Ciechanowski, Red Blob Games, Distill, data-journalism pages and explainer blogs, with a proposed default token set.
 - [Design teardowns of admired explanation sites](syntheses/explanation-site-design-teardowns.md) - Teardown of admired explanation sites' served CSS: declared type, measure, colour and layout values.
+- [LearnHarness teardown](syntheses/learnharness-teardown.md) - Mechanism-by-mechanism comparison of LearnHarness with this wiki's sources: three contradictions, fit for action knowledge and stories, what to take over.
 - [Open questions, contradictions and decisions for the owner](syntheses/open-questions.md) - Open questions, contradictions and decisions for the owner, prioritised by what blocks the pipeline.
 
 Strand overviews:
@@ -127,7 +128,7 @@ Strand overviews:
 - [Strand overview: visual math craft](syntheses/strand-visual-math-craft.md) - What the best mathematics and science explainers say about how to explain, read for principles that survive outside video.
 - [Strand: accessible and inclusive explanations](syntheses/strand-accessible-and-inclusive-explanations.md) - 15 raw notes on describing figures, accessible interactives, motion, plain language, slides and curb-cut evidence.
 
-## Concepts (181)
+## Concepts (182)
 
 - [Accessibility checks for generated explanations (a render-validate-repair checklist)](concepts/accessibility-checks-for-generated-explanations.md) - Checklist with thresholds for the render-look-fix loop: automated contrast, name, keyboard, reduced-motion and zoom checks, then judged checks on descriptions.
 - [Accessible interactive figures (sliders, drag handles, live results, navigable charts, scrollytelling)](concepts/accessible-interactive-figures.md) - Every interaction an explanation offers must work with keyboard and single pointer, announce its result as text, and degrade to a static reading of the same content.
@@ -222,6 +223,7 @@ Strand overviews:
 - [Ladder of abstraction](concepts/ladder-of-abstraction.md) - A method for understanding and explaining a system: begin with one concrete, running instance.
 - [Layering and separation (visual hierarchy inside a graphic)](concepts/layering-and-separation.md) - A graphic holds several kinds of things at once: the data, the labels, the scaffolding (axes, grid, frames), and often context data that is there only for comparison.
 - [Learnable Programming principles (explaining a process)](concepts/learnable-programming-principles.md) - Bret Victor's Learnable Programming (2012) lists what an environment must provide for a learner to understand a program.
+- [Learning harness (an agent loop around one learner)](concepts/learning-harness.md) - Page, kit and harness compared; the seven parts of a harness; the two decisions (who writes the dependency structure, whether to store what the learner can do).
 - [Learner feedback loops (beta readers, think-aloud, categorised comments)](concepts/learner-feedback-loops.md) - How the documented explainers test whether an explanation works with someone who does not already understand it.
 - [Learning gain and study design (pre/post, gain scores, delay, power, counterbalancing)](concepts/learning-gain-and-study-design.md) - What design turns reader answers into a credible statement that one explanation teaches better than another.
 - [Legal and policy design (visual contracts, legal design, procedure pages)](concepts/legal-and-policy-design.md) - Explain a norm: what a rule says, whom it binds, what follows if.
@@ -311,7 +313,7 @@ Strand overviews:
 - [Worked examples and fading](concepts/worked-examples-and-fading.md) - Worked example effect and fading: study solved examples first, then complete progressively less-worked ones.
 - [Zukai, bansho and educational manga (Japanese diagram traditions)](concepts/zukai-and-bansho.md) - Three Japanese practices that treat the diagram or the board as the explanation.
 
-## Entities (107)
+## Entities (108)
 
 - [Albert Bandura](entities/albert-bandura.md) - Psychologist; self-efficacy theory and social learning theory; four sources of efficacy and coping models.
 - [Alberto Cairo](entities/alberto-cairo.md) - Journalist, designer and professor of visual journalism at the University of Miami (affiliation from background knowledge, unverified).
@@ -369,6 +371,7 @@ Strand overviews:
 - [Kalid Azad / BetterExplained](entities/kalid-azad-betterexplained.md) - Author of BetterExplained, written and lightly illustrated articles on mathematics, and of the ADEPT method.
 - [Kurzgesagt - In a Nutshell](entities/kurzgesagt.md) - Munich animation studio of illustrated science explainers; of interest for its documented research pipeline.
 - [Le Dessous des cartes (Arte) and C'est pas sorcier](entities/le-dessous-des-cartes.md) - French explainer television (Arte map programme, C'est pas sorcier), known here only through Wikipedia pages.
+- [LearnHarness (Amos Blomqvist)](entities/learnharness.md) - Open-source agent app that probes one learner, plans a dependency map, teaches step by step with predict and check questions, and practises separately; no outcome evidence.
 - [Learn Your Way (Google Research)](entities/learn-your-way.md) - Google Research / LearnLM experiment (2025) that turns a textbook chapter into personalised multi-format material.
 - [Manim (ManimCE)](entities/manim.md) - "An animation engine for explanatory math videos", created by Grant Sanderson; ManimCommunity maintains the recommended fork.
 - [Margaret Hagan and the Stanford Legal Design Lab](entities/margaret-hagan-and-stanford-legal-design-lab.md) - Hagan wrote the free online book Law by Design (lawbydesign.co) and directs the Legal Design Lab at Stanford Law School (affiliation from general knowledge.
@@ -437,6 +440,7 @@ Strand overviews:
 | `raw/information-design/` | 16 | 1 | 6 | 9 |
 | `raw/interactive-articles/` | 18 | 9 | 9 | 0 |
 | `raw/interpersonal-skills/` | 15 | 8 | 7 | 0 |
+| `raw/learning-harnesses/` | 12 | 6 | 4 | 2 |
 | `raw/learning-science/` | 26 | 8 | 6 | 12 |
 | `raw/llm-generated-explanations/` | 14 | 2 | 4 | 8 |
 | `raw/measuring-explanations/` | 44 | 15 | 25 | 4 |
@@ -452,6 +456,6 @@ Strand overviews:
 | `raw/static-visual-formats/` | 19 | 7 | 12 | 0 |
 | `raw/tooling/` | 15 | 2 | 12 | 1 |
 | `raw/visual-math-craft/` | 16 | 5 | 10 | 1 |
-| **Total** | **519** | **227** | **233** | **59** |
+| **Total** | **531** | **233** | **237** | **61** |
 
 The pattern catalogue page (patterns/README.md, type synthesis) is listed under Start here and not counted above.

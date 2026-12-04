@@ -2,7 +2,7 @@
 title: LearnHarness (Amos Blomqvist)
 type: entity
 tags: [learning-harness, tutoring, llm, agents, knowledge-graph, practice, open-source]
-sources: [raw/learning-harnesses/learnharness-readme.md, raw/learning-harnesses/learnharness-teaching-methodology.md, raw/learning-harnesses/learnharness-teaching-prompts.md, raw/learning-harnesses/learnharness-practice-doctrine.md, raw/learning-harnesses/learnharness-artifact-subagents.md, raw/learning-harnesses/learnharness-architecture-and-graph.md, raw/learning-harnesses/learnharness-design-history.md]
+sources: [raw/learning-harnesses/learnharness-site-videos-and-reception.md, raw/learning-harnesses/blomqvist-learn-teach-skill.md, raw/learning-harnesses/learnharness-readme.md, raw/learning-harnesses/learnharness-teaching-methodology.md, raw/learning-harnesses/learnharness-teaching-prompts.md, raw/learning-harnesses/learnharness-practice-doctrine.md, raw/learning-harnesses/learnharness-artifact-subagents.md, raw/learning-harnesses/learnharness-architecture-and-graph.md, raw/learning-harnesses/learnharness-design-history.md]
 updated: 2026-12-04
 ---
 # LearnHarness
@@ -65,6 +65,20 @@ The repository contains no study, measurement or user data on learning outcomes.
 they do not test lesson quality. The theory cites no research; the one named influence in the prompts is
 [Grant Sanderson](grant-sanderson-3blue1brown.md). Reception and comparable systems are on the
 [teardown page](../syntheses/learnharness-teardown.md).
+
+## Reception and origin
+
+- The repository page showed about 15.4k stars and 1.9k forks on 2026-12-04, up from about 1.5k stars on 2026-10-25
+  according to dated write-ups. Public discussion is thin: two newsletter or blog write-ups, one user testimonial,
+  no Hacker News discussion with comments. One write-up reports users praising the live graph and complaining of
+  being tested on new concepts before being taught; no source is given for it
+  ([reception note](../../raw/learning-harnesses/learnharness-site-videos-and-reception.md); pages read through a
+  summarising tool).
+- Predecessor: the author's `learn` repository, in which the same method is one skill file for the pi coding agent
+  ([note](../../raw/learning-harnesses/blomqvist-learn-teach-skill.md)).
+- The author's reasoning is public in two YouTube videos, known here only through third-party summaries. The GitHub
+  profile shows the display name "Eero Alvar" and links a YouTube channel of that name; the site and the package
+  name Amos Blomqvist (reception note).
 
 ## Project facts
 

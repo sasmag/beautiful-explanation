@@ -316,3 +316,52 @@ one kit, one expert (the owner), model reviewers only, no learner or trainer has
     second-longest section (568 words) and is agent-constructed; process information raised effort but not transfer in
     troubleshooting ([modelled performance](../patterns/modelled-performance-with-visible-thinking.md)). Needs the
     pilot's comparison with the plain unit ([contrast](../../experiments/2026-12-action-kit-1/kontrast.md)).
+
+## 7. Questions opened by the LearnHarness research (2026-12-04)
+
+From the [LearnHarness teardown](learnharness-teardown.md) and the concept page
+[learning harness](../concepts/learning-harness.md). Research only; nothing was built or run.
+
+**For the owner**
+
+1. **Is a harness a target output of this project, next to page, static figures and slides?** A harness's lesson
+   cannot be reviewed before use and leaves no artefact for a second reader; a page can and does. The cheaper
+   intermediate is a short probe in front of a reviewable page or kit ([teardown](learnharness-teardown.md#what-this-project-can-take-from-it)).
+2. **Should the owner run LearnHarness once as a learner** on one of the project's topics (for example opportunity
+   cost, or the leadership conversation) and keep the transcript? It would replace most assessments on the teardown
+   page with observation. Cost: an evening, own model keys.
+3. **Which success criterion holds if a loop is built?** LearnHarness optimises for the goal feeling obviously true;
+   owner decision 1 scores answered questions and liking separately because the feeling misleads
+   ([perceived versus actual learning](../concepts/perceived-versus-actual-learning.md)). The two cannot both be the
+   end condition.
+
+**Research questions**
+
+4. **Does a three-to-five-question probe improve a generated explanation?** Supported in principle by the
+   [expertise reversal effect](../concepts/expertise-reversal-effect.md); no source read here tests a probe followed
+   by a generated explanation against the same explanation without one.
+5. **Can a learner review a plan of what they do not yet understand?** LearnHarness shows the dependency map for
+   approval; the wiki's plan review (owner decision 4) assumed a reviewer who knows the subject.
+6. **How reliable is a model's reading of free "thinking" text as a diagnosis?** Search excerpts report missed
+   misconceptions when the answer is right and inconsistent tracking over time
+   ([evidence note](../../raw/learning-harnesses/tutoring-and-harness-evidence.md), g). The papers have not been read.
+7. **Store an estimate of what the learner can do, or not?** LearnHarness removed it and calls the problem unsolved;
+   Math Academy, ALEKS and Jane Street's skill store one ([learning harness](../concepts/learning-harness.md#the-two-decisions)).
+8. **Is a check after every step right for every learner, and is an unanswerable prediction useful?** The first
+   conflicts with expertise reversal; the second sits where the sources warn of guessing
+   ([prediction before reveal](../concepts/prediction-before-reveal.md)); the one reported user complaint is being
+   tested before being taught.
+9. **What is the harness equivalent for action knowledge and for narrative?** LearnHarness's teaching part assumes
+   derivable knowledge and its graph keeps only entailment. Its practice doctrine looks reusable for the kit's role
+   play and drill; untested.
+10. **How is a harness tested before real learners use it?** Its own checks exclude lesson quality. Simulated
+    learners have the ceiling and contamination limits found in the first experiment
+    ([testing with simulated readers](../processes/testing-explanations-with-simulated-readers.md)).
+
+**Reading still owed**
+
+11. Read in full before any build decision: Kestin et al. 2025, Bastani et al. 2025, Koedinger and Aleven 2007,
+    Soderstrom and Bjork 2015, the studies on models as learner models, and Math Academy's description of its
+    diagnostic. All are search excerpts so far ([evidence note](../../raw/learning-harnesses/tutoring-and-harness-evidence.md)).
+12. Not obtained: the author's two videos and two essays, which hold his reasoning; issue discussions and the
+    Discord, which would hold user experience.

@@ -175,3 +175,24 @@ feedback defaults are set pending owner/trainer decision (D11: standard never st
 predecessor criticism caps V3). Lessons filed as experiment notes on five pattern pages and open questions 6.18–6.25.
 Not yet done: a real chat-model run, a human pilot, trainer confirmation of D1–D17; lesson length (about 3,200
 words) is still over the 12–15-minute budget.
+
+## [2026-12-04] ingest | LearnHarness repository and the idea of a learning harness
+
+Owner request: research <https://github.com/amosblomqvist/learnharness> (research only, overnight run). New strand
+`raw/learning-harnesses/` with 12 notes (6 full, 4 partial, 2 search-snippets-only): README, the author's theory of
+teaching, prober/teacher/shared prompts, practice doctrine, artefact sub-agents, architecture and knowledge graph,
+design history with flashcards and plugins, site and reception, the predecessor `learn` skill, Jane Street's
+socratic-tutor skill, comparable systems, research pointers. Repository read from a clone at commit 3b57d21
+(0.8.0); prompts and theory read in full, architecture and history by delegated readers with quotes re-checked;
+web pages through a summarising tool; research evidence beyond what the wiki held is search excerpts only. New
+pages: [entities/learnharness.md](entities/learnharness.md), [concepts/learning-harness.md](concepts/learning-harness.md)
+(page, kit and harness compared; seven parts; two decisions),
+[syntheses/learnharness-teardown.md](syntheses/learnharness-teardown.md). Findings: a worked-out design with no
+outcome evidence and no cited research; most mechanisms agree with the wiki's sources; three contradictions recorded
+(felt obviousness as end condition, a check after every step for everyone, checks on still-active material); the
+author removed every stored state of the learner's understanding and lists the learner model as unsolved; teaching
+part fits derivable knowledge, practice part looks reusable for action-knowledge kits, nothing for narrative; no
+counterpart to this wiki's work on presentation. Open questions section 7 (12 items). Not obtained: the author's
+videos and essays, GitHub API data, issue discussions. Unchanged and still open from the previous entry: real
+chat-model run of role-play prompt v5, trainer confirmation of D1–D17, lesson length.
+
