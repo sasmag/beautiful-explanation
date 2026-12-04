@@ -87,3 +87,30 @@ confuse the learner; **low** = polish.
 - **For the owner:** plan.md's "agreed two" days was kept as historical text; the lesson and role play now both treat
   the standard as new. Whether per-behaviour status labels count as "grading" under decision 6.3.
 - The simulated test run was not repeated for v3.
+
+## v4 changes (after two-agent test 1)
+
+Source: [rollenspiel-test-2agent-1.md](rollenspiel-test-2agent-1.md) (simulated: one agent as Jörg on the v3 prompt,
+one as the learner, one evaluating; case 3815, nicht wollen, mittel, gemischt). v3 kept as
+`versions/v3/rollenspiel-prompt.md` and `versions/v3/rollenspiel.template.html`. V1-V7 wording unchanged; all
+additions are bracketed feedback notes or rules around them.
+
+| Defect | Change in v4 |
+|---|---|
+| 5a Settings contradicted each other ("mittel": one counter-attack or side topic; "gemischt": all three, withdrawal most frequent) | Difficulty now sets how often and how stubbornly Jörg evades and how hard a withdrawal is to release (leicht: one withdrawal, little evasion; mittel: one or two, released only by naming, moderate evasion; schwer: two or more, at least one counter-attack); "Ausweichen" sets only the mix ("gemischt": all three, none more frequent than withdrawal). Section-1 value hints and the page's form hint say the same. |
+| 5b Pretexts looked like side topics | "Vorgeschobene Umstände und Hindernisse aus Abschnitt 4 sind Hinweise, keine Nebenthemen"; side topics are other processes or colleagues; "der Außendienst verspricht zu viel" removed from schwer. |
+| 5c Reluctant agreement looked like withdrawal | For every cause: agreement, even reluctant, is a full sentence naming the content; one or two words are always withdrawal. Example sentence for "nicht wollen"; Jörg still says what he does by when only when asked. |
+| 5d Section C could never yield V6 | "...war das Kippzeichen ein Rückzug, den ich nicht angesprochen habe, nimm V6." |
+| 5e "geprüft oder hingenommen" invited a generous reading; V5 rated "beobachtet" although the agreement rested on the pretext | B asks per pretext: example asked for? said so / back to the expectation when it did not hold? does the agreement or the standard hang on it? V5 note: if the agreement or the standard hangs on an unverified circumstance, V5 is at most "teilweise" (the interview's first-ranked misdiagnosis). |
+| 5f V7 partly specified; a question counted as "bis wann" | V7 note: each part separately (by Jörg / only proposed by me / missing); a question is not a deadline; say whether the "what" concerns the standard itself. |
+| 5g V2 over-strict on omitted facts | V2 note: facts from section 3 left unmentioned are no gap. |
+| 5h German errors ("Du hast darauf eingegangen") | Feedback rule: "Schreib korrektes Deutsch in kurzen Sätzen." Grammar errors to be logged in real-model runs. |
+| Round 2 | "wieder mindestens einen Rückzug" (mittel/schwer can have more than one); section E says so when round 2 has no comparable place. |
+
+Length: Runde-1 prompt 2,238 -> 2,360 words, Runde 2 90 -> 98 (+130 in total), partly offset by trimming section 2
+(grades are covered in section 7) and the "das war nie so" and withdrawal paragraphs. Page byline and form hint
+updated; the colleague card (sections 3-5, 7A) needed no change. Checks: `python3 -I build/build.py`; page textareas
+equal the md blocks; `node build/check.js` (desktop, mobile, no clipboard API, no JS: settings write the head only,
+section-5 lines intact, copy works, 0 px overflow, no console errors or requests); `node build/paste.js` (fallback
+paste identical). Not re-run as a simulation; the test's coverage gap (naming the withdrawal and its persistence on
+"mittel") is still open: the next run should continue 3-4 turns after the first withdrawal.
