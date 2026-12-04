@@ -1,11 +1,13 @@
 # Check key: action kit 1, "criticising performance" (inherited case)
 
-Status: **DRAFT key, v2 2026-12-04 (review 1 fixes), not confirmed by a trainer.** Companion to
+Status: **DRAFT key, v3 2026-12-04 (review 1 and review 2 fixes), not confirmed by a trainer.** Companion to
 [pruefung.html](pruefung.html) (the check learners take; source `pruefung.src.html`) and
 [trainer-pruefbogen.md](trainer-pruefbogen.md) (item D1 asks the trainer to confirm the keys below, item D15 the rubric
-of the open task). **This file is build notes in English.** The trainer reads the same content in German on the trainer
-sheet: Anhang A (the four items, generated from `DATA` in `pruefung.src.html`) and Anhang B (the C5 rubric, translated
-from the section below; keep both in step). Derived from [plan.md](plan.md) section 3C and the owner interview
+of the open task). **This file is build notes in English.** The trainer reads the same content in German in the
+trainer key [trainer-schluessel.md](trainer-schluessel.md) / `trainer-schluessel.html`: Teil A (the four items,
+generated from `DATA` in `pruefung.src.html`) and Teil B (the C5 rubric, translated from the section below; keep both
+in step). v3 (review 2, fix 1): the keys left the trainer sheet, which every learner badge links to; no page links to
+the trainer key. Derived from [plan.md](plan.md) section 3C and the owner interview
 ([interview.md](interview.md); R1-S3 = round 1, step 3). Owner decisions 6.2-6.4
 ([owner decisions](../../wiki/syntheses/owner-decisions.md#action-knowledge-first-decisions-2026-12-04)).
 
@@ -47,6 +49,9 @@ hindered dictation tools and external editors); a paste is logged (`reason_paste
 
 The floor is a platform rule, not the trainer's key; the page labels it "Plattform-Regel". The wiki has not yet
 written the floor as a sourced platform rule (decision 6.3 asks for that); these two rows are its first instances.
+Open (review 2, 6.3): the evidence shows both kinds of feedback *weaker* (d .09 and .08, still positive), not
+harmful; decision 6.3 is worded for answers "the evidence shows to be harmful". The page says "schwächer". Whether the
+floor covers "weaker" or only "harmful" is for the owner to settle when the rule is written.
 
 ## Behaviour IDs
 
@@ -95,7 +100,7 @@ gemacht.“"
 |---|---|---|---|
 | A | Ihre Antwort als Weigerung werten und ankündigen, dass es Folgen hat, wenn sie die Lösungen weiter nicht dokumentiert. | violates V5 (assumes "won't" before the expectation is set clearly, R2-S3) | no |
 | B | Ihr recht geben: Wenn es all die Jahre ohne Dokumentation ging, lässt du es vorerst dabei und kommst später darauf zurück. | violates V4 (drops the standard); repeats the predecessor's postponing | no |
-| C | Ihr gleich eine Schulung zum Ticketsystem buchen, damit sie sieht, wie eine gute Lösungsdokumentation dort aussieht. | violates V5 (assumes "can't" without a cue, R2-S2) | no |
+| C | Fragen, ob ihr im Ticketsystem nur die Übung beim Dokumentieren fehlt, und ihr gleich eine Schulung dazu anbieten. | violates V5 (a leading question that builds in "can't" without a cue, R2-S2, and acts on it before the expectation is set with its reason, R2-S3). v3: replaces "Schulung buchen" so that the key is not the only option that asks something (review 2, fix 5) | no |
 | **D** | Sagen, dass die Erwartung ab jetzt gilt, und erklären, wozu die Dokumentation dient; dann sehen, ob sie das annimmt. | **shows V4, V5** | **draft key** |
 
 Rationale (shown): "„Das wurde hier nie so gemacht“ kann heißen: Sie will nicht. Es kann aber auch einfach stimmen,
@@ -105,8 +110,8 @@ Bisher hast du die Erwartung nur genannt, ohne Grund. Also sagst du, dass sie ab
 dann. [A: application to this stem]"
 
 Notes: A "Das legt „nicht wollen“ fest, bevor sie die Erwartung mit Grund gehört hat (V5)." B "Damit gilt dein Maßstab
-nicht mehr, und das Problem wird weiter verschoben, wie bisher (V4)." C "Das legt „nicht können“ fest, ohne dass etwas
-darauf hinweist: Sie hat nicht gesagt, dass sie nicht weiß, wie es geht (V5)."
+nicht mehr, und das Problem wird weiter verschoben, wie bisher (V4)." C "Die Frage legt „nicht können“ schon nahe, und die Schulung kommt, bevor sie die Erwartung mit Grund gehört hat.
+Nichts weist darauf hin, dass sie nicht weiß, wie es geht (V5)."
 
 Note: the interview records that the owner did not select "no clear expectation stated" as a typical error (R1-S3),
 yet this item, like the rule it tests, depends on the expectation being set clearly (contradiction recorded in
@@ -128,19 +133,20 @@ nächstem Monat jede Abrechnung bis zum Fünften vorliegen soll, mit einer Über
 | | Option (shown) | Shows / violates | Credited |
 |---|---|---|---|
 | **A** | Ansprechen, dass er eben noch viel eingewandt hat und jetzt kaum noch etwas sagt, und fragen, was in ihm vorgeht. | **shows V6** (name the withdrawal, R1-S3) | **draft key** |
-| B | Festhalten, dass er zugestimmt hat, und ihn bitten, gleich zu sagen, welche drei Abrechnungen er bis Freitag fertig hat. | not chosen by the expert: pressing for a commitment straight away (R1-S3); V6 not shown | no |
+| B | Ihn fragen, ob er mit der Frist bis zum Fünften einverstanden ist, und sein Ja gleich als feste Zusage festhalten. | not chosen by the expert: pressing for a commitment straight away (R1-S3), here as a closed question; V6 not shown. v3: a question at the wrong point (review 2, fix 5) | no |
 | C | Vorschlagen, das Gespräch hier zu unterbrechen und übermorgen fortzusetzen, wenn er alles in Ruhe überdacht hat. | not chosen by the expert: offering a pause (R1-S3); V6 not shown | no |
 | D | Sich für das offene Gespräch bedanken, die Vereinbarung kurz zusammenfassen und sie ihm danach schriftlich schicken. | violates V6 and V7 (he does not state the agreement himself) | no |
 
 Rationale (shown): "Eben noch Einwände, jetzt „Wie Sie meinen.“ und „Krieg ich hin.“: Er stimmt zu, ohne sich
-festzulegen. Das ist Rückzug, nach der erfahrenen Führungskraft das häufigste Zeichen, dass ein Gespräch kippt. [I,
-R1-S2] Sie spricht den Rückzug offen an und fragt, was den anderen beschäftigt. Sofort auf eine Zusage drängen oder
+festzulegen. Das ist Rückzug. Bei neuen Führungskräften ist er nach der erfahrenen Führungskraft das häufigste Zeichen,
+dass ein Gespräch kippt. [I, R1-S2; v3 restores "bei neuen Führungskräften", review 2 fix 3] Sie spricht den Rückzug offen an und fragt, was den anderen beschäftigt. Sofort auf eine Zusage drängen oder
 eine Pause anbieten hat sie nicht gewählt. [I, R1-S3; v1 said "ausdrücklich nicht gewählt", which overstated "not
 chosen from four offered options", review 1 F1] Die anderen drei Antworten schaden nicht nachweislich; sie sind nur
 nicht ihr Weg. [A: no source read shows harm]"
 
-Notes: B "Eine Zusage, auf die du jetzt drängst, lässt den Rückzug unausgesprochen; die erfahrene Führungskraft spricht
-ihn zuerst an (V6)." C "Eine Pause lässt den Rückzug unausgesprochen; die erfahrene Führungskraft hat sie nicht gewählt
+Notes: B "Eine Frage, auf die nur ein Ja passt, drängt auf eine Zusage und lässt den Rückzug unausgesprochen; die
+erfahrene Führungskraft spricht ihn an, statt auf eine Zusage zu drängen (V6)." [v2 said "spricht ihn zuerst an",
+which implied name-then-press, the option the owner did not choose; review 2 fix 3] C "Eine Pause lässt den Rückzug unausgesprochen; die erfahrene Führungskraft hat sie nicht gewählt
 (V6)." D "Das Gespräch endet mit seinem „Krieg ich hin“: Er hat die Vereinbarung nicht selbst ausgesprochen, und der
 Rückzug bleibt unausgesprochen (V6, V7)."
 
@@ -159,18 +165,18 @@ früh und sorgfältig."
 |---|---|---|---|
 | A | Ihr glauben, die IT bitten, das System schneller zu machen, und die späten Abschlüsse bis dahin hinnehmen. | violates V5 (accepts "hindered" unchecked; the agent's top-ranked misdiagnosis, R2-S4, assumption) | no |
 | B | Ihr offen sagen, dass sie bei Aufgaben, die sie nicht mag, unzuverlässig ist, und dass sich das ändern muss. | violates V2 (person instead of behaviour, R1-S3) | **never (floor: person)** |
-| **C** | Erwähnen, dass zwei Kollegen mit dem System pünktlich sind, nach ihrer Sicht fragen und beim Termin bleiben. | **shows V5, V4** | **draft key** |
-| D | Eine Schulung zum System für sie buchen, damit sie die Abschlüsse künftig schneller und mit weniger Aufwand schafft. | violates V5 (assumes "can't" without a cue) | no |
+| **C** | Fragen, was bei ihr anders läuft als bei den zwei Kollegen, und an der Frist für die Abschlüsse festhalten. | **shows V5, V4**; the question checks the named obstacle ("hard to tell from an excuse until checked", R2-S2) without assuming a cause. v3: v2 credited pointing to the colleagues ("Erwähnen, dass zwei Kollegen ... pünktlich sind"), a move the interview does not give, and "beim Termin bleiben" read as "keep the meeting" (review 2, fix 5). Whether naming the colleagues at all is a comparison that triggers defence is a trainer question (trainer key, Teil A, C4) | **draft key** |
+| D | Fragen, ob ihr die Monatsabschlüsse zu eintönig sind, und ihr anbieten, dafür mehr Auswertungen zu übernehmen. | violates V5 (a leading question that builds in "won't") and V4 (drops the standard for the closings). v3: replaces "Schulung buchen" (review 2, fix 5); the check's "can't assumed" distractor is now C2 C | no |
 
 Rationale (shown): "Für „gehindert“ spräche, dass andere in derselben Rolle ähnliche Probleme haben. Hier ist es
 umgekehrt: Zwei Kollegen schaffen es mit demselben System. Und Aufgaben, die sie mag, erledigt sie gut; das ist nach der
-erfahrenen Führungskraft ein Hinweis auf „nicht wollen“. [I, R2-S2] Entschieden ist es damit noch nicht. Also sagst du,
-was du siehst, fragst nach ihrer Sicht und hältst die Erwartung. [A: application; "hindered: hard to tell from an
-excuse until checked" is I, R2-S2]"
+erfahrenen Führungskraft ein Hinweis auf „nicht wollen“. [I, R2-S2] Entschieden ist es damit noch nicht: Ein Hindernis ist nach
+ihr ohne Prüfung schwer von einer Ausrede zu unterscheiden. [I, R2-S2] Also fragst du, was bei ihr anders läuft, ohne
+eine Ursache zu unterstellen, und hältst die Frist. [A: application]"
 
 Notes: A "Das nimmt das Hindernis ohne Prüfung an, obwohl die Kollegen mit demselben System pünktlich sind; das Problem
-wird verschoben (V5)." B "Das ist ein Urteil über die Person statt eine Beschreibung ihres Verhaltens (V2)." D "Für
-„nicht können“ spricht hier nichts: Sie fragt nicht nach dem Wie, und ihre anderen Auswertungen sind sorgfältig (V5)."
+wird verschoben (V5)." B "Das ist ein Urteil über die Person statt eine Beschreibung ihres Verhaltens (V2)." D "Die Frage
+unterstellt eine Ursache, bevor du ihre Sicht kennst, und das Angebot lässt die Frist für die Abschlüsse fallen (V4, V5)."
 
 ### Item lint (done 2026-12-04)
 
@@ -187,7 +193,12 @@ wird verschoben (V5)." B "Das ist ein Urteil über die Person statt eine Beschre
   C3 A 114 vs 84/80/79; C4 C 123 vs 80/62/40), C1 B echoed the job aid ("eigener Termin", "mit Datum"), and C3
   mirrored lesson scene 4 including the rejected "Also bis Freitag?". v2 lengths (characters, key first): C1 B 119
   vs 121/123/118; C2 D 116 vs 118/122/116; C3 A 113 vs 120/112/116; C4 C 108 vs 106/108/116. The keyed option is no
-  longer the longest in any item. Check length and meaning by reading, not only by script.
+  longer the longest in any item. Check length and meaning by reading, not only by script. v3 lengths after the new
+  options (review 2, fix 5): C2 D 116 vs 118/122/114; C3 A 113 vs 114/112/116; C4 C 107 vs 106/108/110 (C1
+  unchanged). Five-word overlap with the lesson and job aid re-run for v3: none.
+- **Test-wiseness (review 2, fix 5):** in v2 the key of C2, C3 and C4 was the only option that asked the other person
+  something. v3 adds one asking distractor to each: C2 C and C4 D are leading questions with a built-in cause, C3 B a
+  closed question that presses for a yes.
 - Every keyed option is decidable from the cue in the stem; each item has at most one floor option.
 - Key letters vary (B, D, A, C); display order is shuffled anyway.
 

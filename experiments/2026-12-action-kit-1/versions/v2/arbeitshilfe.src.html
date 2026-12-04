@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="de" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbeitshilfe: Leistung ansprechen, die lange niemand angesprochen hat</title>
+<meta name="description" content="Eine Seite zum Vorbereiten und Nachbereiten eines Gesprächs über ein geerbtes Leistungsproblem: Phasen, Kippzeichen, Ursachen-Check, Prüfpunkte.">
+<!--
+  Part B of action kit 1 (plan.md, section 3B). Source file: run
+    python3 -I ../2026-12-first-four/shared/inline.py arbeitshilfe.src.html arbeitshilfe.html
+  Tokens and font from experiments/2026-12-first-four/shared/ (inlined). Page rules below use tokens only.
+  Colour binding as in lektion.src.html (kit-wide): nicht können = c1 (blue), nicht wollen = c2 (vermillion),
+  gehindert = c3 (bluish green); c4/c5 are the leader and employee voices in the lesson and do not occur here.
+  Phases, example sentences and next steps per cause follow the lesson's phase map (scene 2) and table (scene 7).
+  "Entwurf" badges spend no hue (dashed border, like flag-assumption).
+  Build: python3 -I build/build_pages.py (inlines, then checks every local link and anchor).
+  v2 (2026-12-04): fixes from review-1.md applied; v1 source in versions/v1/.
+-->
+<link rel="stylesheet" href="../2026-12-first-four/shared/fonts.css" data-inline>
+<link rel="stylesheet" href="../2026-12-first-four/shared/page-system.css" data-inline>
+<style>
+  /* ---------- screen ---------- */
+  .aid {
+    max-width: calc(var(--measure) * var(--w-wide));
+    margin: 0 auto; padding: 0 var(--gutter) 3em;
+  }
+  .aid h1 { font-size: 1.7em; margin-top: 1em; margin-bottom: 0.3em; }
+  .aid h2 {
+    font-size: 1.12em; margin: 1.6em 0 0.45em; padding-top: 0.35em;
+    border-top: 2px solid var(--ink-head);
+  }
+  .aid h2 .n { font-variant-numeric: lining-nums; margin-right: 0.35em; }
+  .aid h3 { font-size: 1em; margin: 0 0 0.25em; }
+  .trigger { font-size: 1.05em; line-height: 1.45; color: var(--ink-head); margin-bottom: 0.5em; }
+  .validity {
+    font-size: var(--label-size); line-height: 1.45; color: var(--ink-soft);
+    border-left: 2px solid var(--scaffold); padding-left: 0.7em; margin-bottom: 0.4em;
+  }
+  .validity strong { color: var(--ink); }
+  .tools { margin: 0.4em 0 0; font-size: var(--label-size); }
+  .tools button {
+    font: inherit; color: var(--ink); background: var(--ground-raised); cursor: pointer;
+    border: 1px solid var(--context); border-radius: var(--radius); padding: 0.2em 0.7em;
+  }
+
+  /* V-IDs, lesson pointers, example label: no hue */
+  .v { font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
+  .lref { font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; text-decoration: none; }
+  .lref::before { content: "\2192\00a0"; }
+  a.lref:hover { color: var(--ink-head); text-decoration: underline; }
+  a.entwurf { text-decoration: none; }
+  a.entwurf:hover { color: var(--ink-head); border-color: var(--ink-head); }
+  .bsp {
+    font-size: 0.78rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em;
+    color: var(--ink-soft); font-style: normal; margin-right: 0.15em;
+  }
+  q, .say { font-style: italic; quotes: "„" "“" "‚" "‘"; }
+  /* Entwurf badge: a word, not a colour (decision 6.2 marker rule). */
+  .entwurf {
+    display: inline-block; font-size: 0.74rem; line-height: 1.3; font-style: normal; font-weight: 400;
+    color: var(--ink-soft); border: 1px dashed var(--ink-soft); border-radius: var(--radius);
+    padding: 0 0.35em; margin-left: 0.15em; white-space: nowrap; vertical-align: 0.06em;
+  }
+
+  /* Tables: phases and cue-to-move */
+  table.route { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.42; }
+  table.route th, table.route td { text-align: left; vertical-align: top; padding: 0.4em 0.55em 0.45em 0; border-top: 1px solid var(--rule); border-bottom: 0; }
+  table.route thead th {
+    font-size: 0.78rem; font-weight: 400; color: var(--ink-soft); border-top: 0; padding-bottom: 0.2em;
+    font-variant-caps: all-small-caps; letter-spacing: 0.05em;
+  }
+  table.route tbody th { font-weight: 700; color: var(--ink-head); }
+  table.route tbody th .num { display: inline-block; min-width: 1.1em; }
+  table.phases col.c-name { width: 24%; } table.phases col.c-say { width: 43%; } table.phases col.c-care { width: 33%; }
+  table.cues col.c-cue { width: 38%; } table.cues col.c-move { width: 62%; }
+  table.route tr.key th, table.route tr.key td { background: var(--ground-raised); }
+  table.route tr.key th { box-shadow: inset 3px 0 0 var(--ink-head); padding-left: 0.5em; }
+  .tag {
+    font-size: 0.74rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em; font-weight: 400;
+    color: var(--ink-head); border: 1px solid var(--ink-head); border-radius: var(--radius);
+    padding: 0 0.3em; white-space: nowrap;
+  }
+  .cue-ex { display: block; color: var(--ink-soft); font-weight: 400; }
+
+  /* Cause check: three columns, one bound hue each */
+  .causes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7em; font-size: 0.9rem; line-height: 1.42; }
+  .cause { background: var(--tint); border-top: 4px solid var(--mark); padding: 0.45em 0.6em 0.55em; border-radius: 0 0 var(--radius) var(--radius); }
+  .cause.k  { --tint: var(--c1-tint); --mark: var(--c1-mark); }
+  .cause.w  { --tint: var(--c2-tint); --mark: var(--c2-mark); }
+  .cause.g  { --tint: var(--c3-tint); --mark: var(--c3-mark); }
+  .cause h3 { color: var(--ink-head); }
+  .cause ul { list-style: none; padding: 0; margin: 0 0 0.35em; }
+  .cause li { padding-left: 0.9em; text-indent: -0.9em; }
+  .cause li::before { content: "?"; display: inline-block; width: 0.9em; text-indent: 0; font-weight: 700; color: var(--ink-head); }
+  .cause .next { margin: 0; border-top: 1px solid var(--mark); padding-top: 0.3em; }
+  .cause .next b { color: var(--ink-head); }
+  .mix { font-size: 0.85rem; line-height: 1.42; margin: 0.55em 0 0; }
+
+  /* Checklists */
+  .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.2em 1.4em; font-size: 0.9rem; line-height: 1.42; }
+  ul.check { list-style: none; padding: 0; margin: 0; font-size: 0.9rem; line-height: 1.42; }
+  ul.check li { display: grid; grid-template-columns: 1.35em 1fr; margin: 0 0 0.25em; }
+  .checks ul.check { font-size: 1em; }
+  ul.check input { width: 0.95em; height: 0.95em; margin: 0.22em 0 0; accent-color: var(--ink-head); }
+  .done { font-size: 0.9rem; font-weight: 700; color: var(--ink-head); margin: 0.25em 0 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4em; }
+  .pair > section > h2 { margin-top: 1.6em; }
+  ol.vlist { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.4em; font-size: 0.85rem; line-height: 1.38; }
+  ol.vlist li { break-inside: avoid; display: grid; grid-template-columns: 1.35em 2em 1fr; margin: 0 0 0.25em; }
+  ol.vlist li + li { margin-top: 0; }
+  ol.vlist .v { font-size: 1em; color: var(--ink-head); font-weight: 700; }
+  ol.vlist input { width: 0.95em; height: 0.95em; margin: 0.2em 0 0; accent-color: var(--ink-head); }
+
+  .after { font-size: 0.9rem; line-height: 1.42; margin: 0.4em 0 0; }
+  @media print { .entwurf .long { display: none; } .after { font-size: 1em; line-height: 1.28; margin-top: 0.15em; } }
+  .open {
+    font-size: 0.85rem; line-height: 1.42; margin: 1.3em 0 0; padding: 0.45em 0.6em;
+    border: 1px dashed var(--ink-soft); border-radius: var(--radius); background: var(--ground-raised);
+  }
+  .aid footer { font-size: 0.74rem; line-height: 1.4; color: var(--ink-soft); margin-top: 0.8em; }
+  .aid footer p { margin: 0 0 0.2em; }
+
+  /* ---------- phone and print: tables stack into blocks ---------- */
+  @media (max-width: 36em) { .aid h1 { font-size: 1.45em; } }
+  @media print, (max-width: 36em) {
+    table.route, table.route tbody, table.route tr, table.route th, table.route td { display: block; width: auto; }
+    table.route colgroup, table.route thead { display: none; }
+    table.route tr { border-top: 1px solid var(--rule); padding: 0.45em 0 0.5em; }
+    table.route th, table.route td { border-top: 0; padding: 0.1em 0; }
+    table.route tr.key { background: var(--ground-raised); box-shadow: inset 3px 0 0 var(--ink-head); padding-left: 0.6em; }
+    table.route tr.key th { box-shadow: none; padding-left: 0; }
+    table.phases td.care::before { content: "Achte darauf: "; font-size: 0.78rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft); }
+    table.cues td::before { content: "dann: "; font-size: 0.78rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft); }
+    .causes, .checks, .pair { grid-template-columns: 1fr; }
+    .pair { gap: 0; }
+    ol.vlist { columns: 1; }
+  }
+
+  /* ---------- print: one A4 page ---------- */
+  @page { size: A4; margin: 8mm 9mm 7mm; }
+  @media print {
+    html { font-size: 9.1pt; }
+    body { background: #fff; color: #222; font-size: 1rem; line-height: 1.28;
+           -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .aid { max-width: none; padding: 0; }
+    .tools { display: none !important; }
+    .aid h1 { font-size: 1.8em; margin: 0 0 0.1em; }
+    .trigger { font-size: 1.08em; line-height: 1.28; margin-bottom: 0.2em; }
+    .validity { font-size: 0.92em; line-height: 1.28; margin-bottom: 0; }
+    /* print grid: phases left, cue table right, the rest across the page */
+    .flow { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; align-items: start; }
+    .flow > * { grid-column: 1 / -1; }
+    .flow > #s-phasen { grid-column: 1; }
+    .flow > #s-kippen { grid-column: 2; }
+    .aid h2 { font-size: 1.1em; margin: 0.45em 0 0.1em; padding-top: 0.1em; border-top-width: 1.5px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+    .pair > section > h2 { margin-top: 0.5em; }
+    .checks { grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+    .causes { grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+    table.route, .causes, .checks, ul.check, .mix { font-size: 1em; line-height: 1.28; }
+    table.route tr { padding: 0.12em 0 0.16em; }
+    table.route tr.key { padding-left: 0.45em; }
+    table.route th, table.route td { padding: 0; }
+    .cause { padding: 0.12em 0.45em 0.22em; border-top-width: 3px; }
+    .cause h3 { margin-bottom: 0; }
+    .cause ul { margin-bottom: 0.12em; }
+    .cause li + li { margin-top: 0; }
+    .cause .next { padding-top: 0.12em; }
+    .mix { margin-top: 0.25em; }
+    ul.check li { margin-bottom: 0.05em; }
+    ul.check li + li { margin-top: 0; }
+    .done { margin-top: 0.05em; font-size: 1em; }
+    ol.vlist { font-size: 1em; line-height: 1.26; columns: 2; column-gap: 6mm; }
+    ol.vlist li { margin-bottom: 0.05em; }
+    .open { font-size: 0.95em; line-height: 1.28; margin-top: 0.45em; padding: 0.2em 0.45em; }
+    .aid footer { font-size: 0.8em; margin-top: 0.25em; line-height: 1.28; }
+    .aid footer p { margin: 0; }
+    .v, .lref, .bsp, .entwurf, .tag { font-size: 0.82em; }
+    table.route tr, .cause, ul.check li, ol.vlist li { break-inside: avoid; }
+    a { text-decoration: none; }
+  }
+</style>
+<script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+</head>
+<body>
+<main class="aid">
+
+  <header>
+    <h1>Leistung ansprechen, die lange niemand angesprochen hat</h1>
+    <p class="trigger">Für das Gespräch über eine Leistung, die deine Vorgängerin oder dein Vorgänger lange hingenommen
+      hat, und die Frage, die dann oft früh kommt: <q>Warum ist das plötzlich ein Problem?</q></p>
+    <p class="validity"><strong>Beruht auf dem Interview mit einer erfahrenen Führungskraft, nicht auf
+      Studien. Felder mit „Entwurf“ prüft deine Trainer:in.</strong> Zum Vor- und Nachbereiten. Beispielsätze zeigen
+      die Richtung, kein Skript. <span class="lref"></span>Teil der Lektion, der es zeigt.</p>
+    <p class="tools js-only"><button type="button" onclick="window.print()">Drucken (eine Seite A4)</button></p>
+  </header>
+
+  <div class="flow">
+
+  <section id="s-vorher" aria-labelledby="h-vorher">
+    <h2 id="h-vorher"><span class="n">1</span>Vorher</h2>
+    <div class="checks">
+      <ul class="check">
+        <li><input type="checkbox" aria-label="erledigt"><span>Eigener Termin in den nächsten Tagen, nur dafür. <span class="v">V1</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Zwei, drei Beobachtungen mit Datum oder Zahl. <span class="v">V2</span></span></li>
+      </ul>
+      <ul class="check">
+        <li><input type="checkbox" aria-label="erledigt"><span>Dein Grund für den Maßstab, in einem Satz. <span class="v">V4</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit: bis wann? <span class="v">V7</span> <a class="entwurf" href="trainer-pruefbogen.html#D9">Entwurf<span class="long"> – Trainer:in prüft</span> (D9)</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s-phasen" aria-labelledby="h-phasen">
+    <h2 id="h-phasen"><span class="n">2</span>Ablauf in fünf Phasen <a class="lref" href="lektion.html#s2">Fünf Phasen</a> <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
+    <table class="route phases">
+      <colgroup><col class="c-name"><col class="c-say"><col class="c-care"></colgroup>
+      <thead><tr><th scope="col">Phase</th><th scope="col">Zum Beispiel</th><th scope="col">Achte darauf</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><span class="num">1</span>Der Termin steht <span class="v">V1</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Ich möchte mit Ihnen über die Angebote sprechen. Passt Donnerstag, eine halbe Stunde?</q></td>
+          <td class="care">Nicht im Flur, nicht am Ende eines anderen Termins, nicht erst im Jahresgespräch.</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="num">2</span>Die Beobachtung liegt auf dem Tisch <span class="v">V2</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>In den letzten vier Wochen gingen neun von vierzehn Angeboten erst nach vier bis sechs Tagen raus.</q></td>
+          <td class="care">Ohne Lob davor und danach. Kein Urteil über die Person (<q>unzuverlässig</q>).</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="num">3</span>Der Maßstab ist begründet <span class="v">V3 V4</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Das ist bisher nicht angesprochen worden. Mir ist es wichtig, weil …</q></td>
+          <td class="care">Dich nicht rechtfertigen, nicht über die frühere Führungskraft urteilen.</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="num">4</span>Die Ursache ist geklärt <span class="v">V5</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Wie sehen Sie das? Woran liegt es aus Ihrer Sicht?</q></td>
+          <td class="care">Die Ursache nicht vorher festlegen (Block 4).</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="num">5</span>Die Vereinbarung ist ausgesprochen <span class="v">V7</span></th>
+          <td><span class="bsp">zum Beispiel</span><q>Was nehmen Sie sich vor, und bis wann?</q></td>
+          <td class="care">Nicht ohne Folgetermin auseinandergehen. Dein Gegenüber formuliert sie, nicht du. <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="s-kippen" aria-labelledby="h-kippen">
+    <h2 id="h-kippen"><span class="n">3</span>Wenn das Gespräch kippt</h2>
+    <table class="route cues">
+      <colgroup><col class="c-cue"><col class="c-move"></colgroup>
+      <thead><tr><th scope="col">Wenn du das merkst …</th><th scope="col">… dann</th></tr></thead>
+      <tbody>
+        <tr class="key">
+          <th scope="row">Rückzug <span class="tag">bei neuen Führungskräften am häufigsten</span>
+            <span class="cue-ex">einsilbig, stimmt zu, ohne sich festzulegen: <q>Ja.</q> <q>Okay.</q></span></th>
+          <td><b>Den Rückzug offen ansprechen</b>, nicht gleich auf eine Zusage drängen. <span class="v">V6</span> <a class="lref" href="lektion.html#s4">Denkspur</a><br>
+            <span class="bsp">zum Beispiel</span><q>Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen durch den Kopf?</q></td>
+        </tr>
+        <tr>
+          <th scope="row"><q>Warum ist das plötzlich ein Problem?</q></th>
+          <td><b>Erst anerkennen, dann Maßstab begründen,</b> Übergangszeit anbieten. <span class="v">V3 V4 V7</span> <a class="lref" href="lektion.html#s5">Zwei Antworten</a></td>
+        </tr>
+        <tr>
+          <th scope="row"><q>Das war doch nie so.</q></th>
+          <td><b>Die Erwartung klar und mit Grund sagen, dann beobachten:</b> angenommen: wusste es nicht; weiter bestritten: Hinweis auf <span class="c2">nicht wollen</span>. <span class="v">V4 V5</span> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Verteidigung, Gegenangriff
+            <span class="cue-ex"><q>Sie sind gerade mal drei Monate hier.</q></span></th>
+          <td><b>Den Einwand stehen lassen, zurück zur Beobachtung.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a>
+            <span class="bsp">zum Beispiel</span><q>Stimmt, ich bin neu. Mir geht es um die Angebote.</q></td>
+        </tr>
+        <tr>
+          <th scope="row">Nebenthemen
+            <span class="cue-ex">Vertrieb, Abläufe, andere, die auch nicht liefern</span></th>
+          <td><b>Notieren, zurück zum Thema.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a>
+            <span class="bsp">zum Beispiel</span><q>Notiere ich, reden wir gesondert. Zurück zu den Angeboten.</q></td>
+        </tr>
+        <tr>
+          <th scope="row">Du selbst rechtfertigst oder relativierst
+            <span class="cue-ex"><q>Ist ja nicht so schlimm.</q> <q>Ich muss das nur weitergeben.</q></span></th>
+          <td><b>Anhalten und sagen, was du meinst: deinen Grund, in einem Satz.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="s-ursache" aria-labelledby="h-ursache">
+    <h2 id="h-ursache"><span class="n">4</span>Ursache klären: <span class="c1">nicht können</span>, <span class="c2">nicht wollen</span>, <span class="c3">gehindert</span> <a class="lref" href="lektion.html#s6">Drei Ursachen</a></h2>
+    <div class="causes">
+      <div class="cause k">
+        <h3>nicht können</h3>
+        <ul>
+          <li>Haben sich die Anforderungen geändert (neues Werkzeug, mehr Komplexität), und früher ging es?</li>
+          <li>Fragt er oder sie nach dem Wie, eher verlegen als abwehrend?</li>
+        </ul>
+        <p class="next"><b>Dann:</b> unterstützen (zeigen lassen, üben, Hilfe vereinbaren). Die Erwartung bleibt. <a class="entwurf" href="trainer-pruefbogen.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
+      </div>
+      <div class="cause w">
+        <h3>nicht wollen</h3>
+        <ul>
+          <li>Bestreitet er oder sie die Erwartung, auch nachdem du sie klar gesagt hast?</li>
+          <li>Liefert er oder sie gut bei Aufgaben, die er oder sie mag?</li>
+        </ul>
+        <p class="next"><b>Dann:</b> die Erwartung halten und wiederholen, was bis wann gilt. <a class="entwurf" href="trainer-pruefbogen.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
+      </div>
+      <div class="cause g">
+        <h3>gehindert</h3>
+        <ul>
+          <li>Nennt er oder sie Hindernisse, die sich prüfen lassen?</li>
+          <li>Haben andere in derselben Rolle ähnliche Probleme?</li>
+        </ul>
+        <p class="next"><b>Dann: erst prüfen</b> (sonst kaum von einer Ausrede zu unterscheiden); ist das Hindernis echt, beseitigen. <a class="entwurf" href="trainer-pruefbogen.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-ende" aria-labelledby="h-ende">
+    <h2 id="h-ende"><span class="n">5</span>Vor dem Abschluss</h2>
+    <div class="checks">
+      <ul class="check">
+        <li><input type="checkbox" aria-label="erledigt"><span>Dein Gegenüber hat die Vereinbarung selbst gesagt: was, bis wann. <span class="v">V7</span></span></li>
+      </ul>
+      <ul class="check">
+        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit und Folgetermin sind genannt, jeweils mit Datum. <b>Erst dann beenden.</b></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s-danach" aria-labelledby="h-danach">
+    <h2 id="h-danach"><span class="n">6</span>Danach: abhaken, was du getan hast; eins fürs nächste Mal wählen <a class="lref" href="lektion.html#s9">Wenn-dann-Sätze</a> <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
+    <ol class="vlist">
+      <li><input type="checkbox" aria-label="V1 getan"><span class="v">V1</span><span>Spricht es zeitnah an, in einem eigenen Termin.</span></li>
+      <li><input type="checkbox" aria-label="V2 getan"><span class="v">V2</span><span>Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich.</span></li>
+      <li><input type="checkbox" aria-label="V3 getan"><span class="v">V3</span><span>Erkennt an, dass es bisher nicht angesprochen wurde, ohne die frühere Führungskraft zu bewerten.</span></li>
+      <li><input type="checkbox" aria-label="V4 getan"><span class="v">V4</span><span>Begründet den eigenen Maßstab.</span></li>
+      <li><input type="checkbox" aria-label="V5 getan"><span class="v">V5</span><span>Fragt nach der Sicht und klärt die Ursache (nicht können / nicht wollen / gehindert), statt sie anzunehmen.</span></li>
+      <li><input type="checkbox" aria-label="V6 getan"><span class="v">V6</span><span>Spricht Rückzug offen an, wenn er auftritt.</span></li>
+      <li><input type="checkbox" aria-label="V7 getan"><span class="v">V7</span><span>Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin.</span></li>
+    </ol>
+    <p class="after">Beim Folgetermin: Zusagen eingehalten? Wenn nicht: ein ehrliches zweites Gespräch über die Ursache.</p>
+  </section>
+
+  </div>
+
+  <p class="open"><b>Noch nicht auf dieser Seite, deine Trainer:in ergänzt es:</b> Was tun, wenn dein Gegenüber
+    weint oder laut wird <a class="entwurf" href="trainer-pruefbogen.html#D6">D6</a>, wenn die Ursache privat ist <a class="entwurf" href="trainer-pruefbogen.html#D7">D7</a>,
+    wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts ändert <a class="entwurf" href="trainer-pruefbogen.html#D8">D8</a>?</p>
+
+  <footer>
+    <p>Kit „Leistung kritisieren“, Beispiel 1 · Arbeitshilfe v2, 4.12.2026 · Beispiele erfunden (Fall der Lektion) ·
+      D-Nummern: Trainer-Prüfbogen · Literata, SIL OFL</p>
+  </footer>
+
+</main>
+</body>
+</html>

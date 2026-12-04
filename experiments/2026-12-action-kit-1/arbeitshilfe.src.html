@@ -15,6 +15,7 @@
   "Entwurf" badges spend no hue (dashed border, like flag-assumption).
   Build: python3 -I build/build_pages.py (inlines, then checks every local link and anchor).
   v2 (2026-12-04): fixes from review-1.md applied; v1 source in versions/v1/.
+  v3 (2026-12-04): fixes from review-2.md applied; v2 source in versions/v2/.
 -->
 <link rel="stylesheet" href="../2026-12-first-four/shared/fonts.css" data-inline>
 <link rel="stylesheet" href="../2026-12-first-four/shared/page-system.css" data-inline>
@@ -94,6 +95,8 @@
   .cause li::before { content: "?"; display: inline-block; width: 0.9em; text-indent: 0; font-weight: 700; color: var(--ink-head); }
   .cause .next { margin: 0; border-top: 1px solid var(--mark); padding-top: 0.3em; }
   .cause .next b { color: var(--ink-head); }
+  /* review 2, G2: the dashed badge on the tinted cause cards fell below 4.5:1; give it the raised ground. */
+  .cause .entwurf { background: var(--ground-raised); color: var(--ink-head); border-color: var(--ink-head); }
   .mix { font-size: 0.85rem; line-height: 1.42; margin: 0.55em 0 0; }
 
   /* Checklists */
@@ -139,7 +142,7 @@
   /* ---------- print: one A4 page ---------- */
   @page { size: A4; margin: 8mm 9mm 7mm; }
   @media print {
-    html { font-size: 9.1pt; }
+    html { font-size: 9pt; }
     body { background: #fff; color: #222; font-size: 1rem; line-height: 1.28;
            -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .aid { max-width: none; padding: 0; }
@@ -201,7 +204,7 @@
     <h2 id="h-vorher"><span class="n">1</span>Vorher</h2>
     <div class="checks">
       <ul class="check">
-        <li><input type="checkbox" aria-label="erledigt"><span>Eigener Termin in den nächsten Tagen, nur dafür. <span class="v">V1</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Eigener Termin in den nächsten Tagen. <span class="v">V1</span> <a class="entwurf" href="trainer-pruefbogen.html#D12">Entwurf<span class="long"> – Trainer:in prüft</span> (D12)</a></span></li>
         <li><input type="checkbox" aria-label="erledigt"><span>Zwei, drei Beobachtungen mit Datum oder Zahl. <span class="v">V2</span></span></li>
       </ul>
       <ul class="check">
@@ -247,7 +250,7 @@
   </section>
 
   <section id="s-kippen" aria-labelledby="h-kippen">
-    <h2 id="h-kippen"><span class="n">3</span>Wenn das Gespräch kippt</h2>
+    <h2 id="h-kippen"><span class="n">3</span>Schwierige Momente</h2>
     <table class="route cues">
       <colgroup><col class="c-cue"><col class="c-move"></colgroup>
       <thead><tr><th scope="col">Wenn du das merkst …</th><th scope="col">… dann</th></tr></thead>
@@ -264,7 +267,7 @@
         </tr>
         <tr>
           <th scope="row"><q>Das war doch nie so.</q></th>
-          <td><b>Die Erwartung klar und mit Grund sagen, dann beobachten:</b> angenommen: wusste es nicht; weiter bestritten: Hinweis auf <span class="c2">nicht wollen</span>. <span class="v">V4 V5</span> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
+          <td><b>Die Erwartung klar und mit Grund sagen, dann beobachten.</b> Wird sie angenommen: wusste es nicht. Wird sie weiter bestritten: Hinweis auf <span class="c2">nicht wollen</span>. <span class="v">V4 V5</span> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
         </tr>
         <tr>
           <th scope="row">Verteidigung, Gegenangriff
@@ -276,7 +279,7 @@
           <th scope="row">Nebenthemen
             <span class="cue-ex">Vertrieb, Abläufe, andere, die auch nicht liefern</span></th>
           <td><b>Notieren, zurück zum Thema.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a>
-            <span class="bsp">zum Beispiel</span><q>Notiere ich, reden wir gesondert. Zurück zu den Angeboten.</q></td>
+            <span class="bsp">zum Beispiel</span><q>Das notiere ich mir, darüber reden wir gesondert. Zurück zu den Angeboten.</q></td>
         </tr>
         <tr>
           <th scope="row">Du selbst rechtfertigst oder relativierst
@@ -321,10 +324,10 @@
     <h2 id="h-ende"><span class="n">5</span>Vor dem Abschluss</h2>
     <div class="checks">
       <ul class="check">
-        <li><input type="checkbox" aria-label="erledigt"><span>Dein Gegenüber hat die Vereinbarung selbst gesagt: was, bis wann. <span class="v">V7</span></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Dein Gegenüber hat die Vereinbarung selbst gesagt: was, bis wann. <span class="v">V7</span> <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></span></li>
       </ul>
       <ul class="check">
-        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit und Folgetermin sind genannt, jeweils mit Datum. <b>Erst dann beenden.</b></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit und Folgetermin sind genannt, jeweils mit Datum. <a class="entwurf" href="trainer-pruefbogen.html#D9">Entwurf<span class="long"> – Trainer:in prüft</span> (D9)</a> <b>Erst dann beenden.</b></span></li>
       </ul>
     </div>
   </section>
@@ -350,7 +353,7 @@
     wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts ändert <a class="entwurf" href="trainer-pruefbogen.html#D8">D8</a>?</p>
 
   <footer>
-    <p>Kit „Leistung kritisieren“, Beispiel 1 · Arbeitshilfe v2, 4.12.2026 · Beispiele erfunden (Fall der Lektion) ·
+    <p>Kit „Leistung kritisieren“, Beispiel 1 · Arbeitshilfe v3, 4.12.2026 · Beispiele erfunden (Fall der Lektion) ·
       D-Nummern: Trainer-Prüfbogen · Literata, SIL OFL</p>
   </footer>
 
