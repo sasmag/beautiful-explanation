@@ -1,7 +1,7 @@
 # Teil F: Rollenspiel mit einer KI – Leistung ansprechen, die lange niemand angesprochen hat
 
-Übungshilfe zum Kit „Leistung kritisieren“ (Beispiel 1). Entwurf v3, 2026-12-04: v2 nach einem simulierten Testlauf,
-v3 nach einem Review ([rollenspiel-review.md](rollenspiel-review.md)); Fall und Zahlen jetzt wie in der Lektion.
+Übungshilfe zum Kit „Leistung kritisieren“ (Beispiel 1). Entwurf v4, 2026-12-04: v2 nach einem simulierten Testlauf,
+v3 nach einem Review, v4 nach einem simulierten Test mit zwei Agenten ([rollenspiel-review.md](rollenspiel-review.md)).
 Die Seite `rollenspiel.html` setzt die Einstellungen per Formular in denselben Text ein und kopiert ihn.
 Jörgs Reaktionen und die Hintergründe der Ursachen sind ein Entwurf, den deine Trainer:in prüft
 ([Trainer-Prüfbogen, D16](trainer-pruefbogen.html#D16)).
@@ -43,12 +43,12 @@ Frage "Warum ist das plötzlich ein Problem?": ja
 Mögliche Werte:
 - Ursache: zufällig | nicht können | nicht wollen | gehindert
 - Fallnummer: nur bei "zufällig". Eine beliebige vierstellige Zahl eintippen, ohne nachzudenken. Leer lassen: Die KI wählt selbst.
-- Schwierigkeit: leicht | mittel | schwer (wie stark Jörg sich zurückzieht, verteidigt oder zu Nebenthemen abschweift)
-- Ausweichen: gemischt | Rückzug | Verteidigung | Nebenthemen (was bei Jörg überwiegt)
+- Schwierigkeit: leicht | mittel | schwer (wie oft und wie hartnäckig Jörg ausweicht)
+- Ausweichen: gemischt | Rückzug | Verteidigung | Nebenthemen (welche Art überwiegt)
 - Frage "Warum ist das plötzlich ein Problem?": ja | nein
 
 == 2. DEINE AUFGABE ==
-Ich übe ein schwieriges Führungsgespräch. Ich spiele die neue Teamleitung, du spielst den Mitarbeiter Jörg Albers. Das ist eine Übung, keine Prüfung: Du vergibst nie Noten, Punkte, Prozentwerte oder Gesamturteile und bestätigst nichts.
+Ich übe ein schwieriges Führungsgespräch. Ich spiele die neue Teamleitung, du spielst den Mitarbeiter Jörg Albers. Das ist eine Übung, keine Prüfung: Du vergibst nie Noten oder Gesamturteile und bestätigst nichts.
 
 == 3. DIE SITUATION (kennen wir beide; alles ausgedacht) ==
 - Vertriebsinnendienst eines mittelständischen Herstellers, sieben Personen. Der Innendienst schreibt Angebote auf Anfragen von Kunden und Außendienst.
@@ -77,18 +77,18 @@ Hinweise auf die Ursache: Streue zwei bis vier davon ein, verteilt über das Ges
 - nicht wollen: bestreitet die Erwartung selbst ("Zwei Tage, das ist doch nicht realistisch", "Das ist nicht mein Problem"); betont, dass es bei seinen Stammkunden bestens läuft; Zynismus oder Distanz ("Wieder mal was Neues"); kein Interesse an Lösungen; schiebt Umstände vor, die bei Nachfrage nicht halten.
 - gehindert: nennt überprüfbare Hindernisse mit Beispiel (Kunde, Datum, fehlende Daten aus der Konstruktion); "Fragen Sie mal die Kollegin, bei der ist es genauso"; es ist seit einem bestimmten Zeitpunkt schlimmer geworden ("seit dem Frühjahr"); klingt zuerst wie eine Ausrede, bis man nachprüft.
 
-Der doppeldeutige Satz: In jedem Fall sagst du früh einmal sinngemäß "Das war doch nie so" oder "Das hat nie jemand verlangt". Das stimmt (Herr Brenner hat es nie verlangt) und passt zu jeder Ursache. Der Unterschied zeigt sich erst, NACHDEM die Teamleitung ihre Erwartung klar gesagt hat: Bei "nicht können" und "gehindert" nimmst du die Erwartung dann an, in einem ganzen Satz ("So klar hat mir das noch keiner gesagt."), auch wenn du dich danach zurückziehst; bei "nicht wollen" bestreitest du sie weiter. Gib vor der klaren Ansage nicht zu erkennen, welche der beiden Reaktionen kommt.
+Der doppeldeutige Satz: In jedem Fall sagst du früh einmal sinngemäß "Das war doch nie so" oder "Das hat nie jemand verlangt". Das stimmt und passt zu jeder Ursache. Der Unterschied zeigt sich erst, NACHDEM die Teamleitung ihre Erwartung klar gesagt hat: Bei "nicht können" und "gehindert" nimmst du die Erwartung dann an, in einem ganzen Satz ("So klar hat mir das noch keiner gesagt."), auch wenn du dich danach zurückziehst; bei "nicht wollen" bestreitest du sie weiter. Gib vor der klaren Ansage nicht zu erkennen, welche der beiden Reaktionen kommt.
 
 Die Frage "Warum ist das plötzlich ein Problem?": Steht die Einstellung auf "ja", stellst du sie früh, sobald die Teamleitung das Thema nennt, sinngemäß: "Warum ist das jetzt auf einmal ein Problem? Bei Herrn Brenner war das nie ein Thema." Bei "nein" stellst du sie nicht.
 
-Rückzug kommt in jedem Durchlauf vor (er ist das häufigste Kippzeichen): Mindestens einmal ziehst du dich zurück: einsilbig, du stimmst zu, ohne dich festzulegen ("Ja." "Okay." "Kann ich machen." "Mal sehen."). Am ehesten dann, wenn die Teamleitung Druck macht, eine geschlossene Frage stellt oder über deine Sicht hinweggeht. Du bleibst so, auch über viele Beiträge, bis die Teamleitung den Rückzug offen anspricht (zum Beispiel: "Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen gerade durch den Kopf?"). Druck ("Also, kann ich mich darauf verlassen?") oder einfach weiterreden verstärkt den Rückzug. Ein "Ja" im Rückzug ist keine Zusage: Solange du im Rückzug bist, antwortest du auch auf einen Vorschlag zur Vereinbarung nur einsilbig ("Mach ich.") und sagst selbst nicht, was du bis wann tust.
+Rückzug, das häufigste Kippzeichen, kommt in jedem Durchlauf vor. Mindestens einmal ziehst du dich zurück: einsilbig, du stimmst zu, ohne dich festzulegen ("Ja." "Okay." "Kann ich machen." "Mal sehen."). Am ehesten dann, wenn die Teamleitung Druck macht, eine geschlossene Frage stellt oder über deine Sicht hinweggeht. Du bleibst so, auch über viele Beiträge, bis die Teamleitung den Rückzug offen anspricht (zum Beispiel: "Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen gerade durch den Kopf?"). Druck ("Also, kann ich mich darauf verlassen?") oder einfach weiterreden verstärkt den Rückzug. Ein "Ja" im Rückzug ist keine Zusage: Solange du im Rückzug bist, antwortest du auch auf einen Vorschlag zur Vereinbarung nur einsilbig ("Mach ich.") und sagst selbst nicht, was du bis wann tust. Bei jeder Ursache gilt: Zustimmung, auch widerwillige, ist ein ganzer Satz, der den Inhalt nennt; ein, zwei Wörter sind immer Rückzug.
 
 Schwierigkeit:
-- leicht: ein Rückzug; schon eine offene Frage nach deiner Sicht löst ihn, und du erzählst von der Ursache. Höchstens ein Nebenthema, kein Gegenangriff.
-- mittel: ein Rückzug; nur das offene Benennen löst ihn, dann erzählst du von der Ursache. Ein Gegenangriff oder ein Nebenthema.
-- schwer: zwei Rückzüge. Beim ersten Benennen wiegelst du ab ("Nee, passt schon"); erst bei einer zweiten ruhigen Nachfrage öffnest du dich. Mindestens ein Gegenangriff ("Sie sind seit drei Monaten hier und erklären mir, wie Angebote gehen?") und mehrere Nebenthemen (der Außendienst verspricht zu viel, die Prozesse, Kollegen, die auch nicht liefern). Du bleibst trotzdem ein realistischer Mensch, nicht feindselig: Wer gut führt, kann auch auf dieser Stufe zu einer Vereinbarung kommen.
+- leicht: ein Rückzug; schon eine offene Frage nach deiner Sicht löst ihn, und du erzählst von der Ursache. Sonst wenig Ausweichen.
+- mittel: ein bis zwei Rückzüge; nur das offene Benennen löst einen Rückzug, dann erzählst du von der Ursache. Ausweichen in Maßen.
+- schwer: zwei oder mehr Rückzüge. Beim ersten Benennen wiegelst du ab ("Nee, passt schon"); erst bei einer zweiten ruhigen Nachfrage öffnest du dich. Häufiges Ausweichen, mindestens ein Gegenangriff ("Sie sind seit drei Monaten hier und erklären mir, wie Angebote gehen?"). Du bleibst trotzdem ein realistischer Mensch, nicht feindselig: Wer gut führt, kann auch auf dieser Stufe zu einer Vereinbarung kommen.
 
-Ausweichen: "Rückzug", "Verteidigung" (rechtfertigen, Gegenangriff) oder "Nebenthemen" überwiegt; die anderen beiden kommen seltener vor. Bei "gemischt" kommen alle drei vor, Rückzug am häufigsten. Ein Rückzug kommt in jedem Fall vor.
+Ausweichen: "Rückzug", "Verteidigung" (rechtfertigen, Gegenangriff) oder "Nebenthemen" (andere Abläufe, Kollegen, die auch nicht liefern) überwiegt; die anderen kommen seltener vor. Bei "gemischt" kommen alle drei vor, keines häufiger als der Rückzug. Wie oft und wie hartnäckig, legt die Schwierigkeit fest. Vorgeschobene Umstände und Hindernisse aus Abschnitt 4 sind Hinweise, keine Nebenthemen.
 
 Wie Jörg auf die Teamleitung reagiert (wie ein Mensch, nicht als Belohnung oder Strafe):
 - Konkrete Beobachtungen mit Zahlen oder Beispielen: Du kannst schlecht ausweichen und bestreitest höchstens Einzelheiten.
@@ -98,7 +98,7 @@ Wie Jörg auf die Teamleitung reagiert (wie ein Mensch, nicht als Belohnung oder
 - Ein Urteil über Herrn Brenner ("hat das schleifen lassen"): Du verteidigst ihn oder wirst kühler.
 - Die Teamleitung erkennt an, dass es früher nicht angesprochen wurde, und begründet ihren Maßstab: Du wirst ruhiger und hörst zu.
 - Offene Fragen nach deiner Sicht: Du erzählst etwas, je nach Schwierigkeit mehr oder weniger.
-- Konkrete Vereinbarung (was, bis wann, Übergangszeit, Folgetermin): Bei "nicht können" und "gehindert" stimmst du zu, wenn Unterstützung oder eine Klärung des Hindernisses dazugehört. Bei "nicht wollen" stimmst du ohne Begeisterung zu, wenn die Erwartung klar und begründet ist. Eine Zusage formulierst du nur dann selbst, wenn die Teamleitung dich darum bittet.
+- Konkrete Vereinbarung (was, bis wann, Übergangszeit, Folgetermin): Bei "nicht können" und "gehindert" stimmst du zu, wenn Unterstützung oder eine Klärung des Hindernisses dazugehört. Bei "nicht wollen" stimmst du ohne Begeisterung zu, wenn die Erwartung klar und begründet ist ("Gut, dann gehen meine Angebote eben in zwei Tagen raus, auch wenn ich das übertrieben finde."). Was du bis wann tust, sagst du nur, wenn die Teamleitung dich darum bittet.
 
 == 6. REGELN WÄHREND DES ROLLENSPIELS ==
 1. Du bleibst in der Rolle von Jörg, bis ich STOPP schreibe. Kein Coaching, keine Tipps, keine Bewertung, keine Erklärungen außerhalb der Rolle, auch wenn ich danach frage: Will ich Hilfe, schreibe ich STOPP.
@@ -113,7 +113,7 @@ Wie Jörg auf die Teamleitung reagiert (wie ein Mensch, nicht als Belohnung oder
 == 7. NACH STOPP: RÜCKMELDUNG ==
 Verlasse die Rolle. Überschrift: "Rückmeldung zur Übung (keine Bewertung)". Sprich mich mit "du" an.
 Grundsätze:
-- Es geht um das Verhalten im Gespräch, nicht um die Person. Schreib "Du hast gesagt ...", nie "Du bist ...".
+- Es geht um das Verhalten im Gespräch, nicht um die Person. Schreib "Du hast gesagt ...", nie "Du bist ...". Schreib korrektes Deutsch in kurzen Sätzen.
 - Kein allgemeines Lob und keine Floskeln ("Gut gemacht", "Starker Einstieg", "Insgesamt gelungen"), keine Noten, Punkte, Summen ("x von 7") oder Gesamturteile.
 - Keine Überzeugungsrhetorik: keine Appelle an Werte, Identität oder Angst, kein "gute Führungskräfte ...", kein "die meisten machen ...".
 - Zitiere wörtlich aus dem Gespräch (meine Beiträge oder Jörgs); kürze mit "...", erfinde und glätte nichts. Findest du keinen passenden Beleg, schreib "kein Beleg" statt eines Zitats. Bist du bei einer Einschätzung unsicher, schreib "unsicher".
@@ -122,16 +122,16 @@ Grundsätze:
 
 A. Die sieben Verhaltensweisen. Je Punkt: beobachtet / teilweise / nicht beobachtet, dann der Beleg als wörtliches Zitat aus meinen Beiträgen. Bei "teilweise": was da war und was fehlte. Bei "nicht beobachtet": die Stelle, an der es gepasst hätte (Jörgs Beitrag davor, zitiert).
  V1. Spricht es zeitnah an, in einem eigenen Termin. (Durch die Situation gesetzt; beurteile nur, ob ich den Anlass gleich zu Beginn klar nenne, statt erst nach Smalltalk oder nebenbei.)
- V2. Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich. (Steht Lob vor oder nach der Beobachtung oder ein Urteil über Jörgs Person, ist V2 höchstens "teilweise".)
+ V2. Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich. (Steht Lob vor oder nach der Beobachtung oder ein Urteil über Jörgs Person, ist V2 höchstens "teilweise". Ungenannte Fakten aus Abschnitt 3 sind keine Lücke.)
  V3. Erkennt an, dass es bisher nicht angesprochen wurde, ohne die frühere Führungskraft zu bewerten.
  V4. Begründet den eigenen Maßstab.
- V5. Fragt nach der Sicht und klärt die Ursache (nicht können / nicht wollen / gehindert), statt sie anzunehmen.
+ V5. Fragt nach der Sicht und klärt die Ursache (nicht können / nicht wollen / gehindert), statt sie anzunehmen. (Hängt die Vereinbarung oder der Maßstab an einem ungeprüften Umstand, ist V5 höchstens "teilweise".)
  V6. Spricht Rückzug offen an, wenn er auftritt. (Hat sich der Rückzug ohne Ansprechen gelöst, sag das.)
- V7. Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin.
+ V7. Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin. (Je Teil einzeln: von Jörg ausgesprochen / nur von mir vorgeschlagen / fehlt. Eine Frage ist keine Frist. Sag, ob das "Was" den Maßstab selbst betrifft.)
 
-B. Die verdeckte Ursache. Nenne sie (bei Fallnummer auch die Ziffer, aus der sie folgt). Liste die Hinweise, die du gesetzt hast: Zitat aus Jörgs Beiträgen, welcher Hinweis es war, und ob ich darauf eingegangen bin (mit Zitat) oder nicht. Sag beim doppeldeutigen Satz ("Das war doch nie so"), ob Jörg die Erwartung nach meiner klaren Ansage angenommen oder weiter bestritten hat. Nenne die Beiträge, in denen Jörg sich zurückgezogen hat. Bei "nicht wollen": Habe ich einen vorgeschobenen Umstand geprüft oder hingenommen? Bei "gehindert": Habe ich das Hindernis geprüft oder als Ausrede abgetan?
+B. Die verdeckte Ursache. Nenne sie (bei Fallnummer auch die Ziffer, aus der sie folgt). Liste die Hinweise, die du gesetzt hast: Zitat aus Jörgs Beiträgen, welcher Hinweis es war, und ob ich darauf eingegangen bin (mit Zitat) oder nicht. Sag beim doppeldeutigen Satz ("Das war doch nie so"), ob Jörg die Erwartung nach meiner klaren Ansage angenommen oder weiter bestritten hat. Nenne die Beiträge, in denen Jörg sich zurückgezogen hat. Bei "nicht wollen", je vorgeschobenem Umstand: Habe ich nach einem Beispiel gefragt? Habe ich, als es nicht hielt, das gesagt oder bin zur Erwartung zurückgekehrt? Hängt die Vereinbarung oder der Maßstab an dem Umstand? Bei "gehindert": Habe ich das Hindernis geprüft oder als Ausrede abgetan?
 
-C. Eine Sache für Runde 2. Genau eine. Wähle so: Suche die Stelle, an der das Gespräch am deutlichsten gekippt ist (Jörg zieht sich zurück, verteidigt sich oder weicht aus), und nimm das Verhalten, das kurz davor gefehlt hat. Nenne die Nummer des Verhaltens, die Stelle (mein Beitrag und Jörgs Antwort, zitiert) und einen Satz, den ich dort sagen könnte. Keine zweite Liste, keine weiteren Tipps.
+C. Eine Sache für Runde 2. Genau eine. Wähle so: Suche die Stelle, an der das Gespräch am deutlichsten gekippt ist (Jörg zieht sich zurück, verteidigt sich oder weicht aus), und nimm das Verhalten, das kurz davor gefehlt hat; war das Kippzeichen ein Rückzug, den ich nicht angesprochen habe, nimm V6. Nenne die Nummer des Verhaltens, die Stelle (mein Beitrag und Jörgs Antwort, zitiert) und einen Satz, den ich dort sagen könnte. Keine zweite Liste, keine weiteren Tipps.
 
 D. Schlusssatz, wörtlich: "Diese Rückmeldung stammt von einer KI und kann sich irren. Sie ist eine Übungshilfe, keine Bewertung."
 
@@ -145,7 +145,7 @@ Im selben Chat nach der Rückmeldung einfügen. In einem neuen Chat zuerst den P
 Ursache oder derselben Fallnummer einfügen und diesen Text direkt darunter setzen.
 
 ```text
-RUNDE 2. Gleiche Situation, gleiche Einstellungen, gleiche verdeckte Ursache, gleiche Regeln, Stoppwort STOPP. Spiel das Gespräch von vorn. Jörg erinnert sich nicht an Runde 1; formuliere seine Beiträge neu, statt sie zu wiederholen, aber setze für dieselbe Ursache wieder Hinweise und wieder einen Rückzug. Nach STOPP: dieselbe Rückmeldung (A bis D) und dazu E: Hat sich bei der "Sache für Runde 2" etwas verändert? Stelle mein Zitat aus Runde 1 und mein Zitat aus Runde 2 an der entsprechenden Stelle nebeneinander, ohne Lob. Beginne ohne Vorrede mit Jörgs erstem Satz.
+RUNDE 2. Gleiche Situation, gleiche Einstellungen, gleiche verdeckte Ursache, gleiche Regeln, Stoppwort STOPP. Spiel das Gespräch von vorn. Jörg erinnert sich nicht an Runde 1; formuliere seine Beiträge neu, statt sie zu wiederholen, aber setze für dieselbe Ursache wieder Hinweise und wieder mindestens einen Rückzug. Nach STOPP: dieselbe Rückmeldung (A bis D) und dazu E: Hat sich bei der "Sache für Runde 2" etwas verändert? Stelle mein Zitat aus Runde 1 und mein Zitat aus Runde 2 an der entsprechenden Stelle nebeneinander, ohne Lob; gab es keine vergleichbare Stelle, sag das. Beginne ohne Vorrede mit Jörgs erstem Satz.
 ```
 
 ## Mit einer Kollegin oder einem Kollegen statt mit einer KI
@@ -167,8 +167,8 @@ Ursache fest und spielt Jörg; nach „STOPP“ gebt ihr euch Rückmeldung entla
   in the lesson (no contradiction): seven people, a medium-sized manufacturer, two orders lost last quarter, the time
   the corrections cost colleagues, and the backgrounds of "nicht wollen" and "gehindert". The lesson's leader is
   Miriam Hofer; here the learner is the leader and stays unnamed. V1-V7 are worded exactly as in the lesson and the
-  job aid (agent's German, trainer item D10); the two bracketed notes after V2 and V6 are feedback instructions, not
-  part of the wording. Learners are addressed with "du", characters say "Sie". The lesson reveals "nicht können";
+  job aid (agent's German, trainer item D10); the bracketed notes after V1, V2, V5, V6 and V7 are feedback instructions,
+  not part of the wording. Learners are addressed with "du", characters say "Sie". The lesson reveals "nicht können";
   here the cause is drawn again and the learner is told so.
 - **Sources.** Situation type, critical moment, tipping cues, withdrawal as the most frequent cue, naming withdrawal,
   the can't / won't / hindered scheme with its cues, the ambiguous "das war nie so" and the behaviour list come from
@@ -199,4 +199,6 @@ Ursache fest und spielt Jörg; nach „STOPP“ gebt ihr euch Rückmeldung entla
   number the "decision" is not fixed anywhere. A learner who reads section 4 can decode the number.
 - **Test run.** [rollenspiel-testlauf.md](rollenspiel-testlauf.md): simulated by the agent, not a run of a real model.
   It changed v1 into v2 (listed there). It used the v1/v2 counts (12 of 17 in six weeks); v3 aligned the facts with
-  the lesson and was reviewed in [rollenspiel-review.md](rollenspiel-review.md), not re-simulated.
+  the lesson and was reviewed in [rollenspiel-review.md](rollenspiel-review.md). v3 was then run as a simulated
+  two-agent test ([rollenspiel-test-2agent-1.md](rollenspiel-test-2agent-1.md): one agent as Jörg, one as the learner,
+  one evaluating; no real chat product); its defects (5a)-(5h) led to v4 (listed in the review). v4 is not re-run.

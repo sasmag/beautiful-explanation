@@ -39,7 +39,7 @@ form = "\n".join([
     '<button type="button" class="plain" id="reroll">neue Fallnummer</button></p>',
     radios("schwierigkeit", "Schwierigkeit",
            [("leicht", "leicht"), ("mittel", "mittel"), ("schwer", "schwer")], "mittel",
-           "Wie stark Jörg sich zurückzieht, verteidigt oder zu Nebenthemen abschweift."),
+           "Wie oft und wie hartnäckig Jörg ausweicht. Welche Art überwiegt, legst du darunter fest."),
     radios("ausweichen", "Was bei Jörg überwiegt",
            [("gemischt", "gemischt"), ("Rückzug", "Rückzug"), ("Verteidigung", "Verteidigung"),
             ("Nebenthemen", "Nebenthemen")], "gemischt",
