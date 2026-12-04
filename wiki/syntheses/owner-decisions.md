@@ -72,4 +72,15 @@ notice it (owner: "jemand muss aufmerksam werden"), not a footnote. Consequence 
 artefact with an addressee, not only an internal flag. Rests on [cognitive task analysis and expert
 omission](../concepts/cognitive-task-analysis-and-expert-omission.md).
 
-Still open: 6.3 (whose key is the expert key), 6.4 (persuasion in material about attitudes).
+**6.4 Persuasion in material about attitudes and values.** Three kinds of element are distinguished:
+(1) *explaining* (reasons, evidence, consequences, sourced or marked as assumption), (2) *enabling* (models,
+practice, "you can do this" self-efficacy cues), (3) *persuading* (emotional stories aimed at attitude, social
+pressure, identity appeals, fear, framing). Kinds 1 and 2 are always allowed. Kind 3 is allowed only when visibly
+**labelled, by a platform rule** (not left to each trainer or buyer). Consequence for the generator: it produces no
+kind-3 elements by default; if a trainer adds one, the generator detects it and asks for the label (the same active
+trigger as 6.2). Rests on [intention-behaviour gap and persuasion](../concepts/intention-behaviour-gap-and-persuasion.md)
+and the action-knowledge finding that a "why" works only next to a "how" and a "you can"
+([action knowledge](action-knowledge.md)). The works-council relevance is an assumption, not checked law.
+
+Still open: 6.3 (whose key is the expert key; proposal on the table: each trainer keys their own items with a visible
+rationale, plus a platform-wide floor that never credits answers the evidence shows to be harmful).
