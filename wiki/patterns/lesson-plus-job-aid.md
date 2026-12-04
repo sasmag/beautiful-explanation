@@ -3,7 +3,7 @@ title: Lesson plus job aid
 type: pattern
 tags: [action-knowledge, job-aid, procedure, perform-now, learn-for-later, route-and-map, quick-reference, strategy-catalogue, all-formats]
 sources: [raw/procedural-instructions/atd-design-considerations-for-job-aids.md, raw/procedural-instructions/diataxis-tutorials-and-how-to-guides.md, raw/procedural-instructions/eiriksdottir-catrambone-2011-procedural-instructions-principles-examples.md, raw/how-to-exemplars/lopez-alt-2020-mindscape-cooking-as-and-with-science.md, raw/how-to-exemplars/stevens-2025-writing-recipes-that-teach.md, raw/how-to-exemplars/google-developer-style-guide-procedures.md, raw/how-to-exemplars/evans-2022-pocket-guide-to-debugging.md, raw/how-to-exemplars/slabe-2024-unfamiliar-aed-crossover-simulation.md, raw/how-to-exemplars/burian-2014-emergency-and-abnormal-checklists.md, raw/skill-learning-science/costa-miranda-melo-2022-4cid-meta-analysis.md, raw/skill-learning-science/neck-leuders-reinhold-2025-4cid-professional-development.md]
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Lesson plus job aid
 
@@ -102,6 +102,23 @@ step is explained somewhere; every reason states when it holds. For a strategy c
   lesson anchors.
 - Static: lesson document plus a one-page card or poster; the poster can be the lesson's table of contents.
 - Slides: the deck is the lesson; the aid is a handout or a final slide meant to be printed, never the deck itself.
+
+## Experiment notes (2026-12)
+From [action kit 1](../../experiments/2026-12-action-kit-1/README.md) (one kit, model reviewers only; no user has
+used the aid in a real meeting).
+- **Two artefacts, one route**: [arbeitshilfe.html](../../experiments/2026-12-action-kit-1/arbeitshilfe.html) is one A4
+  page in six blocks (before, phases with one example sentence each, difficult moments, cause check, at the end, after),
+  each row naming its lesson section; the lesson carries reasons, model, pair, drill and errors. Both reviews passed I3.
+- **One page is a hard budget.** The aid fitted on one A4 page only at 9 pt and after text cuts; each draft badge and
+  each review fix competed for the same lines ([review 2](../../experiments/2026-12-action-kit-1/review-2.md), fixes 13
+  and 16). A generator needs a print check in the loop, not after it.
+- **The aid exposed unflagged agent rules** that the lesson had hidden in prose: "in den nächsten Tagen", "jeweils mit
+  Datum", "Dein Gegenüber hat die Vereinbarung selbst gesagt" (the interview says only "zeitnah" and "has the agreement
+  stated"). Compressing to a route turns drafts into rules; badge them on the aid too.
+- **Generic steps stayed generic where the source was thin**: "gehindert: erst prüfen" and "nicht können:
+  unterstützen" are headings, not steps; the agent did not fill them (that would be invented) and sent them to the
+  trainer (D5).
+- **Use before and after, not during, the meeting** is still an assumption; the aid says so in its validity line.
 
 ## Related patterns
 [Do-see-fix step](do-see-fix-step.md) · [Pause-point checklist and trigger card](pause-point-checklist-and-trigger-card.md) ·

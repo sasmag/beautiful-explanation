@@ -8,8 +8,8 @@
      job aid link to (#D1 ... #D17). trainer-pruefbogen.html is generated from this file by build/build_pruefbogen.py
      (python3 -I build/build_pages.py).
      v3 (review 2, fix 1): the check's keys, rationales, option notes, the C5 rubric and the drill resolutions moved to
-     trainer-schluessel.md -> trainer-schluessel.html. Learner pages link only to this sheet, and this sheet names the key
-     file without linking to it, so no learner page is one or two clicks away from the keys.
+     trainer-schluessel.md -> trainer-schluessel.html. Learner pages link only to this sheet, and neither this sheet
+     nor any learner page links to or names the key file (the check's JSON says only "Trainer-Schlüssel, Teil B").
      v3 (review 2, fix 10): exclusive status (radio on screen, "genau eins ankreuzen" on paper), an answer field under
      every item, copy and download of the answers; "Zurück an" is filled from RETURN in build/build_pruefbogen.py by
      whoever sends the kit (no name is invented; blank lines are printed while RETURN is empty).
@@ -26,7 +26,7 @@ Trainer:in noch nicht bestätigt“, bis Sie geantwortet haben. **Bitte zuerst D
 sehen Lernende nach jeder Antwort eine Begründung, die niemand bestätigt hat.
 
 Die Schlüssel des Checks mit Begründungen, das Bewertungsraster der offenen Aufgabe und die Auflösungen der
-Übungsfälle stehen in einer eigenen Datei, dem **Trainer-Schlüssel** (Datei trainer-schluessel.html), die Sie
+Übungsfälle stehen in einer eigenen Datei, dem **Trainer-Schlüssel**, die Sie
 zusammen mit diesem Bogen bekommen. Lernende sehen diesen Bogen, wenn sie auf einen Entwurf-Vermerk klicken; den
 Trainer-Schlüssel verlinkt keine Seite. Bitte geben Sie ihn nicht an Lernende weiter.
 
@@ -68,7 +68,7 @@ L = [Lektion](lektion.html), Abschnitte 1-9; AH = [Arbeitshilfe](arbeitshilfe.ht
 | D9 | AH 1 und 5, L 5, Check C5 | „Übergangszeit“ ohne Länge; AH 5: Übergangszeit und Folgetermin „jeweils mit Datum“ | Wie lang ist eine angemessene Übergangszeit, und wer legt sie fest? | ☐ beantwortet ☐ offen |
 | D10 | L 2, AH 2, 5 und 6, Check | Reihenfolge der fünf Phasen; deutsche Formulierung von V1-V7 und ihre Kurzformen in L 2; Phase 5 und AH 5: „die Vereinbarung nicht selbst formulieren“, „Dein Gegenüber hat die Vereinbarung selbst gesagt“ | Stimmen Reihenfolge und Formulierung? Muss das Gegenüber die Vereinbarung selbst aussprechen? | ☐ bestätigt ☐ geändert ☐ offen |
 | D11 | L 8 | „Keine klare Erwartung genannt“ fehlt in der Fehlergalerie (nicht gewählt; die Regel zu „Das war nie so“ hängt daran) | Ist das ein eigener typischer Fehler? | ☐ ja ☐ nein ☐ offen |
-| D12 | L 5, L 8, AH 1, Check C1 | Warum die drei Fehler naheliegen, frühe Zeichen, was Warten kostet, „Besser“; „in den nächsten Tagen“ / „innerhalb weniger Tage“ für den Termin (das Interview sagt „zeitnah“) | Warum machen Führungskräfte diese Fehler? Woran merkt man sie früh? Was hilft stattdessen? Wie schnell muss der Termin kommen? | ☐ bestätigt ☐ geändert ☐ offen |
+| D12 | L 5, L 8, AH 1, Check C1 | Warum die drei Fehler naheliegen, frühe Zeichen, was Warten kostet, „Besser“; „in den nächsten Tagen“ / „innerhalb weniger Tage“ für den Termin (V1 sagt nur „zeitnah“, im Interview „promptly“) | Warum machen Führungskräfte diese Fehler? Woran merkt man sie früh? Was hilft stattdessen? Wie schnell muss der Termin kommen? | ☐ bestätigt ☐ geändert ☐ offen |
 | D13 | L 6-7, AH 4 | Hinweise je Ursache ohne Rangfolge. Abgrenzung, wenn Hinweise auf zwei Ursachen passen (L 6, Abbildung 5): Verlegenheit und Fragen nach dem Wie sprechen für nicht können, ein prüfbares Hindernis für gehindert | Welcher Hinweis führt am häufigsten in die Irre? Was entscheidet, wenn ein Fall zu zwei Ursachen passt (wie Jörg: neues Tool, nie geschult)? | ☐ beantwortet ☐ offen |
 | D14 | L 9 | eigene Führungskraft, Trainer:in oder Kollegin | Wer soll nach dem ersten echten Gespräch nachfragen? | ☐ bestätigt ☐ geändert ☐ offen |
 | D15 | Check C5; Raster im Trainer-Schlüssel, Teil B | Bewertung nach fünf Verhaltensweisen mit Ankern; Plattform-Untergrenze; keine Bestehensgrenze; drei Beispielantworten | Stimmen Raster und Beispielantworten? Einzelfragen dazu im Trainer-Schlüssel, Teil B. | ☐ bestätigt ☐ geändert ☐ offen |

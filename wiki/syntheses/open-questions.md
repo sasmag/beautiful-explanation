@@ -3,7 +3,7 @@ title: Open questions, contradictions and decisions for the owner
 type: synthesis
 tags: [open-questions, contradictions, decisions, research-gaps, lint]
 sources: []
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Open questions, contradictions and decisions for the owner
 
@@ -279,3 +279,40 @@ ratings; self-assessment for well-defined procedures; SJT validity and instructi
 populations are health care, aviation, software labs and students; leadership, agile and OKR topics are reached only by
 assumption; workplace communication is named as under-studied in the if-then plan meta-analysis; habits and attitudes
 have no evidence for any instructional format on its own.
+
+**Opened by action kit 1 (2026-12-04)**
+
+From building and model-reviewing the first kit ([experiment README](../../experiments/2026-12-action-kit-1/README.md),
+[review 1](../../experiments/2026-12-action-kit-1/review-1.md), [review 2](../../experiments/2026-12-action-kit-1/review-2.md));
+one kit, one expert (the owner), model reviewers only, no learner or trainer has used it.
+
+18. **How long may a kit's lesson be, and when is it split?** The parts the kit adds to a plain unit (thought track,
+    pair, drill, hand-over) took about 1,700 of 3,222 words; the 12-15 minute budget was missed by both reviews and the
+    plan's own cut was not enough. The hub defines the parts but no budget per part, and no rule for splitting into two
+    pages or dropping a part ([knowledge types](../concepts/knowledge-types-for-explanation.md#what-a-generator-should-do-with-this-page)).
+19. **How should a trainer or expert be interviewed by an agent?** Draft-and-select with multi-select drew full
+    agreement on every offered list, so the lists did not discriminate; forced choices and "which cue misleads?" did
+    better (this kit's interview, method note). Untested beyond one owner
+    ([CTA and expert omission](../concepts/cognitive-task-analysis-and-expert-omission.md)).
+20. **What if the expert's situation types share cues?** "Performance dropped at a point in time" (hindered) and "the
+    demands changed, it used to work" (can't) fit the same case; the tie-break the kit uses is the agent's. The drill's
+    surface-swap check does not test overlap between types ([situation-recognition drill](../patterns/situation-recognition-drill.md)).
+21. **Which lints catch test-wise generated keys?** The keyed option was the longest in every item (v1) and the only
+    option asking a question in three of four (v2); a five-word overlap lint missed recognition by meaning
+    ([commit, then compare](../patterns/commit-then-compare-with-expert.md)).
+22. **How does the active trigger avoid leaking and clutter?** Learner badges linked to a sheet that held the keys;
+    the return path needs a real addressee the generator cannot know; badges cost nine tab stops before the first
+    control and space on a one-page job aid. Does a platform field for "answers go to" and a learner-facing gap list
+    solve it (assumption)? (owner decision 6.2)
+23. **How is provenance tracked per sentence?** Rubric I5 failed at the seams: drill verdicts labelled as the expert's,
+    the agent's misdiagnosis ranking inside a caution, a constructed consequence in a heading. A per-sentence source
+    field (interview step, draft item, source, constructed) in the generator's data is untried
+    ([quality rubric I5](../processes/quality-rubric.md#i-action-knowledge-when-the-input-teaches-a-performance)).
+24. **Decision 6.3, two clarifications for the owner.** (a) The floor's evidence shows praise and self-threat make
+    feedback *weaker* (.09 vs .34), not harmful; does the floor cover "weaker" answers? (b) The kit shows the rationale
+    after each check item; the pattern recommends after the block for a check (perceived as fairer in one RCT). Which
+    applies when the check is also practice ([feedback interventions](../concepts/feedback-interventions.md))?
+25. **Does a written thought track with a coping slip help, or only add reading?** The kit's thought track is the
+    second-longest section (568 words) and is agent-constructed; process information raised effort but not transfer in
+    troubleshooting ([modelled performance](../patterns/modelled-performance-with-visible-thinking.md)). Needs the
+    pilot's comparison with the plain unit ([contrast](../../experiments/2026-12-action-kit-1/kontrast.md)).

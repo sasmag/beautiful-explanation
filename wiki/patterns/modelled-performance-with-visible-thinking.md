@@ -3,7 +3,7 @@ title: Modelled performance with visible thinking (two-track)
 type: pattern
 tags: [action-knowledge, modelling, judgement, interpersonal, cognitive-apprenticeship, coping-model, two-track, all-formats]
 sources: [raw/skill-learning-science/collins-brown-holum-1991-cognitive-apprenticeship.md, raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md, raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md, raw/interpersonal-skills/mit-left-hand-column-case.md, raw/motor-tool-and-behaviour/bandura-1977-self-efficacy.md, raw/motor-tool-and-behaviour/ashford-bennett-davids-2006-observational-modeling-meta-analysis.md, raw/decision-and-tacit-knowledge/klein-1995-naturalistic-decision-making-and-rpd.md, raw/decision-and-tacit-knowledge/sullivan-et-al-2014-expert-omissions-in-teaching.md, raw/decision-and-tacit-knowledge/tofel-grehl-feldon-2013-cta-based-training-meta-analysis.md, raw/decision-and-tacit-knowledge/van-gog-paas-van-merrienboer-process-oriented-worked-examples.md, raw/decision-and-tacit-knowledge/klein-borders-2016-shadowbox-training.md, raw/how-to-exemplars/giacomino-2020-peyton-four-step-meta-analysis.md]
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Modelled performance with visible thinking (two-track)
 
@@ -121,6 +121,26 @@ turn without a decision.
 - Static: a script or comic with a thought column or thought bubbles; the learner's left-hand-column worksheet.
 - Slides: dialogue turns on slides with the thought track as a build or in speaker notes; video with a pause per
   decision point if a recording exists.
+
+## Experiment notes (2026-12)
+From [action kit 1](../../experiments/2026-12-action-kit-1/README.md) ("Leistung kritisieren", inherited case; one kit,
+one expert interview, model reviewers only; no reader data).
+- **Two passes worked as planned**: the whole dialogue first (lesson section 3, thought track hidden), then four decision
+  points stepped with the thought track (section 4), using the slots *ich bemerke, ich erkenne, ich will, ich könnte …
+  aber, also, als Nächstes erwarte ich*. Behaviour IDs (V4, V5) sit under each thought, not inside it, as step 6 asks
+  ([lektion.html](../../experiments/2026-12-action-kit-1/lektion.html#s4)).
+- **The coping slip was the part both reviewers kept**: the model starts to play the problem down ("ist ja auch nicht so
+  schlimm"), stops and restates it. Review 2 asked for a slip that fits a years-old problem; the first draft ("nur eine
+  Phase") did not ([review 2](../../experiments/2026-12-action-kit-1/review-2.md), fix 5).
+- **The slots were mostly empty in the expert source, as predicted.** The interview gave choices (name the withdrawal;
+  not press, not pause) but no reasons; the agent's reasons had to be badged separately ("Begründungen: Entwurf (D3)"),
+  and review 2 found one reason that did not fit the option it rejected.
+- **Length**: the thought track is the longest lesson section after the drill (568 of 3,222 words) and repeated
+  dialogue lines; they became one-line excerpts with line numbers. The critical question itself got no thought step,
+  to save length ([review 2](../../experiments/2026-12-action-kit-1/review-2.md), D6 and fix 17).
+- **Commit inside the replay**: step 3 asks what the model notices before revealing it; the learner has already read the
+  line in section 3, so the prompt is partly spoiled (inherent to a replay, accepted by review 2).
+- Whether a written, generated thought track helps learners remains untested ([open questions](../syntheses/open-questions.md) 6.5, 6.25).
 
 ## Related patterns
 [Rules, model, rehearse](rules-model-rehearse.md) · [Good and weak model pair](good-and-weak-model-pair.md) ·

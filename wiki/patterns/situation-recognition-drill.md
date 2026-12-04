@@ -3,7 +3,7 @@ title: Situation-recognition drill
 type: pattern
 tags: [action-knowledge, judgement, situational-knowledge, classification, interleaving, case-library, interpersonal, all-formats]
 sources: [raw/skill-learning-science/de-jong-ferguson-hessler-1996-types-and-qualities-of-knowledge.md, raw/decision-and-tacit-knowledge/klein-1995-naturalistic-decision-making-and-rpd.md, raw/skill-learning-science/schmidt-bjork-1992-new-conceptualizations-of-practice.md, raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md, raw/skill-learning-science/collins-brown-holum-1991-cognitive-apprenticeship.md, raw/decision-and-tacit-knowledge/kahneman-klein-2009-conditions-for-intuitive-expertise.md, raw/decision-and-tacit-knowledge/kolodner-guzdial-case-based-learning-aids.md, raw/non-stem-and-professional-explanation/ncase-adventures-with-anxiety.md, raw/how-to-exemplars/evans-2021-notes-on-building-debugging-puzzles.md]
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Situation-recognition drill
 
@@ -87,6 +87,24 @@ randomly with no more than two of a type in a row.
   review round later in the course.
 - Static: a grid of short cases with types and cues overleaf.
 - Slides: one case per slide, the group votes, then the cue is highlighted on the slide.
+
+## Experiment notes (2026-12)
+From [action kit 1](../../experiments/2026-12-action-kit-1/README.md) (one kit, model reviewers only; no reader data).
+- **Built**: six short constructed cases in six workplaces, interleaved, can't / won't / hindered from the owner's
+  scheme; the learner picks a cause, then sees the deciding cue highlighted in the case text and the resolution
+  ([lektion.html, section 7](../../experiments/2026-12-action-kit-1/lektion.html#s7)). Review 2 lists it among
+  the parts to keep.
+- **The anomaly needs its own answer button.** With only the three type buttons, the ambiguous case ("das war nie so",
+  decidable only after the expectation is set) could not be answered right; a neutral fourth button "noch nicht zu
+  entscheiden" on every case fixed it without giving the case away ([review 1](../../experiments/2026-12-action-kit-1/review-1.md), fix 2).
+- **Resolutions are the agent's, not the expert's.** The expert gave cues per type, not verdicts per case; v1 labelled
+  the resolutions "Einschätzung der erfahrenen Führungskraft". Now "Auflösung", badged, and sent to the trainer (D17).
+- **Types can share cues.** "Dropped at a point in time" (hindered) and "demands changed, it used to work" (can't) fit
+  the model case and one drill case; the surface-swap check in *Generating it from text* does not catch overlap between
+  types. The kit states the tie-break as a draft (D13) ([open questions](../syntheses/open-questions.md) 6.20).
+- **Multi-select elicitation gave non-discriminating cue lists**: the owner accepted every offered cue for every type
+  ([interview](../../experiments/2026-12-action-kit-1/interview.md), method note), so cue lists drafted by a generator
+  and confirmed by multi-select should not be treated as validated.
 
 ## Related patterns
 [Contrasting cases](contrasting-cases.md) (examples and non-examples) · [If-then decision card](if-then-decision-card.md) ·

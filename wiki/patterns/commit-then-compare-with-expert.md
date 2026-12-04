@@ -3,7 +3,7 @@ title: Commit, then compare with the expert
 type: pattern
 tags: [action-knowledge, judgement, decision, shadowbox, situational-judgement, feedback, reflection, all-formats]
 sources: [raw/decision-and-tacit-knowledge/klein-borders-2016-shadowbox-training.md, raw/decision-and-tacit-knowledge/reiser-et-al-2026-feedback-in-online-sjt.md, raw/decision-and-tacit-knowledge/patterson-zibarras-ashworth-2016-sjt-amee-guide.md, raw/decision-and-tacit-knowledge/van-gog-paas-van-merrienboer-process-oriented-worked-examples.md, raw/decision-and-tacit-knowledge/kahneman-klein-2009-conditions-for-intuitive-expertise.md, raw/skill-learning-science/collins-brown-holum-1991-cognitive-apprenticeship.md, raw/skill-learning-science/ericsson-harwell-2019-deliberate-practice-definition.md, raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md, raw/measuring-performance/mcdaniel-2007-sjt-response-instructions-meta-analysis.md, raw/measuring-performance/webster-2020-sjt-validity-medical-selection-meta-analysis.md]
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Commit, then compare with the expert
 
@@ -110,6 +110,24 @@ experience).
 - Static: a booklet with the expert page overleaf; check items with answers at the end of the block.
 - Slides: one decision point per slide, vote, then an expert-rationale slide (one slide per decision point fitted
   ShadowBox's own facilitated format).
+
+## Experiment notes (2026-12)
+From [action kit 1](../../experiments/2026-12-action-kit-1/README.md) (check variant plus one open task; keys drafted by
+the agent from one expert interview; model reviewers only).
+- **Generated keys were test-wise twice.** v1: the keyed option was the longest in every item. v2: the key was the only
+  option that asked for the other person's view in three of four items. Fixed by equal lengths and one asking
+  distractor per item with a built-in cause ([review 2](../../experiments/2026-12-action-kit-1/review-2.md), fix 5). A
+  five-word overlap lint against the lesson missed both; add length and "only option with property X" lints.
+- **Key reachable from the learner side.** Draft badges linked to a trainer sheet that held the keys; the keys now live
+  in a trainer-only file no page links to (review 2, fix 1). Owner decision 6.3's "trainer keys their own items" needs
+  a key store separate from the gap sheet.
+- **Rationale and option-note wording drifted from the expert**: "zuerst ansprechen" implied the name-then-press option the owner had
+  rejected; "most frequent" lost "with new leaders". Rationales and notes need a line-by-line check against the source.
+- **Floor in code**: options matching the platform floor (praise sandwich, judging the person) are never credited and
+  the learner sees why. The evidence behind the floor shows these answers make feedback weaker, not harmful
+  ([feedback interventions](../concepts/feedback-interventions.md)); decision 6.3 says "harmful" ([open questions](../syntheses/open-questions.md) 6.24).
+- **Timing**: the check shows the rationale after each item; step 7 recommends after the block for a check. Untested
+  which is better when the check is also the learner's practice.
 
 ## Related patterns
 [Branching scenario](branching-scenario.md) · [Predict, then reveal](predict-then-reveal.md) ·

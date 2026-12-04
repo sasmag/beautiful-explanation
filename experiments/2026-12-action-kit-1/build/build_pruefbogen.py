@@ -330,7 +330,7 @@ CSS_V3 = r"""
   .ditem .lbl { display: inline; margin-right: 0.35em; }
   .ditem .q { color: var(--ink-head); }
   .ditem fieldset.stat { border: 0; padding: 0; margin: 0.25em 0 0.2em; display: flex; flex-wrap: wrap; gap: 0.1em 1em; align-items: center; }
-  .ditem fieldset.stat legend { float: left; padding: 0; margin-right: 0.6em; }
+  .ditem fieldset.stat legend { padding: 0; margin: 0 0 0.1em; }
   .ditem fieldset.stat label { display: inline-flex; gap: 0.3em; align-items: center; white-space: nowrap; }
   .ditem fieldset.stat input { accent-color: var(--ink-head); margin: 0; }
   .ditem label.ans { display: block; margin-top: 0.2em; }
@@ -340,7 +340,7 @@ CSS_V3 = r"""
   .answers p { margin: 0 0 0.4em; }
   .answers button { font: inherit; color: var(--ink); background: var(--ground); cursor: pointer; border: 1px solid var(--context);
                     border-radius: var(--radius); padding: 0.25em 0.8em; margin-right: 0.5em; }
-  .answers output { display: block; color: var(--ink-soft); margin-top: 0.3em; min-height: 1.3em; }
+  .answers output { display: block; color: var(--ink-soft); margin-top: 0.3em; min-height: 1.3em; text-align: left; font-weight: 400; }
   @media print {
     .dlist:not(.d1) { columns: 2; column-gap: 6mm; }
     .ditem { font-size: 1em; line-height: 1.26; padding: 0.25em 0 0.3em; }
@@ -352,6 +352,7 @@ CSS_V3 = r"""
     .ditem textarea { min-height: 0; height: 3.4em; resize: none; background: #fff; border-color: #888; overflow: hidden; }
     .answers, .js-only { display: none !important; }
     .ck-item { break-inside: auto; }
+    .ck-item p.iq { font-size: 1em; line-height: 1.28; }
     .ck-item table.plain-t tr { break-inside: avoid; }
   }
 """

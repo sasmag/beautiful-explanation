@@ -224,3 +224,155 @@ Places where the kit says more than the expert, or less:
 - The check's honesty: draft marker on every rationale, "Die anderen drei Antworten schaden nicht nachweislich", the
   floor explained with its scope, no pass mark on C5, option lengths equalised.
 - The job aid is a genuine one-page route and prints cleanly.
+
+## Fixes applied
+
+2026-12-04, kit version 3. v2 sources are kept in [versions/v2/](versions/v2/). Order: the fail, then the doubts, then
+the prioritised fixes 1-20. Status per item: **done**, **partly** (with the reason) or **skipped** (with the reason).
+Build: `python3 -I build/build_pages.py` (`64 local links in 6 pages, 0 dead`).
+
+### Fail
+
+- **D6 – partly.** The cuts of fix 6 were made: scene 4 quotes one-line excerpts with line numbers instead of re-quoting
+  lines 5-13; the phase map shows each V-ID with a short label (full text in the `abbr` title and in the job aid); the
+  second D10 badge in figure 1 is gone; "Andere Kipp-Zeichen …" left the withdrawal card and is one sentence below the
+  figure, pointing to job aid block 3. Same measure as this review (no-JS text, details open, cut at the ledger):
+  3,234 -> 3,222 words. The cuts (about 90 words) were used up by additions this review asked for: badges and a
+  constructed-outcome note in scene 5 (fix 4), split reasons in step 3 (fix 12), the cue-overlap caption in scene 6
+  (fix 15). Reaching the plan's ~2,000 words plus drill still means removing drill cases or gallery cards, which both
+  reviews list as worth keeping; that stays an owner decision. Per the fix's fallback the scope line now says "etwa
+  20–25 Minuten mit den Übungen" (18 minutes of reading at 180 words per minute plus commits; not measured with
+  readers). This is above the task's 12-15 minutes.
+
+### Doubts
+
+- **B5 – partly.** Scene 2 lost the "Andere Kipp-Zeichen" paragraph and the long V texts (337 -> 305 words). It still
+  introduces five phases, the withdrawal card and the D6 gap box together; splitting the scene would add length (D6).
+- **B9 – partly.** Scene 5 heading now states the rule (fix 4). The scene-4 skim loss with JS (only step 1's title
+  visible) is **skipped**: the review notes both points survive in scenes 2 and 7, and a summary list of the four step
+  titles would add words against D6.
+- **C9 – done** (fixes 4 and 15).
+- **D2 – done** (fix 8).
+- **E5 – partly.** (a) done (fix 1). (b) accepted by the review as inherent. (c) **skipped**: the scene-5 prompt is still
+  pre-answered by scene 1 and now also by the rule heading. The skim rule (pipeline lessons: titles true without
+  qualifier, the point in the heading) and the commit-before-reveal prompt pull in opposite directions; the heading
+  rule won because fix 4 asks for it and the prompt also asks about Jörg's next sentence, which the heading does not give.
+- **F1 – done** (fixes 2 and 3).
+- **F4 – partly.** Badge and flag tab stops before the first stepper button: 10 -> 9 (Annahme, Quelle, Entwurf,
+  Interview, Interview, D6, D10, konstruiert, D3; plus one ordinary link to the job aid). The rest are the 6.2
+  provenance links (see review 1, F4).
+- **G1 – done.** The stray colon is gone (the D1 cards no longer have a `td.write`; 0 `::before` colons measured in the
+  item blocks at 390 px). The check still needs JavaScript; the lesson now says so where it links to the check (fix 19).
+- **G2 – done** (fix 9). The contrast script reports no text below 4.5:1 on any of the five pages.
+- **I2 – partly.** The generic job-aid steps were not filled in by the agent (that would be new, unsourced content);
+  D5 now asks the trainer what exactly to check for "gehindert", with whom, whether to stop the meeting, and what
+  "unterstützen" means concretely (decision 6.2: the gap goes to the trainer).
+- **I5 – done** (fixes 3, 4, 7, 16).
+- **6.2 – done** (fix 10), with the limit stated there.
+- **6.3 – done** (fixes 1 and 5). The "weaker, not harmful" note is recorded in `pruefung-schluessel.md` (platform floor)
+  as open for the owner; the wiki was not edited here.
+
+### Prioritised fixes
+
+1. **Done.** The check keys, rationales and option notes (Teil A, still generated from `DATA`), the C5 rubric (Teil B)
+   and the drill resolutions (Teil C) moved to a new trainer-only file, `trainer-schluessel.md` ->
+   `trainer-schluessel.html`. `trainer-pruefbogen.html` keeps D1-D17; D1 names the four situations without keys or
+   options, D15 and D17 point to the key file. No page links to the key file, and no learner-reachable page or JSON
+   names its file name (the sheet says "eine eigene Datei, den Trainer-Schlüssel"; the check's JSON says
+   "Trainer-Schlüssel, Teil B"). Per-item trainer questions (C1, C3, C4) are in Teil A, not on the sheet.
+   `build/build_pruefbogen.py` builds both files; README parts table updated.
+2. **Done.** Scope line: "das Gespräch selbst lernst du erst durch Üben mit Rückmeldung [Annahme]. In Studien
+   verändern auch Kommunikationstrainings das Gesprächsverhalten nur in kleinen Schritten [Quelle]." L11 reworded the
+   same way and says the trials' training methods were not visible in what was read; new ledger row L16 (Annahme).
+3. **Done.** C3 note B: "… spricht ihn an, statt auf eine Zusage zu drängen"; C3 rationale: "Bei neuen
+   Führungskräften ist er … das häufigste Zeichen". Mirrored in `pruefung-schluessel.md`; Teil A regenerates.
+4. **Done.** Heading "Derselbe Moment, zwei Antworten: Die erfahrene erkennt an, begründet und bietet eine
+   Übergangszeit an"; figure-4 caption "Konstruiertes Beispiel, auch Jörgs Reaktion" with a D3 badge; the "Folge:" line
+   is now "Im Beispiel: …" with a D3 badge. D3 on the sheet names Jörg's next sentence.
+5. **Done, with one deviation.** C4 key: "Fragen, was bei ihr anders läuft als bei den zwei Kollegen, und an der Frist
+   für die Abschlüsse festhalten." (no "beim Termin"); rationale now uses the interview's "hard to tell from an excuse
+   until checked". The colleague question is in Teil A at C4 (not D1.4 on the sheet, see fix 1). Test-wiseness: one
+   asking distractor per item: C2 C "Fragen, ob ihr … nur die Übung beim Dokumentieren fehlt, und ihr gleich eine
+   Schulung dazu anbieten" (built-in can't), C3 B "Ihn fragen, ob er mit der Frist bis zum Fünften einverstanden ist,
+   und sein Ja gleich als feste Zusage festhalten" (closed question that presses; replaces the old pressing option),
+   C4 D "Fragen, ob ihr die Monatsabschlüsse zu eintönig sind, und ihr anbieten, dafür mehr Auswertungen zu
+   übernehmen" (the review's built-in-cause example). Deviation: C2 C and C4 D replace the two "Schulung buchen"
+   options, so the "can't assumed" distractor now lives only in C2 C. Lengths (key first): C2 D 116 vs 118/122/114;
+   C3 A 113 vs 114/112/116; C4 C 107 vs 106/108/110; the key is not the longest anywhere. Five-word overlap with lesson
+   and job aid: none. Storage key bumped to `kit1-pruefung-v3`.
+6. **Partly** (see D6).
+7. **Done.** Lesson phase 3: "dich rechtfertigen; nicht über die frühere Führungskraft urteilen"; phase 4: "die Ursache
+   vorher festlegen" (as in the job aid).
+8. **Done.** The check's done screen shows a German summary (each situation with the chosen answer and "Antwort aus
+   dem Schlüssel" / "andere Antwort als der Schlüssel" / "fällt unter die Plattform-Regel, nicht angerechnet", the open
+   answer, the comment). The JSON sits in a closed `details` "Technische Daten für deine Trainer:in (Inhalt der
+   Datei)"; its free-text strings (version, feedback note, key status, score note, rubric pointer) are German. The JSON
+   field names stay English (machine-readable; behind the details). Lesson L1 no longer links to `interview.md`.
+9. **Done.** `.cause .entwurf` gets the raised ground and head ink; no text below 4.5:1 in the contrast run.
+10. **Partly.** Every item D1.1-D17 has an exclusive status (radio buttons; "genau eins ankreuzen" in the intro and
+    on screen) and an answer field; on screen the answers persist in the browser and can be copied or downloaded as a
+    text file; without JavaScript the page says "drucken, ausfüllen und zurückgeben"; printed it is 3 A4 pages with
+    answer boxes. Grammar fixed ("einem KI-Assistenten"). **Not done:** a real name, channel and date in "Zurück an":
+    none is known to the agent and inventing one is ruled out. The sheet prints labelled blank lines (Name, E-Mail
+    oder Kanal, Datum), and `RETURN` in `build/build_pruefbogen.py` (named in the README) fills them for whoever sends
+    the kit.
+11. **Done** (see G1).
+12. **Done.** Step 3 now gives each rejected option its own reason ("… Dann hätte ich ein Ja ohne ihn. Oder eine Pause
+    anbieten: Dann bleibt offen, was ihn beschäftigt.") with a badge "Begründungen: Entwurf (D3)"; D3 asks why the
+    trainer rejects pressing and pausing.
+13. **Done, with one wording change.** Line 7: "… raus, auch Ihre. Der Grund ist der, den ich eben genannt habe."
+    ("auch für Ihre" would not fit "Angebote gehen … raus"). Job aid: "Das notiere ich mir, darüber reden wir
+    gesondert."; the "Das war nie so" row reads "… dann beobachten. Wird sie angenommen: wusste es nicht. Wird sie
+    weiter bestritten: Hinweis auf nicht wollen." (shorter than the review's "Nimmt er oder sie es an …", needed to keep
+    one A4 page).
+14. **Done.** Suggestion 1 ends "… nenne meinen Grund und biete eine Übergangszeit an."
+15. **Done.** Heading "… und nennt Hinweise auf jede". The figure-5 caption says the cues can fit the same case (Jörg:
+    the tool came at one point in time, and it used to work) and that embarrassment and questions about the how versus
+    a checkable obstacle then decide; that rule is the agent's, under the D13 badge, and D13 asks it.
+16. **Done.** Job aid block 1 "in den nächsten Tagen" carries D12 (D12 now lists AH 1 and asks how soon; V1 says only
+    "zeitnah"); block 5 carries D10 ("selbst gesagt") and D9 ("jeweils mit Datum"). To keep one page, "nur dafür" was
+    dropped from block 1 ("Eigener Termin" says it).
+17. **Done (second option).** The scene-4 intro says the critical question (lines 2-3) is shown in scene 5. No fifth
+    thought-track step was added (length, D6).
+18. **Done.** Job aid block 3 is titled "Schwierige Momente".
+19. **Done (second option).** The lesson's "Weiter im Kit" says the check needs JavaScript. A static `noscript` form
+    was not built: learners would answer without seeing the rationale after each item (decision 6.3) and the items would
+    exist twice.
+20. **Partly** (see F4).
+
+### Re-check (v3, 2026-12-04, Playwright/Chromium, deviceScaleFactor 1)
+
+Scripts and screenshots: `/tmp/claude-0/-home-user/345a53a8-bfdd-5f60-8fb5-a7f1311f90b7/scratchpad/kit1/fix2/`.
+
+- **Browser.** Lesson, job aid, check, trainer sheet, trainer key at 1280x900 and 390x844, read as viewport slices
+  and contact sheets: 0 console or page errors, 0 elements past the right edge, scroll width equals viewport width.
+- **Keyboard.** Lesson: "Weiter" keeps focus through steps 2-3 and hands it to the step-4 heading; in step 3 line 9 is
+  hidden until the reveal opens with Enter, then shows with the D3 reasons badge; drill buttons work with Space and
+  Enter and focus moves to the answer ("nah dran …" for f1); "Vorschlag übernehmen" fills suggestion 1 with the
+  transition period and focuses the field. Check: focus moves to the new h1 after each screen; radios work with Space.
+  Trainer sheet: one status per item (choosing a second unchecks the first), answers survive a reload, download
+  (`trainer-pruefbogen-kit1_2026-12-04.txt`) and copy work on desktop and phone.
+- **No-JS.** Lesson: all four steps visible, 8 `details`, no JS-only buttons. Job aid, trainer sheet and trainer key
+  readable; the sheet shows the print hint instead of the copy buttons. Check: notice only (as before; the lesson now
+  says so).
+- **Contrast.** No visible text node below 4.5:1 on any page (approximate WCAG ratio against the effective ground).
+- **Print (page.pdf A4).** Job aid: 1 page (first attempt after the fixes ran to 2 pages by one footer line; fixed by
+  printing at 9 pt instead of 9.1 pt and the two text cuts in fixes 13 and 16), rasterised and read, legible.
+  Trainer sheet: 3 pages (D1 cards, then D2-D17 in two columns with answer boxes). Trainer key: 5 pages. Lesson: 13.
+- **Check walk-through (desktop and phone).** Intro validation; C1 C (floor) shows the sandwich platform rule and is
+  not credited; reload mid-item keeps item 2 and its shuffled order; C2 D (key) credited; C3 B (new option) shows the
+  new note "… statt auf eine Zusage zu drängen"; C4 B (floor) shows the person rule, the new key text and rationale;
+  open task accepted; done screen shows the German summary, the JSON is hidden until opened, score 1/4, key status
+  "alle Entwurf"; reload after the end shows the end screen.
+- **Word count.** Lesson 3,222 visible words before the ledger (per scene: 105, 136, 305, 455, 568, 270, 183, 611,
+  313, 276).
+
+### Still open after review 2
+
+- D6: the lesson is ~3,200 words against ~2,000 plus drill, "etwa 20–25 Minuten" against the 12-15 the task set
+  (owner decision: cut drill cases or gallery cards, or accept the length).
+- 6.2: "Zurück an" needs a real name, channel and date from whoever sends the kit (`RETURN` in the builder).
+- 6.3: whether the platform floor covers "weaker" (what the evidence shows) or only "harmful" (the decision's wording).
+- E5 (c) and the scene-4 skim loss: left as they are, reasons above.
+- All trainer items D1-D17, the four keys (now with three new distractors and a new C4 key) and the C5 rubric are
+  unconfirmed. H1-H4 not checkable before a pilot.

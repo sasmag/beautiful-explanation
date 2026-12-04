@@ -3,7 +3,7 @@ title: Good and weak model pair
 type: pattern
 tags: [action-knowledge, modelling, interpersonal, contrast, negative-models, minimal-pair, all-formats]
 sources: [raw/interpersonal-skills/baldwin-1992-positive-and-negative-models.md, raw/skill-learning-science/taylor-russ-eft-chan-2005-behavior-modeling-training.md, raw/skill-learning-science/van-gog-rummel-2010-example-based-learning.md, raw/interpersonal-skills/fukkink-trienekens-kramer-2011-video-feedback-meta-analysis.md, raw/interpersonal-skills/heritage-2007-some-vs-any-unmet-concerns.md, raw/interpersonal-skills/stokoe-carm-conversation-analytic-role-play-method.md, raw/interpersonal-skills/pilnick-2018-conversation-analysis-role-play-simulation-review.md, raw/interpersonal-skills/kron-2017-mpathic-vr-virtual-human-rct.md, raw/how-to-exemplars/manske-2019-four-components-of-nvc.md]
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Good and weak model pair
 
@@ -103,6 +103,22 @@ both are labelled as constructed. Minimal pairs only with a source for the effec
   hover a label to see the rule.
 - Static: two columns on one spread, labels in the margin.
 - Slides: weak version, good version, then a build that adds the labels; a minimal pair fits one slide.
+
+## Experiment notes (2026-12)
+From [action kit 1](../../experiments/2026-12-action-kit-1/README.md) (one kit, model reviewers only; no reader data).
+- **Built as specified**: same opening line, weak and experienced answer side by side; the weak answer judges the
+  predecessor and gives no reason (a real temptation from the interview's errors), the experienced one acknowledges,
+  gives a reason and offers a transition period; "Was unterscheidet die beiden?" before the V3/V4/V7 labels
+  ([lektion.html, section 5](../../experiments/2026-12-action-kit-1/lektion.html#s5)).
+- **Step 4 (consequence in the other person's next turn) invents content.** The interview names "you have only been here
+  three months" as a tipping cue, not as the consequence of judging the predecessor; the first version stated it as a
+  consequence in the heading. Review 2 required a badge and the word "Im Beispiel" ([review 2](../../experiments/2026-12-action-kit-1/review-2.md), fix 4).
+  A generator should mark the other person's reaction as constructed unless the source reports it.
+- **Rule-stating heading vs comparison prompt**: the heading that states the difference (skim rule) answers the prompt
+  below it; the kit kept the heading and accepted the spoiled prompt (review 2, E5). Same conflict as on prompted
+  pages of the first build ([predict, then reveal](predict-then-reveal.md#experiment-notes-2026-12)).
+- **Evidence caveat surfaced in the contrast**: the 48% vs 16% figure often attached to this pattern (rubric I7) is for
+  comparing two cases with the same principle, not a good-weak pair ([kontrast](../../experiments/2026-12-action-kit-1/kontrast.md)).
 
 ## Related patterns
 [Contrasting cases](contrasting-cases.md) · [Modelled performance with visible thinking](modelled-performance-with-visible-thinking.md) ·
