@@ -1,11 +1,14 @@
-"""Build trainer-pruefbogen.html (printable, two A4 pages) from trainer-pruefbogen.md (single source for the content).
+"""Build trainer-pruefbogen.html (printable A4: pages 1-2 questions, from page 3 appendix) from trainer-pruefbogen.md.
 
-    python3 -I build/build_pruefbogen.py
+    python3 -I build/build_pruefbogen.py      (or build/build_pages.py, which also checks links)
 
-Parses the markdown of the trainer sheet (header lines, sections, pipe tables), renders the D1 table as cards with
-answer lines and the other tables as tables, then inlines fonts and the page system with the shared inline.py.
+Parses the markdown of the trainer sheet (header lines, sections, pipe tables), renders the D-tables as lists with
+status boxes and other tables (no Status column) as plain tables, fills {{ANHANG_A}} with the four check items read
+from DATA in pruefung.src.html (so the trainer sees the learners' exact wording), then inlines fonts and the page
+system with the shared inline.py. v2: review 1 fixes 1, 3, 7, 9.
 """
 import html
+import json
 import os
 import re
 import subprocess
@@ -16,6 +19,33 @@ KIT = "/home/user/beautiful-explanation/experiments/2026-12-action-kit-1"
 SHARED = "/home/user/beautiful-explanation/experiments/2026-12-first-four/shared"
 
 md = open(f"{KIT}/trainer-pruefbogen.md", encoding="utf-8").read()
+_src = open(f"{KIT}/pruefung.src.html", encoding="utf-8").read()
+_m = re.search(r"\nconst DATA = (\{.*?\n\});", _src, re.S)
+DATA = json.loads(subprocess.run(["node", "-e", "const DATA = " + _m.group(1) + "; process.stdout.write(JSON.stringify(DATA));"],
+                                 capture_output=True, text=True, check=True).stdout)
+FLOOR_NAME = {"sandwich": "Lob-Sandwich", "person": "Urteil über die Person"}
+
+
+def anhang_a():
+    out = []
+    for n, it in enumerate(DATA["items"], 1):
+        out.append(f'<div class="ck-item" id="A-{it["id"]}"><h3>{it["id"]} · Situation {n}</h3>')
+        out.append('<p class="stem">' + " ".join(html.escape(s) for s in it["stem"]) + "</p>")
+        out.append('<table class="plain-t"><thead><tr><th class="l">Antwort</th><th class="t">Wortlaut</th>'
+                   '<th class="n">Hinweis nach dieser Wahl</th></tr></thead><tbody>')
+        for letter, text in it["options"]:
+            if letter == it["key"]:
+                lab, note = f"<b>{letter}</b> Schlüssel-Entwurf", "– (Lernende sehen die Begründung)"
+            else:
+                lab, note = letter, html.escape(it["notes"].get(letter, ""))
+                if letter in it["floor"]:
+                    lab += f' · nie gewertet ({FLOOR_NAME[it["floor"][letter]]})'
+            out.append(f'<tr><th class="l" data-h="Antwort">{lab}</th><td class="t" data-h="Wortlaut">{html.escape(text)}</td>'
+                       f'<td class="n" data-h="Hinweis nach dieser Wahl">{note}</td></tr>')
+        out.append("</tbody></table>")
+        out.append(f'<p class="why"><b>Begründung, die alle sehen:</b> {html.escape(it["rationale"])}</p></div>')
+    return "\n".join(out)
+
 md = re.sub(r"<!--.*?-->", "", md, flags=re.S)
 
 
@@ -107,12 +137,21 @@ for head, items in sections:
         continue
     m = re.match(r"(D\d+)\b", head)
     sid = m.group(1) if m else re.sub(r"\W+", "-", head.lower()).strip("-")
-    out.append(f'<section id="s-{sid}" class="sec">')
+    out.append(f'<section id="s-{sid}" class="sec{" appendix-start" if head.startswith("Anhang A") else ""}">')
     h = inline(head).replace(" · ", ' <span class="dot">·</span> ')
     out.append(f'<h2{" id=" + chr(34) + sid + chr(34) if m and sid != "D2" else ""}>{h}</h2>')
     for it in items:
-        if it[0] == "p":
+        if it[0] == "p" and it[1].strip() == "{{ANHANG_A}}":
+            out.append(anhang_a())
+        elif it[0] == "p":
             out.append(f"<p>{inline(it[1])}</p>")
+        elif it[0] == "table" and "Status" not in it[1]:
+            hdr, rows = it[1], it[2]
+            out.append('<table class="plain-t rub"><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in hdr) + "</tr></thead><tbody>")
+            for r in rows:
+                out.append("<tr>" + "".join((f'<th data-h="{html.escape(hdr[k])}">' if k == 0 else f'<td data-h="{html.escape(hdr[k])}">')
+                                            + inline(c) + ("</th>" if k == 0 else "</td>") for k, c in enumerate(r)) + "</tr>")
+            out.append("</tbody></table>")
         elif it[0] == "table":
             hdr, rows = it[1], it[2]
             d1 = sid == "D1"
@@ -163,7 +202,7 @@ CSS = r"""
   .card h3 { font-size: 0.95rem; line-height: 1.35; margin: 0 0 0.4em; }
   .card h3 .nr { display: inline-block; font-size: 0.8rem; border: 1px solid var(--ink-head); border-radius: var(--radius); padding: 0 0.3em; margin-right: 0.2em; }
   .card p { font-size: 0.86rem; line-height: 1.4; margin: 0 0 0.35em; }
-  .card p.key { border-left: 3px dashed var(--accent); padding-left: 0.45em; }
+  .card p.key { border-left: 3px dashed var(--ink-head); padding-left: 0.45em; }
   .card p.write { border-bottom: 1px solid var(--context); padding-bottom: 2.4em; margin-top: 0.4em; }
   .st { display: inline-flex; align-items: center; gap: 0.3em; margin-right: 0.9em; white-space: nowrap; font-size: 0.86rem; }
   .box { flex: none; display: inline-block; width: 0.85em; height: 0.85em; border: 1.2px solid var(--ink-head); border-radius: 2px; }
@@ -197,7 +236,17 @@ CSS = r"""
   table.dlist td.sit, table.dlist td.key, table.dlist td.oth, table.dlist td.why { width: auto; margin-top: 0.1em; }
   table.dlist td.sit::before, table.dlist td.key::before, table.dlist td.oth::before, table.dlist td.why::before, table.dlist.single td.where::before { content: attr(data-h) ": "; font-size: 0.9em; font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft); }
   table.dlist.single td.where { display: block; margin: 0; font-weight: 400; color: var(--ink); }
-  table.dlist.d1 td.key { border-left: 3px dashed var(--accent); padding-left: 0.4em; }
+  table.dlist.d1 td.key { border-left: 3px dashed var(--ink-head); padding-left: 0.4em; }
+  /* Appendix: plain tables (no status column) and the four check items from pruefung.src.html */
+  .ck-item { margin: 0 0 1em; break-inside: avoid; }
+  .ck-item h3 { font-size: 1em; margin: 0.8em 0 0.2em; }
+  .ck-item p.stem, .ck-item p.why { font-size: 0.9rem; line-height: 1.45; margin: 0 0 0.4em; }
+  table.plain-t { width: 100%; border-collapse: collapse; font-size: 0.84rem; line-height: 1.38; margin: 0.3em 0 0.6em; }
+  table.plain-t th, table.plain-t td { text-align: left; vertical-align: top; padding: 0.3em 0.5em 0.35em 0; border-top: 1px solid var(--rule); }
+  table.plain-t thead th { font-size: 0.74rem; font-weight: 400; color: var(--ink-soft); font-variant-caps: all-small-caps; letter-spacing: 0.05em; border-top: 0; }
+  table.plain-t tbody th { font-weight: 400; color: var(--ink-head); }
+  table.plain-t th.l { width: 8.5em; } table.plain-t .n { width: 40%; }
+  table.rub th:first-child { width: 17%; } table.rub tbody th { font-weight: 700; }
   table.dlist.d1 td.write { border-bottom: 1px solid var(--context); padding-bottom: 1.8em; margin-top: 0.2em; }
   table.dlist.d1 td.write .lbl { display: block; }
   table.dlist.d1 th.nr { display: inline; }
@@ -214,6 +263,11 @@ CSS = r"""
     table.items tr { border-top: 1px solid var(--rule); padding: 0.4em 0; }
     table.items th, table.items td { border-top: 0; padding: 0.08em 0; }
     table.items td::before { content: attr(data-h) ": "; font-size: 0.74rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft); }
+    table.plain-t, table.plain-t tbody, table.plain-t tr, table.plain-t th, table.plain-t td { display: block; width: auto !important; }
+    table.plain-t thead { display: none; }
+    table.plain-t tr { border-top: 1px solid var(--rule); padding: 0.35em 0; }
+    table.plain-t th, table.plain-t td { border-top: 0; padding: 0.05em 0; }
+    table.plain-t td::before { content: attr(data-h) ": "; font-size: 0.74rem; font-variant-caps: all-small-caps; letter-spacing: 0.05em; color: var(--ink-soft); }
   }
   @page { size: A4; margin: 8mm 9mm 7mm; }
   @media print {
@@ -253,6 +307,12 @@ CSS = r"""
     .card p.write .lbl { display: block; }
     .foot { font-size: 0.92em; margin-top: 0.2em; padding-top: 0.2em; }
     a { text-decoration: none; }
+    .appendix-start { break-before: page; }
+    .ck-item p.stem, .ck-item p.why, table.plain-t { font-size: 1em; line-height: 1.28; }
+    table.plain-t th, table.plain-t td { padding: 0.18em 0.4em 0.2em 0; }
+    table.plain-t tr { break-inside: avoid; }
+    .ck-item { margin-bottom: 0.5em; }
+    .ck-item h3 { margin-top: 0.4em; }
   }
 """
 
@@ -263,7 +323,7 @@ page = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trainer-Prüfbogen: Kit „Leistung kritisieren“, Beispiel 1</title>
 <!-- Part D of action kit 1 (plan.md, section 3D). GENERATED from trainer-pruefbogen.md by build/build_pruefbogen.py:
-     edit the markdown and run  python3 -I build/build_pruefbogen.py . Anchors #D1 ... #D16 are the targets of the
+     edit the markdown and run  python3 -I build/build_pages.py . Anchors #D1 ... #D17 are the targets of the
      "Entwurf - Trainer:in prüft (Dn)" badges in the lesson and the job aid. Fonts and page system inlined from
      experiments/2026-12-first-four/shared/. -->
 <link rel="stylesheet" href="{SHARED}/fonts.css" data-inline>
@@ -275,7 +335,7 @@ page = f"""<!DOCTYPE html>
 <p class="kicker">Kit „Leistung kritisieren“ · Teil D · Trainer-Prüfbogen</p>
 <h1>{inline(title)}</h1>
 <p class="meta">{meta_html}</p>
-<p class="tools"><button type="button" onclick="window.print()">Drucken (zwei Seiten A4)</button></p>
+<p class="tools"><button type="button" onclick="window.print()">Drucken (A4; Seiten 1–2 Fragen, danach Anhang)</button></p>
 {"".join(out)}
 </main>
 </body>

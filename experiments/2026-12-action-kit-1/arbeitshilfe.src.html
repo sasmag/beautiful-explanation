@@ -13,6 +13,8 @@
   gehindert = c3 (bluish green); c4/c5 are the leader and employee voices in the lesson and do not occur here.
   Phases, example sentences and next steps per cause follow the lesson's phase map (scene 2) and table (scene 7).
   "Entwurf" badges spend no hue (dashed border, like flag-assumption).
+  Build: python3 -I build/build_pages.py (inlines, then checks every local link and anchor).
+  v2 (2026-12-04): fixes from review-1.md applied; v1 source in versions/v1/.
 -->
 <link rel="stylesheet" href="../2026-12-first-four/shared/fonts.css" data-inline>
 <link rel="stylesheet" href="../2026-12-first-four/shared/page-system.css" data-inline>
@@ -187,7 +189,7 @@
     <h1>Leistung ansprechen, die lange niemand angesprochen hat</h1>
     <p class="trigger">Für das Gespräch über eine Leistung, die deine Vorgängerin oder dein Vorgänger lange hingenommen
       hat, und die Frage, die dann oft früh kommt: <q>Warum ist das plötzlich ein Problem?</q></p>
-    <p class="validity"><strong>Beruht auf der Erfahrung einer erfahrenen Führungskraft (Interview), nicht auf
+    <p class="validity"><strong>Beruht auf dem Interview mit einer erfahrenen Führungskraft, nicht auf
       Studien. Felder mit „Entwurf“ prüft deine Trainer:in.</strong> Zum Vor- und Nachbereiten. Beispielsätze zeigen
       die Richtung, kein Skript. <span class="lref"></span>Teil der Lektion, der es zeigt.</p>
     <p class="tools js-only"><button type="button" onclick="window.print()">Drucken (eine Seite A4)</button></p>
@@ -204,13 +206,13 @@
       </ul>
       <ul class="check">
         <li><input type="checkbox" aria-label="erledigt"><span>Dein Grund für den Maßstab, in einem Satz. <span class="v">V4</span></span></li>
-        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit: bis wann? <span class="v">V7</span> <a class="entwurf" href="trainer-blatt.html#D9">Entwurf<span class="long"> – Trainer:in prüft</span> (D9)</a></span></li>
+        <li><input type="checkbox" aria-label="erledigt"><span>Übergangszeit: bis wann? <span class="v">V7</span> <a class="entwurf" href="trainer-pruefbogen.html#D9">Entwurf<span class="long"> – Trainer:in prüft</span> (D9)</a></span></li>
       </ul>
     </div>
   </section>
 
   <section id="s-phasen" aria-labelledby="h-phasen">
-    <h2 id="h-phasen"><span class="n">2</span>Ablauf in fünf Phasen <a class="lref" href="lektion.html#s2">Fünf Phasen</a> <a class="entwurf" href="trainer-blatt.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
+    <h2 id="h-phasen"><span class="n">2</span>Ablauf in fünf Phasen <a class="lref" href="lektion.html#s2">Fünf Phasen</a> <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
     <table class="route phases">
       <colgroup><col class="c-name"><col class="c-say"><col class="c-care"></colgroup>
       <thead><tr><th scope="col">Phase</th><th scope="col">Zum Beispiel</th><th scope="col">Achte darauf</th></tr></thead>
@@ -222,7 +224,7 @@
         </tr>
         <tr>
           <th scope="row"><span class="num">2</span>Die Beobachtung liegt auf dem Tisch <span class="v">V2</span></th>
-          <td><span class="bsp">zum Beispiel</span><q>In den letzten vier Wochen gingen neun von vierzehn Angeboten erst nach vier bis sechs Tagen raus. Vereinbart sind zwei.</q></td>
+          <td><span class="bsp">zum Beispiel</span><q>In den letzten vier Wochen gingen neun von vierzehn Angeboten erst nach vier bis sechs Tagen raus.</q></td>
           <td class="care">Ohne Lob davor und danach. Kein Urteil über die Person (<q>unzuverlässig</q>).</td>
         </tr>
         <tr>
@@ -238,7 +240,7 @@
         <tr>
           <th scope="row"><span class="num">5</span>Die Vereinbarung ist ausgesprochen <span class="v">V7</span></th>
           <td><span class="bsp">zum Beispiel</span><q>Was nehmen Sie sich vor, und bis wann?</q></td>
-          <td class="care">Dein Gegenüber formuliert sie, nicht du. Nicht ohne Folgetermin auseinandergehen.</td>
+          <td class="care">Nicht ohne Folgetermin auseinandergehen. Dein Gegenüber formuliert sie, nicht du. <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></td>
         </tr>
       </tbody>
     </table>
@@ -267,17 +269,19 @@
         <tr>
           <th scope="row">Verteidigung, Gegenangriff
             <span class="cue-ex"><q>Sie sind gerade mal drei Monate hier.</q></span></th>
-          <td><b>Den Einwand stehen lassen, zurück zur Beobachtung.</b> <a class="entwurf" href="trainer-blatt.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a> <a class="lref" href="lektion.html#s5">Zwei Antworten</a></td>
+          <td><b>Den Einwand stehen lassen, zurück zur Beobachtung.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a><br>
+            <span class="bsp">zum Beispiel</span><q>Stimmt, ich bin neu. Mir geht es um die neun Angebote.</q></td>
         </tr>
         <tr>
           <th scope="row">Nebenthemen
             <span class="cue-ex">Vertrieb, Abläufe, andere, die auch nicht liefern</span></th>
-          <td><b>Notieren, zurück zum Thema.</b> <a class="entwurf" href="trainer-blatt.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a></td>
+          <td><b>Notieren, zurück zum Thema.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a><br>
+            <span class="bsp">zum Beispiel</span><q>Das schreibe ich mir auf, dazu reden wir gesondert. Jetzt zu Ihren Angeboten.</q></td>
         </tr>
         <tr>
           <th scope="row">Du selbst rechtfertigst oder relativierst
             <span class="cue-ex"><q>Ist ja nicht so schlimm.</q> <q>Ich muss das nur weitergeben.</q></span></th>
-          <td><b>Anhalten und sagen, was du meinst: deinen Grund, in einem Satz.</b> <a class="entwurf" href="trainer-blatt.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
+          <td><b>Anhalten und sagen, was du meinst: deinen Grund, in einem Satz.</b> <a class="entwurf" href="trainer-pruefbogen.html#D4">Entwurf<span class="long"> – Trainer:in prüft</span> (D4)</a> <a class="lref" href="lektion.html#s4">Denkspur</a></td>
         </tr>
       </tbody>
     </table>
@@ -292,7 +296,7 @@
           <li>Haben sich die Anforderungen geändert (neues Werkzeug, mehr Komplexität), und früher ging es?</li>
           <li>Fragt er oder sie nach dem Wie, eher verlegen als abwehrend?</li>
         </ul>
-        <p class="next"><b>Dann:</b> unterstützen (zeigen lassen, üben, Hilfe vereinbaren). Die Erwartung bleibt. <a class="entwurf" href="trainer-blatt.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
+        <p class="next"><b>Dann:</b> unterstützen (zeigen lassen, üben, Hilfe vereinbaren). Die Erwartung bleibt. <a class="entwurf" href="trainer-pruefbogen.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
       </div>
       <div class="cause w">
         <h3>nicht wollen</h3>
@@ -300,7 +304,7 @@
           <li>Bestreitet er oder sie die Erwartung, auch nachdem du sie klar gesagt hast?</li>
           <li>Liefert er oder sie gut bei Aufgaben, die er oder sie mag?</li>
         </ul>
-        <p class="next"><b>Dann:</b> die Erwartung halten und wiederholen, was bis wann gilt. <a class="entwurf" href="trainer-blatt.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
+        <p class="next"><b>Dann:</b> die Erwartung halten und wiederholen, was bis wann gilt. <a class="entwurf" href="trainer-pruefbogen.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
       </div>
       <div class="cause g">
         <h3>gehindert</h3>
@@ -308,7 +312,7 @@
           <li>Nennt er oder sie Hindernisse, die sich prüfen lassen?</li>
           <li>Haben andere in derselben Rolle ähnliche Probleme?</li>
         </ul>
-        <p class="next"><b>Dann: erst prüfen</b> (sonst kaum von einer Ausrede zu unterscheiden); ist das Hindernis echt, beseitigen. <a class="entwurf" href="trainer-blatt.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
+        <p class="next"><b>Dann: erst prüfen</b> (sonst kaum von einer Ausrede zu unterscheiden); ist das Hindernis echt, beseitigen. <a class="entwurf" href="trainer-pruefbogen.html#D5">Entwurf<span class="long"> – Trainer:in prüft</span> (D5)</a></p>
       </div>
     </div>
   </section>
@@ -326,7 +330,7 @@
   </section>
 
   <section id="s-danach" aria-labelledby="h-danach">
-    <h2 id="h-danach"><span class="n">6</span>Danach: abhaken, was du getan hast; eins fürs nächste Mal wählen <a class="lref" href="lektion.html#s9">Wenn-dann-Sätze</a> <a class="entwurf" href="trainer-blatt.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
+    <h2 id="h-danach"><span class="n">6</span>Danach: abhaken, was du getan hast; eins fürs nächste Mal wählen <a class="lref" href="lektion.html#s9">Wenn-dann-Sätze</a> <a class="entwurf" href="trainer-pruefbogen.html#D10">Entwurf<span class="long"> – Trainer:in prüft</span> (D10)</a></h2>
     <ol class="vlist">
       <li><input type="checkbox" aria-label="V1 getan"><span class="v">V1</span><span>Spricht es zeitnah an, in einem eigenen Termin.</span></li>
       <li><input type="checkbox" aria-label="V2 getan"><span class="v">V2</span><span>Nennt konkrete Beobachtungen zum Verhalten, ohne Lob-Sandwich.</span></li>
@@ -342,12 +346,12 @@
   </div>
 
   <p class="open"><b>Noch nicht auf dieser Seite, deine Trainer:in ergänzt es:</b> Was tun, wenn dein Gegenüber
-    weint oder laut wird <a class="entwurf" href="trainer-blatt.html#D6">D6</a>, wenn die Ursache privat ist <a class="entwurf" href="trainer-blatt.html#D7">D7</a>,
-    wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts ändert <a class="entwurf" href="trainer-blatt.html#D8">D8</a>?</p>
+    weint oder laut wird <a class="entwurf" href="trainer-pruefbogen.html#D6">D6</a>, wenn die Ursache privat ist <a class="entwurf" href="trainer-pruefbogen.html#D7">D7</a>,
+    wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts ändert <a class="entwurf" href="trainer-pruefbogen.html#D8">D8</a>?</p>
 
   <footer>
-    <p>Kit „Leistung kritisieren“, Beispiel 1 · Arbeitshilfe v1, 4.12.2026 · Beispiele erfunden (Fall der Lektion) ·
-      D-Nummern: Trainer-Blatt · Literata, SIL OFL</p>
+    <p>Kit „Leistung kritisieren“, Beispiel 1 · Arbeitshilfe v2, 4.12.2026 · Beispiele erfunden (Fall der Lektion) ·
+      D-Nummern: Trainer-Prüfbogen · Literata, SIL OFL</p>
   </footer>
 
 </main>
