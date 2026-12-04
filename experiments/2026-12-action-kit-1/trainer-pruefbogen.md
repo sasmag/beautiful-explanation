@@ -8,7 +8,8 @@
 <!-- Part D of action kit 1 (plan.md, section 3D): the active trigger of owner decision 6.2. Items D1-D14 from the plan,
      D15 (rubric of the open task, new with pruefung-schluessel.md) and D16 (role play, suggested in
      rollenspiel-prompt.md) added. Item numbers are the anchors the lesson and the job aid link to (#D1 ... #D16).
-     Keep trainer-pruefbogen.html in step with this file. -->
+     trainer-pruefbogen.html is generated from this file: python3 -I build/build_pruefbogen.py (print: two A4 pages,
+     checked 2026-12-04). Location abbreviations L = Lektion, AH = Arbeitshilfe. -->
 
 Das Kit beruht auf einem Interview mit einer erfahrenen Führungskraft. Wo das Interview nichts sagt, steht ein
 **Entwurf** des Autors, markiert mit „Entwurf – Trainer:in prüft (D…)“, im Check mit „Schlüssel: Entwurf, vom Trainer
