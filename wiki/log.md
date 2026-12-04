@@ -161,3 +161,17 @@ most the declarative stage of a skill, so the output is a kit (show, train, aid,
 written or generated explanation of action knowledge on its own. Lint of all pages dated 2026-12-03 (242): no dead
 links, anchors or sources: paths; no orphans. Fixed an unsupported "Bandura-based" attribution in
 strand-interpersonal-skills.md (the Fukkink note names Dowrick and Hosford).
+
+## [2026-12-04] synthesis | Action kit 1 built: "Leistung kritisieren" (inherited case)
+
+First worked-example kit for action knowledge (owner decision 6.1), in
+[experiments/2026-12-action-kit-1/](../experiments/2026-12-action-kit-1/README.md): owner interview, plan, lesson,
+job aid (one A4 page), check with draft SJT keys and an open next-turn task, trainer sheet D1–D17 (active trigger,
+decision 6.2), German contrast note against a plain "unit plus check", and part F, a copy-paste AI role-play prompt
+(owner request). Two independent reviews of the kit, one of the role play. Three simulated two-agent role-play runs
+(won't ×2, hindered) drove the prompt from v3 to v5: facts aligned with the lesson, a defined "klare Ansage",
+withdrawal vs reluctant agreement, pretext checking, learner relativising as a tipping point, V7 per part. Two
+feedback defaults are set pending owner/trainer decision (D11: standard never stated → C = V4; D16: indirect
+predecessor criticism caps V3). Lessons filed as experiment notes on five pattern pages and open questions 6.18–6.25.
+Not yet done: a real chat-model run, a human pilot, trainer confirmation of D1–D17; lesson length (about 3,200
+words) is still over the 12–15-minute budget.

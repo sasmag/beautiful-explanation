@@ -114,3 +114,39 @@ equal the md blocks; `node build/check.js` (desktop, mobile, no clipboard API, n
 section-5 lines intact, copy works, 0 px overflow, no console errors or requests); `node build/paste.js` (fallback
 paste identical). Not re-run as a simulation; the test's coverage gap (naming the withdrawal and its persistence on
 "mittel") is still open: the next run should continue 3-4 turns after the first withdrawal.
+
+## v5 changes (after two-agent test 2)
+
+Source: [rollenspiel-test-2agent-2.md](rollenspiel-test-2agent-2.md) (simulated, v4 prompt; run A case 3815 "nicht
+wollen", mittel, gemischt; run B case 4826 "gehindert", schwer, gemischt; defects N1-N6 in each run's evaluation). v4
+kept as `versions/v4/rollenspiel-prompt.md` and `versions/v4/rollenspiel.template.html`. V1-V7 wording unchanged
+(checked against the job aid); all changes are rules around them or bracketed feedback notes.
+
+| Defect | Change in v5 |
+|---|---|
+| A-N1 Jörg disputed the two days when they came only as a question | Section 5 defines "die klare Ansage": the two working days stated as the leader's expectation, a statement, not a question. Before it Jörg may question the topic in general ("nie verlangt", Stammkunden) but does not dispute the two-day figure; a mere question gets an evasive answer (neither dispute nor agreement). The "nicht wollen" cue now reads "bestreitet nach der klaren Ansage die zwei Tage". |
+| A-N2, B-N4 "gemischt" without side topics; side-topic example "Kollegen, die auch nicht liefern" collided with the "gehindert" cue | "gemischt": all three kinds, none more frequent than withdrawal, and by Jörg's fifth turn at least one side topic and one defence ("by mid-conversation" made countable). Side topics are defined as unrelated to any cause, examples "Urlaubsplanung" and "der Außendienst sagt Kunden Termine zu, ohne zu fragen"; the colliding example removed. |
+| B-N4 "zwei Rückzüge" ambiguous | Several withdrawals are separate episodes with an open exchange between them; playing it down when it is named belongs to the same episode. |
+| B-N5 cue cap exceeded; A-N6 repeated pretext | Two to four cues in total, the opening-up turn included (it alone may hold several); a repeated cue counts once. |
+| A-N3, B-N2 V7 labels in the first person; confirmation had no slot; "Was vs Maßstab" muddled | Labels "von Jörg ausgesprochen / von Jörg in einem ganzen Satz bestätigt (zählt als seins) / nur von dir vorgeschlagen / fehlt"; for "Was": meets the standard? ja / nein / unsicher with one reason sentence. Section 7 opening: du-form also in labels ("dein Beitrag", not "mein Beitrag"). |
+| B-N1 V5 floor hit correct handling of a real obstacle; Jörg's own limit missed | "Ungeprüft": neither asked for an example nor committed to check; asked and committed counts as geprüft; committing to fix the circumstance is not a check. Limits Jörg sets himself ("bei X hakt es nicht") count as such circumstances. B's "gehindert" question refers to V5's definition. |
+| A-N4 learner relativising not caught | B (every cause): "Habe ich den Maßstab gesenkt oder etwas zurückgenommen, um Zustimmung zu bekommen? (Zitat oder 'nein')". C: the learner relativising or taking something back counts as a tipping point. |
+| B-N3 C gave two sentences; C could not reach a never-stated standard | C asks for "genau einen Satz". **Default (agent, owner/trainer decision open, D11):** if the clear statement never came, C picks V4, because without it neither "das war nie so" nor the cause can be resolved; the place is Jörg's "nie verlangt" and the learner's next turn. V4's note asks whether the clear statement came, with a quote (no extra cap). |
+| A-N5 indirect criticism of the predecessor | **Default (agent, owner/trainer decision open, D16):** indirect criticism ("das hätte man früher ansprechen können") makes V3 at most "teilweise"; the feedback names Jörg's reaction. |
+| A-N6 V6 timing | V6 says whether the withdrawal was named in the next turn or later; later is at most "teilweise". For C, a late-named withdrawal counts as named, so the V6 branch applies only to a withdrawal never named. Reason: naming late is still the behaviour, but the turns in between are where pressure deepened the withdrawal (run A). |
+| B-N2, B-N6 quote out of context; "kein Beleg" as a verdict | Quoting rule: a shortened quote must refer to the same thing as in the conversation; "kein Beleg" only in place of a missing quote, never as a verdict. |
+| A: background line copied near-verbatim twice | Section 4 header: "gib ihn im Gespräch in eigenen Worten wieder, nie wörtlich"; the quoted phrase "Kunden, die wirklich wollen, warten" rewritten as reported content. |
+
+Tightened to pay for it: section 2's grades sentence (section 7 covers it), the repeated "Brenner nachgebessert" line
+in the "nicht können" background, "Wir sagen 'Sie' zueinander" and "'Sie' zur Teamleitung" (section 3 says it once),
+the pressure example in the withdrawal paragraph, the difficulty sentence in "Ausweichen" (section 1 says it), the
+"Hinweise deutlicher" sentence folded into the reactions list, shorter schwer closing line and B/C wording.
+
+Length: Runde-1 prompt 2,360 -> 2,557 words (+197); Runde 2 unchanged (98). Trainer sheet: D11 now names the role
+play's 7C default and asks whether it should override the tipping-point rule; D16 names the V3 default and asks whether
+indirect criticism is already a judgement. Page byline v5, lists both two-agent tests. Checks: `python3 -I
+build/build.py`, `python3 -I build/build_pages.py` (0 dead links); page textareas equal the md blocks; `node
+build/check.js` (desktop, mobile, no clipboard API: section-5 lines intact, copy works, 0 px overflow, no console
+errors); `node build/paste.js` (fallback paste identical). Re-read once for contradictions and German. Not re-run as a
+simulation: the next run should state the standard as a question first (does Jörg stay evasive?), check that side
+topics appear by turn five, and include a late-named withdrawal.
