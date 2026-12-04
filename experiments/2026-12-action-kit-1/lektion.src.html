@@ -19,6 +19,7 @@
 <style>
   /* Page rules: tokens only. */
   mark { background: none; color: inherit; }
+  h1, h2, h3, .lead-name, .emp-name, .who { -webkit-hyphens: manual; hyphens: manual; }
 
   /* Voices: leader c4, employee c5. Causes: c1 can't, c2 won't, c3 hindered. */
   .v-lead { --v-mark: var(--c4-mark); --v-text: var(--c4-text); --v-tint: var(--c4-tint); }
@@ -106,10 +107,10 @@
   }
   .think-h { display: flex; align-items: center; gap: 0.4em; font-size: var(--label-size); font-weight: 700; color: var(--c4-text); margin: 0 0 0.45em; }
   .think-h svg { width: 1.3em; height: 1.1em; flex: none; }
-  .slots { display: grid; grid-template-columns: 8.2em 1fr; gap: 0.35em 0.8em; margin: 0; }
-  .slots dt { font-size: var(--label-size); font-variant-caps: all-small-caps; letter-spacing: 0.04em; color: var(--c4-text); font-weight: 700; padding-top: 0.15em; }
+  .slots { margin: 0; }
+  .slots dt { font-size: var(--label-size); font-variant-caps: all-small-caps; letter-spacing: 0.04em; color: var(--c4-text); font-weight: 700; line-height: 1.3; margin-top: 0.45em; }
+  .slots dt:first-child { margin-top: 0; }
   .slots dd { margin: 0; line-height: 1.5; }
-  @media (max-width: 30em) { .slots { grid-template-columns: 1fr; gap: 0 0; } .slots dd { margin-bottom: 0.45em; } }
   .step { border-top: 1px solid var(--rule); padding-top: 0.6em; margin-bottom: 1.6em; }
   .step h3 { margin: 0 0 0.6em; }
   .step h3:focus { outline: none; }
@@ -182,6 +183,7 @@
   .case-commit { display: grid; gap: 0.4em; margin: 0.6em 0 0.2em; }
   .case-commit .q { font-size: var(--label-size); color: var(--ink-head); font-weight: 700; margin: 0; }
   .case-commit .choices { margin: 0.1em 0 0.2em; }
+  .choices li + li { margin-top: 0; }
   button.cause-btn { box-shadow: inset 4px 0 0 var(--k-mark); padding-left: 1em; }
   button.cause-btn[aria-pressed="true"] { padding-left: calc(1em - 1px); }
   .js .case details.answer > summary { display: none; }
@@ -192,9 +194,10 @@
   .expert { font-weight: 700; color: var(--ink-head); }
   .next-table th, .next-table td { padding-right: 0.8em; }
   .next-table td:first-child { white-space: nowrap; }
+  table.next-table { margin-bottom: 1.4em; }
 
   /* Mistake gallery (scene 8) */
-  .gallery { display: grid; gap: 1em; }
+  .gallery { display: grid; gap: 1em; margin-bottom: 1.2em; }
   .err { background: var(--ground-raised); border: 1px solid var(--rule); border-radius: var(--radius); padding: 0.7em 0.95em 0.3em; }
   .err h3 { font-size: 1.12rem; margin: 0 0 0.45em; }
   .err dl { display: grid; grid-template-columns: 9.5em 1fr; gap: 0.3em 0.9em; margin: 0 0 0.4em; }
@@ -204,7 +207,7 @@
   @media (max-width: 30em) { .err dl { grid-template-columns: 1fr; gap: 0; } .err dd { margin-bottom: 0.45em; } }
 
   /* Hand-over plan (scene 9) */
-  .plan { background: var(--ground-raised); border: 1px solid var(--rule); border-radius: var(--radius); padding: 0.8em 1em 0.6em; }
+  .plan { background: var(--ground-raised); border: 1px solid var(--rule); border-radius: var(--radius); padding: 0.8em 1em 0.6em; margin-bottom: var(--space-para); }
   .plan .field { margin: 0 0 0.85em; }
   .plan label { display: block; font-weight: 700; color: var(--ink-head); margin-bottom: 0.25em; }
   .plan .hint { display: block; font-size: var(--label-size); color: var(--ink-soft); font-weight: 400; }
@@ -213,6 +216,7 @@
   .plan-sheet { display: none; }
   .links-next li { margin-bottom: 0.3em; }
 
+  @page { margin: 16mm 15mm; }
   @media print {
     .page > section, .page > header, .page > footer { display: block; }
     a.draft { border-style: dashed; }
@@ -233,15 +237,14 @@
 
   <header>
     <h1>Leistung ansprechen, die lange niemand angesprochen hat</h1>
-    <p class="standfirst">Was sagst du, wenn jemand fragt: „Warum ist das jetzt auf einmal ein Problem?“ Diese Lektion
-      zeigt ein ganzes Gespräch, was die Führungskraft darin bemerkt und entscheidet, und lässt dich üben, die
-      Ursache einer schwachen Leistung zu erkennen.</p>
-    <p class="scope">Für alle, die solche Gespräche selten führen. Etwa 15 Minuten. Die Seite zeigt und lässt dich
-      ausprobieren; das Gespräch selbst lernst du erst durch Üben mit Rückmeldung – auch Trainings mit Übung
-      verändern Gesprächsverhalten nur in kleinen Schritten<a class="flag flag-added" href="#claim-L11">Quelle</a>.
-      Grundlage ist ein Interview mit einer erfahrenen Führungskraft, nicht Studien. Stellen mit
-      <a class="draft" href="#claim-L9">Entwurf – Trainer:in prüft</a> hat noch niemand mit Erfahrung bestätigt;
-      deine Trainer:in prüft sie.</p>
+    <p class="standfirst">Was sagst du, wenn jemand fragt: „Warum ist das jetzt auf einmal ein Problem?“ Hier siehst
+      du ein ganzes Gespräch und was die Führungskraft darin bemerkt und entscheidet, und du übst, die Ursache
+      schwacher Leistung zu erkennen.</p>
+    <p class="scope">Für alle, die solche Gespräche selten führen; etwa 15 Minuten. Die Seite zeigt und lässt dich
+      ausprobieren. Das Gespräch selbst lernst du durch Üben mit Rückmeldung; auch Trainings mit Übung verändern
+      Gesprächsverhalten nur in kleinen Schritten<a class="flag flag-added" href="#claim-L11">Quelle</a>.
+      Grundlage ist ein Interview mit einer erfahrenen Führungskraft. Was mit
+      <a class="draft" href="#claim-L9">Entwurf – Trainer:in prüft</a> markiert ist, prüft deine Trainer:in noch.</p>
   </header>
 
   <!-- Scene 1: why, how, you can -->
@@ -253,9 +256,8 @@
     <ul class="whw">
       <li><b>Warum es sich lohnt, das vorzubereiten:</b> Die Frage ist vorhersehbar, und an ihr kann das Gespräch
         kippen – du fängst an, dich zu rechtfertigen, oder dein Gegenüber zieht sich zurück.</li>
-      <li><b>Wie eine erfahrene Führungskraft antwortet:</b> Sie erkennt an, dass es bisher nicht angesprochen wurde,
-        nennt ihren eigenen Maßstab und seinen Grund, ohne die frühere Führungskraft zu bewerten, und bietet eine
-        Übergangszeit an <abbr class="vid" title="V3: Erkennt an, dass es bisher nicht angesprochen wurde, ohne die frühere Führungskraft zu bewerten">V3</abbr>
+      <li><b>Wie eine erfahrene Führungskraft antwortet:</b> anerkennen, dass es bisher nicht angesprochen wurde;
+        den eigenen Maßstab begründen, ohne die frühere Führungskraft zu bewerten; eine Übergangszeit anbieten <abbr class="vid" title="V3: Erkennt an, dass es bisher nicht angesprochen wurde, ohne die frühere Führungskraft zu bewerten">V3</abbr>
         <abbr class="vid" title="V4: Begründet den eigenen Maßstab">V4</abbr>
         <abbr class="vid" title="V7: Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin">V7</abbr>.</li>
       <li><b>Dass es auch holprig gelingt:</b> Unten führt <span class="lead-name">Miriam</span>, seit drei Monaten
@@ -275,7 +277,7 @@
             <p class="phase-goal">Der Termin steht</p>
             <p class="phase-v"><abbr class="vid" title="V1">V1</abbr> Spricht es zeitnah an, in einem eigenen Termin</p>
             <p class="phase-eg"><span class="eg-label">zum Beispiel</span>„Ich möchte mit Ihnen über die Angebote sprechen. Passt Donnerstag, eine halbe Stunde?“</p>
-            <p class="phase-no"><span class="no-label">Nicht</span>im Flur, nicht am Ende eines anderen Termins, nicht erst im Jahresgespräch.</p>
+            <p class="phase-no"><span class="no-label">Nicht</span>zwischen Tür und Angel, nicht erst im Jahresgespräch.</p>
           </li>
           <li>
             <p class="phase-goal">Die Beobachtung liegt auf dem Tisch</p>
@@ -288,7 +290,7 @@
             <p class="phase-v"><abbr class="vid" title="V3">V3</abbr> Erkennt an, dass es bisher nicht angesprochen wurde, ohne die frühere Führungskraft zu bewerten<br>
               <abbr class="vid" title="V4">V4</abbr> Begründet den eigenen Maßstab</p>
             <p class="phase-eg"><span class="eg-label">zum Beispiel</span>„Das ist bisher nicht angesprochen worden. Mir ist es wichtig, weil …“</p>
-            <p class="phase-no"><span class="no-label">Nicht</span>rechtfertigen und nicht über die Vorgängerin oder den Vorgänger urteilen.</p>
+            <p class="phase-no"><span class="no-label">Nicht</span>rechtfertigen; nicht über den Vorgänger urteilen.</p>
           </li>
           <li>
             <p class="phase-goal">Die Ursache ist geklärt</p>
@@ -300,19 +302,17 @@
             <p class="phase-goal">Die Vereinbarung ist ausgesprochen</p>
             <p class="phase-v"><abbr class="vid" title="V7">V7</abbr> Lässt die Vereinbarung konkret aussprechen (was, bis wann), mit Übergangszeit und Folgetermin</p>
             <p class="phase-eg"><span class="eg-label">zum Beispiel</span>„Was nehmen Sie sich vor, und bis wann?“</p>
-            <p class="phase-no"><span class="no-label">Nicht</span>die Vereinbarung selbst formulieren; ohne Folgetermin nicht auseinandergehen.</p>
+            <p class="phase-no"><span class="no-label">Nicht</span>die Vereinbarung selbst formulieren; nicht ohne Folgetermin auseinandergehen.</p>
           </li>
         </ol>
         <aside class="anytime" aria-labelledby="anytime-h">
           <h3 id="anytime-h">Jederzeit: Rückzug ansprechen</h3>
           <p><abbr class="vid" title="V6">V6</abbr> Spricht Rückzug offen an, wenn er auftritt.</p>
-          <p><b>Woran du ihn erkennst:</b> Dein Gegenüber wird einsilbig und stimmt zu, ohne sich auf etwas festzulegen.
-            Nach Erfahrung der erfahrenen Führungskraft ist das bei neuen Führungskräften das häufigste Zeichen, dass
-            ein Gespräch kippt<a class="flag flag-added" href="#claim-L3">Interview</a>.</p>
+          <p><b>Woran du ihn erkennst:</b> Dein Gegenüber wird einsilbig und stimmt zu, ohne sich festzulegen. Bei
+            neuen Führungskräften ist das das häufigste Zeichen, dass ein Gespräch kippt<a class="flag flag-added" href="#claim-L3">Interview</a>.</p>
           <p><span class="eg-label">zum Beispiel</span>„Ich habe den Eindruck, Sie stimmen zu, sind aber nicht wirklich dabei. Was geht Ihnen gerade durch den Kopf?“</p>
-          <p>Andere Zeichen: du rechtfertigst dich oder schwächst ab; Gegenangriff („Sie sind doch erst drei Monate hier“);
-            das Gespräch wandert zu Nebenthemen. Was dann hilft:
-            <a class="draft" href="trainer-blatt.html#D4">Entwurf – Trainer:in prüft (D4)</a></p>
+          <p>Andere Kipp-Zeichen: Du rechtfertigst dich oder schwächst ab; Gegenangriff; das Gespräch wandert zu
+            Nebenthemen. Was dann hilft: <a class="draft" href="trainer-blatt.html#D4">Entwurf – Trainer:in prüft (D4)</a></p>
           <p class="gap"><span class="gap-label">Fehlt noch</span>Was tun, wenn die Person weint oder laut wird?
             Deine Trainer:in ergänzt diese Karte. <a class="draft" href="trainer-blatt.html#D6">D6</a></p>
         </aside>
@@ -328,17 +328,16 @@
   <section aria-labelledby="s3">
     <h2 id="s3">Ein ganzes Gespräch: Miriam erkennt an, begründet, und Jörg sagt am Ende selbst, was er bis wann tut</h2>
     <p><span class="lead-name">Miriam Hofer</span> leitet seit drei Monaten ein Team im Vertriebsinnendienst.
-      <span class="emp-name">Jörg Albers</span>, seit vielen Jahren dabei, schickt Angebote vier bis sechs Arbeitstage
-      nach der Anfrage raus statt nach den vereinbarten zwei; Kolleginnen korrigieren seine Kalkulationen. Miriams
-      Vorgänger, Herr Brenner, hat sie selbst nachgebessert und es nie angesprochen. Miriam hat Jörg für Donnerstag
-      zu einem eigenen Termin eingeladen. Lies das Gespräch einmal ganz durch; was Miriam dabei denkt, kommt im
-      nächsten Abschnitt:</p>
+      <span class="emp-name">Jörg Albers</span>, seit vielen Jahren dabei, schickt Angebote nach vier bis sechs
+      Arbeitstagen raus statt nach zwei; Kolleginnen korrigieren seine Kalkulationen. Miriams Vorgänger, Herr
+      Brenner, hat das selbst nachgebessert und nie angesprochen. Miriam hat Jörg zu einem eigenen Termin
+      eingeladen. Lies das Gespräch einmal ganz; was Miriam denkt, folgt danach:</p>
     <figure class="w-column" id="fig-gespraech">
       <ol class="dialogue" aria-label="Gespräch zwischen Miriam Hofer und Jörg Albers">
         <li class="turn v-lead" id="z1"><span class="n">1</span><div class="say"><span class="who">Miriam</span>
-          <p>Danke, dass Sie sich die halbe Stunde nehmen. Ich möchte mit Ihnen über die Angebote sprechen. In den
-          letzten vier Wochen sind neun von vierzehn Ihrer Angebote erst nach vier bis sechs Arbeitstagen
-          rausgegangen. Vereinbart sind zwei. Und bei fünf haben Kolleginnen die Kalkulation noch korrigiert.</p></div></li>
+          <p>Danke, dass Sie sich die Zeit nehmen. Es geht um die Angebote: In den letzten vier Wochen sind neun von
+          vierzehn erst nach vier bis sechs Arbeitstagen rausgegangen, vereinbart sind zwei. Bei fünf haben
+          Kolleginnen die Kalkulation korrigiert.</p></div></li>
         <li class="turn v-emp" id="z2"><span class="n">2</span><div class="say"><span class="who">Jörg</span>
           <p>Warum ist das jetzt auf einmal ein Problem? Bei Herrn Brenner war das nie ein Thema.</p></div></li>
         <li class="turn v-lead" id="z3"><span class="n">3</span><div class="say"><span class="who">Miriam</span>
@@ -371,11 +370,11 @@
         <li class="turn v-lead" id="z13"><span class="n">13</span><div class="say"><span class="who">Miriam</span>
           <p>Gut. Was nehmen Sie sich vor, und bis wann?</p></div></li>
         <li class="turn v-emp" id="z14"><span class="n">14</span><div class="say"><span class="who">Jörg</span>
-          <p>Ich setze mich diese Woche mit Frau Yilmaz hin. Ab dem Ersten gehen meine Angebote nach zwei Tagen raus.
-          Bis dahin sage ich Ihnen Bescheid, wenn eins länger braucht.</p></div></li>
+          <p>Ich setze mich diese Woche mit Frau Yilmaz hin. Ab dem Ersten gehen meine Angebote nach zwei Tagen raus;
+          bis dahin sage ich Bescheid, wenn eins länger braucht.</p></div></li>
         <li class="turn v-lead" id="z15"><span class="n">15</span><div class="say"><span class="who">Miriam</span>
-          <p>Einverstanden. Dann sehen wir uns am 24. wieder und schauen gemeinsam auf Ihre Angebote seit heute. Ich
-          schicke Ihnen die Einladung gleich.</p></div></li>
+          <p>Einverstanden. Am 24. schauen wir gemeinsam auf Ihre Angebote seit heute. Die Einladung schicke ich
+          gleich.</p></div></li>
       </ol>
       <figcaption><span class="fig-num">Abbildung 2.</span> Das Gespräch endet mit einer Vereinbarung, die Jörg selbst
         ausspricht: was, bis wann, mit Übergangszeit und Folgetermin. Konstruiertes Beispiel<a class="flag flag-invented" href="#claim-L12">konstruiert</a>:
@@ -387,8 +386,8 @@
   <!-- Scene 4: two-track replay -->
   <section aria-labelledby="s4">
     <h2 id="s4">An fünf Stellen entscheidet Miriam bewusst – die Denkspur zeigt, was sie bemerkt und warum sie so antwortet</h2>
-    <p>Links steht, was gesagt wird, rechts in der gestrichelten <span class="lead-name">Denkspur</span>, was Miriam
-      bemerkt und entscheidet, ohne es auszusprechen. An Stelle 4 schreibst du zuerst selbst auf, was dir auffällt:</p>
+    <p>Zu jeder Stelle steht neben dem Gesagten die gestrichelte <span class="lead-name">Denkspur</span>: was Miriam
+      bemerkt und entscheidet, ohne es auszusprechen. Bei Stelle 4 schreibst du zuerst selbst auf, was dir auffällt:</p>
     <figure class="w-wide" id="fig-denkspur" aria-labelledby="fig-denkspur-cap">
       <div class="step-nav js-only" role="group" aria-label="Entscheidungen durchblättern">
         <button class="plain" type="button" data-step="prev">← Zurück</button>
@@ -543,8 +542,8 @@
             <div class="turn v-emp"><span class="n"></span><div class="say"><span class="who">Jörg</span><p>Hm. Und wie lange wäre die?</p></div></div>
           </div>
         </div>
-        <figcaption><span class="fig-num">Abbildung 4.</span> Gleiche Frage, gleiche Länge; die Antworten unterscheiden
-          sich nur in drei Verhaltensweisen, und Jörgs nächster Satz geht einmal gegen die Person, einmal zur Sache.
+        <figcaption><span class="fig-num">Abbildung 4.</span> Gleiche Frage, gleicher Ton; die Antworten unterscheiden
+          sich in drei Verhaltensweisen, und Jörgs nächster Satz geht einmal gegen die Person, einmal zur Sache.
           Konstruiertes Beispiel.</figcaption>
       </figure>
       <div class="commit">
@@ -554,11 +553,11 @@
       <details class="reveal-d">
         <summary>Unterschiede zeigen</summary>
         <ul class="diff-list">
-          <li><abbr class="vid" title="V3">V3</abbr> Die schwächere Antwort urteilt über Herrn Brenner („hätte man längst ansprechen müssen“); die erfahrene erkennt nur an, dass es bisher nicht angesprochen wurde.</li>
-          <li><abbr class="vid" title="V4">V4</abbr> Die schwächere setzt den Maßstab ohne Grund („Punkt“); die erfahrene nennt, was die zwei Tage für die Kunden bedeuten.</li>
+          <li><abbr class="vid" title="V3">V3</abbr> Die schwächere urteilt über Herrn Brenner; die erfahrene erkennt nur an, dass es nicht angesprochen wurde.</li>
+          <li><abbr class="vid" title="V4">V4</abbr> Die schwächere setzt den Maßstab ohne Grund („Punkt“); die erfahrene nennt den Grund.</li>
           <li><abbr class="vid" title="V7">V7</abbr> Nur die erfahrene bietet eine Übergangszeit an.</li>
-          <li><b>Folge:</b> Auf die schwächere Antwort kommt ein Gegenangriff („erst drei Monate hier“) – eines der Zeichen, dass ein Gespräch kippt. Auf die erfahrene kommt eine Frage zur Sache.</li>
-          <li><b>Warum die schwächere naheliegt:</b> Es fühlt sich an, als würde der Hinweis auf den Vorgänger das „plötzlich“ erklären, und „Punkt“ klingt entschlossen.
+          <li><b>Folge:</b> Auf die schwächere kommt ein Gegenangriff, ein Kipp-Zeichen; auf die erfahrene eine Frage zur Sache.</li>
+          <li><b>Warum die schwächere naheliegt:</b> Es fühlt sich an, als erkläre der Vorgänger das „plötzlich“, und „Punkt“ klingt entschlossen.
             <a class="draft" href="trainer-blatt.html#D12">Entwurf – Trainer:in prüft (D12)</a></li>
         </ul>
       </details>
@@ -607,9 +606,8 @@
   <!-- Scene 7: drill -->
   <section aria-labelledby="s7">
     <h2 id="s7">Übung: In sechs Fällen erkennst du die Ursache am Hinweis, nicht an der Geschichte</h2>
-    <p>Jeder Fall ist kurz. Entscheide dich für eine Ursache und notier, woran du sie erkennst; erst dann siehst du
-      die Einschätzung der erfahrenen Führungskraft und den Hinweis, der den Fall entscheidet. Ein Fall passt zu
-      keiner Ursache sauber.</p>
+    <p>Notier, woran du die Ursache erkennst, und wähl eine; erst dann siehst du die Einschätzung der erfahrenen
+      Führungskraft und den Hinweis, der entscheidet. Ein Fall passt zu keiner Ursache sauber.</p>
     <ol class="drill">
       <li><div class="case k-hind" data-answer="hind" id="f1">
         <h3>Fall 1 · Disposition</h3>
@@ -769,9 +767,9 @@
   <!-- Scene 8: mistake gallery -->
   <section aria-labelledby="s8">
     <h2 id="s8">Drei typische Fehler – zu lange warten, Lob-Sandwich, Person statt Verhalten – und woran du sie früh merkst</h2>
-    <p>Alle drei machen auch erfahrene Leute. Jede Karte zeigt den Fehler, warum er naheliegt, das frühe Zeichen und
-      was stattdessen hilft. Welche Fehler typisch sind, stammt aus dem Interview; warum sie naheliegen und woran man
-      sie früh merkt, ist ein Entwurf <a class="draft" href="trainer-blatt.html#D12">Entwurf – Trainer:in prüft (D12)</a>.</p>
+    <p>Jede Karte zeigt den Fehler, warum er naheliegt, das frühe Zeichen und was stattdessen hilft. Die drei Fehler
+      nennt die erfahrene Führungskraft<a class="flag flag-added" href="#claim-L4">Interview</a>; warum sie naheliegen,
+      was sie kosten und woran man sie früh merkt, ist ein <a class="draft" href="trainer-blatt.html#D12">Entwurf – Trainer:in prüft (D12)</a>.</p>
     <div class="gallery">
       <div class="err">
         <h3>Zu lange warten: Sprich es in einem eigenen Termin innerhalb weniger Tage an <abbr class="vid" title="V1">V1</abbr></h3>
@@ -792,8 +790,7 @@
           <dt>Besser</dt><dd>Mit der Beobachtung anfangen: was, wann, wie oft.</dd>
         </dl>
         <p class="src">In einer großen Auswertung von Feedback-Studien wirkte Rückmeldung mit Lob schwächer als ohne
-          (mittlere Effektstärke 0,09 gegenüber 0,34)<a class="flag flag-added" href="#claim-L10">Quelle</a>.
-          Die Studien betrafen Aufgaben, keine Mitarbeitergespräche; die Übertragung ist eine Annahme.</p>
+          (mittlere Effektstärke 0,09 gegenüber 0,34). Die Studien betrafen Aufgaben, keine Mitarbeitergespräche<a class="flag flag-added" href="#claim-L10">Quelle</a>.</p>
       </div>
       <div class="err">
         <h3>Person statt Verhalten: Beschreib, was jemand tut, nicht, wie jemand ist <abbr class="vid" title="V2">V2</abbr></h3>
@@ -804,20 +801,19 @@
           <dt>Besser</dt><dd>„Neun von vierzehn Angeboten gingen nach vier bis sechs Tagen raus.“</dd>
         </dl>
         <p class="src">Dieselbe Auswertung: Rückmeldung, die den Selbstwert stark bedroht, wirkte schwächer
-          (0,08 gegenüber 0,47); Feedback wirkt weniger, je mehr es die Aufmerksamkeit auf die Person statt auf die
-          Aufgabe lenkt<a class="flag flag-added" href="#claim-L10">Quelle</a>.</p>
+          (0,08 gegenüber 0,47)<a class="flag flag-added" href="#claim-L10">Quelle</a>.</p>
       </div>
     </div>
     <p class="gap"><span class="gap-label">Offen</span>Ist „keine klare Erwartung genannt“ ein eigener typischer
-      Fehler? Die erfahrene Führungskraft hat ihn nicht ausgewählt, doch Fall 4 der Übung hängt davon ab, dass die
-      Erwartung klar gesetzt wird. Deine Trainer:in entscheidet. <a class="draft" href="trainer-blatt.html#D11">D11</a></p>
+      Fehler? Die erfahrene Führungskraft hat ihn nicht ausgewählt, doch Fall 4 hängt genau daran. Deine Trainer:in
+      entscheidet. <a class="draft" href="trainer-blatt.html#D11">D11</a></p>
   </section>
 
   <!-- Scene 9: hand-over -->
   <section aria-labelledby="s9" id="plan-section">
     <h2 id="s9">Für dein erstes echtes Gespräch: zwei Wenn-dann-Sätze, einmal laut gesagt</h2>
-    <p>Ein Plan in der Form „Wenn …, dann …“ verbindet den Moment im Gespräch mit dem, was du dann tust. Füll die
-      Felder aus; die grauen Vorschläge kannst du übernehmen oder ändern:</p>
+    <p>Ein Wenn-dann-Satz verbindet einen Moment im Gespräch mit dem, was du dann tust. Füll die Felder aus; die
+      grauen Vorschläge kannst du übernehmen oder ändern:</p>
     <form class="plan" id="plan" onsubmit="return false">
       <div class="field">
         <label for="p-anlass">Mein Anlass<span class="hint">Mit wem, worum es geht, bis wann der Termin steht. Keine echten Namen nötig.</span></label>
@@ -843,7 +839,7 @@
       <p class="no-js-only" style="font-size:var(--label-size)">Ohne JavaScript: Text markieren und kopieren, oder
         die Seite drucken.</p>
     </form>
-    <p><b>Sag beide Sätze einmal laut, bevor du weiterliest.</b> Laut gesagt ist ein Plan schon einmal geübt.</p>
+    <p><b>Sag beide Sätze einmal laut, bevor du weiterliest.</b></p>
     <p><b>Was dich erinnert:</b> Leg die <a href="arbeitshilfe.html">Arbeitshilfe</a> (eine Seite) in den
       Kalendereintrag des Termins. Sie ist für die Vorbereitung und für direkt danach gedacht, nicht für den Blick
       während des Gesprächs<a class="flag flag-assumption" href="#claim-L14">Annahme</a>.</p>
@@ -877,7 +873,7 @@
     <p class="ledger-intro">Jede Aussage dieser Seite über die Welt, woher sie stammt und wie sie markiert ist.
       <span class="status">Interview</span>: von einer erfahrenen Führungskraft, im Interview am 4. Dezember 2026.
       <span class="status">Quelle</span>: aus einer veröffentlichten Studie.
-      <span class="status">Entwurf</span>: vom Autor der Seite ergänzt; deine Trainer:in prüft es.
+      <span class="status">Entwurf</span>: beim Erstellen der Seite ergänzt; deine Trainer:in prüft es.
       <span class="status">Annahme</span>: ohne geprüfte Quelle.
       <span class="status">konstruiert</span>: ein ausgedachtes Beispiel, keine Aussage über die Welt.</p>
     <table>
@@ -929,15 +925,17 @@
     nav.querySelector('[data-step="prev"]').disabled = cur === 0;
     nav.querySelector('[data-step="next"]').disabled = cur === steps.length - 1;
     status.textContent = "Entscheidung " + (cur + 1) + " von " + steps.length;
-    if (focus) steps[cur].querySelector("h3").focus();
+    /* Keep focus on the pressed button so "Weiter" can be pressed again; if it is now disabled,
+       move focus to the step heading. */
+    if (focus && (!focus.nodeType || focus.disabled)) steps[cur].querySelector("h3").focus();
   }
   if (nav && steps.length) {
     nav.addEventListener("click", function (e) {
       var b = e.target.closest("button");
       if (!b || b.disabled) return;
-      if (b.hasAttribute("data-goto")) show(+b.getAttribute("data-goto"), true);
-      else if (b.getAttribute("data-step") === "prev") show(cur - 1, true);
-      else if (b.getAttribute("data-step") === "next") show(cur + 1, true);
+      if (b.hasAttribute("data-goto")) show(+b.getAttribute("data-goto"), b);
+      else if (b.getAttribute("data-step") === "prev") show(cur - 1, b);
+      else if (b.getAttribute("data-step") === "next") show(cur + 1, b);
     });
     show(0, false);
   }
