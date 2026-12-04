@@ -175,3 +175,136 @@ temptation and the counter-attack cue from the interview; badges as words with a
 naming the trainer; the job aid on one clean A4 page with V-IDs and lesson pointers; the floor implemented and
 tested in code; the honest C3 rationale ("schaden nicht nachweislich; sie sind nur nicht ihr Weg"); the scope line and
 the check intro that refuse to promise the skill.
+
+## Fixes applied
+
+2026-12-04, kit version 2. v1 sources are kept in [versions/v1/](versions/v1/). All pages are now built by
+`python3 -I build/build_pages.py`, which also checks every local link and anchor (`59 local links in 5 pages, 0 dead`).
+Status per item: **done**, **partly** (with the reason) or **skipped** (with the reason).
+
+### Fails
+
+- **G1 – done.** The lesson and job aid now link every badge and the ledger to `trainer-pruefbogen.html`. Scene 9
+  links to `pruefung.html`. The visible name is "Trainer-Prüfbogen" everywhere. The link check runs in the build and
+  exits non-zero on a dead link or a missing `#Dn` anchor. On phones the plan form no longer clips: textareas have
+  `rows=3`, and the suggestions are visible text (see fix 12).
+- **E5 – done.** Scene 4 step 3 (formerly step 4) has the neutral heading "3 · „Ja. Okay.“ – was bemerkt Miriam?" and
+  shows only line 8. The learner writes first (`#e3-own`). The thought track, line 9 and the note "Ansprechen statt
+  drängen …" open only in the reveal; without JS the reveal is a `details` element. The caption of Abbildung 4 is
+  neutral ("Gleiche Frage, zwei Antworten, und jeweils Jörgs nächster Satz. Konstruiertes Beispiel."). The comparison
+  is only in the reveal.
+- **D6 – partly.** The measures from fix 8 were taken, and the lesson was trimmed further. DOM words without the
+  ledger went from 3,487 (the same script measured 3,570 for v1 in the review) to 3,313. Prose words without buttons,
+  badges, flags or V-chips: 3,138. That is still above the plan's ~2,000. Reaching 2,000 would mean cutting content
+  the review lists as worth keeping (drill cases, gallery). v2 also adds content the review asked for: a fourth drill
+  button, D17, visible plan suggestions and example lines for D4. Still open for the owner: cut two drill cases and
+  one gallery card, or accept a ~15-18 minute lesson. The scope line still says "etwa 15 Minuten" (assumption, not
+  measured with readers).
+
+### Doubts
+
+- **C8 – done.** The employee voice is now neutral grey (`--context` bar, `--ink-head` name, neutral quote border).
+  c2 "nicht wollen" no longer sits next to orange. The check and trainer sheet use no hue for "Entwurf": the marker is
+  a word with a dashed neutral border.
+- **C9 – done.** The S6 heading now attributes the scheme: "Die erfahrene Führungskraft unterscheidet drei Ursachen –
+  nicht können, nicht wollen, gehindert – und erkennt jede an eigenen Hinweisen".
+- **D2 – done.** The sheet is "Trainer-Prüfbogen" (title, file, all links). The learner-facing name of the test is
+  "Check"; the file stays `pruefung.html`. File names are not shown to learners as words.
+- **F1 – done.** (a) The drill now says "Auflösung" instead of "Einschätzung der erfahrenen Führungskraft". The
+  intro says the cases are constructed and carries a D17 badge. D17 is on the sheet. (b) The C3 rationale no longer
+  says "ausdrücklich".
+- **F4 – skipped.** There are still 10 badge or flag tab stops before the stepper. They are the provenance mechanism
+  of owner decision 6.2: each is a link to the trainer question. Making them non-focusable would break keyboard access
+  to that link. A "skip to scene" link would be a new feature, not part of this review.
+- **G2 – done.** Paste is allowed in both text fields and logged (`reason_pasted`, `open.pasted`) so the trainer can
+  see it. The hint text says so.
+- **G5 – done.** The check now uses the kit's page system (fonts, ink, neutral buttons), inlined like the other
+  pages.
+- **I2 – done.** The D4 moves have example lines in the job aid ("Stimmt, ich bin neu. Mir geht es um die Angebote.",
+  "Notiere ich, reden wir gesondert. Zurück zu den Angeboten."), still badged D4.
+- **I5 – done.** D10 badges sit at the phase-5 rule in the lesson and the job aid. D10 asks "Muss das Gegenüber die
+  Vereinbarung selbst aussprechen?". Abbildung 3's caption has a D3 badge. D12 now covers "Besser" (the better move
+  and "innerhalb weniger Tage"). The drill resolutions are D17.
+- **I9 – done.** Every drill case has a fourth, neutral button, "noch nicht zu entscheiden". Cases f1 and f6 treat it
+  as near ("nah dran: prüfen musst du ohnehin, die Hinweise sprechen aber schon für eine Ursache"). No keyed check
+  option is the longest any more (characters: C1 B 119 vs 121/123/118; C2 D 116 vs 118/122/116; C3 A 113 vs
+  120/112/116; C4 C 108 vs 106/108/116). See fix 4.
+- **I13 – done.** The suggestions are visible text with a "Vorschlag übernehmen" button (JS only). It fills the field,
+  and the text is copied and printed. The time line reads "ob es leichter wird, zeigt sich erst nach mehreren, nicht
+  nach dem ersten [Annahme]". The review's example ("nach dem zweiten oder dritten Gespräch") was not used, because no
+  source gives a number and inventing one is ruled out.
+- **6.1 – done.** `contrast.md` (plan part E, sourced against the raw notes) and `README.md` are written.
+- **6.2 – done.** The links work, the key and C5 rubric are in German on the sheet (Anhang A, generated from the
+  check's `DATA` so the wording is the learner's; Anhang B is the rubric with floors and three example answers). The
+  sheet says "Wir tragen Ihre Antwort ein"; the code path (`KEY_STATUS`) is now only in an HTML comment.
+- **6.3 nit – done.** `MARKER_DRAFT` = "Schlüssel: Entwurf, von deiner Trainer:in noch nicht bestätigt".
+
+### Prioritised fixes
+
+1. **Done** (see G1, D2).
+2. **Done** (see I9). `NAMES.open` existed. The drill intro now names the button: "Lässt sich ein Fall noch nicht
+   entscheiden, wähl „noch nicht zu entscheiden“."
+3. **Done** (see F1).
+4. **Done, with one deviation.** The option lengths are equalised; `pruefung-schluessel.md` has the lint note "a
+   five-word-overlap script catches neither recognition by meaning nor by length", with v1 and v2 lengths. C1 B no
+   longer copies the job-aid wording, and C3 has a new surface and a new distractor that is not a lesson line.
+   Deviation: the review's example surface (an agreement e-mailed back with only "ok") was **not** used. In the
+   interview, withdrawal shows *in the conversation* (R1-S2/S3), so an e-mail would test something the expert did not
+   describe. The new C3 is a different meeting (office, Herr Lindqvist, invoices), with long objections followed by
+   „Wie Sie meinen.“ and „Krieg ich hin.“ The `plan.md` C3 row is left as the historical plan.
+5. **Done.** (a) "vereinbart sind zwei" is gone from line 1 and the phase-2 example; line 7 sets the rule as new for
+   everyone ("Ab jetzt gilt für alle im Team: … auch Ihre – aus dem Grund, den ich genannt habe. Weil das für Sie neu
+   ist, bekommen Sie dafür eine Übergangszeit."). (b) Line 5 slips with the job aid's own cue and recovers with "Nein
+   – Moment. Mir ist das wichtig." (c) Line 7 is the reviewer's wording. (d) The step-3 reveal says the question also
+   draws out Jörg's view (V5); no extra line was added (length).
+6. **Done** (see E5).
+7. **Done** (see 6.2). The sheet keeps the order D1 first and folds the old D15 into the D2-D17 list. Print: 6 A4
+   pages, questions on pages 1-2, appendices from page 3.
+8. **Partly** (see D6). Scene 4 has four steps: the old step 1 was cut, because scene 5 shows the same moment. Captions
+   are shorter, the ledger intro is shortened, and the misdiagnosis table is one paragraph with the D2 badge.
+9. **Done** (see C8).
+10. **Done.** "Was es kostet" reads "Je länger du wartest, desto mehr klingt es nach „plötzlich“." (still D12).
+11. **Done** (see I5).
+12. **Done, with one deviation** (see I13): no number in the time line.
+13. **Done.**
+14. **Done** (see G2, G5, 6.3).
+15. **Done.** The validity line is "Beruht auf dem Interview mit einer erfahrenen Führungskraft, nicht auf Studien."
+    The "Zwei Antworten" pointer is gone, and the D4 rows carry example lines.
+16. **Done** (see 6.1).
+
+Also fixed during the re-check: in the check, the message "Bitte wähl eine Antwort." stayed on screen after an
+answer was chosen. A chosen radio button now clears it.
+
+### Re-check (v2, 2026-12-04, Playwright/Chromium, deviceScaleFactor 1)
+
+- **Browser.** Lesson, job aid, check, trainer sheet; desktop 1280x900 and phone 390x844; JS on and off. 0 console
+  errors, 0 horizontal overflow, no network requests. Slices were viewed as contact sheets.
+- **Keyboard (lesson).** The stepper keeps focus on "Weiter" and moves to the step heading when "Weiter" is disabled.
+  In step 3, line 9 is hidden before the reveal and shown after it. Drill focus moves to the answer, and the messages
+  are right ("gleich wie die Auflösung", "nah dran …" for f1, "die Auflösung sagt etwas anderes"). "Vorschlag
+  übernehmen" fills and focuses the field, and copy works. The first 45 Tab stops include 10 badge or flag stops
+  before the stepper (F4, unchanged).
+- **No-JS (lesson).** All steps are visible, the 6 drill resolutions are open as `details`, choice and suggestion
+  buttons are hidden, and the reveals are readable.
+- **Print (page.pdf A4).** Job aid: 1 page. Trainer sheet: 6 pages (questions on 1-2). Lesson: 13 pages. Plan
+  print-out: 1 page (desktop and phone).
+- **Check walk-through (desktop and phone).** These all work:
+  - The intro validates.
+  - A reload mid-item keeps the item and the shuffled order.
+  - Floor answers are never credited, and the platform rule shows: C1 C gives "sandwich", C4 B gives "person".
+  - The keyed answer C2 D is credited.
+  - The marker reads "Schlüssel: Entwurf, von deiner Trainer:in noch nicht bestätigt".
+  - Short open answers are refused.
+  - Pastes are logged.
+  - The JSON gives score 1/4 with key status "all draft".
+  - Copy and download work (`check-kit1_T-01_2026-12-04.json`).
+  - A reload after the end shows the end screen.
+  - Radio buttons work with Space.
+  - No real learner has done a timed run, so the "about 10 minutes" is not measured.
+
+### Still open after review 1
+
+- D6: the lesson is ~3,100 prose words against a ~2,000 plan (owner decision needed, see above).
+- F4: badge tab stops before the first control.
+- All 17 trainer items (D1-D17), the four keys and the C5 rubric are unconfirmed, and a trainer has to answer them.
+- H1-H4: not checkable before a pilot.

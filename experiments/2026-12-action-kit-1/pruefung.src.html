@@ -287,6 +287,8 @@ function onPaste(t, fn) { t.addEventListener("paste", fn); t.addEventListener("d
 function words(s) { return (String(s || "").trim().match(/\S+/g) || []).length; }
 let errBox = null;
 function showErr(msg) { if (errBox) errBox.textContent = msg; }
+// v2: a chosen radio clears a stale "Bitte wähl ..." message.
+document.addEventListener("change", e => { if (errBox && e.target && e.target.type === "radio") errBox.textContent = ""; });
 function isFloor(it, letter) { return Object.prototype.hasOwnProperty.call(it.floor, letter); }
 function keyFloorError(it) { return isFloor(it, it.key); }
 function credited(it, letter) { return letter === it.key && !isFloor(it, letter); }

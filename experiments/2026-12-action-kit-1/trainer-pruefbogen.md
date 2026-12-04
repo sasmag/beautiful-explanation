@@ -44,33 +44,28 @@ sollen Lernende sehen? Kommt die Situation so vor?**
 
 Auch Entwurf: der Hinweis zur gewählten Antwort (Anhang A, rechte Spalte).
 
-## D15 · Bewertung der offenen Aufgabe
+## D2-D17 · Lektion, Arbeitshilfe, Check C5, Rollenspiel
 
-| Wo im Kit (dort kommt Ihre Antwort hin) | Entwurf jetzt | Frage an Sie | Status |
-|---|---|---|---|
-| Check C5; Bewertungsanker in Anhang B | V2, V3, V4, V5, V7 je 0–2 Punkte mit Ankern; Lob-Sandwich oder Urteil über die Person: nicht angerechnet; keine Bestehensgrenze; drei Beispielantworten | Stimmen die Anker? Ist eine wahre, konkrete Anerkennung („an Ihren Messungen zweifle ich nicht“) erlaubt oder schon ein Polster? Zählt V5 in diesem Zug? Ist „das ist so vorgeschrieben“ im Labor ein voller Grund? | ☐ bestätigt ☐ geändert ☐ offen |
-
-## D2-D14, D16, D17 · Lektion, Arbeitshilfe, Rollenspiel
-
-L = Lektion, [lektion.html](lektion.html) (Abschnitte 1-9); AH = Arbeitshilfe, [arbeitshilfe.html](arbeitshilfe.html) (Blöcke 1-6).
+L = [Lektion](lektion.html), Abschnitte 1-9; AH = [Arbeitshilfe](arbeitshilfe.html), Blöcke 1-6.
 
 | Nr. | Wo im Kit (dort kommt Ihre Antwort hin) | Entwurf jetzt | Frage an Sie | Status |
 |---|---|---|---|---|
-| D2 | L 7, AH 4 | Ohne Rangfolge gezeigt; Rangfolge des Autors: 1. „gehindert“ statt „nicht wollen“, 2. „nicht wollen“ statt „nicht können“, 3. „nicht können“ statt „nicht wollen“ | Welche Fehldiagnose sehen Sie am häufigsten, welche kostet am meisten? | ☐ bestätigt ☐ geändert ☐ offen |
-| D3 | L 3-5 | Gespräch Miriam/Jörg, Denkspur, Fall und Ursache „nicht können“ | Würde eine erfahrene Führungskraft so sprechen und so denken? Welcher Satz klingt falsch? Ist „nicht können“ im geerbten Fall typisch? | ☐ bestätigt ☐ geändert ☐ offen |
-| D4 | AH 3, L 2 und 4 | Selbst rechtfertigen: anhalten, Grund in einem Satz. Gegenangriff: stehen lassen, zurück zur Beobachtung („Stimmt, ich bin neu. Mir geht es um die neun Angebote.“). Nebenthema: notieren, zurück („Das schreibe ich mir auf, dazu reden wir gesondert.“) | Was tun und sagen Sie, wenn Sie sich rechtfertigen, angegriffen werden oder es abschweift? | ☐ bestätigt ☐ geändert ☐ offen |
+| D2 | L 7, AH 4 | Ohne Rangfolge gezeigt; Rangfolge des Autors: 1. gehindert statt nicht wollen, 2. nicht wollen statt nicht können, 3. nicht können statt nicht wollen | Welche Fehldiagnose sehen Sie am häufigsten, welche kostet am meisten? | ☐ bestätigt ☐ geändert ☐ offen |
+| D3 | L 3-5 | Gespräch Miriam/Jörg, Denkspur, Fall und Ursache „nicht können“ | Würde eine erfahrene Führungskraft so sprechen und denken? Welcher Satz klingt falsch? Ist „nicht können“ im geerbten Fall typisch? | ☐ bestätigt ☐ geändert ☐ offen |
+| D4 | AH 3, L 2 und 4 | Selbst rechtfertigen: anhalten, Grund in einem Satz. Gegenangriff: stehen lassen, zurück zur Beobachtung („Stimmt, ich bin neu …“). Nebenthema: notieren, zurück | Was tun und sagen Sie, wenn Sie sich rechtfertigen, angegriffen werden oder es abschweift? | ☐ bestätigt ☐ geändert ☐ offen |
 | D5 | L 7, AH 4 | nicht können → unterstützen, Erwartung bleibt; nicht wollen → Erwartung halten, was bis wann gilt; gehindert → prüfen, Hindernis beseitigen | Stimmt das? Was ist der erste Schritt je Ursache? | ☐ bestätigt ☐ geändert ☐ offen |
 | D6 | fehlt; Antwort wird neue Karte in L 2 und AH 3 | – | Was tun Sie, wenn die Person emotional wird (weint, laut wird)? | ☐ beantwortet ☐ offen |
 | D7 | fehlt; Antwort in L 7, AH 4 | – | Was tun Sie, wenn die Ursache privat ist? Was fragen Sie nicht? | ☐ beantwortet ☐ offen |
 | D8 | fehlt; Antwort in L 9, AH 6 | – | Was folgt, wenn keine Vereinbarung zustande kommt oder sich bis zum Folgetermin nichts bessert? Gehört das ins Kit? (Arbeitsrecht, Betriebsrat: nicht recherchiert.) | ☐ beantwortet ☐ offen |
 | D9 | AH 1, L 5, Check C5 | „Übergangszeit“ ohne Länge | Wie lang ist eine angemessene Übergangszeit, und wer legt sie fest? | ☐ beantwortet ☐ offen |
-| D10 | L 2, AH 2, 5 und 6, Check | Reihenfolge der fünf Phasen; deutsche Formulierung der sieben Verhaltensweisen V1-V7; in Phase 5 „die Vereinbarung nicht selbst formulieren“ | Stimmen Reihenfolge und Formulierung? Muss die Mitarbeiterin oder der Mitarbeiter die Vereinbarung selbst aussprechen, oder darf die Führungskraft sie vorschlagen? | ☐ bestätigt ☐ geändert ☐ offen |
+| D10 | L 2, AH 2, 5 und 6, Check | Reihenfolge der fünf Phasen; deutsche Formulierung von V1-V7; Phase 5: „die Vereinbarung nicht selbst formulieren“ | Stimmen Reihenfolge und Formulierung? Muss das Gegenüber die Vereinbarung selbst aussprechen? | ☐ bestätigt ☐ geändert ☐ offen |
 | D11 | L 8 | „Keine klare Erwartung genannt“ fehlt in der Fehlergalerie (nicht gewählt; die Regel zu „Das war nie so“ hängt daran) | Ist das ein eigener typischer Fehler? | ☐ ja ☐ nein ☐ offen |
-| D12 | L 5, L 8, Check D1.1 | Warum die drei Fehler naheliegen, ihre frühen Zeichen, was Warten kostet, was stattdessen hilft („Besser“) | Warum machen Führungskräfte diese Fehler? Woran merkt man sie früh? Was tun Sie stattdessen? | ☐ bestätigt ☐ geändert ☐ offen |
+| D12 | L 5, L 8, Check D1.1 | Warum die drei Fehler naheliegen, frühe Zeichen, was Warten kostet, „Besser“ | Warum machen Führungskräfte diese Fehler? Woran merkt man sie früh? Was hilft stattdessen? | ☐ bestätigt ☐ geändert ☐ offen |
 | D13 | L 6-7, AH 4 | Hinweise je Ursache ohne Rangfolge | Welcher Hinweis führt am häufigsten in die Irre? | ☐ beantwortet ☐ offen |
 | D14 | L 9 | eigene Führungskraft, Trainer:in oder Kollegin | Wer soll nach dem ersten echten Gespräch nachfragen? | ☐ bestätigt ☐ geändert ☐ offen |
-| D16 | Rollenspiel (rollenspiel-prompt.md, Abschnitt 5) | Jörgs Reaktionen auf die Züge der Führungskraft; Zahlen und Grund | Reagiert ein Mitarbeiter so? Was fehlt? | ☐ bestätigt ☐ geändert ☐ offen |
-| D17 | L 7, Übung | Sechs konstruierte Fälle und ihre Auflösungen: 1 gehindert, 2 nicht wollen, 3 nicht können, 4 noch nicht zu entscheiden, 5 nicht wollen, 6 gehindert. Die Auflösungen wendet der Autor auf die Hinweise der Führungskraft an; gesehen hat sie die Fälle nicht | Sind die sechs Fälle und ihre Auflösungen richtig? Kommen solche Fälle so vor? Welcher ist zu leicht? | ☐ bestätigt ☐ geändert ☐ offen |
+| D15 | Check C5; Bewertungsanker in Anhang B | V2, V3, V4, V5, V7 je 0–2 Punkte mit Ankern; Untergrenze nicht angerechnet; keine Bestehensgrenze; drei Beispielantworten | Stimmen die Anker? Ist eine wahre, konkrete Anerkennung erlaubt oder schon ein Polster? Zählt V5 in diesem Zug? Ist „das ist so vorgeschrieben“ ein voller Grund? | ☐ bestätigt ☐ geändert ☐ offen |
+| D16 | Rollenspiel, Abschnitt 5 | Jörgs Reaktionen auf die Züge der Führungskraft; Zahlen und Grund | Reagiert ein Mitarbeiter so? Was fehlt? | ☐ bestätigt ☐ geändert ☐ offen |
+| D17 | L 7, Übung | Sechs konstruierte Fälle; Auflösungen vom Autor aus den Hinweisen abgeleitet: 1, 6 gehindert; 2, 5 nicht wollen; 3 nicht können; 4 offen | Stimmen die Auflösungen? Welcher Fall ist zu leicht? | ☐ bestätigt ☐ geändert ☐ offen |
 
 ## Anhang A · Die vier Situationen im Wortlaut (zu D1)
 

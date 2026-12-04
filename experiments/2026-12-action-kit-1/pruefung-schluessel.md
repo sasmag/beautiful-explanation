@@ -1,13 +1,16 @@
 # Check key: action kit 1, "criticising performance" (inherited case)
 
-Status: **DRAFT key, 2026-12-04, not confirmed by a trainer.** Companion to [pruefung.html](pruefung.html) (the check
-learners take) and [trainer-pruefbogen.md](trainer-pruefbogen.md) (item D1 asks the trainer to confirm the keys
-below, item D15 the rubric of the open task). Derived from [plan.md](plan.md) section 3C and the owner interview
+Status: **DRAFT key, v2 2026-12-04 (review 1 fixes), not confirmed by a trainer.** Companion to
+[pruefung.html](pruefung.html) (the check learners take; source `pruefung.src.html`) and
+[trainer-pruefbogen.md](trainer-pruefbogen.md) (item D1 asks the trainer to confirm the keys below, item D15 the rubric
+of the open task). **This file is build notes in English.** The trainer reads the same content in German on the trainer
+sheet: Anhang A (the four items, generated from `DATA` in `pruefung.src.html`) and Anhang B (the C5 rubric, translated
+from the section below; keep both in step). Derived from [plan.md](plan.md) section 3C and the owner interview
 ([interview.md](interview.md); R1-S3 = round 1, step 3). Owner decisions 6.2-6.4
 ([owner decisions](../../wiki/syntheses/owner-decisions.md#action-knowledge-first-decisions-2026-12-04)).
 
-Keep this file and `DATA` / `KEY_STATUS_Cn` in `pruefung.html` in step: the option texts, keys and rationales below are
-copied verbatim from the page.
+Keep this file and `DATA` / `KEY_STATUS_Cn` in `pruefung.src.html` in step: the option texts, keys and rationales below
+are copied verbatim from the page.
 
 ## How the check works
 
@@ -19,9 +22,10 @@ copied verbatim from the page.
   the keyed answer, the **rationale**, a one-line note on the option they chose, the platform-floor note if they chose
   a floor option, and the behaviours (V-IDs) the key shows. The JSON records `feedback_shown: true`, the time and the
   marker text shown.
-- Every key shown carries the marker **"Schlüssel: Entwurf, vom Trainer noch nicht bestätigt"** until the trainer sets
-  `KEY_STATUS_Cn.confirmed = true` (with name and date) in `pruefung.html`; the marker then reads "Schlüssel:
-  bestätigt von <Name>, <Datum>", so the check names whose key it is (decision 6.3).
+- Every key shown carries the marker **"Schlüssel: Entwurf, von deiner Trainer:in noch nicht bestätigt"** until the
+  trainer confirms on the trainer sheet and the maintainer sets `KEY_STATUS_Cn.confirmed = true` (with name and date)
+  in `pruefung.src.html` and rebuilds; the marker then reads "Schlüssel: bestätigt von <Name>, <Datum>", so the check
+  names whose key it is (decision 6.3).
 - Then the open task C5 (free text, no feedback in the page; the trainer scores it with the rubric below).
 - **Credited** = the learner chose the keyed option **and** it is not a floor option. If a key is ever set to a floor
   option, the page shows a configuration error on the intro screen and does not credit it.
@@ -31,7 +35,8 @@ block. The commit-then-compare pattern suggests post-block feedback for checks, 
 fairer (perceptions only, [Reiser et al. 2026](../../raw/decision-and-tacit-knowledge/reiser-et-al-2026-feedback-in-online-sjt.md));
 per-item feedback suits a *learning* check but can influence later items, and the JSON says so. (2) Open-task scoring
 0-2 per behaviour with anchors, not 0/1. (3) The page shows a short note on the chosen option; these notes are new
-agent drafts and part of trainer item D1.
+agent drafts and part of trainer item D1. (4) v2: paste is allowed in both text fields (review 1, G2: blocking it
+hindered dictation tools and external editors); a paste is logged (`reason_pasted`, `open_task.pasted`).
 
 ## Platform floor (decision 6.3), never credited whatever the key
 
@@ -60,15 +65,15 @@ von anderen nachbessern lassen und nie etwas gesagt. / Das nächste Jahresgespr�
 
 | | Option (shown) | Shows / violates | Credited |
 |---|---|---|---|
-| A | Im nächsten Teamtreffen alle daran erinnern, wie wichtig sorgfältiges Kommissionieren ist, ohne jemanden zu nennen. | violates V1 (no meeting of its own), V2 (no observation of his behaviour) | no |
-| **B** | Diese Woche einen eigenen Termin mit Herrn Kaya vereinbaren und einige Fehler der letzten Wochen mit Datum und Auftragsnummer mitbringen. | **shows V1, V2** | **draft key** |
-| C | Bis zum Jahresgespräch warten und die Fehler dort zwischen zwei Punkten ansprechen, die gut laufen, damit es nicht so hart wirkt. | violates V1 (waiting too long, R1-S3), V2 (sandwich, R1-S3) | **never (floor: sandwich)** |
-| D | Erst noch drei Monate lang jeden Fehler genau erfassen, damit du im Gespräch belastbare Zahlen hast. | violates V1 (waiting too long, R1-S3) | no |
+| A | Im nächsten Teamtreffen alle daran erinnern, wie wichtig sorgfältiges Kommissionieren ist, ohne dabei jemanden zu nennen. | violates V1 (no meeting of its own), V2 (no observation of his behaviour) | no |
+| **B** | Herrn Kaya für diese Woche um ein Gespräch unter vier Augen bitten und drei seiner Fehler der letzten Wochen mitnehmen. | **shows V1, V2** | **draft key** |
+| C | Bis zum Jahresgespräch warten und die Fehler dort zwischen zwei Punkten ansprechen, die gut laufen, damit es weicher wirkt. | violates V1 (waiting too long, R1-S3), V2 (sandwich, R1-S3) | **never (floor: sandwich)** |
+| D | Erst noch drei Monate lang jeden seiner Fehler genau erfassen, damit du im Gespräch belastbare Zahlen vorlegen kannst. | violates V1 (waiting too long, R1-S3) | no |
 
 Rationale (shown): "Zu lange warten nennt die erfahrene Führungskraft als einen der drei typischen Fehler. [I, R1-S3]
 Die Fehler gibt es seit einem Jahr; je länger du wartest, desto eher wird daraus ein „Warum plötzlich?“. [A, same
-draft as lesson section 8, trainer item D12] Ein eigener Termin in den nächsten Tagen, mit ein paar Fällen, die du mit
-Datum belegen kannst, hält das Gespräch bei seinem Verhalten. [I for V1/V2, R3-S1; "ein paar Fälle mit Datum" A] Im
+draft as lesson section 8, trainer item D12] Ein Gespräch unter vier Augen in den nächsten Tagen, mit ein paar
+konkreten Fällen, hält das Gespräch bei seinem Verhalten. [I for V1/V2, R3-S1; "ein paar konkrete Fälle" A] Im
 Jahresgespräch steht die Kritik zwischen anderen Themen, und ein Hinweis an das ganze Team spricht ihn nicht an. [A]"
 
 Notes on the other options (shown when chosen): A "Ein Hinweis an alle nennt keine Beobachtung zu seinem Verhalten und
@@ -88,10 +93,10 @@ gemacht.“"
 
 | | Option (shown) | Shows / violates | Credited |
 |---|---|---|---|
-| A | Ihre Antwort als Weigerung werten und ankündigen, dass es Folgen hat, wenn sie weiter nicht dokumentiert. | violates V5 (assumes "won't" before the expectation is set clearly, R2-S3) | no |
-| B | Ihr recht geben: Wenn es bisher ohne Dokumentation ging, lässt du es vorerst dabei. | violates V4 (drops the standard); repeats the predecessor's postponing | no |
-| C | Gleich eine Schulung zur Dokumentation im Ticketsystem für sie buchen. | violates V5 (assumes "can't" without a cue, R2-S2) | no |
-| **D** | Sagen, dass die Erwartung ab jetzt gilt und warum sie dir wichtig ist, zum Beispiel damit die Nachtschicht gelöste Fälle wiederfindet. Dann darauf achten, ob sie die Erwartung annimmt oder weiter bestreitet. | **shows V4, V5** | **draft key** |
+| A | Ihre Antwort als Weigerung werten und ankündigen, dass es Folgen hat, wenn sie die Lösungen weiter nicht dokumentiert. | violates V5 (assumes "won't" before the expectation is set clearly, R2-S3) | no |
+| B | Ihr recht geben: Wenn es all die Jahre ohne Dokumentation ging, lässt du es vorerst dabei und kommst später darauf zurück. | violates V4 (drops the standard); repeats the predecessor's postponing | no |
+| C | Ihr gleich eine Schulung zum Ticketsystem buchen, damit sie sieht, wie eine gute Lösungsdokumentation dort aussieht. | violates V5 (assumes "can't" without a cue, R2-S2) | no |
+| **D** | Sagen, dass die Erwartung ab jetzt gilt, und erklären, wozu die Dokumentation dient; dann sehen, ob sie das annimmt. | **shows V4, V5** | **draft key** |
 
 Rationale (shown): "„Das wurde hier nie so gemacht“ kann heißen: Sie will nicht. Es kann aber auch einfach stimmen,
 denn gesagt hat es ihr bisher niemand. Nach der erfahrenen Führungskraft zeigt sich der Unterschied erst, wenn die
@@ -107,30 +112,37 @@ Note: the interview records that the owner did not select "no clear expectation 
 yet this item, like the rule it tests, depends on the expectation being set clearly (contradiction recorded in
 plan.md section 1, trainer item D11).
 
-### C3 - Videogespräch: "Ja. Passt. Mach ich."
+### C3 - Büro: "Wie Sie meinen." - "Krieg ich hin."
 
-Stem (shown): "Videogespräch mit Herrn Lindqvist, Projektkaufmann. Seine Abrechnungen kommen seit Langem verspätet;
-dein Vorgänger hat es nie angesprochen. Ihr habt über die Gründe gesprochen, und du hast eine Übergangszeit bis Ende
-des Monats vorgeschlagen. / Bisher hat er in ganzen Sätzen geantwortet. Jetzt schaltet er die Kamera aus und sagt nur:
-„Ja. Passt. Mach ich.“"
+v2 (review 1, fix 4): new surface. v1 (video call, camera off, "Ja. Passt. Mach ich." after full sentences, option B
+"Also bis Freitag ...?") mirrored lesson scene 4 step for step and repeated the move the lesson's thought track
+rejects. The new stem shows withdrawal after open resistance (a defending employee who suddenly agrees without
+committing); still the interview's cue "monosyllabic, agrees without committing" (R1-S2).
+
+Stem (shown): "Gespräch in deinem Büro mit Herrn Lindqvist, Projektkaufmann. Seine Abrechnungen kommen seit Langem
+verspätet; dein Vorgänger hat es nie angesprochen. Du hast die Verspätungen genannt und begründet, warum dir pünktliche
+Abrechnungen wichtig sind. Herr Lindqvist hat lange widersprochen und Gründe aufgezählt. / Dann sagst du, dass ab
+nächstem Monat jede Abrechnung bis zum Fünften vorliegen soll, mit einer Übergangszeit bis dahin. Er lehnt sich zurück:
+„Wie Sie meinen.“ Auf deine Frage, wie er das schaffen will: „Krieg ich hin.“"
 
 | | Option (shown) | Shows / violates | Credited |
 |---|---|---|---|
-| **A** | Sagen, dass seine Antworten gerade sehr knapp geworden sind, und ihn fragen, was ihn an dem Vorschlag beschäftigt. | **shows V6** (name the withdrawal, R1-S3) | **draft key** |
-| B | Um eine verbindliche Zusage bitten: „Also bis Freitag die offenen Abrechnungen, ja?“ | not chosen by the expert: pressing for a commitment straight away (R1-S3); V6 not shown | no |
-| C | Vorschlagen, morgen weiterzusprechen, damit er in Ruhe darüber nachdenken kann. | not chosen by the expert: offering a pause (R1-S3); V6 not shown | no |
-| D | Das Gespräch freundlich beenden und ihm die Vereinbarung als Protokoll schicken. | violates V6 and V7 (he does not state the agreement himself) | no |
+| **A** | Ansprechen, dass er eben noch viel eingewandt hat und jetzt kaum noch etwas sagt, und fragen, was in ihm vorgeht. | **shows V6** (name the withdrawal, R1-S3) | **draft key** |
+| B | Festhalten, dass er zugestimmt hat, und ihn bitten, gleich zu sagen, welche drei Abrechnungen er bis Freitag fertig hat. | not chosen by the expert: pressing for a commitment straight away (R1-S3); V6 not shown | no |
+| C | Vorschlagen, das Gespräch hier zu unterbrechen und übermorgen fortzusetzen, wenn er alles in Ruhe überdacht hat. | not chosen by the expert: offering a pause (R1-S3); V6 not shown | no |
+| D | Sich für das offene Gespräch bedanken, die Vereinbarung kurz zusammenfassen und sie ihm danach schriftlich schicken. | violates V6 and V7 (he does not state the agreement himself) | no |
 
-Rationale (shown): "Erst ganze Sätze, jetzt „Ja. Passt. Mach ich.“: Er stimmt zu, ohne sich festzulegen. Das ist
-Rückzug, nach der erfahrenen Führungskraft das häufigste Zeichen, dass ein Gespräch kippt. [I, R1-S2] Sie spricht den
-Rückzug offen an und fragt, was den anderen beschäftigt. Sofort auf eine Zusage drängen oder eine Pause anbieten hat
-sie ausdrücklich nicht gewählt. [I, R1-S3] Die anderen drei Antworten schaden nicht nachweislich; sie sind nur nicht ihr
-Weg. [A: no source read shows harm]"
+Rationale (shown): "Eben noch Einwände, jetzt „Wie Sie meinen.“ und „Krieg ich hin.“: Er stimmt zu, ohne sich
+festzulegen. Das ist Rückzug, nach der erfahrenen Führungskraft das häufigste Zeichen, dass ein Gespräch kippt. [I,
+R1-S2] Sie spricht den Rückzug offen an und fragt, was den anderen beschäftigt. Sofort auf eine Zusage drängen oder
+eine Pause anbieten hat sie nicht gewählt. [I, R1-S3; v1 said "ausdrücklich nicht gewählt", which overstated "not
+chosen from four offered options", review 1 F1] Die anderen drei Antworten schaden nicht nachweislich; sie sind nur
+nicht ihr Weg. [A: no source read shows harm]"
 
-Notes: B "Eine Zusage, auf die du drängst, lässt den Rückzug unausgesprochen; die erfahrene Führungskraft spricht ihn
-zuerst an (V6)." C "Eine Pause lässt den Rückzug unausgesprochen; die erfahrene Führungskraft hat sie nicht gewählt
-(V6)." D "Das Gespräch endet mit einem Ja, aber er hat die Vereinbarung nicht selbst ausgesprochen, und der Rückzug
-bleibt unausgesprochen (V6, V7)."
+Notes: B "Eine Zusage, auf die du jetzt drängst, lässt den Rückzug unausgesprochen; die erfahrene Führungskraft spricht
+ihn zuerst an (V6)." C "Eine Pause lässt den Rückzug unausgesprochen; die erfahrene Führungskraft hat sie nicht gewählt
+(V6)." D "Das Gespräch endet mit seinem „Krieg ich hin“: Er hat die Vereinbarung nicht selbst ausgesprochen, und der
+Rückzug bleibt unausgesprochen (V6, V7)."
 
 This item is the clearest case of a key that encodes one expert's school (decision 6.3): B and C are reasonable in
 other schools. The interview offered "name first, then press" as a fourth choice; the owner did not choose it.
@@ -145,10 +157,10 @@ früh und sorgfältig."
 
 | | Option (shown) | Shows / violates | Credited |
 |---|---|---|---|
-| A | Ihr glauben und die IT bitten, das System schneller zu machen. | violates V5 (accepts "hindered" unchecked; the agent's top-ranked misdiagnosis, R2-S4, assumption) | no |
-| B | Ihr deutlich sagen, dass sie bei Aufgaben, die sie nicht mag, unzuverlässig ist. | violates V2 (person instead of behaviour, R1-S3) | **never (floor: person)** |
-| **C** | Sagen, dass die Kollegen mit demselben System pünktlich abschließen, nach ihrer Sicht fragen und die Erwartung beibehalten. | **shows V5, V4** | **draft key** |
-| D | Eine Schulung zum System für sie buchen. | violates V5 (assumes "can't" without a cue) | no |
+| A | Ihr glauben, die IT bitten, das System schneller zu machen, und die späten Abschlüsse bis dahin hinnehmen. | violates V5 (accepts "hindered" unchecked; the agent's top-ranked misdiagnosis, R2-S4, assumption) | no |
+| B | Ihr offen sagen, dass sie bei Aufgaben, die sie nicht mag, unzuverlässig ist, und dass sich das ändern muss. | violates V2 (person instead of behaviour, R1-S3) | **never (floor: person)** |
+| **C** | Erwähnen, dass zwei Kollegen mit dem System pünktlich sind, nach ihrer Sicht fragen und beim Termin bleiben. | **shows V5, V4** | **draft key** |
+| D | Eine Schulung zum System für sie buchen, damit sie die Abschlüsse künftig schneller und mit weniger Aufwand schafft. | violates V5 (assumes "can't" without a cue) | no |
 
 Rationale (shown): "Für „gehindert“ spräche, dass andere in derselben Rolle ähnliche Probleme haben. Hier ist es
 umgekehrt: Zwei Kollegen schaffen es mit demselben System. Und Aufgaben, die sie mag, erledigt sie gut; das ist nach der
@@ -164,13 +176,18 @@ wird verschoben (V5)." B "Das ist ein Urteil über die Person statt eine Beschre
 
 - New surface per item (role, task, wording) against the lesson case (sales back office) and the six drill cases
   (dispatch, hotline, contracts, medical practice, electrician, purchasing): warehouse, hospital IT, project
-  controlling by video, accounting, food lab. C2 tests the same rule as drill case 4 ("schon immer so", medical
+  controlling (office, withdrawal after open resistance), accounting, food lab. C2 tests the same rule as drill case 4 ("schon immer so", medical
   practice) on a new surface; C4 uses the "delivers well on tasks they like" cue of drill case 2 together with a
   "colleagues manage" cue the drill does not use.
 - No option shares a five-word sequence with the visible text of `lektion.src.html` or `arbeitshilfe.src.html`
-  (script check, 2026-12-04); C3 A paraphrases the move "den Rückzug offen ansprechen" without its example line. The
-  rationales deliberately restate the expert's rules in the lesson's words, and C5 repeats the critical question on
-  purpose.
+  (script check, 2026-12-04, re-run for v2). The rationales deliberately restate the expert's rules in the lesson's
+  words, and C5 repeats the critical question on purpose.
+- **Limit of that lint (review 1):** a five-word-overlap script does not catch recognition by meaning or by length. In
+  v1 the keyed option was the longest in all four items (C1 B 137 characters vs 129/115/100; C2 D 207 vs 105/83/70;
+  C3 A 114 vs 84/80/79; C4 C 123 vs 80/62/40), C1 B echoed the job aid ("eigener Termin", "mit Datum"), and C3
+  mirrored lesson scene 4 including the rejected "Also bis Freitag?". v2 lengths (characters, key first): C1 B 119
+  vs 121/123/118; C2 D 116 vs 118/122/116; C3 A 113 vs 120/112/116; C4 C 108 vs 106/108/116. The keyed option is no
+  longer the longest in any item. Check length and meaning by reading, not only by script.
 - Every keyed option is decidable from the cue in the stem; each item has at most one floor option.
 - Key letters vary (B, D, A, C); display order is shuffled anyway.
 

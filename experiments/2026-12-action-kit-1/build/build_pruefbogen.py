@@ -271,7 +271,7 @@ CSS = r"""
   }
   @page { size: A4; margin: 8mm 9mm 7mm; }
   @media print {
-    html { font-size: 7.0pt; }
+    html { font-size: 6.9pt; }
     body { background: #fff; color: #222; line-height: 1.3; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .sheet { max-width: none; padding: 0; }
     .tools { display: none; }
@@ -292,7 +292,7 @@ CSS = r"""
     table.items tr { break-inside: avoid; }
     table.dlist th, table.dlist td { padding: 0; }
     table.dlist tr { padding: 0.2em 0 0.3em; }
-    table.dlist.d1 td.write { padding-bottom: 1.1em; }
+    table.dlist.d1 td.write { padding-bottom: 0.9em; }
     .kicker { display: none; }
     table.dlist.single tr { break-inside: auto; }
     table.dlist.single td { break-inside: avoid; }
