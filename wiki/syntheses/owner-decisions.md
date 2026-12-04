@@ -54,3 +54,22 @@ interpretation, not the owner's wording). Consequences:
 - Heat-pump items re-tagged (`heat-pump/items.md`, section 0): T1, T2 and T4 prompt-near; T3, R1, R2 prompt-far; reserve
   Q2 near again. Stems, options and keys unchanged. Prompt-near and prompt-far scores are reported separately.
 - Plan, README and pilot guide updated; rubric E4 is no longer "fail by design" (re-score pending).
+
+## Action knowledge, first decisions (2026-12-04)
+
+Answers to [open questions, section 6](open-questions.md#6-questions-opened-by-action-knowledge-2026-12-03).
+
+**6.1 First action-knowledge experiment.** One difficult leadership conversation: **criticising performance** (a team
+member repeatedly delivers below expectation; the first clear conversation about it). Output: a **full kit** as a
+worked example, kept small, plus a **contrast**: which part of the kit a plain "learning unit plus check" would be, and
+what the other parts add. The owner is interviewed as the expert source (cognitive-task-analysis style probes) instead
+of starting from a published text.
+
+**6.2 Who supplies what the text leaves out.** The **trainer** supplies the missing decisions, cues and errors. The
+system uses an **active trigger**: it asks the trainer (knowledge-audit / simulation-interview style probes) rather
+than silently flagging. Wherever a gap stays open, the system must produce something visible that makes someone
+notice it (owner: "jemand muss aufmerksam werden"), not a footnote. Consequence for the generator: a gap is an output
+artefact with an addressee, not only an internal flag. Rests on [cognitive task analysis and expert
+omission](../concepts/cognitive-task-analysis-and-expert-omission.md).
+
+Still open: 6.3 (whose key is the expert key), 6.4 (persuasion in material about attitudes).
