@@ -82,5 +82,12 @@ trigger as 6.2). Rests on [intention-behaviour gap and persuasion](../concepts/i
 and the action-knowledge finding that a "why" works only next to a "how" and a "you can"
 ([action knowledge](action-knowledge.md)). The works-council relevance is an assumption, not checked law.
 
-Still open: 6.3 (whose key is the expert key; proposal on the table: each trainer keys their own items with a visible
-rationale, plus a platform-wide floor that never credits answers the evidence shows to be harmful).
+**6.3 Whose key is the expert key.** Each **trainer keys their own** judgement items (situational judgement,
+commit-then-compare) and must give a **rationale** that the learner sees after answering. A **platform-wide floor**
+applies to all keys: answers the evidence shows to be harmful are never credited (for example generic praise instead
+of specific feedback, criticising the person instead of the behaviour). Consequence: a credential states the school it
+was keyed to and is comparable only within that trainer's items; the floor is a platform rule to be written and
+sourced. Rests on [situational judgement tests](../concepts/situational-judgement-tests.md) (ShadowBox excluded five
+of eight experts whose answers did not fit its frame).
+
+All four action-knowledge owner decisions of open-questions section 6 are now taken.
